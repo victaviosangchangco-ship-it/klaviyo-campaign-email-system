@@ -1,0 +1,7 @@
+# Golden/snapshot test fixtures are compared byte-for-byte against the
+# renderer's output, which always emits LF. Windows' core.autocrlf would
+# otherwise flip these to CRLF on checkout and produce a false test failure
+# unrelated to any real content change (confirmed 2026-11-30: a fresh
+# checkout of platform/tests/golden/RDD-weekly.golden.html diverged from a
+# fresh render only in line endings, byte-identical once normalized).
+platform/tests/golden/* text eol=lf
