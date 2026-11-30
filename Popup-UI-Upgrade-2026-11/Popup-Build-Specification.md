@@ -38,6 +38,49 @@ text/code verbatim** — do not retype from memory, and do not change the code o
 
 ---
 
+## 0.1 Exact Klaviyo UI navigation steps (do this once per brand, twice total per brand — Draft A, then Draft B)
+
+This confirms the browser-side steps since this session could not drive Klaviyo's UI directly (§0). Steps
+are generic Klaviyo Form Builder navigation as of late 2026 — if a menu label has since moved, the
+underlying action (duplicate a form, edit it, keep it unpublished) is what matters, not the exact click path.
+
+1. **Log into the correct brand's own Klaviyo account** — RDD, SS and SC are three separate Klaviyo
+   accounts (account IDs `XAUdQX`, `T7SuPP`, `W2Ua5v` respectively, per `03-Brands MD Files/*.md`). Confirm
+   the account switcher in the top-left shows the right brand before doing anything — this is the single
+   biggest risk of cross-brand mistakes (CLAUDE.md's brand-isolation rule applies here as much as to code).
+2. Go to **Signup Forms** in the left sidebar (sometimes listed under "Forms" or inside "Site" /
+   "Onsite" depending on the account's nav version).
+3. Find the current **live** form by name (RDD: `SbF8WM`/"RDD | Welcome $10 Off | Draft (Nov 2026)";
+   SS: `RXjn7g`/"SS | Welcome $20 Off..."; SC: `XbkvVV`/"SC | Welcome $50 Off..."). The status column must
+   read **Live** for this to be the right one — do not use any of the older 10%-off forms sitting nearby,
+   even if their name looks similar.
+4. Open that form's row-level **⋮ (more options)** menu and choose **Duplicate** (or "Clone"/"Make a copy"
+   — wording varies by account). This creates a new, automatically-unpublished copy — confirm the new
+   copy's status shows **Draft** before doing anything else. If no duplicate option exists in a given
+   account, instead open the live form, use **Save as new** / **Save as draft** if offered, or as a last
+   resort recreate the steps/fields manually in a brand-new form — but in every case, verify the result is
+   Draft status before editing further, and never touch the original form's own row.
+5. **Immediately rename** the duplicate to `<BRAND> | Signup Popup | UI Upgrade | Draft A` (exact string,
+   §4 checklist) before making any other change, so it's never ambiguous which object is which mid-edit.
+6. Open the duplicate in the Form Builder editor. Before changing anything, **note down the destination
+   list, consent language, coupon code, and Welcome Flow trigger already present** (these came from the
+   live form via duplication and must not change) — screenshot or write them down for your own reference.
+7. Apply the Draft A visual changes from §1/§2/§3 below (per brand): headline, spacing, button style,
+   bug fixes (SS only), icon reuse if the popup shows trust bullets.
+8. Use the editor's own **Preview** (desktop + mobile icons in the toolbar) to check layout — this is safe,
+   it does not submit anything or notify a subscriber.
+9. Repeat steps 4-8 once more from the same original live form to produce `Draft B` (the image-led
+   variation) — duplicate from the ORIGINAL live form again, not from Draft A, so the two variants are
+   independent and neither inherits accidental leftover edits from the other.
+10. For Draft B's image, upload the file from §5's URL (download it from the URL, then use the Form
+    Builder's own image upload) — the Form Builder does not accept a remote URL directly, it needs the
+    file uploaded into Klaviyo's own asset library.
+11. **Do not click Publish/Activate on either draft.** Leave both at Draft status. Confirm by returning to
+    the Signup Forms list and checking both new rows read **Draft**.
+12. Repeat the whole procedure for the next brand, re-confirming the account switcher each time.
+
+---
+
 ## 1. RDD — Retail Display Direct
 
 **Live baseline to preserve:** form `SbF8WM`, "RDD | Welcome $10 Off | Draft (Nov 2026)", status **live**.

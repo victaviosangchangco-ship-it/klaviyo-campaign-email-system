@@ -200,14 +200,42 @@ same-conditions comparison is the documented fallback. No test has been started.
 
 ## 18. Production Implementation and Rollback Plan
 
-- Email: already on an isolated branch (`trust-benefits-ui-upgrade`), fully tested, ready for review/merge
-  at the user's discretion — merging to `main` was **not** done in this session (that's a production
-  decision for the user).
-- Rollback (email): revert the single commit `e4042d4` — it is additive/isolated (new files + narrowly
-  scoped edits to 3 config files, 3 component files, 1 engine file), so reverting is low-risk.
-- Popup: build the six drafts per the spec, verify responsively in the Klaviyo editor's own device preview,
-  get sign-off, then decide native-variant vs. sequential testing per §17 — nothing to roll back yet since
-  nothing was created.
+### Email — safe merge procedure (nothing below has been run; merge is held pending your visual approval)
+
+**Conflict check — done, confirmed clean.** `main`'s current HEAD (`f8d22bb2`) is the exact commit the
+branch was created from, and `git merge-base --is-ancestor main trust-benefits-ui-upgrade` confirms `main`
+has not moved since — nobody else has committed to `main` in the meantime. A dry-run merge
+(`git merge-tree`, which touches nothing) produced a clean `merged` result with zero conflict markers on
+every one of the 46 changed files. **This is a pure fast-forward: there is no merge conflict possible
+right now.** (If you wait long enough that someone else commits to `main` first, re-run the same
+`merge-tree` check before merging — a fast-forward stops being guaranteed once `main` moves, though a
+normal merge would still very likely be conflict-free since nothing else touches `Components/trust-strip*`,
+`renderer.js`, or the three brand configs' `trust` blocks.)
+
+**Procedure, once you approve the visual previews:**
+```
+git checkout main
+git merge --ff-only trust-benefits-ui-upgrade
+npm test   # or: node --test "platform/tests/**/*.test.js" — confirm 746/746 again on main
+```
+`--ff-only` is deliberate: it refuses instead of silently falling back to a merge commit if `main` has
+moved since this report was written, forcing a re-check rather than an unreviewed merge.
+
+**Rollback (email), if needed after merging:** `git revert <merge-commit-sha>` (or, if not yet pushed
+anywhere, `git reset --hard f8d22bb2` to go back to the exact pre-merge state — only use `reset --hard`
+on a branch nobody else has pulled from). The change is additive/isolated by design (new files + narrowly
+scoped edits to 3 config files, 3 component files, 1 engine file, one regenerated golden file), so a revert
+carries low risk of collateral damage.
+
+**Not done, and not recommended to do yet:** no push to any remote, no merge, no deletion of the feature
+branch. All of that is a one-line command once you've reviewed the visual previews (§10/§14 and the
+published review page) and say go.
+
+### Popup
+Build the six drafts per `Popup-UI-Upgrade-2026-11/Popup-Build-Specification.md` (now includes exact
+Klaviyo UI click-path navigation, §0.1), verify responsively in the Klaviyo editor's own device preview,
+get sign-off, then decide native-variant vs. sequential testing per §17 — nothing to roll back yet since
+nothing was created.
 
 ## 19. Known Limitations, Blockers, and Remaining Actions
 
