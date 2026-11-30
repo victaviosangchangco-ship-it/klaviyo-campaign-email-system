@@ -1,0 +1,46 @@
+<!--
+  Component: trust-strip.sc (SC Weekly visual-system override)
+  Purpose: SC's own frameless trust block — a centred heading over FOUR plain
+           glyph cards (no circular tinted icon background, no card border/
+           radius — RDD-style open lower-area system, Bruce-approved 2026-09),
+           a bold label and a grey sub-label, 4-across on desktop / 2x2 on
+           mobile. Uses SC's own teal glyph colour and serif heading font.
+           Loaded INSTEAD of the generic trust-strip.html by renderer.js's
+           brandFile() when brand.code === "SC".
+  Required inputs: for each of 4 items — [[TRUST_n_GLYPH]] (a unicode glyph /
+                   HTML entity, asset-free), [[TRUST_n_LABEL]] (n = 1..4)
+  Optional inputs: [[TRUST_TITLE]] (centred heading; omit the row when absent),
+                   [[TRUST_n_SUB]] (sub-label)
+  Fallback behavior: the whole component is optional; omit entirely if the brand
+                     has no trust items. Render all four cells or none. Glyphs
+                     are asset-free — never fabricate a claim (e.g. a
+                     certification) that isn't verified.
+  Dependencies: shared .trust-card (2x2 on mobile) from base-head.
+-->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-bg" bgcolor="[[BODY_BG]]" style="width:100%; background:[[BODY_BG]];">
+  <tr><td align="center" style="padding:36px 24px 4px 24px;" bgcolor="[[BODY_BG]]"><p class="dm-text" style="margin:0; font-family:[[HEADING_FONT_STACK]]; font-size:[[H2_SIZE]]; font-weight:[[HEADING_WEIGHT]]; color:[[TEXT_COLOR]];">[[TRUST_TITLE]]</p></td></tr>
+  <tr><td style="padding:22px 18px 38px 18px;" bgcolor="[[BODY_BG]]">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="[[BODY_BG]]"><tr>
+      <td class="trust-card" width="25%" align="center" valign="top" style="padding:0 8px;" bgcolor="[[BODY_BG]]">
+        <div style="line-height:1;">[[TRUST_1_GLYPH]]</div>
+        <p class="dm-text" style="margin:12px 0 2px 0; font-family:[[FONT_STACK]]; font-size:[[SMALL_SIZE]]; font-weight:700; line-height:1.3; color:[[TEXT_COLOR]];">[[TRUST_1_LABEL]]</p>
+        <p class="dm-sub" style="margin:0; font-family:[[FONT_STACK]]; font-size:11px; line-height:1.4; color:[[MUTED_TEXT_COLOR]];">[[TRUST_1_SUB]]</p>
+      </td>
+      <td class="trust-card" width="25%" align="center" valign="top" style="padding:0 8px;" bgcolor="[[BODY_BG]]">
+        <div style="line-height:1;">[[TRUST_2_GLYPH]]</div>
+        <p class="dm-text" style="margin:12px 0 2px 0; font-family:[[FONT_STACK]]; font-size:[[SMALL_SIZE]]; font-weight:700; line-height:1.3; color:[[TEXT_COLOR]];">[[TRUST_2_LABEL]]</p>
+        <p class="dm-sub" style="margin:0; font-family:[[FONT_STACK]]; font-size:11px; line-height:1.4; color:[[MUTED_TEXT_COLOR]];">[[TRUST_2_SUB]]</p>
+      </td>
+      <td class="trust-card" width="25%" align="center" valign="top" style="padding:0 8px;" bgcolor="[[BODY_BG]]">
+        <div style="line-height:1;">[[TRUST_3_GLYPH]]</div>
+        <p class="dm-text" style="margin:12px 0 2px 0; font-family:[[FONT_STACK]]; font-size:[[SMALL_SIZE]]; font-weight:700; line-height:1.3; color:[[TEXT_COLOR]];">[[TRUST_3_LABEL]]</p>
+        <p class="dm-sub" style="margin:0; font-family:[[FONT_STACK]]; font-size:11px; line-height:1.4; color:[[MUTED_TEXT_COLOR]];">[[TRUST_3_SUB]]</p>
+      </td>
+      <td class="trust-card" width="25%" align="center" valign="top" style="padding:0 8px;" bgcolor="[[BODY_BG]]">
+        <div style="line-height:1;">[[TRUST_4_GLYPH]]</div>
+        <p class="dm-text" style="margin:12px 0 2px 0; font-family:[[FONT_STACK]]; font-size:[[SMALL_SIZE]]; font-weight:700; line-height:1.3; color:[[TEXT_COLOR]];">[[TRUST_4_LABEL]]</p>
+        <p class="dm-sub" style="margin:0; font-family:[[FONT_STACK]]; font-size:11px; line-height:1.4; color:[[MUTED_TEXT_COLOR]];">[[TRUST_4_SUB]]</p>
+      </td>
+    </tr></table>
+  </td></tr>
+</table>

@@ -24,7 +24,10 @@ const { RenderError } = require('../common/errors');
 
 // Resolve a repo-relative asset path used by an ASSEMBLE marker.
 function load(repoRoot, relPath) {
-  return readText(path.join(repoRoot, relPath));
+  // Repository checkouts may use CRLF or LF depending on platform/editor.
+  // Normalize component input once so comment stripping and final rendering
+  // remain genuinely byte-deterministic across Windows and CI.
+  return readText(path.join(repoRoot, relPath)).replace(/\r\n?/g, '\n');
 }
 
 // Brand-aware file selection: a brand whose APPROVED visual system genuinely
@@ -75,13 +78,14 @@ function buildBrandTokens(brand) {
     LOGO_WIDTH: logo.width,
     LOGO_HEIGHT: logo.height,
     LOGO_LINK_URL: id.website.value,
+    WEBSITE_URL: id.website.value,
     HEADER_ALIGN: logo.align,
     HEADER_BG: t.ACCENT_COLOR, // approved RDD header is the orange bar (W31)
     COMPANY_NAME: id.companyName.value,
     COMPANY_ADDRESS: id.address.value,
     PRIVACY_URL: id.privacyUrl.value,
     FOOTER_LOGO_URL: logo.url.value,
-    BRANDMARK_URL: logo.url.value,
+    BRANDMARK_URL: (brand.brandmark && brand.brandmark.url && brand.brandmark.url.value) || logo.url.value,
     // Optional — only referenced by brand-specific override files (e.g. Components/
     // contact-block.html, footer.ss.html). null/undefined for a brand without these
     // facts is harmless: a token never appears in a generic component that a brand
@@ -103,13 +107,28 @@ function buildBrandTokens(brand) {
   };
 }
 
+// Renders a trust-strip icon slot. A brand config that supplies a hosted icon
+// (CLAUDE.md §6.21 permanent icon standard — professional outline PNG, never
+// colour emoji) gets an email-safe <img>; a brand/item without one yet falls
+// back to the legacy monochrome glyph entity so nothing breaks mid-rollout.
+function trustIconHtml(item) {
+  const icon = item.icon;
+  if (icon && icon.url) {
+    const w = Number(icon.width) || 32;
+    const h = Number(icon.height) || 32;
+    const alt = esc(icon.alt || item.label || '');
+    return `<img src="${esc(icon.url)}" width="${w}" height="${h}" alt="${alt}" style="display:block; margin:0 auto; border:0; outline:none; text-decoration:none;" />`;
+  }
+  return item.glyph || '';
+}
+
 // Trust-strip tokens from brand.trust (4 items).
 function buildTrustTokens(brand) {
   const trust = brand.trust || { title: '', items: [] };
   const map = { TRUST_TITLE: trust.title || '' };
   for (let i = 0; i < 4; i++) {
     const item = trust.items[i] || { glyph: '', label: '', sub: '' };
-    map[`TRUST_${i + 1}_GLYPH`] = item.glyph || '';
+    map[`TRUST_${i + 1}_GLYPH`] = trustIconHtml(item);
     map[`TRUST_${i + 1}_LABEL`] = item.label || '';
     map[`TRUST_${i + 1}_SUB`] = item.sub || '';
   }
@@ -133,6 +152,23 @@ function esc(str) {
     .replace(/"/g, '&quot;');
 }
 
+// Reusable card-description length budget (SS-2026-36 — a description running
+// noticeably longer than its row pair's other card overflows the fixed-height
+// `.pdc` <td> to a 3rd line; the sibling card's cell then only stretches to
+// match in clients that honour percentage table heights, which Outlook's Word
+// engine does not, so the two visible bordered cards still finish at
+// different heights there even though the shared-<tr> equal-height mechanism
+// is structurally correct. Bounding every card description to ~6-12 words
+// keeps both cards naturally 2 lines tall without relying on that stretch.
+const CARD_DESC_MAX_WORDS = 12;
+
+// Trim text to at most maxWords words, preserving/adding a trailing period.
+function capWords(text, maxWords) {
+  const words = text.replace(/\.\s*$/, '').trim().split(/\s+/);
+  if (words.length <= maxWords) return text;
+  return `${words.slice(0, maxWords).join(' ')}.`;
+}
+
 // Strip HTML tags and entities from a BigCommerce product description, returning
 // a clean first sentence suitable for a product-card subtitle. Grounded in
 // verified BigCommerce data (CLAUDE.md §5.1 — never invented).
@@ -151,11 +187,11 @@ function extractShortDesc(html) {
     .replace(/\s+/g, ' ')
     .trim();
   if (!text || text.length < 4) return '';
-  const sentenceMatch = text.match(/^(.{8,80}?[.!?])(?:\s|$)/);
-  if (sentenceMatch) return sentenceMatch[1];
-  if (text.length <= 60) return text.endsWith('.') ? text : `${text}.`;
-  const capped = text.slice(0, 60).replace(/\s+\S*$/, '').trim();
-  return capped ? `${capped}.` : '';
+  const sentenceMatch = text.match(/^(.{8,70}?[.!?])(?:\s|$)/);
+  if (sentenceMatch) return capWords(sentenceMatch[1], CARD_DESC_MAX_WORDS);
+  if (text.length <= 55) return capWords(text.endsWith('.') ? text : `${text}.`, CARD_DESC_MAX_WORDS);
+  const capped = text.slice(0, 55).replace(/\s+\S*$/, '').trim();
+  return capped ? capWords(`${capped}.`, CARD_DESC_MAX_WORDS) : '';
 }
 
 // SS Weekly reusable card description (CLAUDE.md §5.1 — never invent):
@@ -187,20 +223,94 @@ function deriveSsCardDescription(product) {
     .replace(/\s{2,}/g, ' ')
     .trim();
   if (remainder.length < 4) return '';
-  if (remainder.length > 60) remainder = `${remainder.slice(0, 60).replace(/\s+\S*$/, '')}…`;
-  return remainder;
+  if (remainder.length > 55) remainder = `${remainder.slice(0, 55).replace(/\s+\S*$/, '')}…`;
+  return capWords(remainder, CARD_DESC_MAX_WORDS);
 }
 
 // Card display description, in priority order:
 //   1. an authored override (product.cardDescription) — even an explicit ''
 //      wins, since a human curator already made that call.
-//   2. for SS: derive from BigCommerce description (primary) or product name
-//      (fallback) — reusable for ANY SS Weekly build.
-//   3. every other brand/path: unchanged — product.desc (category label).
+//   2. extract a concise sentence from the BigCommerce rawDescription field
+//      (applies to ALL brands — SS has an additional name-stripping fallback).
+//   3. category label (product.desc) as last resort.
 function cardDescOf(product, brand) {
   if (product.cardDescription != null) return product.cardDescription;
   if (brand && brand.code === 'SS') return deriveSsCardDescription(product);
-  return product.desc || '';
+  const rawDesc = (product && product.rawDescription) || '';
+  if (rawDesc) {
+    const extracted = extractShortDesc(rawDesc);
+    if (extracted) {
+      const nameNorm = String(product.name || '').trim().toLowerCase().replace(/[-–—]/g, ' ').replace(/\s+/g, ' ');
+      if (extracted.toLowerCase().replace(/\.$/, '').trim() !== nameNorm) {
+        return extracted;
+      }
+    }
+  }
+  const catLabel = (product.desc || '').trim();
+  if (isCategoryOnlyDesc(catLabel, product.name)) return '';
+  return catLabel;
+}
+
+// Reusable product-card title-row sizing (RDD-2026-41 — a title much longer
+// than its row partner wraps to an extra line inside the fixed-height `.pnc`
+// cell; since each paired card is its own independent nested table, that
+// extra line pushes the description/price rows down in ONLY that card,
+// breaking horizontal alignment across the pair even though the outer cells
+// still match height). Rather than truncate the title (every title must
+// stay intact, verbatim, per CLAUDE.md §5), the title cell height is sized
+// to the longest REAL title actually present in this render — uniformly
+// across every card — so all cards in the grid reserve the same title
+// block regardless of which one is more wordy. Unchanged (still 40px, the
+// long-standing 2-line default) for any campaign where no title needs a
+// 3rd line, so existing output is byte-identical unless a title overflows.
+// The `.pnc` cell's usable text width is ~244px (600px email − grid panel
+// padding − 50% column − card border − cell padding); at 13px bold Arial
+// that's roughly 30-33 characters per line, but a per-line budget of 22 is
+// used deliberately to bias toward reserving MORE height than a title
+// strictly needs rather than less — an extra blank pixel row in a short
+// title's card is harmless, whereas underestimating recreates this bug.
+const TITLE_CHARS_PER_LINE = 22;
+const TITLE_LINE_HEIGHT_PX = 17; // 13px * 1.3 line-height, rounded
+const TITLE_ROW_BASE_H = 40; // existing fixed 2-line budget
+const TITLE_ROW_MIN_LINES = 2;
+
+function estimateTitleLines(title) {
+  const words = String(title || '').trim().split(/\s+/).filter(Boolean);
+  if (!words.length) return 1;
+  let lines = 1;
+  let lineLen = 0;
+  for (const w of words) {
+    const next = lineLen === 0 ? w.length : lineLen + 1 + w.length;
+    if (next > TITLE_CHARS_PER_LINE && lineLen > 0) {
+      lines += 1;
+      lineLen = w.length;
+    } else {
+      lineLen = next;
+    }
+  }
+  return lines;
+}
+
+function titleRowHeightFor(products) {
+  let maxLines = TITLE_ROW_MIN_LINES;
+  for (const product of products) {
+    maxLines = Math.max(maxLines, estimateTitleLines(product && product.name));
+  }
+  if (maxLines <= TITLE_ROW_MIN_LINES) return TITLE_ROW_BASE_H;
+  return TITLE_ROW_BASE_H + (maxLines - TITLE_ROW_MIN_LINES) * TITLE_LINE_HEIGHT_PX;
+}
+
+function isCategoryOnlyDesc(desc, productName) {
+  if (!desc) return true;
+  const d = desc.toLowerCase().replace(/\s+/g, ' ').trim();
+  if (d.length < 4) return true;
+  const n = String(productName || '').toLowerCase().replace(/[-–—]/g, ' ').replace(/\s+/g, ' ').trim();
+  if (d === n) return true;
+  const CATEGORY_LABELS = [
+    'monitor mount', 'sit stand desk', 'desk accessories', 'desk accessory',
+    'tv stands', 'tv stand', 'projector screen', 'cable management',
+  ];
+  return CATEGORY_LABELS.includes(d);
 }
 
 // Render one product-grid row (a pair of cards) from the existing component.
@@ -225,6 +335,56 @@ function renderProductRow(componentHtml, brandTokens, left, right, brand) {
     PRODUCT_2_IMAGE_H: right.imageH || 188,
   };
   return substitute(componentHtml, map, { componentName: 'product-grid.html' });
+}
+
+// Derive the one-card final row from the SAME two-card component so card
+// anatomy/styles cannot drift. Generic/RDD uses the contract's colspan + fixed
+// one-column nested table. SS's hybrid component keeps its centred inline-block
+// column and narrows the MSO ghost table to one 282px cell.
+function buildOddProductGridTemplate(raw) {
+  if (raw.includes('<!-- LEFT card -->')) {
+    const leftMarker = '<!-- LEFT card -->';
+    const leftAt = raw.indexOf(leftMarker);
+    const rightAt = raw.indexOf('<!-- RIGHT card', leftAt);
+    const closure = raw.match(/\s*<\/tr><\/table>\s*<\/td><\/tr>\s*<\/table>\s*$/);
+    if (leftAt < 0 || rightAt < 0 || !closure) {
+      throw new RenderError('Could not derive the centred odd product row from product-grid.html.');
+    }
+    const prefix = raw.slice(0, leftAt);
+    let left = raw.slice(leftAt + leftMarker.length, rightAt).trim();
+    left = left.replace('<td class="pc" width="50%"', '<td class="pc" width="100%"');
+    const odd = `${prefix}<td class="odd-product-row" colspan="2" align="center" valign="top" bgcolor="[[SECTION_BG]]" style="padding:0;">` +
+      `<table role="presentation" width="282" align="center" cellpadding="0" cellspacing="0" border="0" class="odd-product-card" bgcolor="[[SECTION_BG]]" style="width:282px; max-width:100%; margin:0 auto; background:[[SECTION_BG]];"><tr>${left}</tr></table></td>` +
+      closure[0];
+    return stripDescriptiveComments(odd);
+  }
+
+  const cleanTemplate = stripDescriptiveComments(raw);
+  const split = '<!--[if mso]></td><td width="282" valign="top"><![endif]-->';
+  const close = '<!--[if mso]></td></tr></table><![endif]-->';
+  const splitAt = cleanTemplate.indexOf(split);
+  const closeAt = cleanTemplate.indexOf(close, splitAt);
+  if (splitAt < 0 || closeAt < 0) {
+    throw new RenderError('Could not derive the centred odd product row from the brand product-grid component.');
+  }
+  const firstOnly = cleanTemplate.slice(0, splitAt) + cleanTemplate.slice(closeAt);
+  return firstOnly
+    .replace('width="564" align="center"', 'width="282" align="center"')
+    .replace('<div style="font-size:0; text-align:center;">', '<div class="odd-product-row" style="font-size:0; text-align:center;">');
+}
+
+function renderOddProductRow(componentHtml, brandTokens, product, brand) {
+  return substitute(componentHtml, {
+    ...brandTokens,
+    BUTTON_RADIUS: brandTokens.BUTTON_RADIUS,
+    PRODUCT_1_URL: product.url,
+    PRODUCT_1_IMAGE_URL: product.imageUrl,
+    PRODUCT_1_TITLE: esc(product.name),
+    PRODUCT_1_DESC: esc(cardDescOf(product, brand)),
+    PRODUCT_1_PRICE: esc(product.priceLabel),
+    PRODUCT_1_IMAGE_W: product.imageW || 188,
+    PRODUCT_1_IMAGE_H: product.imageH || 188,
+  }, { componentName: 'product-grid.html (centred odd row)' });
 }
 
 // Optional-element removal on RAW component HTML, anchored on the component's
@@ -267,7 +427,7 @@ function renderWeekly({ repoRoot, brand, pkg }) {
   // grid) or a single flat grid (pkg.products). The grouped path is additive; the
   // single-grid path below is byte-identical to before (golden-test safe).
   const grouped = Array.isArray(pkg.groups) && pkg.groups.length > 0;
-  const products = grouped ? [] : pkg.products.slice(0, pkg.products.length - (pkg.products.length % 2));
+  const products = grouped ? [] : pkg.products.slice();
   if (!grouped && products.length < 2) {
     throw new RenderError(
       `Not enough verified products to build a grid (${products.length}). ` +
@@ -277,10 +437,10 @@ function renderWeekly({ repoRoot, brand, pkg }) {
   }
   if (grouped) {
     for (const g of pkg.groups) {
-      if (!Array.isArray(g.products) || g.products.length < 2 || g.products.length % 2 !== 0) {
+      if (!Array.isArray(g.products) || g.products.length < 1) {
         throw new RenderError(
-          `Product group "${g.title}" must have an even number of products (>=2); got ${g.products ? g.products.length : 0}. ` +
-            `The engine will not fabricate a card to balance a row (CLAUDE.md §5.1/§6.9).`,
+          `Product group "${g.title}" must contain at least one product; got ${g.products ? g.products.length : 0}. ` +
+            `The engine will not fabricate a card (CLAUDE.md §5.1/§6.9).`,
           { group: g.title, count: g.products ? g.products.length : 0 }
         );
       }
@@ -298,7 +458,7 @@ function renderWeekly({ repoRoot, brand, pkg }) {
   const baseHead = clean(repoRoot, brandFile(repoRoot, 'Shared/Snippets/base-head.html', brand));
   const preheader = clean(repoRoot, 'Shared/Snippets/preheader.html');
   const header = clean(repoRoot, brandFile(repoRoot, 'Components/header.html', brand));
-  const hero = clean(repoRoot, 'Components/hero.html');
+  const hero = clean(repoRoot, brandFile(repoRoot, 'Components/hero.html', brand));
   const intro = clean(repoRoot, 'Components/intro.html', (raw) => pruneIntro(raw, (pkg.introParas || []).length));
   const sectionHeading = clean(repoRoot, brandFile(repoRoot, 'Components/section-heading.html', brand));
   const trust = clean(repoRoot, brandFile(repoRoot, 'Components/trust-strip.html', brand));
@@ -310,7 +470,12 @@ function renderWeekly({ repoRoot, brand, pkg }) {
   const footerPath = brandFile(repoRoot, 'Components/footer.html', brand);
   const footer = clean(repoRoot, footerPath, pruneFooter);
   const ctaComponent = clean(repoRoot, 'Components/CTA.html');
-  const productGridComponent = clean(repoRoot, brandFile(repoRoot, 'Components/product-grid.html', brand));
+  const productGridPath = brandFile(repoRoot, 'Components/product-grid.html', brand);
+  const productGridRaw = load(repoRoot, productGridPath);
+  // Keep the long-standing even-grid loading path byte-for-byte stable; the
+  // raw copy is used only to derive the additional odd-row variant.
+  const productGridComponent = clean(repoRoot, productGridPath);
+  const oddProductGridComponent = buildOddProductGridTemplate(productGridRaw);
   // Optional contact/help block — only ever reachable via a brand-specific
   // skeleton that declares its ASSEMBLE marker (the generic skeleton does not,
   // so this is inert for every brand without one).
@@ -411,6 +576,12 @@ function renderWeekly({ repoRoot, brand, pkg }) {
   // Build the product region: grouped (section-heading + even 2-col grid per group)
   // or a single flat grid. For groups the per-group headings live INSIDE this block,
   // so the standalone section-heading slot is emptied.
+  // Sized once across every product actually rendered in the grid (grouped or
+  // flat) so every card's title block reserves the same height (see
+  // titleRowHeightFor above) regardless of which group/row a long title lands in.
+  const allGridProducts = grouped ? pkg.groups.reduce((acc, g) => acc.concat(g.products), []) : products;
+  const gridTokens = { ...brandTokens, TITLE_ROW_H: titleRowHeightFor(allGridProducts) };
+
   let productSection;
   let sectionHeadingSlot;
   if (grouped) {
@@ -421,7 +592,9 @@ function renderWeekly({ repoRoot, brand, pkg }) {
       }, { componentName: 'section-heading.html (group)' });
       const rows = [];
       for (let i = 0; i < g.products.length; i += 2) {
-        rows.push(renderProductRow(productGridComponent, brandTokens, g.products[i], g.products[i + 1], brand));
+        rows.push(g.products[i + 1]
+          ? renderProductRow(productGridComponent, gridTokens, g.products[i], g.products[i + 1], brand)
+          : renderOddProductRow(oddProductGridComponent, gridTokens, g.products[i], brand));
       }
       blocks.push(`${heading}\n${rows.join('\n')}`);
     }
@@ -430,7 +603,9 @@ function renderWeekly({ repoRoot, brand, pkg }) {
   } else {
     const productRows = [];
     for (let i = 0; i < products.length; i += 2) {
-      productRows.push(renderProductRow(productGridComponent, brandTokens, products[i], products[i + 1], brand));
+      productRows.push(products[i + 1]
+        ? renderProductRow(productGridComponent, gridTokens, products[i], products[i + 1], brand)
+        : renderOddProductRow(oddProductGridComponent, gridTokens, products[i], brand));
     }
     productSection = productRows.join('\n');
     sectionHeadingSlot = sectionHeading;
@@ -443,7 +618,16 @@ function renderWeekly({ repoRoot, brand, pkg }) {
     'Components/header.html': [header],
     'Components/hero-image.html': [heroImageHtml], // image hero when provided, else empty
     'Components/hero.html': [skipTextHero ? '' : hero],
-    'Components/intro.html': [skipTextHero ? '' : intro],
+    // Components/intro.html's own contract only omits PARA_2/PARA_3 when empty
+    // (pruneIntro) — PARA_1 is documented as "Required" and is never pruned, so
+    // an empty pkg.introParas (e.g. presentation.intro.hideSeparateIntro) would
+    // otherwise still emit the WHOLE component with a blank <p></p> (a Ghost
+    // Element, §8.2) — an empty table with its own vertical padding, widening
+    // the gap between the intro and the next section for no reason. Skip the
+    // entire component (not just the trimmed paragraphs) whenever there is no
+    // real intro copy to show, exactly like skipTextHero already does for the
+    // baked-hero-message override case.
+    'Components/intro.html': [(skipTextHero || (pkg.introParas || []).length === 0) ? '' : intro],
     'Components/category-pills.html': [''],
     'Components/CTA.html': [skipPrimaryCta ? '' : ctaHtml],
     'Components/section-heading.html': [sectionHeadingSlot, ''], // grouped: headings live inside the grid block
@@ -485,7 +669,7 @@ function renderWeekly({ repoRoot, brand, pkg }) {
   assertNoTokens(html);
 
   const renderedCount = grouped ? pkg.groups.reduce((n, g) => n + g.products.length, 0) : products.length;
-  const rowCount = grouped ? pkg.groups.reduce((n, g) => n + Math.ceil(g.products.length / 2), 0) : Math.floor(products.length / 2);
+  const rowCount = grouped ? pkg.groups.reduce((n, g) => n + Math.ceil(g.products.length / 2), 0) : Math.ceil(products.length / 2);
   return {
     html,
     meta: {
@@ -497,4 +681,4 @@ function renderWeekly({ repoRoot, brand, pkg }) {
   };
 }
 
-module.exports = { renderWeekly, buildBrandTokens, ctaWidthPx, esc };
+module.exports = { renderWeekly, buildBrandTokens, buildTrustTokens, ctaWidthPx, esc, buildOddProductGridTemplate };
