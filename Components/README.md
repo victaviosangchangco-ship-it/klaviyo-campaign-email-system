@@ -162,3 +162,26 @@ Klaviyo), and `via.placeholder.com` image URLs (defunct service). Reasoning:
 | `announcement.html` | offer/promo | Simple text offer bar (lighter alternative to coupon) |
 | `trust-strip.html` | supporting | 4-card credibility grid (4-up → 2×2) |
 | `footer.html` | WK-S8 / MO-S9 | Brand blurb + social + compliance |
+
+## Trust Benefits icon system (permanent, FRG UI Upgrade 2026-11-30)
+
+`trust-strip.<brand>.html`'s `[[TRUST_n_GLYPH]]` slot is **not just a Unicode glyph anymore** — it is
+filled by `renderer.js`'s `buildTrustTokens()`/`trustIconHtml()`, which emits a hosted `<img>` whenever
+the brand's `config/brands/<CODE>.config.json` → `trust.items[i].icon.url` is set, and falls back to the
+legacy glyph entity only if that field is absent. This is automatic and brand-agnostic — a brand/item with
+an `icon` configured gets the professional icon with zero per-campaign work; nothing here needs to be
+touched when building a normal campaign.
+
+- **Source of truth for the icon mapping**: each brand's own `config/brands/<CODE>.config.json`
+  `trust.items[].icon` block (`url`, `width`, `height`, `alt`). To add/change an icon, edit the config,
+  not the component HTML.
+- **SVG sources** (maintainable, edit these to change a design): `Components/icons/trust-benefits/*.svg`
+  — 24x24-grid outline icons, `__COLOR__` placeholder for the brand accent colour.
+- **Regenerating PNGs after an SVG edit**: `node Scripts/generate-trust-icons.js` rasterizes every
+  (icon, brand) pair via `sharp` into `Image kit hosting/<brand>/trust-icons/*.png`, then upload each
+  changed file with `node Scripts/imagekit-upload.js upload --brand <brand> --src <path>` (never
+  `upload-all`, which would also re-scan unrelated pending campaign assets in the same brand folder) and
+  verify the printed URL is still what `config/brands/<CODE>.config.json` points to.
+- **Never** reintroduce a colour emoji or a new ad-hoc icon style here — `platform/tests/trust-icon-validation.test.js`
+  fails the suite if any brand loses its `icon.url` mapping or any `Components/*.html` file contains emoji
+  outside a stripped doc-comment. Run `node --test "platform/tests/**/*.test.js"` after any Trust Benefits change.
