@@ -1,0 +1,547 @@
+{
+ "_meta": {
+  "status": "SANITISED DRAFT. NOT SENT. NO POST WAS MADE. No credentials in this file.",
+  "generated": "2026-11-02",
+  "endpoints": {
+   "createPromotion": "POST /stores/{hash}/v3/promotions",
+   "createCode": "POST /stores/{hash}/v3/promotions/{promotion_id}/codes"
+  },
+  "store": "498h0egvgn (shared SS + SC)",
+  "omitted_on_purpose": [
+   "end_date (no approved expiry)",
+   "start_date (not required by docs for disabled draft; confirm on pilot)",
+   "notifications"
+  ],
+  "decisions_pending": [
+   "D1 variant A (cart_value) vs B (cart_items as_total) - see report",
+   "D2 can_be_used_with_other_promotions (payload default false = Playbook v2.1 non-stacking; blocks coupon whenever one of the 29 automatic upsell promotions has applied)",
+   "D3 coupon_overrides_automatic_when_offering_higher_discounts (only valid when D2=false)"
+  ],
+  "categoryList": "IDs below are copied verbatim from the live source coupon; sha256 prefix proves equality"
+ },
+ "SS": {
+  "sourceCoupon": "SSWELCOME10",
+  "categoryIdCount": 34,
+  "categoryIdSha256_source": "813209d3507e1847",
+  "categoryIdSha256_payload_condition": "813209d3507e1847",
+  "categoryIdSha256_payload_action": "813209d3507e1847",
+  "identicalToSource": true,
+  "variantB_recommended_cart_items_as_total": {
+   "promotion": {
+    "name": "SS - New Subscriber $20 Off $200",
+    "display_name": "SS - New Subscriber $20 Off $200",
+    "redemption_type": "COUPON",
+    "coupon_type": "SINGLE",
+    "status": "DISABLED",
+    "channels": [
+     {
+      "id": 1
+     }
+    ],
+    "currency_code": "AUD",
+    "can_be_used_with_other_promotions": false,
+    "customer": {
+     "minimum_order_count": 0
+    },
+    "rules": [
+     {
+      "action": {
+       "cart_items": {
+        "discount": {
+         "fixed_amount": "20"
+        },
+        "strategy": "LEAST_EXPENSIVE",
+        "add_free_item": false,
+        "as_total": true,
+        "include_items_considered_by_condition": true,
+        "exclude_items_on_sale": false,
+        "items": {
+         "categories": [
+          18,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          32,
+          33,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          128,
+          129,
+          130,
+          131,
+          133,
+          134,
+          136,
+          173,
+          201,
+          202
+         ]
+        }
+       }
+      },
+      "apply_once": true,
+      "stop": false,
+      "condition": {
+       "cart": {
+        "items": {
+         "categories": [
+          18,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          32,
+          33,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          128,
+          129,
+          130,
+          131,
+          133,
+          134,
+          136,
+          173,
+          201,
+          202
+         ]
+        },
+        "minimum_quantity": 1,
+        "minimum_spend": "200"
+       }
+      }
+     }
+    ]
+   },
+   "code": {
+    "code": "SSJOIN20",
+    "max_uses": 0,
+    "max_uses_per_customer": 1
+   }
+  },
+  "variantA_alternative_cart_value": {
+   "promotion": {
+    "name": "SS - New Subscriber $20 Off $200",
+    "display_name": "SS - New Subscriber $20 Off $200",
+    "redemption_type": "COUPON",
+    "coupon_type": "SINGLE",
+    "status": "DISABLED",
+    "channels": [
+     {
+      "id": 1
+     }
+    ],
+    "currency_code": "AUD",
+    "can_be_used_with_other_promotions": false,
+    "customer": {
+     "minimum_order_count": 0
+    },
+    "rules": [
+     {
+      "action": {
+       "cart_value": {
+        "discount": {
+         "fixed_amount": "20"
+        }
+       }
+      },
+      "apply_once": true,
+      "stop": false,
+      "condition": {
+       "cart": {
+        "items": {
+         "categories": [
+          18,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          32,
+          33,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          128,
+          129,
+          130,
+          131,
+          133,
+          134,
+          136,
+          173,
+          201,
+          202
+         ]
+        },
+        "minimum_quantity": 1,
+        "minimum_spend": "200"
+       }
+      }
+     }
+    ]
+   },
+   "code": {
+    "code": "SSJOIN20",
+    "max_uses": 0,
+    "max_uses_per_customer": 1
+   }
+  }
+ },
+ "SC": {
+  "sourceCoupon": "SCWELCOME10",
+  "categoryIdCount": 67,
+  "categoryIdSha256_source": "8b2568c198ae71a0",
+  "categoryIdSha256_payload_condition": "8b2568c198ae71a0",
+  "categoryIdSha256_payload_action": "8b2568c198ae71a0",
+  "identicalToSource": true,
+  "variantB_recommended_cart_items_as_total": {
+   "promotion": {
+    "name": "SC - New Subscriber $50 Off $1000",
+    "display_name": "SC - New Subscriber $50 Off $1000",
+    "redemption_type": "COUPON",
+    "coupon_type": "SINGLE",
+    "status": "DISABLED",
+    "channels": [
+     {
+      "id": 1786273
+     }
+    ],
+    "currency_code": "AUD",
+    "can_be_used_with_other_promotions": false,
+    "customer": {
+     "minimum_order_count": 0
+    },
+    "rules": [
+     {
+      "action": {
+       "cart_items": {
+        "discount": {
+         "fixed_amount": "50"
+        },
+        "strategy": "LEAST_EXPENSIVE",
+        "add_free_item": false,
+        "as_total": true,
+        "include_items_considered_by_condition": true,
+        "exclude_items_on_sale": false,
+        "items": {
+         "categories": [
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194,
+          195,
+          196,
+          197,
+          198,
+          199,
+          200,
+          208,
+          209,
+          210,
+          211,
+          212
+         ]
+        }
+       }
+      },
+      "apply_once": true,
+      "stop": false,
+      "condition": {
+       "cart": {
+        "items": {
+         "categories": [
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194,
+          195,
+          196,
+          197,
+          198,
+          199,
+          200,
+          208,
+          209,
+          210,
+          211,
+          212
+         ]
+        },
+        "minimum_quantity": 1,
+        "minimum_spend": "1000"
+       }
+      }
+     }
+    ]
+   },
+   "code": {
+    "code": "SCJOIN50",
+    "max_uses": 0,
+    "max_uses_per_customer": 1
+   }
+  },
+  "variantA_alternative_cart_value": {
+   "promotion": {
+    "name": "SC - New Subscriber $50 Off $1000",
+    "display_name": "SC - New Subscriber $50 Off $1000",
+    "redemption_type": "COUPON",
+    "coupon_type": "SINGLE",
+    "status": "DISABLED",
+    "channels": [
+     {
+      "id": 1786273
+     }
+    ],
+    "currency_code": "AUD",
+    "can_be_used_with_other_promotions": false,
+    "customer": {
+     "minimum_order_count": 0
+    },
+    "rules": [
+     {
+      "action": {
+       "cart_value": {
+        "discount": {
+         "fixed_amount": "50"
+        }
+       }
+      },
+      "apply_once": true,
+      "stop": false,
+      "condition": {
+       "cart": {
+        "items": {
+         "categories": [
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194,
+          195,
+          196,
+          197,
+          198,
+          199,
+          200,
+          208,
+          209,
+          210,
+          211,
+          212
+         ]
+        },
+        "minimum_quantity": 1,
+        "minimum_spend": "1000"
+       }
+      }
+     }
+    ]
+   },
+   "code": {
+    "code": "SCJOIN50",
+    "max_uses": 0,
+    "max_uses_per_customer": 1
+   }
+  }
+ }
+}

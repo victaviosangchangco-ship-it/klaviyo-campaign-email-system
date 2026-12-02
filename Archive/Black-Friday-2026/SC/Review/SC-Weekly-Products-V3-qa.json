@@ -1,0 +1,1307 @@
+{
+  "status": "LOCAL_PREVIEW_QA_PASS_NOT_APPROVED_TO_SEND",
+  "checkedAt": "2026-11-16T01:53:34.820Z",
+  "reference": "C:\\Users\\Win11\\Desktop\\Klaviyo Campaign Email System\\Brands\\SC\\Campaigns\\Black-Friday-2026\\Draft\\SC-BF2026-W45-Product-Discovery-draft-v5.html",
+  "source": "C:\\Users\\Win11\\Desktop\\FRG Black Friday Campaign Previews\\Revise\\SC-Weekly-Products-V2.html",
+  "trackerUrl": "https://hsgkes8cb9at.sg.larksuite.com/base/RHQBbo2PFagmZFsjWRTltjbqgvb?table=tblAHpytBmeWFW9i&view=vewRgmvgJS",
+  "launchChecks": [
+    {
+      "recordId": "recvsIesnZgsAW",
+      "sku": "UCD01",
+      "s11": "Done",
+      "s11Done": "2026-09-17T13:12:41.000Z",
+      "s12": null,
+      "s13": null,
+      "inVicQueue": true,
+      "readyS12": [
+        {
+          "text": "True",
+          "type": "text"
+        }
+      ],
+      "readyS13": [
+        {
+          "text": "True",
+          "type": "text"
+        }
+      ],
+      "nextOwner": "Marketing Team",
+      "brand": [
+        "Sector Care"
+      ]
+    },
+    {
+      "recordId": "recvsIRVfzL2XO",
+      "sku": "RLT07WHI",
+      "s11": "Done",
+      "s11Done": "2026-09-30T03:45:19.000Z",
+      "s12": null,
+      "s13": null,
+      "inVicQueue": true,
+      "readyS12": [
+        {
+          "text": "True",
+          "type": "text"
+        }
+      ],
+      "readyS13": [
+        {
+          "text": "True",
+          "type": "text"
+        }
+      ],
+      "nextOwner": "Marketing Team",
+      "brand": null
+    },
+    {
+      "recordId": "recvsJ9gdEo1ea",
+      "sku": "BWTA",
+      "s11": "Done",
+      "s11Done": "2026-09-30T04:22:48.000Z",
+      "s12": null,
+      "s13": null,
+      "inVicQueue": true,
+      "readyS12": [
+        {
+          "text": "True",
+          "type": "text"
+        }
+      ],
+      "readyS13": [
+        {
+          "text": "True",
+          "type": "text"
+        }
+      ],
+      "nextOwner": "Marketing Team",
+      "brand": [
+        "Sector Care"
+      ]
+    },
+    {
+      "recordId": "recvtslMkNnVDt",
+      "sku": "COEGBLK",
+      "s11": "Done",
+      "s11Done": "2026-10-31T04:44:22.000Z",
+      "s12": null,
+      "s13": null,
+      "inVicQueue": true,
+      "readyS12": [
+        {
+          "text": "True",
+          "type": "text"
+        }
+      ],
+      "readyS13": [
+        {
+          "text": "True",
+          "type": "text"
+        }
+      ],
+      "nextOwner": "Marketing Team",
+      "brand": null
+    }
+  ],
+  "counts": {
+    "new": 4,
+    "featured": 10,
+    "recommendations": 10,
+    "mainUnique": 20,
+    "campaignUnique": 24
+  },
+  "products": [
+    {
+      "section": "new-arrivals",
+      "sku": "RLT07WHI",
+      "id": 967,
+      "title": "SectorCare Foldable 4 Wheel Rollator Walker with Seat 136kg White",
+      "priceAud": 129.99,
+      "visible": true,
+      "availability": "available",
+      "stock": 19,
+      "url": "https://sectorcare.com.au/foldable-4-wheel-rollator-walker-with-seat-136kg-white/",
+      "image": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/967/images/5275/1__07914.1788318406.386.513.jpg?c=2",
+      "nov3Exposure": false,
+      "nov10Exposure": false,
+      "workbookApproved": false
+    },
+    {
+      "section": "new-arrivals",
+      "sku": "UCD01",
+      "id": 941,
+      "title": "SectorCare Male Urinal Bottle 1000ml with Lid and Carry Handle",
+      "priceAud": 4.95,
+      "visible": true,
+      "availability": "available",
+      "stock": 2,
+      "url": "https://sectorcare.com.au/sectorcare-male-urinal-bottle-1000ml-lid-handle/",
+      "image": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/941/images/4981/4__86452.1793950123.386.513.jpg?c=2",
+      "nov3Exposure": false,
+      "nov10Exposure": false,
+      "workbookApproved": false
+    },
+    {
+      "section": "new-arrivals",
+      "sku": "BWTA",
+      "id": 970,
+      "title": "SectorCare Long Handled Bottom Wiper Toilet Aid 39.5cm, Green",
+      "priceAud": 13.5,
+      "visible": true,
+      "availability": "available",
+      "stock": 6,
+      "url": "https://sectorcare.com.au/long-handled-bottom-wiper-toilet-aid-39-5cm-green/",
+      "image": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/970/images/5324/1__06803.1788413871.386.513.jpg?c=2",
+      "nov3Exposure": false,
+      "nov10Exposure": false,
+      "workbookApproved": false
+    },
+    {
+      "section": "new-arrivals",
+      "sku": "COEGBLK",
+      "id": 1031,
+      "title": "SectorCare Ring Pull Can Opener with Non Slip Grip Black",
+      "priceAud": 6.95,
+      "visible": true,
+      "availability": "available",
+      "stock": 18,
+      "url": "https://sectorcare.com.au/sectorcare-ring-pull-can-opener-non-slip-grip/",
+      "image": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/1031/images/6242/3__92597.1792637680.386.513.jpg?c=2",
+      "nov3Exposure": false,
+      "nov10Exposure": false,
+      "workbookApproved": false
+    },
+    {
+      "section": "featured",
+      "sku": "TSFAL01MSIL",
+      "id": 882,
+      "title": "SectorCare Height Adjustable Toilet Safety Frame with Large Suction Feet",
+      "priceAud": 37.97,
+      "visible": true,
+      "availability": "available",
+      "stock": 67,
+      "url": "https://sectorcare.com.au/sectorcare-height-adjustable-toilet-safety-frame-with-large-suction-feet/",
+      "image": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/882/images/4234/1_-_2026-06-08T150500.828__29245.1782190658.386.513.jpg?c=2",
+      "nov3Exposure": true,
+      "nov10Exposure": false,
+      "workbookApproved": true
+    },
+    {
+      "section": "featured",
+      "sku": "TSFST01WHI",
+      "id": 885,
+      "title": "SectorCare Height Adjustable Toilet Safety Frame with Suction Feet",
+      "priceAud": 41.38,
+      "visible": true,
+      "availability": "available",
+      "stock": 23,
+      "url": "https://sectorcare.com.au/sectorcare-height-adjustable-toilet-safety-frame-with-suction-feet/",
+      "image": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/885/images/4204/1_-_2026-06-08T090152.122__64124.1782190399.386.513.jpg?c=2",
+      "nov3Exposure": true,
+      "nov10Exposure": false,
+      "workbookApproved": true
+    },
+    {
+      "section": "featured",
+      "sku": "RLT02CHA",
+      "id": 861,
+      "title": "SectorCare GlideRoll Premium Rollator Walker - Champagne",
+      "priceAud": 243.9,
+      "visible": true,
+      "availability": "available",
+      "stock": 49,
+      "url": "https://sectorcare.com.au/sectorcare-glideroll-premium-rollator-walker-champagne/",
+      "image": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/861/images/4103/1_-_2026-05-08T121853.035__69661.1778214476.386.513.jpg?c=2",
+      "nov3Exposure": true,
+      "nov10Exposure": false,
+      "workbookApproved": true
+    },
+    {
+      "section": "featured",
+      "sku": "RLT03GRE",
+      "id": 863,
+      "title": "SectorCare ComfortRoll Rollator Walker with Backrest - Grey",
+      "priceAud": 141.83,
+      "visible": true,
+      "availability": "available",
+      "stock": 29,
+      "url": "https://sectorcare.com.au/sectorcare-comfortroll-rollator-walker-with-backrest-grey/",
+      "image": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/863/images/4135/1_-_2026-05-08T130315.395__06511.1778217043.386.513.jpg?c=2",
+      "nov3Exposure": true,
+      "nov10Exposure": false,
+      "workbookApproved": true
+    },
+    {
+      "section": "featured",
+      "sku": "WAIR01BLA",
+      "id": 929,
+      "title": "SectorCare Height-Adjustable Indoor Walker with Two Trays",
+      "priceAud": 175.1,
+      "visible": true,
+      "availability": "available",
+      "stock": 23,
+      "url": "https://sectorcare.com.au/sectorcare-height-adjustable-indoor-walker-with-two-trays/",
+      "image": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/929/images/4860/1__26979.1785927949.386.513.jpg?c=2",
+      "nov3Exposure": true,
+      "nov10Exposure": false,
+      "workbookApproved": true
+    },
+    {
+      "section": "featured",
+      "sku": "SCAL36001SSIL",
+      "id": 934,
+      "title": "SectorCare 360° Swivel Shower Chair with Backrest and Handles",
+      "priceAud": 67.5,
+      "visible": true,
+      "availability": "available",
+      "stock": 90,
+      "url": "https://sectorcare.com.au/sectorcare-360-swivel-shower-chair-with-backrest-and-handles/",
+      "image": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/934/images/4911/1__64156.1785141593.386.513.jpg?c=2",
+      "nov3Exposure": true,
+      "nov10Exposure": false,
+      "workbookApproved": true
+    },
+    {
+      "section": "featured",
+      "sku": "BTST01",
+      "id": 942,
+      "title": "SectorCare Portable Bedside Table",
+      "priceAud": 64.8,
+      "visible": true,
+      "availability": "available",
+      "stock": 27,
+      "url": "https://sectorcare.com.au/sectorcare-portable-bedside-table/",
+      "image": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/942/images/4988/5__66000.1784133155.386.513.jpg?c=2",
+      "nov3Exposure": true,
+      "nov10Exposure": false,
+      "workbookApproved": true
+    },
+    {
+      "section": "featured",
+      "sku": "CSW01MSIL",
+      "id": 872,
+      "title": "SectorCare 3-in-1 Folding Shower Chair, Commode and Walker – Blue",
+      "priceAud": 49.68,
+      "visible": true,
+      "availability": "available",
+      "stock": 77,
+      "url": "https://sectorcare.com.au/sectorcare-3-in-1-folding-shower-chair-commode-and-walker-blue/",
+      "image": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/872/images/4334/1_-_2026-06-10T123845.348__61301.1782187996.386.513.jpg?c=2",
+      "nov3Exposure": true,
+      "nov10Exposure": false,
+      "workbookApproved": true
+    },
+    {
+      "section": "featured",
+      "sku": "BQCALBRO",
+      "id": 874,
+      "title": "SectorCare Adjustable Quad Cane",
+      "priceAud": 29.89,
+      "visible": true,
+      "availability": "available",
+      "stock": 61,
+      "url": "https://sectorcare.com.au/sectorcare-adjustable-quad-cane/",
+      "image": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/874/images/4314/1_-_2026-06-10T094017.412__42980.1782188400.386.513.jpg?c=2",
+      "nov3Exposure": true,
+      "nov10Exposure": false,
+      "workbookApproved": true
+    },
+    {
+      "section": "featured",
+      "sku": "CALTR03BRO",
+      "id": 928,
+      "title": "SectorCare Adjustable Walking Cane with TPR Grip – Bronze",
+      "priceAud": 20.14,
+      "visible": true,
+      "availability": "available",
+      "stock": 92,
+      "url": "https://sectorcare.com.au/sectorcare-adjustable-walking-cane-with-tpr-grip-bronze/",
+      "image": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/928/images/4847/2__04908.1784097921.386.513.jpg?c=2",
+      "nov3Exposure": true,
+      "nov10Exposure": false,
+      "workbookApproved": true
+    },
+    {
+      "section": "recommendations",
+      "sku": "BPUSS",
+      "id": 989,
+      "title": "SectorCare Bed Rope Ladder Pull Up Strap 198cm Long 6 Handles Blue",
+      "priceAud": 33,
+      "visible": true,
+      "availability": "available",
+      "stock": 17,
+      "url": "https://sectorcare.com.au/bed-rope-ladder-pull-up-strap-198cm-6-handles/",
+      "image": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/989/images/5614/4__48351.1794394091.386.513.jpg?c=2",
+      "nov3Exposure": true,
+      "nov10Exposure": false,
+      "workbookApproved": false
+    },
+    {
+      "section": "recommendations",
+      "sku": "LISBLU",
+      "id": 979,
+      "title": "SectorCare Leg Lifter Strap 100cm, 3 Grips, Foot Sling for Bed and Car",
+      "priceAud": 12,
+      "visible": true,
+      "availability": "available",
+      "stock": 17,
+      "url": "https://sectorcare.com.au/leg-lifter-strap-100cm-3-grips-foot-sling/",
+      "image": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/979/images/5503/1__14678.1789526685.386.513.jpg?c=2",
+      "nov3Exposure": true,
+      "nov10Exposure": false,
+      "workbookApproved": false
+    },
+    {
+      "section": "recommendations",
+      "sku": "TBABSORA",
+      "id": 1006,
+      "title": "SectorCare Curved Transfer Board Orange",
+      "priceAud": 59,
+      "visible": true,
+      "availability": "available",
+      "stock": 17,
+      "url": "https://sectorcare.com.au/sectorcare-curved-transfer-board-200kg-orange/",
+      "image": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/1006/images/5805/1__50410.1790560114.386.513.jpg?c=2",
+      "nov3Exposure": true,
+      "nov10Exposure": false,
+      "workbookApproved": false
+    },
+    {
+      "section": "recommendations",
+      "sku": "SCST36001WHI",
+      "id": 935,
+      "title": "SectorCare 360° Swivel Bath Seat with Backrest",
+      "priceAud": 83.66,
+      "visible": true,
+      "availability": "available",
+      "stock": 40,
+      "url": "https://sectorcare.com.au/sectorcare-360-swivel-bath-seat-with-backrest/",
+      "image": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/935/images/4919/2__19882.1784103468.386.513.jpg?c=2",
+      "nov3Exposure": true,
+      "nov10Exposure": false,
+      "workbookApproved": false
+    },
+    {
+      "section": "recommendations",
+      "sku": "CMAL02SSIL",
+      "id": 877,
+      "title": "SectorCare Height Adjustable Commode Chair",
+      "priceAud": 61.86,
+      "visible": true,
+      "availability": "available",
+      "stock": 75,
+      "url": "https://sectorcare.com.au/sectorcare-height-adjustable-commode-chair/",
+      "image": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/877/images/4284/1_-_2026-06-09T092642.964__36249.1782189889.386.513.jpg?c=2",
+      "nov3Exposure": true,
+      "nov10Exposure": false,
+      "workbookApproved": false
+    },
+    {
+      "section": "recommendations",
+      "sku": "FCTAL02",
+      "id": 923,
+      "title": "SectorCare Aluminium Forearm Crutch",
+      "priceAud": 25.53,
+      "visible": true,
+      "availability": "available",
+      "stock": 96,
+      "url": "https://sectorcare.com.au/sectorcare-aluminium-forearm-crutch/",
+      "image": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/923/images/4802/1__57044.1784560482.386.513.jpg?c=2",
+      "nov3Exposure": true,
+      "nov10Exposure": false,
+      "workbookApproved": false
+    },
+    {
+      "section": "recommendations",
+      "sku": "FWALWMSIL",
+      "id": 869,
+      "title": "SectorCare Foldable Aluminium Walker with Wheels",
+      "priceAud": 46.06,
+      "visible": true,
+      "availability": "available",
+      "stock": 51,
+      "url": "https://sectorcare.com.au/sectorcare-foldable-aluminium-walker-with-wheels/",
+      "image": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/869/images/4364/1_-_2026-06-10T131159.629__25925.1782187616.386.513.jpg?c=2",
+      "nov3Exposure": false,
+      "nov10Exposure": false,
+      "workbookApproved": true
+    },
+    {
+      "section": "recommendations",
+      "sku": "CAL01BLA",
+      "id": 924,
+      "title": "SectorCare Adjustable Walking Cane – Black",
+      "priceAud": 13.3,
+      "visible": true,
+      "availability": "available",
+      "stock": 92,
+      "url": "https://sectorcare.com.au/sectorcare-adjustable-walking-cane-black/",
+      "image": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/924/images/4812/1__86400.1784046887.386.513.jpg?c=2",
+      "nov3Exposure": false,
+      "nov10Exposure": false,
+      "workbookApproved": true
+    },
+    {
+      "section": "recommendations",
+      "sku": "SCAL03SSIL",
+      "id": 933,
+      "title": "SectorCare Foldable Shower Chair with Backrest and Handles",
+      "priceAud": 55.8,
+      "visible": true,
+      "availability": "available",
+      "stock": 83,
+      "url": "https://sectorcare.com.au/sectorcare-foldable-shower-chair-with-backrest-and-handles/",
+      "image": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/933/images/4897/1__34662.1784102556.386.513.jpg?c=2",
+      "nov3Exposure": false,
+      "nov10Exposure": false,
+      "workbookApproved": true
+    },
+    {
+      "section": "recommendations",
+      "sku": "SBAL02HDSSIL",
+      "id": 932,
+      "title": "SectorCare Heavy Duty Transfer Bath Bench with Backrest",
+      "priceAud": 67.5,
+      "visible": true,
+      "availability": "available",
+      "stock": 95,
+      "url": "https://sectorcare.com.au/sectorcare-heavy-duty-transfer-bath-bench-with-backrest/",
+      "image": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/932/images/4889/1__03757.1784102073.386.513.jpg?c=2",
+      "nov3Exposure": false,
+      "nov10Exposure": false,
+      "workbookApproved": true
+    }
+  ],
+  "productPageChecks": [
+    {
+      "sku": "RLT02CHA",
+      "status": 200,
+      "pageSku": "RLT02CHA",
+      "price": 243.9,
+      "catalogPrice": 243.9,
+      "priceMatch": true,
+      "addToCart": true,
+      "outOfStock": false,
+      "url": "https://sectorcare.com.au/sectorcare-glideroll-premium-rollator-walker-champagne/"
+    },
+    {
+      "sku": "BQCALBRO",
+      "status": 200,
+      "pageSku": "BQCALBRO",
+      "price": 29.89,
+      "catalogPrice": 29.89,
+      "priceMatch": true,
+      "addToCart": true,
+      "outOfStock": false,
+      "url": "https://sectorcare.com.au/sectorcare-adjustable-quad-cane/"
+    },
+    {
+      "sku": "TSFST01WHI",
+      "status": 200,
+      "pageSku": "TSFST01WHI",
+      "price": 41.38,
+      "catalogPrice": 41.38,
+      "priceMatch": true,
+      "addToCart": true,
+      "outOfStock": false,
+      "url": "https://sectorcare.com.au/sectorcare-height-adjustable-toilet-safety-frame-with-suction-feet/"
+    },
+    {
+      "sku": "RLT03GRE",
+      "status": 200,
+      "pageSku": "RLT03GRE",
+      "price": 141.83,
+      "catalogPrice": 141.83,
+      "priceMatch": true,
+      "addToCart": true,
+      "outOfStock": false,
+      "url": "https://sectorcare.com.au/sectorcare-comfortroll-rollator-walker-with-backrest-grey/"
+    },
+    {
+      "sku": "CMAL02SSIL",
+      "status": 200,
+      "pageSku": "CMAL02SSIL",
+      "price": 61.86,
+      "catalogPrice": 61.86,
+      "priceMatch": true,
+      "addToCart": true,
+      "outOfStock": false,
+      "url": "https://sectorcare.com.au/sectorcare-height-adjustable-commode-chair/"
+    },
+    {
+      "sku": "TBABSORA",
+      "status": 200,
+      "pageSku": "TBABSORA",
+      "price": 59,
+      "catalogPrice": 59,
+      "priceMatch": true,
+      "addToCart": true,
+      "outOfStock": false,
+      "url": "https://sectorcare.com.au/sectorcare-curved-transfer-board-200kg-orange/"
+    },
+    {
+      "sku": "SCAL36001SSIL",
+      "status": 200,
+      "pageSku": "SCAL36001SSIL",
+      "price": 67.5,
+      "catalogPrice": 67.5,
+      "priceMatch": true,
+      "addToCart": true,
+      "outOfStock": false,
+      "url": "https://sectorcare.com.au/sectorcare-360-swivel-shower-chair-with-backrest-and-handles/"
+    },
+    {
+      "sku": "CALTR03BRO",
+      "status": 200,
+      "pageSku": "CALTR03BRO",
+      "price": 20.14,
+      "catalogPrice": 20.14,
+      "priceMatch": true,
+      "addToCart": true,
+      "outOfStock": false,
+      "url": "https://sectorcare.com.au/sectorcare-adjustable-walking-cane-with-tpr-grip-bronze/"
+    },
+    {
+      "sku": "BTST01",
+      "status": 200,
+      "pageSku": "BTST01",
+      "price": 64.8,
+      "catalogPrice": 64.8,
+      "priceMatch": true,
+      "addToCart": true,
+      "outOfStock": false,
+      "url": "https://sectorcare.com.au/sectorcare-portable-bedside-table/"
+    },
+    {
+      "sku": "CSW01MSIL",
+      "status": 200,
+      "pageSku": "CSW01MSIL",
+      "price": 49.68,
+      "catalogPrice": 49.68,
+      "priceMatch": true,
+      "addToCart": true,
+      "outOfStock": false,
+      "url": "https://sectorcare.com.au/sectorcare-3-in-1-folding-shower-chair-commode-and-walker-blue/"
+    },
+    {
+      "sku": "RLT07WHI",
+      "status": 200,
+      "pageSku": "RLT07WHI",
+      "price": 129.99,
+      "catalogPrice": 129.99,
+      "priceMatch": true,
+      "addToCart": true,
+      "outOfStock": false,
+      "url": "https://sectorcare.com.au/foldable-4-wheel-rollator-walker-with-seat-136kg-white/"
+    },
+    {
+      "sku": "TSFAL01MSIL",
+      "status": 200,
+      "pageSku": "TSFAL01MSIL",
+      "price": 37.97,
+      "catalogPrice": 37.97,
+      "priceMatch": true,
+      "addToCart": true,
+      "outOfStock": false,
+      "url": "https://sectorcare.com.au/sectorcare-height-adjustable-toilet-safety-frame-with-large-suction-feet/"
+    },
+    {
+      "sku": "COEGBLK",
+      "status": 200,
+      "pageSku": "COEGBLK",
+      "price": 6.95,
+      "catalogPrice": 6.95,
+      "priceMatch": true,
+      "addToCart": true,
+      "outOfStock": false,
+      "url": "https://sectorcare.com.au/sectorcare-ring-pull-can-opener-non-slip-grip/"
+    },
+    {
+      "sku": "BWTA",
+      "status": 200,
+      "pageSku": "BWTA",
+      "price": 13.5,
+      "catalogPrice": 13.5,
+      "priceMatch": true,
+      "addToCart": true,
+      "outOfStock": false,
+      "url": "https://sectorcare.com.au/long-handled-bottom-wiper-toilet-aid-39-5cm-green/"
+    },
+    {
+      "sku": "UCD01",
+      "status": 200,
+      "pageSku": "UCD01",
+      "price": 4.95,
+      "catalogPrice": 4.95,
+      "priceMatch": true,
+      "addToCart": true,
+      "outOfStock": false,
+      "url": "https://sectorcare.com.au/sectorcare-male-urinal-bottle-1000ml-lid-handle/"
+    },
+    {
+      "sku": "SCST36001WHI",
+      "status": 200,
+      "pageSku": "SCST36001WHI",
+      "price": 83.66,
+      "catalogPrice": 83.66,
+      "priceMatch": true,
+      "addToCart": true,
+      "outOfStock": false,
+      "url": "https://sectorcare.com.au/sectorcare-360-swivel-bath-seat-with-backrest/"
+    },
+    {
+      "sku": "WAIR01BLA",
+      "status": 200,
+      "pageSku": "WAIR01BLA",
+      "price": 175.1,
+      "catalogPrice": 175.1,
+      "priceMatch": true,
+      "addToCart": true,
+      "outOfStock": false,
+      "url": "https://sectorcare.com.au/sectorcare-height-adjustable-indoor-walker-with-two-trays/"
+    },
+    {
+      "sku": "LISBLU",
+      "status": 200,
+      "pageSku": "LISBLU",
+      "price": 12,
+      "catalogPrice": 12,
+      "priceMatch": true,
+      "addToCart": true,
+      "outOfStock": false,
+      "url": "https://sectorcare.com.au/leg-lifter-strap-100cm-3-grips-foot-sling/"
+    },
+    {
+      "sku": "BPUSS",
+      "status": 200,
+      "pageSku": "BPUSS",
+      "price": 33,
+      "catalogPrice": 33,
+      "priceMatch": true,
+      "addToCart": true,
+      "outOfStock": false,
+      "url": "https://sectorcare.com.au/bed-rope-ladder-pull-up-strap-198cm-6-handles/"
+    },
+    {
+      "sku": "FCTAL02",
+      "status": 200,
+      "pageSku": "FCTAL02",
+      "price": 25.53,
+      "catalogPrice": 25.53,
+      "priceMatch": true,
+      "addToCart": true,
+      "outOfStock": false,
+      "url": "https://sectorcare.com.au/sectorcare-aluminium-forearm-crutch/"
+    },
+    {
+      "sku": "CAL01BLA",
+      "status": 200,
+      "pageSku": "CAL01BLA",
+      "price": 13.3,
+      "catalogPrice": 13.3,
+      "priceMatch": true,
+      "addToCart": true,
+      "url": "https://sectorcare.com.au/sectorcare-adjustable-walking-cane-black/"
+    },
+    {
+      "sku": "FWALWMSIL",
+      "status": 200,
+      "pageSku": "FWALWMSIL",
+      "price": 46.06,
+      "catalogPrice": 46.06,
+      "priceMatch": true,
+      "addToCart": true,
+      "url": "https://sectorcare.com.au/sectorcare-foldable-aluminium-walker-with-wheels/"
+    },
+    {
+      "sku": "SCAL03SSIL",
+      "status": 200,
+      "pageSku": "SCAL03SSIL",
+      "price": 55.8,
+      "catalogPrice": 55.8,
+      "priceMatch": true,
+      "addToCart": true,
+      "url": "https://sectorcare.com.au/sectorcare-foldable-shower-chair-with-backrest-and-handles/"
+    },
+    {
+      "sku": "SBAL02HDSSIL",
+      "status": 200,
+      "pageSku": "SBAL02HDSSIL",
+      "price": 67.5,
+      "catalogPrice": 67.5,
+      "priceMatch": true,
+      "addToCart": true,
+      "url": "https://sectorcare.com.au/sectorcare-heavy-duty-transfer-bath-bench-with-backrest/"
+    }
+  ],
+  "resources": [
+    {
+      "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/941/images/4981/4__86452.1793950123.386.513.jpg?c=2",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 9558
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/882/images/4234/1_-_2026-06-08T150500.828__29245.1782190658.386.513.jpg?c=2",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 14931
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/1031/images/6242/3__92597.1792637680.386.513.jpg?c=2",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 11707
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/861/images/4103/1_-_2026-05-08T121853.035__69661.1778214476.386.513.jpg?c=2",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 26971
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/967/images/5275/1__07914.1788318406.386.513.jpg?c=2",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 21967
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/934/images/4911/1__64156.1785141593.386.513.jpg?c=2",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 13054
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/863/images/4135/1_-_2026-05-08T130315.395__06511.1778217043.386.513.jpg?c=2",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 19797
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/885/images/4204/1_-_2026-06-08T090152.122__64124.1782190399.386.513.jpg?c=2",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 20430
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/929/images/4860/1__26979.1785927949.386.513.jpg?c=2",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 21903
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/942/images/4988/5__66000.1784133155.386.513.jpg?c=2",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 11053
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/989/images/5614/4__48351.1794394091.386.513.jpg?c=2",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 10854
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/872/images/4334/1_-_2026-06-10T123845.348__61301.1782187996.386.513.jpg?c=2",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 21519
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/928/images/4847/2__04908.1784097921.386.513.jpg?c=2",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 5311
+    },
+    {
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/hero-banners/SC-NewArrivals-Independence-2026-11-15-email-1200.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 112118
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/933/images/4897/1__34662.1784102556.386.513.jpg?c=2",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 13768
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/874/images/4314/1_-_2026-06-10T094017.412__42980.1782188400.386.513.jpg?c=2",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 6069
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/935/images/4919/2__19882.1784103468.386.513.jpg?c=2",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 14371
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/1006/images/5805/1__50410.1790560114.386.513.jpg?c=2",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 13642
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/979/images/5503/1__14678.1789526685.386.513.jpg?c=2",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 8215
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/869/images/4364/1_-_2026-06-10T131159.629__25925.1782187616.386.513.jpg?c=2",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 14937
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/924/images/4812/1__86400.1784046887.386.513.jpg?c=2",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 4637
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/932/images/4889/1__03757.1784102073.386.513.jpg?c=2",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 19093
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/877/images/4284/1_-_2026-06-09T092642.964__36249.1782189889.386.513.jpg?c=2",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 20700
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/970/images/5324/1__06803.1788413871.386.513.jpg?c=2",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 6774
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/923/images/4802/1__57044.1784560482.386.513.jpg?c=2",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "redirected": false,
+      "image": true,
+      "bytes": 4432
+    },
+    {
+      "url": "https://sectorcare.com.au/sectorcare-glideroll-premium-rollator-walker-champagne/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 227905
+    },
+    {
+      "url": "https://sectorcare.com.au/foldable-4-wheel-rollator-walker-with-seat-136kg-white/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 221102
+    },
+    {
+      "url": "https://www.facebook.com/sectorcare",
+      "status": 200,
+      "contentType": "text/html; charset=\"utf-8\"",
+      "redirected": false,
+      "image": false,
+      "bytes": 521742
+    },
+    {
+      "url": "https://sectorcare.com.au/sectorcare-comfortroll-rollator-walker-with-backrest-grey/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 228450
+    },
+    {
+      "url": "https://sectorcare.com.au/sectorcare-adjustable-quad-cane/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 211870
+    },
+    {
+      "url": "https://sectorcare.com.au/bed-rope-ladder-pull-up-strap-198cm-6-handles/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 203832
+    },
+    {
+      "url": "https://d3k81ch9hvuctc.cloudfront.net/company/T7SuPP/images/729d0170-4d85-4e78-8191-5c95b43dcff8.png",
+      "status": 200,
+      "contentType": "image/png",
+      "redirected": false,
+      "image": true,
+      "bytes": 7401
+    },
+    {
+      "url": "https://sectorcare.com.au/sectorcare-height-adjustable-toilet-safety-frame-with-suction-feet/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 214061
+    },
+    {
+      "url": "https://sectorcare.com.au/sectorcare-ring-pull-can-opener-non-slip-grip/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 202115
+    },
+    {
+      "url": "https://sectorcare.com.au/sectorcare-360-swivel-bath-seat-with-backrest/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 206442
+    },
+    {
+      "url": "https://sectorcare.com.au/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 264352
+    },
+    {
+      "url": "https://sectorcare.com.au/sectorcare-height-adjustable-toilet-safety-frame-with-large-suction-feet/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 216506
+    },
+    {
+      "url": "https://sectorcare.com.au/sectorcare-curved-transfer-board-200kg-orange/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 204521
+    },
+    {
+      "url": "https://sectorcare.com.au/sectorcare-heavy-duty-transfer-bath-bench-with-backrest/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 208733
+    },
+    {
+      "url": "https://sectorcare.com.au/sectorcare-360-swivel-shower-chair-with-backrest-and-handles/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 207376
+    },
+    {
+      "url": "https://sectorcare.com.au/sectorcare-foldable-shower-chair-with-backrest-and-handles/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 207303
+    },
+    {
+      "url": "https://sectorcare.com.au/sectorcare-height-adjustable-commode-chair/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 218905
+    },
+    {
+      "url": "https://sectorcare.com.au/sectorcare-portable-bedside-table/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 208342
+    },
+    {
+      "url": "https://sectorcare.com.au/sectorcare-foldable-aluminium-walker-with-wheels/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 213554
+    },
+    {
+      "url": "https://sectorcare.com.au/sectorcare-adjustable-walking-cane-with-tpr-grip-bronze/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 208387
+    },
+    {
+      "url": "https://sectorcare.com.au/leg-lifter-strap-100cm-3-grips-foot-sling/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 204182
+    },
+    {
+      "url": "https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/f7015926-fe41-4710-8b2f-d8ec95626866.png",
+      "status": 200,
+      "contentType": "image/png",
+      "redirected": false,
+      "image": true,
+      "bytes": 64476
+    },
+    {
+      "url": "https://sectorcare.com.au/privacy-policy/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 118268
+    },
+    {
+      "url": "https://d3k81ch9hvuctc.cloudfront.net/company/T7SuPP/images/3d16ee5f-c347-4841-ba03-2228f4d70bb4.png",
+      "status": 200,
+      "contentType": "image/png",
+      "redirected": false,
+      "image": true,
+      "bytes": 58978
+    },
+    {
+      "url": "https://sectorcare.com.au/daily-living-aids/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 182282
+    },
+    {
+      "url": "https://sectorcare.com.au/sectorcare-height-adjustable-indoor-walker-with-two-trays/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 207238
+    },
+    {
+      "url": "https://sectorcare.com.au/sectorcare-male-urinal-bottle-1000ml-lid-handle/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 205477
+    },
+    {
+      "url": "https://sectorcare.com.au/sectorcare-adjustable-walking-cane-black/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 208272
+    },
+    {
+      "url": "https://sectorcare.com.au/long-handled-bottom-wiper-toilet-aid-39-5cm-green/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 204641
+    },
+    {
+      "url": "https://sectorcare.com.au/sectorcare-aluminium-forearm-crutch/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 205397
+    },
+    {
+      "url": "https://sectorcare.com.au/sectorcare-3-in-1-folding-shower-chair-commode-and-walker-blue/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "redirected": false,
+      "image": false,
+      "bytes": 217981
+    },
+    {
+      "url": "https://www.instagram.com/sectorcare.au",
+      "status": 200,
+      "contentType": "text/html; charset=\"utf-8\"",
+      "redirected": false,
+      "image": false,
+      "bytes": 719279
+    }
+  ],
+  "checks": {
+    "structure": true,
+    "newSectionFirst": true,
+    "uniqueSkus": true,
+    "prices": true,
+    "noCustomerPromotionalLanguage": true,
+    "noDashPolicy": true,
+    "officialNameExceptions": [
+      "SectorCare GlideRoll Premium Rollator Walker - Champagne",
+      "SectorCare ComfortRoll Rollator Walker with Backrest - Grey",
+      "SectorCare 3-in-1 Folding Shower Chair, Commode and Walker – Blue",
+      "SectorCare Adjustable Walking Cane with TPR Grip – Bronze",
+      "SectorCare Adjustable Walking Cane – Black"
+    ],
+    "heroAssetPreserved": true,
+    "heroIdentity": "TSFAL01MSIL",
+    "trustMatchesReference": true,
+    "footerMatchesReference": true,
+    "desktop100Percent": true,
+    "mobile390px": true,
+    "horizontalOverflow": false,
+    "brokenImages": 0,
+    "htmlBytes": 91232
+  },
+  "copies": {
+    "copies": [
+      {
+        "path": "C:\\Users\\Win11\\Desktop\\Klaviyo Campaign Email System\\Brands\\SC\\Campaigns\\Black-Friday-2026\\Draft\\SC-2026-Weekly-Products-draft-v3.html",
+        "sha256": "4f849f3e0bbace11f31fab84e79e71b3d51e0d57a5c38661cff297c3fa5d7841",
+        "bytes": 91232
+      },
+      {
+        "path": "C:\\Users\\Win11\\Desktop\\FRG Black Friday Campaign Previews\\Revise\\SC-Weekly-Products-V3.html",
+        "sha256": "4f849f3e0bbace11f31fab84e79e71b3d51e0d57a5c38661cff297c3fa5d7841",
+        "bytes": 91232
+      },
+      {
+        "path": "C:\\Users\\Win11\\Desktop\\SC-Weekly-Products-V3.html",
+        "sha256": "4f849f3e0bbace11f31fab84e79e71b3d51e0d57a5c38661cff297c3fa5d7841",
+        "bytes": 91232
+      }
+    ],
+    "preservation": [
+      {
+        "path": "C:\\Users\\Win11\\Desktop\\Klaviyo Campaign Email System\\Brands\\SC\\Campaigns\\Black-Friday-2026\\Draft\\SC-BF2026-W45-Product-Discovery-draft-v5.html",
+        "sha256": "2b401e25702cde12d2d1cc83a8b09ad0e32024f9d5f50a8350aef1694dbbd326",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Win11\\Desktop\\FRG Black Friday Campaign Previews\\Revise\\SC-Weekly-Products-V2.html",
+        "sha256": "c50023a8be877cd366bf329773ec95b05fcdce8575040a4c655de4516beb33a7",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Win11\\Desktop\\SC-Weekly-Products-V2.html",
+        "sha256": "c50023a8be877cd366bf329773ec95b05fcdce8575040a4c655de4516beb33a7",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Win11\\Desktop\\Klaviyo Campaign Email System\\Brands\\SC\\Campaigns\\Black-Friday-2026\\Draft\\SC-Weekly-Products-V2.html",
+        "sha256": "c50023a8be877cd366bf329773ec95b05fcdce8575040a4c655de4516beb33a7",
+        "unchanged": true
+      }
+    ]
+  },
+  "blockedSkus": [
+    {
+      "sku": "RBHOWHI",
+      "reason": "Safety Sector product; tracker brand label conflicts with catalog"
+    },
+    {
+      "sku": "SNAPA3AH",
+      "reason": "Catalog brand 96/category 34, not SC; tracker label conflicts"
+    },
+    {
+      "sku": "SNAPA4AH",
+      "reason": "Catalog brand 96/category 34, not SC; tracker label conflicts"
+    }
+  ],
+  "lowStock": [
+    {
+      "sku": "UCD01",
+      "stock": 2
+    },
+    {
+      "sku": "BWTA",
+      "stock": 6
+    }
+  ],
+  "previousExposure": {
+    "nov3": [
+      "TSFAL01MSIL",
+      "TSFST01WHI",
+      "RLT02CHA",
+      "RLT03GRE",
+      "WAIR01BLA",
+      "SCAL36001SSIL",
+      "BTST01",
+      "CSW01MSIL",
+      "BQCALBRO",
+      "CALTR03BRO",
+      "BPUSS",
+      "LISBLU",
+      "TBABSORA",
+      "SCST36001WHI",
+      "CMAL02SSIL",
+      "FCTAL02"
+    ],
+    "nov10": [],
+    "scope": "Exact local November 3 V5 and November 10 V5 HTML. Not an independent audit of live send status."
+  },
+  "renderMetricsPath": "C:\\Users\\Win11\\Desktop\\Klaviyo Campaign Email System\\Brands\\SC\\Campaigns\\Black-Friday-2026\\Review\\Previews\\SC-Weekly-Products-V3\\render-metrics.json",
+  "clientMatrix": "Local Chromium only; no Klaviyo or mailbox-client checks requested or performed."
+}

@@ -1,0 +1,28 @@
+DRAFT FOR YOUR REVIEW. NOT SENT. Edit as needed and send it to Bruce yourself, with the Resolution Plan attached.
+
+Subject: Black Friday - decisions needed before the 24 Nov sends (code conflicts and one open test coupon)
+
+Hi Bruce,
+
+The three Black Friday codes (RDDBF26, SSBF26, SCBF26) are live and give the correct 15%. Checkout testing found two problems that conflict with Playbook v2.1 ("15% in total, does not stack with any other offer"), plus one open item from earlier. I have attached a short plan. Nothing has been changed on the live stores, and nothing will be changed without your approval.
+
+What we found:
+- SS and SC: on orders of $500 or more, the code is refused, because the automatic "$30 off $500" website offer applies first. These are our highest-value carts.
+- RDD: the code stacks with the automatic "$10 off $200" offer, so the total discount is more than 15%.
+- Both automatic offers contradict the playbook line "No automatic site discount", and were created in the store admin.
+- A test coupon from Bing Ads testing ("Bing Ads test purchase - SectorCare") is still enabled. It gives 100% off one product plus free shipping, with no end date and no limit. It has been an open item since 2 Nov.
+
+Recommended approach: keep both public offers, and make a small setting change so the code replaces the automatic offer when it is worth more (SS and SC). For RDD, test the equivalent change, and pause the $10 offer only if the test fails. Each change is backed up, tested with guest carts and can be reversed in a minute.
+
+Please reply with a yes or no, and a number where asked:
+1. Pause the automatic $10 RDD offer during BF? (I recommend no, unless the test fails.)
+2. Pause the automatic $30 SS/SC offer? (I recommend no, unless the fix fails.)
+3. Keep the BF codes strictly non-stackable? (I recommend yes.)
+4. Keep the 100-redemption cap per code? (I recommend raising or removing it. Please give a number.)
+5. Keep the codes email-exclusive? (I recommend yes.)
+6. Is the Bing Ads test coupon still needed, or should an administrator retire it? (I recommend retiring it if the test is finished.)
+
+Questions 6 and 4 are the most urgent, because the first main sends go out on 24 Nov.
+
+Thanks,
+[Your name]

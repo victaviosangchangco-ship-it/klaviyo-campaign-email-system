@@ -1,0 +1,58 @@
+{
+  "id": "01M8JZ6NYZ1MPJ1ES6RXW6W20J",
+  "name": "RDD | Cyber Monday Last Chance | 30 Nov 2026",
+  "status": "Draft",
+  "audiences": {
+    "included": [
+      "TikLgF"
+    ],
+    "excluded": [
+      "XYFRUs"
+    ]
+  },
+  "send_options": {
+    "use_smart_sending": true,
+    "ignore_unsubscribes": false
+  },
+  "tracking_options": {
+    "add_tracking_params": true,
+    "custom_tracking_params": [],
+    "is_tracking_clicks": true,
+    "is_tracking_opens": true
+  },
+  "send_strategy": {
+    "method": "static",
+    "options_static": {
+      "datetime": "2026-11-29T06:17:15.148503+00:00",
+      "is_local": false,
+      "send_past_recipients_immediately": null
+    },
+    "options_throttled": null,
+    "options_sto": null
+  },
+  "scheduled_at": null,
+  "send_time": null,
+  "messageId": "01M8JZ6NZBNSECS98GPTDPE37W",
+  "messageAttrs": {
+    "label": "RDD | Cyber Monday Last Chance | 30 Nov 2026",
+    "channel": "email",
+    "content": {
+      "subject": "Cyber Monday Is Here! Save 15% on Eligible Products",
+      "preview_text": "Your Black Friday offer ends tomorrow. Shop with code RDDBF26.",
+      "from_email": "hello@retaildisplaydirect.com.au",
+      "from_label": "Retail Display Direct",
+      "reply_to_email": null,
+      "cc_email": null,
+      "bcc_email": null
+    },
+    "send_times": [],
+    "render_options": null,
+    "created_at": "2026-11-29T06:17:14.478557+00:00",
+    "updated_at": "2026-11-29T06:17:15.221698+00:00"
+  },
+  "relErr": " 403 403",
+  "assignedTemplateId": "TutUqE",
+  "templateName": "Clone of Vmx4gx",
+  "templateUpdated": "2026-11-29T11:05:25+00:00",
+  "htmlBytes": 55553
+}

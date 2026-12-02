@@ -1,0 +1,114 @@
+[
+ {
+  "key": "RDD-1121-EA",
+  "brand": "RDD",
+  "file": "Brands/RDD/Campaigns/Black-Friday-2026/Draft/RDD-BF2026-Nov21-EarlyAccess-Customers-REVISED.html",
+  "banner": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/2026-11-21/rdd-bf2026-2026-11-21-early-access-past-customers-email-1200.jpg",
+  "products": 20,
+  "bytes": 56727
+ },
+ {
+  "key": "RDD-1121-PREVIEW",
+  "brand": "RDD",
+  "file": "Brands/RDD/Campaigns/Black-Friday-2026/Draft/RDD-BF2026-Nov21-Preview-Subscribers-REVISED.html",
+  "banner": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/2026-11-21/rdd-bf2026-2026-11-21-bf-preview-other-subscribers-email-1200.jpg",
+  "products": 20,
+  "bytes": 56832
+ },
+ {
+  "key": "RDD-1124",
+  "brand": "RDD",
+  "file": "Brands/RDD/Campaigns/Black-Friday-2026/Draft/RDD-BF2026-Nov24-BFWeek-REVISED.html",
+  "banner": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/2026-11-24/rdd-bf2026-2026-11-24-main-bf-email-1200.jpg",
+  "products": 20,
+  "bytes": 56556
+ },
+ {
+  "key": "RDD-1127",
+  "brand": "RDD",
+  "file": "Brands/RDD/Campaigns/Black-Friday-2026/Draft/RDD-BF2026-Nov27-BlackFriday-REVISED.html",
+  "banner": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/2026-11-27/rdd-bf2026-2026-11-27-bf-reminder-email-1200.jpg",
+  "products": 20,
+  "bytes": 56582
+ },
+ {
+  "key": "RDD-1130",
+  "brand": "RDD",
+  "file": "Brands/RDD/Campaigns/Black-Friday-2026/Draft/RDD-BF2026-Nov30-CyberMonday-REVISED.html",
+  "banner": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/2026-11-30/rdd-bf2026-2026-11-30-cyber-monday-last-chance-email-1200.jpg",
+  "products": 20,
+  "bytes": 56613
+ },
+ {
+  "key": "SS-1121-EA",
+  "brand": "SS",
+  "file": "Brands/SS/Campaigns/Black-Friday-2026/Draft/SS-BF2026-Nov21-REVISED.html",
+  "banner": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/2026-11-21/ss-bf2026-2026-11-21-early-access-past-customers-email-1200.jpg",
+  "products": 20,
+  "bytes": 66665
+ },
+ {
+  "key": "SS-1121-PREVIEW",
+  "brand": "SS",
+  "file": "Brands/SS/Campaigns/Black-Friday-2026/Draft/SS-BF2026-Nov21-Preview-Subscribers-REVISED.html",
+  "banner": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/2026-11-21/ss-bf2026-2026-11-21-bf-preview-other-subscribers-email-1200.jpg",
+  "products": 20,
+  "bytes": 67204
+ },
+ {
+  "key": "SS-1124",
+  "brand": "SS",
+  "file": "Brands/SS/Campaigns/Black-Friday-2026/Draft/SS-BF2026-Nov24-REVISED.html",
+  "banner": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/2026-11-24/ss-bf2026-2026-11-24-main-bf-email-1200.jpg",
+  "products": 20,
+  "bytes": 66691
+ },
+ {
+  "key": "SS-1127",
+  "brand": "SS",
+  "file": "Brands/SS/Campaigns/Black-Friday-2026/Draft/SS-BF2026-Nov27-REVISED.html",
+  "banner": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/2026-11-27/ss-bf2026-2026-11-27-bf-reminder-email-1200.jpg",
+  "products": 20,
+  "bytes": 66843
+ },
+ {
+  "key": "SS-1130",
+  "brand": "SS",
+  "file": "Brands/SS/Campaigns/Black-Friday-2026/Draft/SS-BF2026-Nov30-REVISED.html",
+  "banner": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/2026-11-30/ss-bf2026-2026-11-30-last-chance-email-1200.jpg",
+  "products": 20,
+  "bytes": 66943
+ },
+ {
+  "key": "SC-1121-EA",
+  "brand": "SC",
+  "file": "Brands/SC/Campaigns/Black-Friday-2026/Draft/SC-BF2026-Nov21-EarlyAccess-PastCustomers-REVISED.html",
+  "banner": "https://ik.imagekit.io/5jjsemhse/sc/black-friday-2026/2026-11-21/sc-bf2026-2026-11-21-early-access-past-customers-email-1200.jpg",
+  "products": 20,
+  "bytes": 79008
+ },
+ {
+  "key": "SC-1121-PREVIEW",
+  "brand": "SC",
+  "file": "Brands/SC/Campaigns/Black-Friday-2026/Draft/SC-BF2026-Nov21-GiftGuide-Preview-Subscribers-REVISED.html",
+  "banner": "https://ik.imagekit.io/5jjsemhse/sc/black-friday-2026/2026-11-21/sc-bf2026-2026-11-21-bf-preview-other-subscribers-email-1200.jpg",
+  "products": 20,
+  "bytes": 79522
+ },
+ {
+  "key": "SC-1124",
+  "brand": "SC",
+  "file": "Brands/SC/Campaigns/Black-Friday-2026/Draft/SC-BF2026-Nov24-GiftGuide-BFWeek-REVISED.html",
+  "banner": null,
+  "products": 20,
+  "bytes": 78705
+ },
+ {
+  "key": "SC-1130",
+  "brand": "SC",
+  "file": "Brands/SC/Campaigns/Black-Friday-2026/Draft/SC-BF2026-Nov30-GentleReminder-REVISED.html",
+  "banner": null,
+  "products": 20,
+  "bytes": 78954
+ }
+]

@@ -1,0 +1,4282 @@
+{
+ "generatedAt": "2026-11-20T09:17:16.021Z",
+ "basis": "BF2026SKUlist (2).xlsx (data date 2026-10-19 (NetSuite On Hand as stated in the workbook Notes sheet)) + live BigCommerce 2026-11-20T08:59:02.216Z",
+ "rejected": {
+  "RDD": [
+   {
+    "sku": "CABIN01BLA",
+    "name": "Mobile Pedestal Cabinet 3 Drawer",
+    "reasons": [
+     "live stock 4 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "CABIN01WHI",
+    "name": "Mobile Pedestal 3 Drawer",
+    "reasons": [
+     "live stock 1 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "PSF100WF169",
+    "name": "ErgoDC Floor Projector Screen 100\" 16:9",
+    "reasons": [
+     "live stock 4 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "PSW100WF43",
+    "name": "ErgoDC Wall Pojector Screen 100\" 4:3",
+    "reasons": [
+     "live stock 8 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "SSDDA06",
+    "name": "ErgoDC Desktop Pegboard Organizer",
+    "reasons": [
+     "live stock 9 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "SSDDWBW",
+    "name": "ErgoDC Desktop Whiteboard",
+    "reasons": [
+     "live stock 3 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "39510",
+    "name": "A4 Wall Brochure Holder",
+    "reasons": [
+     "live stock 1 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)",
+     "price under $10 (8.87)"
+    ]
+   },
+   {
+    "sku": "39511",
+    "name": "A5 Wall Brochure Holder",
+    "reasons": [
+     "live stock 3 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)",
+     "price under $10 (5.76)"
+    ]
+   },
+   {
+    "sku": "39512",
+    "name": "DL Wall Brochure Holder",
+    "reasons": [
+     "price under $10 (3.83)"
+    ]
+   },
+   {
+    "sku": "45101",
+    "name": "DL Acrylic Sign Holder",
+    "reasons": [
+     "price under $10 (3.83)"
+    ]
+   },
+   {
+    "sku": "45201A",
+    "name": "DL Acrylic Menu Holder Slant Back",
+    "reasons": [
+     "price under $10 (2.33)"
+    ]
+   },
+   {
+    "sku": "47301",
+    "name": "A4 Acrylic Menu Holder Slant Back Landscape",
+    "reasons": [
+     "price under $10 (4.11)"
+    ]
+   },
+   {
+    "sku": "47401",
+    "name": "A4 Acrylic Menu Holder Slant Back",
+    "reasons": [
+     "price under $10 (5.71)"
+    ]
+   },
+   {
+    "sku": "47501",
+    "name": "A5 Acrylic Menu Holder Slant Back",
+    "reasons": [
+     "price under $10 (3.18)"
+    ]
+   },
+   {
+    "sku": "47701A",
+    "name": "A4 Acrylic Sign Holder Landscape",
+    "reasons": [
+     "price under $10 (6.09)"
+    ]
+   },
+   {
+    "sku": "47801A",
+    "name": "A4 Acrylic Sign Holder",
+    "reasons": [
+     "price under $10 (6.18)"
+    ]
+   },
+   {
+    "sku": "47901A",
+    "name": "A5 Acrylic Sign Holder",
+    "reasons": [
+     "price under $10 (2.79)"
+    ]
+   },
+   {
+    "sku": "48601",
+    "name": "A4 Plastic Sign Holder Landscape Counter Top",
+    "reasons": [
+     "price under $10 (4.04)"
+    ]
+   },
+   {
+    "sku": "48701",
+    "name": "A5 Plastic Sign Holder Landscape Counter Top",
+    "reasons": [
+     "live stock 0 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)",
+     "price under $10 (4.26)"
+    ]
+   },
+   {
+    "sku": "60101a6",
+    "name": "A6 Menu Sign Holder Three Sided",
+    "reasons": [
+     "price under $10 (8.73)"
+    ]
+   },
+   {
+    "sku": "69001A",
+    "name": "A6 Acrylic Sign Holder",
+    "reasons": [
+     "price under $10 (3.25)"
+    ]
+   },
+   {
+    "sku": "70101",
+    "name": "Business Card Holder",
+    "reasons": [
+     "price under $10 (1.32)"
+    ]
+   },
+   {
+    "sku": "70401",
+    "name": "Business Card Holder Two Pockets",
+    "reasons": [
+     "price under $10 (1.56)"
+    ]
+   },
+   {
+    "sku": "70801A",
+    "name": "Acrylic Business Card Holder Eight Tier",
+    "reasons": [
+     "price under $10 (3.63)"
+    ]
+   },
+   {
+    "sku": "70841",
+    "name": "Acrylic Business Card Holder Four Tier",
+    "reasons": [
+     "price under $10 (2.55)"
+    ]
+   },
+   {
+    "sku": "74901",
+    "name": "A5 Acrylic Brochure Holder One Tier",
+    "reasons": [
+     "price under $10 (3.9)"
+    ]
+   },
+   {
+    "sku": "77001",
+    "name": "A4 Acrylic Brochure Holder One Tier",
+    "reasons": [
+     "price under $10 (7.03)"
+    ]
+   },
+   {
+    "sku": "77501A",
+    "name": "DL Acrylic Brochure Holder",
+    "reasons": [
+     "price under $10 (2.44)"
+    ]
+   },
+   {
+    "sku": "AFRAMER1",
+    "name": "Real Estate Aframe Sign Board 600x450mm",
+    "reasons": [
+     "live stock 5 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "CROWNRA",
+    "name": "Rope Barriers",
+    "reasons": [
+     "not found in live catalog"
+    ]
+   },
+   {
+    "sku": "CROWNRBLA",
+    "name": "Rope Queue Barriers Black",
+    "reasons": [
+     "not found in live catalog"
+    ]
+   },
+   {
+    "sku": "CROWNRG",
+    "name": "Gold Queue Stand",
+    "reasons": [
+     "not found in live catalog"
+    ]
+   },
+   {
+    "sku": "CROWNRPREM",
+    "name": "Rope Bollard- Brushed Finish",
+    "reasons": [
+     "not found in live catalog"
+    ]
+   },
+   {
+    "sku": "CROWRB",
+    "name": "Retractable Barriers- Stainless Steel Black",
+    "reasons": [
+     "live stock 3 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "CROWYB",
+    "name": "Safety Retractable Barriers- Black and Yellow",
+    "reasons": [
+     "live stock 4 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "CSRA4P",
+    "name": "A4 Portrait Sign Frame- Retractable Barrier",
+    "reasons": [
+     "live stock 0 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "DSMA3",
+    "name": "A3 Stainless Steel Floor Poster Display Stand",
+    "reasons": [
+     "live stock 0 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "DSMA4",
+    "name": "A4 Stainless Steel Floor Poster Display Stand",
+    "reasons": [
+     "live stock 0 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "HANGSN420",
+    "name": "Snap Poster Hanger- Sets Top and Bottom 420mm",
+    "reasons": [
+     "live stock 8 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)",
+     "price under $10 (9.07)"
+    ]
+   },
+   {
+    "sku": "HANGSN594",
+    "name": "Snap Poster Hanger- Sets Top and Bottom 594mm",
+    "reasons": [
+     "live stock 0 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "IDSNB1290CO",
+    "name": "Glass Notice Board- 1200x900 Cork Finish",
+    "reasons": [
+     "live stock 0 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "IDSNB1290FGRE",
+    "name": "Fabric Notice Board- 1200x900 Grey",
+    "reasons": [
+     "live stock 0 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "IDSNB1590FGRE",
+    "name": "Fabric Bulletin Board- 1500x900 Grey",
+    "reasons": [
+     "live stock 1 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "IDSWNB1890CO",
+    "name": "Bulletin Board Lockable- 1800x900 Cork",
+    "reasons": [
+     "live stock 3 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "RGBLACK",
+    "name": "Gold Velvet Ropes for Rope Barriers and Bollards",
+    "reasons": [
+     "variants with differing prices - single price unverified"
+    ]
+   },
+   {
+    "sku": "RGRED",
+    "name": "Gold Velvet Ropes for Rope Barriers and Bollards",
+    "reasons": [
+     "variants with differing prices - single price unverified"
+    ]
+   },
+   {
+    "sku": "RGWHITE",
+    "name": "Gold Velvet Ropes for Rope Barriers and Bollards",
+    "reasons": [
+     "variants with differing prices - single price unverified"
+    ]
+   },
+   {
+    "sku": "RLBLUE",
+    "name": "Velvet Ropes for Rope Barriers and Bollards",
+    "reasons": [
+     "variants with differing prices - single price unverified"
+    ]
+   },
+   {
+    "sku": "RLBRABLUE",
+    "name": "Braided Ropes for Rope Barriers and Bollards",
+    "reasons": [
+     "live stock 0 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "RLBRARED",
+    "name": "Braided Ropes for Rope Barriers and Bollards",
+    "reasons": [
+     "live stock 0 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "RLBRAWHI",
+    "name": "Braided Ropes for Rope Barriers and Bollards",
+    "reasons": [
+     "live stock 0 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "RLRED",
+    "name": "Velvet Ropes for Rope Barriers and Bollards",
+    "reasons": [
+     "variants with differing prices - single price unverified"
+    ]
+   }
+  ],
+  "SS": [
+   {
+    "sku": "BFDECO",
+    "name": "Parking Space Protector",
+    "reasons": [
+     "live stock 3 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "BRSMYEL90",
+    "name": "Removable Safety Bollard 1000mm",
+    "reasons": [
+     "live stock 0 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "CABL06",
+    "name": "Cable Protector 6 channel",
+    "reasons": [
+     "live stock 3 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "MIR450IND",
+    "name": "Indoor Convex Mirror- 450mm",
+    "reasons": [
+     "live stock 1 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "PLB40GRE",
+    "name": "Key Safe Lock Box Wall Mounted",
+    "reasons": [
+     "live stock 4 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "PLB44",
+    "name": "Key Lock Box Wall Mounted",
+    "reasons": [
+     "live stock 1 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "PLB65",
+    "name": "Key Lock Box Wall Mounted Extra Large",
+    "reasons": [
+     "live stock 0 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "RKR5812",
+    "name": "Rubber Access Ramp 500x800x120mm",
+    "reasons": [
+     "live stock 5 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "RTRRUB38",
+    "name": "Rubber Threshold Ramp 38mm High",
+    "reasons": [
+     "live stock 8 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "RTRRUB50",
+    "name": "Rubber Wheelchair Ramp 50mm High",
+    "reasons": [
+     "live stock 6 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "TRARAM215105",
+    "name": "Removalist Loading Ramp 2.15m x 1.05m Foldable- Heavy Duty",
+    "reasons": [
+     "live stock 0 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "TRARAM25045",
+    "name": "3000KG Loading Ramps Heavy Duty 2.5M- Pair",
+    "reasons": [
+     "live stock 8 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   }
+  ],
+  "SC": [
+   {
+    "sku": "EMSLB2",
+    "name": "Infinity Motion Electric Mobility Scooter",
+    "reasons": [
+     "excluded by instruction: scooter / electric wheelchair"
+    ]
+   },
+   {
+    "sku": "EWCP1",
+    "name": "Infinity Air 1 Electric Wheelchair",
+    "reasons": [
+     "live stock 3 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)",
+     "excluded by instruction: scooter / electric wheelchair"
+    ]
+   },
+   {
+    "sku": "EWCS1R",
+    "name": "Infinity Comfort Electric Wheelchair – Blue",
+    "reasons": [
+     "live stock 7 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)",
+     "excluded by instruction: scooter / electric wheelchair"
+    ]
+   },
+   {
+    "sku": "RLT02HDBLA",
+    "name": "SectorCare GlideRoll Heavy Duty Rollator Walker - Black",
+    "reasons": [
+     "live stock 9 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "WCP1",
+    "name": "SectorCare Airflex  1 Portable Wheelchair",
+    "reasons": [
+     "live stock 3 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "WCP1H",
+    "name": "SectorCare Airflex 2 Portable Wheelchair- Headrest",
+    "reasons": [
+     "live stock 5 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "WCSP3",
+    "name": "SectorCare Aero Portable Wheelchair",
+    "reasons": [
+     "live stock 7 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   },
+   {
+    "sku": "WCSPC2",
+    "name": "SectorCare Propel Wheelchair- Self Propelled",
+    "reasons": [
+     "live stock 7 (below feature threshold 10: SKU-list Notes rule, 9 or fewer = do not feature; number-series under 25)"
+    ]
+   }
+  ]
+ },
+ "pools": {
+  "RDD": {
+   "qualifiedInList": 131,
+   "verifiedPool": 79
+  },
+  "SS": {
+   "qualifiedInList": 67,
+   "verifiedPool": 55
+  },
+  "SC": {
+   "qualifiedInList": 43,
+   "verifiedPool": 35
+  }
+ },
+ "emails": [
+  {
+   "key": "RDD-1121-EA",
+   "brand": "RDD",
+   "date": "2026-11-21",
+   "variant": "Early Access - Past Customers",
+   "target": 20,
+   "count": 20,
+   "shortage": 0,
+   "leadMatchedBannerTheme": true,
+   "categories": [
+    "Indoor Notice Boards",
+    "Lockable Notice Board",
+    "Mobile TV Stand",
+    "Cork Board & Pinboard",
+    "Glass Whiteboard",
+    "Magnetic Whiteboard",
+    "Aframe Sign and Sandwich Board",
+    "Magazine Stand and Brochure Stand",
+    "Lectern and Podiums",
+    "Outdoor Cigarette Bin",
+    "Snap Frames",
+    "Floor Poster Stand",
+    "Rope & Retractable Barriers Sign Holders",
+    "Donation Box and Suggestion Box",
+    "Sit Stand Desk",
+    "Retractable Barriers and Posts",
+    "Acrylic Sign Holder",
+    "Hook Hanging Display System",
+    "Counter Top Brochure Holders",
+    "Wall Mounted Brochure Holders"
+   ],
+   "products": [
+    {
+     "sku": "IDNB15",
+     "listBrand": "Retail Display Direct",
+     "productId": 1223,
+     "name": "Lockable Notice Board 15xA4 Indoor",
+     "price": 235.8,
+     "url": "https://www.retaildisplaydirect.com.au/lockable-notice-boards/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1223/images/3071/IDNB15_A__76694.1777119991.500.750.jpg?c=2",
+     "category": "Indoor Notice Boards",
+     "inventoryLevel": 75,
+     "listOnHandAt1019": 67
+    },
+    {
+     "sku": "IDSWNB1890GRE",
+     "listBrand": "Retail Display Direct",
+     "productId": 1473,
+     "name": "Fabric Bulletin Board- 1800x900 Grey",
+     "price": 503,
+     "url": "https://www.retaildisplaydirect.com.au/fabric-bulletin-board-1800x900-grey/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1473/images/4740/A__00191.1708576547.500.750.jpg?c=2",
+     "category": "Lockable Notice Board",
+     "inventoryLevel": 14,
+     "listOnHandAt1019": 17
+    },
+    {
+     "sku": "TVS60100",
+     "listBrand": "Retail Display Direct",
+     "productId": 1314,
+     "name": "TV Floor Stand 65-100\"",
+     "price": 326.63,
+     "url": "https://www.retaildisplaydirect.com.au/tv-floor-stand-65-100/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1314/images/9751/1_19__57384.1792127010.500.750.jpg?c=2",
+     "category": "Mobile TV Stand",
+     "inventoryLevel": 40,
+     "listOnHandAt1019": 55
+    },
+    {
+     "sku": "PIN1512GREY",
+     "listBrand": "Retail Display Direct",
+     "productId": 1301,
+     "name": "Freestanding Pinboard 1500x1200mm- Grey",
+     "price": 253,
+     "url": "https://www.retaildisplaydirect.com.au/freestanding-pinboard-1500x1200mm-grey/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1301/images/3085/MOBILE_PINBOARD_GREY__90605.1655701910.500.750.jpg?c=2",
+     "category": "Cork Board & Pinboard",
+     "inventoryLevel": 10,
+     "listOnHandAt1019": 21
+    },
+    {
+     "sku": "GBW1590",
+     "listBrand": "Retail Display Direct",
+     "productId": 1251,
+     "name": "Glass Whiteboard 1500x900mm WHITE",
+     "price": 191.25,
+     "url": "https://www.retaildisplaydirect.com.au/magnetic-glass-whiteboard/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1251/images/3140/GBW1590__76944.1674521508.500.750.jpg?c=2",
+     "category": "Glass Whiteboard",
+     "inventoryLevel": 38,
+     "listOnHandAt1019": 43
+    },
+    {
+     "sku": "WBMOB1590",
+     "listBrand": "Retail Display Direct",
+     "productId": 1311,
+     "name": "Freestanding Whiteboard 1500x900mm Magnetic",
+     "price": 182.67,
+     "url": "https://www.retaildisplaydirect.com.au/freestanding-whiteboard-1500x900mm-magnetic/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1311/images/1976/WBMOB1590A__34217.1656378736.500.750.jpg?c=2",
+     "category": "Magnetic Whiteboard",
+     "inventoryLevel": 21,
+     "listOnHandAt1019": 28
+    },
+    {
+     "sku": "SNAPWB",
+     "listBrand": "Retail Display Direct",
+     "productId": 878,
+     "name": "Outdoor A1 Poster Stand",
+     "price": 162.76,
+     "url": "https://www.retaildisplaydirect.com.au/outdoor-poster-stand-a1/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/878/images/2658/SNAPWB_AA__82739.1777866160.500.750.jpg?c=2",
+     "category": "Aframe Sign and Sandwich Board",
+     "inventoryLevel": 25,
+     "listOnHandAt1019": 48
+    },
+    {
+     "sku": "ZZA3",
+     "listBrand": "Retail Display Direct",
+     "productId": 1010,
+     "name": "A3 Portable Brochure Stand",
+     "price": 153.91,
+     "url": "https://www.retaildisplaydirect.com.au/portable-brochure-stands-a3/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1010/images/2902/main__86515.1458192271.1280.1280_clipped_rev_1__49829.1776941962.500.750.jpg?c=2",
+     "category": "Magazine Stand and Brochure Stand",
+     "inventoryLevel": 11,
+     "listOnHandAt1019": 13
+    },
+    {
+     "sku": "LEC02A",
+     "listBrand": "Retail Display Direct",
+     "productId": 1000,
+     "name": "Lectern Portable",
+     "price": 134.24,
+     "url": "https://www.retaildisplaydirect.com.au/lectern-for-sale/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1000/images/3120/DSC00996_clipped_rev_1__84188.1710581992.500.750.jpg?c=2",
+     "category": "Lectern and Podiums",
+     "inventoryLevel": 23,
+     "listOnHandAt1019": 30
+    },
+    {
+     "sku": "CIG202",
+     "listBrand": "Retail Display Direct",
+     "productId": 1043,
+     "name": "Wall Mounted Ashtrays",
+     "price": 96.75,
+     "url": "https://www.retaildisplaydirect.com.au/wall-mounted-ashtrays/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1043/images/3030/dsadaw__95192.1777855376.500.750.jpg?c=2",
+     "category": "Outdoor Cigarette Bin",
+     "inventoryLevel": 34,
+     "listOnHandAt1019": 16
+    },
+    {
+     "sku": "SNAPA0",
+     "listBrand": "Retail Display Direct",
+     "productId": 1128,
+     "name": "A0 Heavy Duty Snap Frames 32mm",
+     "price": 66.56,
+     "url": "https://www.retaildisplaydirect.com.au/a0-heavy-duty-snap-frames-32mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1128/images/5501/SNAP-A0__19037.1777256257.500.750.jpg?c=2",
+     "category": "Snap Frames",
+     "inventoryLevel": 86,
+     "listOnHandAt1019": 100
+    },
+    {
+     "sku": "83103",
+     "listBrand": "Retail Display Direct",
+     "productId": 945,
+     "name": "A3 Menu Poster Stand",
+     "price": 45.07,
+     "url": "https://www.retaildisplaydirect.com.au/a3-menu-poster-stand/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/945/images/2992/83103_AA_clipped_rev_1__45925.1777172435.500.750.jpg?c=2",
+     "category": "Floor Poster Stand",
+     "inventoryLevel": 82,
+     "listOnHandAt1019": 97
+    },
+    {
+     "sku": "CSRA3P",
+     "listBrand": "Retail Display Direct",
+     "productId": 1102,
+     "name": "A3 Portrait Sign Frame- Retractable Barrier",
+     "price": 43.95,
+     "url": "https://www.retaildisplaydirect.com.au/a3-portrait-sign-frame-retractable-barrier/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1102/images/2765/CSRA3P_AA__43234.1777060025.500.750.jpg?c=2",
+     "category": "Rope & Retractable Barriers Sign Holders",
+     "inventoryLevel": 33,
+     "listOnHandAt1019": 40
+    },
+    {
+     "sku": "86112",
+     "listBrand": "Retail Display Direct",
+     "productId": 924,
+     "name": "Large Suggestion Box or Ballot Box with A4 Header Smoke",
+     "price": 42.67,
+     "url": "https://www.retaildisplaydirect.com.au/large-suggestion-box-or-ballot-box-with-a4-header-smoke/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/924/images/2610/86112A__42220.1776976081.500.750.jpg?c=2",
+     "category": "Donation Box and Suggestion Box",
+     "inventoryLevel": 98,
+     "listOnHandAt1019": 104
+    },
+    {
+     "sku": "SSDHPGRE",
+     "listBrand": "ErgoDC",
+     "productId": 1394,
+     "name": "ErgoDC Hand Warmer Mouse Pad- Grey",
+     "price": 40.09,
+     "url": "https://www.retaildisplaydirect.com.au/ergodc-hand-warmer-mouse-pad-grey/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1394/images/3869/AA__53230.1662694351.500.750.jpg?c=2",
+     "category": "Sit Stand Desk",
+     "inventoryLevel": 93,
+     "listOnHandAt1019": 95
+    },
+    {
+     "sku": "CROWBR",
+     "listBrand": "Retail Display Direct",
+     "productId": 1089,
+     "name": "Retractable Posts- Black Post Red Belt",
+     "price": 32.9,
+     "url": "https://www.retaildisplaydirect.com.au/black-retractable-barrier/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1089/images/2741/CROW_BR_AA__78763.1711203347.500.750.jpg?c=2",
+     "category": "Retractable Barriers and Posts",
+     "inventoryLevel": 81,
+     "listOnHandAt1019": 121
+    },
+    {
+     "sku": "48001A",
+     "listBrand": "Retail Display Direct",
+     "productId": 851,
+     "name": "A3 Acrylic Sign Holder",
+     "price": 17.42,
+     "url": "https://www.retaildisplaydirect.com.au/a3-acrylic-sign-holder-en/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/851/images/2527/48001__92894.1777858090.500.750.jpg?c=2",
+     "category": "Acrylic Sign Holder",
+     "inventoryLevel": 187,
+     "listOnHandAt1019": 252
+    },
+    {
+     "sku": "HANGSN1189",
+     "listBrand": "Retail Display Direct",
+     "productId": 990,
+     "name": "Snap Poster Hanger- Sets Top and Bottom 1189mm",
+     "price": 16.52,
+     "url": "https://www.retaildisplaydirect.com.au/snap-poster-hanger-sets-top-and-bottom-1189mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/990/images/3266/DSC01033_clipped_rev_1__36099.1776809741.500.750.jpg?c=2",
+     "category": "Hook Hanging Display System",
+     "inventoryLevel": 28,
+     "listOnHandAt1019": 37
+    },
+    {
+     "sku": "OBH2",
+     "listBrand": "Retail Display Direct",
+     "productId": 914,
+     "name": "Outdoor A4 Brochure Holder",
+     "price": 12.9,
+     "url": "https://www.retaildisplaydirect.com.au/a4-outdoor-brochure-holder/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/914/images/2471/OBH-2__27331.1777733426.500.750.jpg?c=2",
+     "category": "Counter Top Brochure Holders",
+     "inventoryLevel": 145,
+     "listOnHandAt1019": 49
+    },
+    {
+     "sku": "OBHA5",
+     "listBrand": "Retail Display Direct",
+     "productId": 1168,
+     "name": "A5 Outdoor Brochure Holder Waterproof",
+     "price": 12.66,
+     "url": "https://www.retaildisplaydirect.com.au/a4-outdoor-brochure-holder-waterproof/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1168/images/2573/A5_outdoor_brochure_holder__41148.1777268826.500.750.JPG?c=2",
+     "category": "Wall Mounted Brochure Holders",
+     "inventoryLevel": 78,
+     "listOnHandAt1019": 82
+    }
+   ]
+  },
+  {
+   "key": "RDD-1121-PREVIEW",
+   "brand": "RDD",
+   "date": "2026-11-21",
+   "variant": "BF Preview - Other Subscribers",
+   "target": 20,
+   "count": 20,
+   "shortage": 0,
+   "leadMatchedBannerTheme": false,
+   "categories": [
+    "Lockable Notice Board",
+    "Indoor Notice Boards",
+    "Mobile TV Stand",
+    "Cork Board & Pinboard",
+    "Magnetic Whiteboard",
+    "Lectern and Podiums",
+    "Glass Whiteboard",
+    "Magazine Stand and Brochure Stand",
+    "Outdoor Cigarette Bin",
+    "Aframe Sign and Sandwich Board",
+    "Snap Frames",
+    "Rope & Retractable Barriers Sign Holders",
+    "Donation Box and Suggestion Box",
+    "Floor Poster Stand",
+    "Sit Stand Desk",
+    "Retractable Barriers and Posts",
+    "Hook Hanging Display System",
+    "Counter Top Brochure Holders",
+    "Wall Mounted Brochure Holders",
+    "Acrylic Sign Holder"
+   ],
+   "products": [
+    {
+     "sku": "IDSWNB1590CO",
+     "listBrand": "Retail Display Direct",
+     "productId": 1471,
+     "name": "Public Bulletin Board- 1500x900 Cork",
+     "price": 346.8,
+     "url": "https://www.retaildisplaydirect.com.au/public-bulletin-board-1500x900-cork/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1471/images/4714/A__11346.1708412309.500.750.jpg?c=2",
+     "category": "Lockable Notice Board",
+     "inventoryLevel": 22,
+     "listOnHandAt1019": 19
+    },
+    {
+     "sku": "IDNB15BLA",
+     "listBrand": "Retail Display Direct",
+     "productId": 1373,
+     "name": "Notice Board Cabinets 15xA4 Indoor Black",
+     "price": 268,
+     "url": "https://www.retaildisplaydirect.com.au/notice-board-cabinets-15xa4-indoor-black/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1373/images/7133/1_53__67616.1773824168.500.750.jpg?c=2",
+     "category": "Indoor Notice Boards",
+     "inventoryLevel": 76,
+     "listOnHandAt1019": 101
+    },
+    {
+     "sku": "TVS5580",
+     "listBrand": "Retail Display Direct",
+     "productId": 1254,
+     "name": "Mobile TV Trolley",
+     "price": 242,
+     "url": "https://www.retaildisplaydirect.com.au/mobile-tv-trolley/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1254/images/9748/1_17__87696.1792126919.500.750.jpg?c=2",
+     "category": "Mobile TV Stand",
+     "inventoryLevel": 18,
+     "listOnHandAt1019": 34
+    },
+    {
+     "sku": "PIN1512BLU",
+     "listBrand": "Retail Display Direct",
+     "productId": 1299,
+     "name": "Mobile Pinboard 1500x1200mm- Blue",
+     "price": 227.7,
+     "url": "https://www.retaildisplaydirect.com.au/mobile-pinboard-1500x1200mm-blue/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1299/images/3093/MOBILE_PINBOARD_BLUE__30135.1661841529.500.750.jpg?c=2",
+     "category": "Cork Board & Pinboard",
+     "inventoryLevel": 15,
+     "listOnHandAt1019": 18
+    },
+    {
+     "sku": "WB1890",
+     "listBrand": "Retail Display Direct",
+     "productId": 1022,
+     "name": "Magnetic Whiteboard 1800x900mm",
+     "price": 143.77,
+     "url": "https://www.retaildisplaydirect.com.au/magnetic-white-board-for-sale-1800x900mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1022/images/3161/WB1890A__97541.1776970088.500.750.jpg?c=2",
+     "category": "Magnetic Whiteboard",
+     "inventoryLevel": 40,
+     "listOnHandAt1019": 44
+    },
+    {
+     "sku": "LEC02A",
+     "listBrand": "Retail Display Direct",
+     "productId": 1000,
+     "name": "Lectern Portable",
+     "price": 134.24,
+     "url": "https://www.retaildisplaydirect.com.au/lectern-for-sale/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1000/images/3120/DSC00996_clipped_rev_1__84188.1710581992.500.750.jpg?c=2",
+     "category": "Lectern and Podiums",
+     "inventoryLevel": 23,
+     "listOnHandAt1019": 30
+    },
+    {
+     "sku": "GBB1290A",
+     "listBrand": "Retail Display Direct",
+     "productId": 971,
+     "name": "Glass Whiteboard 1200x900mm BLACK",
+     "price": 129.96,
+     "url": "https://www.retaildisplaydirect.com.au/glass-blackboard-for-sale/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/971/images/3156/GBB96__28840.1777855349.500.750.jpg?c=2",
+     "category": "Glass Whiteboard",
+     "inventoryLevel": 24,
+     "listOnHandAt1019": 31
+    },
+    {
+     "sku": "MAGAZ02",
+     "listBrand": "Retail Display Direct",
+     "productId": 1008,
+     "name": "5 Pockets Multi-Layers Magazine Stand Large",
+     "price": 100.12,
+     "url": "https://www.retaildisplaydirect.com.au/5-pockets-multi-layers-magazine-stand-2/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1008/images/3753/A__80049.1710661932.500.750.jpg?c=2",
+     "category": "Magazine Stand and Brochure Stand",
+     "inventoryLevel": 18,
+     "listOnHandAt1019": 22
+    },
+    {
+     "sku": "CIG201A",
+     "listBrand": "Retail Display Direct",
+     "productId": 1042,
+     "name": "Wall Mounted Ashtray",
+     "price": 93.87,
+     "url": "https://www.retaildisplaydirect.com.au/wall-mounted-ashtray/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1042/images/3034/cig001a__61014.1777727314.500.750.JPG?c=2",
+     "category": "Outdoor Cigarette Bin",
+     "inventoryLevel": 28,
+     "listOnHandAt1019": 20
+    },
+    {
+     "sku": "AFRAMEC1A",
+     "listBrand": "Retail Display Direct",
+     "productId": 869,
+     "name": "Double Sided Corflute A Frame",
+     "price": 83.6,
+     "url": "https://www.retaildisplaydirect.com.au/corflute-aframe-signs/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/869/images/2690/main__53485.1777612882.500.750.jpg?c=2",
+     "category": "Aframe Sign and Sandwich Board",
+     "inventoryLevel": 34,
+     "listOnHandAt1019": 40
+    },
+    {
+     "sku": "SNAPA0HD32BLACK",
+     "listBrand": "Retail Display Direct",
+     "productId": 1549,
+     "name": "A0 Heavy Duty Clip Frames Black 32mm",
+     "price": 65.23,
+     "url": "https://www.retaildisplaydirect.com.au/a0-heavy-duty-clip-frames-black-32mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1549/images/5593/A0_BLA_clipped_rev_1__17900.1741845450.500.750.jpg?c=2",
+     "category": "Snap Frames",
+     "inventoryLevel": 82,
+     "listOnHandAt1019": 101
+    },
+    {
+     "sku": "CSGRA4P",
+     "listBrand": "Retail Display Direct",
+     "productId": 1114,
+     "name": "A4 Portrait Sign Frame- Gold Rope Barrier",
+     "price": 42.95,
+     "url": "https://www.retaildisplaydirect.com.au/a4-portrait-sign-frame-gold-rope-barrier/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1114/images/2761/CSGRA4P__25018.1777172422.500.750.jpg?c=2",
+     "category": "Rope & Retractable Barriers Sign Holders",
+     "inventoryLevel": 26,
+     "listOnHandAt1019": 29
+    },
+    {
+     "sku": "86111",
+     "listBrand": "Retail Display Direct",
+     "productId": 923,
+     "name": "Large Suggestion Box or Ballot Box with A4 Header Clear",
+     "price": 38.4,
+     "url": "https://www.retaildisplaydirect.com.au/large-suggestion-box-or-ballot-box-with-a4-header-clear/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/923/images/2612/86111A__87930.1777863480.500.750.jpg?c=2",
+     "category": "Donation Box and Suggestion Box",
+     "inventoryLevel": 65,
+     "listOnHandAt1019": 67
+    },
+    {
+     "sku": "83104",
+     "listBrand": "Retail Display Direct",
+     "productId": 946,
+     "name": "A4 Menu Poster Stand",
+     "price": 37.02,
+     "url": "https://www.retaildisplaydirect.com.au/a4-menu-poster-stand/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/946/images/2981/83104_AA__14696.1710983258.500.750.jpg?c=2",
+     "category": "Floor Poster Stand",
+     "inventoryLevel": 94,
+     "listOnHandAt1019": 104
+    },
+    {
+     "sku": "SSDDWBCALW",
+     "listBrand": "ErgoDC",
+     "productId": 1400,
+     "name": "ErgoDC Desktop Buddy",
+     "price": 32.55,
+     "url": "https://www.retaildisplaydirect.com.au/ergodc-desktop-buddy/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1400/images/5965/7930500f30be15a9662188cab74a9f3f_clipped_rev_1__55827.1758171176.500.750.jpg?c=2",
+     "category": "Sit Stand Desk",
+     "inventoryLevel": 185,
+     "listOnHandAt1019": 200
+    },
+    {
+     "sku": "CSRA4PPREM",
+     "listBrand": "Retail Display Direct",
+     "productId": 1320,
+     "name": "A4 Portrait Sign Frame- For Brushed Finish Retractable Barrier",
+     "price": 30,
+     "url": "https://www.retaildisplaydirect.com.au/a4-portrait-sign-frame-retractable-barrier-Brushed/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1320/images/2701/CSRA4P-PREM_A__75881.1659587891.500.750.jpg?c=2",
+     "category": "Retractable Barriers and Posts",
+     "inventoryLevel": 14,
+     "listOnHandAt1019": 17
+    },
+    {
+     "sku": "HANGSN1189",
+     "listBrand": "Retail Display Direct",
+     "productId": 990,
+     "name": "Snap Poster Hanger- Sets Top and Bottom 1189mm",
+     "price": 16.52,
+     "url": "https://www.retaildisplaydirect.com.au/snap-poster-hanger-sets-top-and-bottom-1189mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/990/images/3266/DSC01033_clipped_rev_1__36099.1776809741.500.750.jpg?c=2",
+     "category": "Hook Hanging Display System",
+     "inventoryLevel": 28,
+     "listOnHandAt1019": 37
+    },
+    {
+     "sku": "OBH2",
+     "listBrand": "Retail Display Direct",
+     "productId": 914,
+     "name": "Outdoor A4 Brochure Holder",
+     "price": 12.9,
+     "url": "https://www.retaildisplaydirect.com.au/a4-outdoor-brochure-holder/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/914/images/2471/OBH-2__27331.1777733426.500.750.jpg?c=2",
+     "category": "Counter Top Brochure Holders",
+     "inventoryLevel": 145,
+     "listOnHandAt1019": 49
+    },
+    {
+     "sku": "OBHA5",
+     "listBrand": "Retail Display Direct",
+     "productId": 1168,
+     "name": "A5 Outdoor Brochure Holder Waterproof",
+     "price": 12.66,
+     "url": "https://www.retaildisplaydirect.com.au/a4-outdoor-brochure-holder-waterproof/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1168/images/2573/A5_outdoor_brochure_holder__41148.1777268826.500.750.JPG?c=2",
+     "category": "Wall Mounted Brochure Holders",
+     "inventoryLevel": 78,
+     "listOnHandAt1019": 82
+    },
+    {
+     "sku": "60101DL",
+     "listBrand": "Retail Display Direct",
+     "productId": 854,
+     "name": "DL Menu Sign Holder Three Sided",
+     "price": 10.87,
+     "url": "https://www.retaildisplaydirect.com.au/dl-menu-sign-holder-three-sided/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/854/images/2520/60101DLA__31393.1776957433.500.750.jpg?c=2",
+     "category": "Acrylic Sign Holder",
+     "inventoryLevel": 146,
+     "listOnHandAt1019": 188
+    }
+   ]
+  },
+  {
+   "key": "RDD-1124",
+   "brand": "RDD",
+   "date": "2026-11-24",
+   "variant": "Main BF",
+   "target": 20,
+   "count": 20,
+   "shortage": 0,
+   "leadMatchedBannerTheme": true,
+   "categories": [
+    "Magazine Stand and Brochure Stand",
+    "Lockable Notice Board",
+    "Indoor Notice Boards",
+    "Lectern and Podiums",
+    "Glass Whiteboard",
+    "Magnetic Whiteboard",
+    "Mobile TV Stand",
+    "Cork Board & Pinboard",
+    "Outdoor Cigarette Bin",
+    "Aframe Sign and Sandwich Board",
+    "Floor Poster Stand",
+    "Snap Frames",
+    "Rope & Retractable Barriers Sign Holders",
+    "Retractable Barriers and Posts",
+    "Sit Stand Desk",
+    "Donation Box and Suggestion Box",
+    "Hook Hanging Display System",
+    "Counter Top Brochure Holders",
+    "Wall Mounted Brochure Holders",
+    "Acrylic Sign Holder"
+   ],
+   "products": [
+    {
+     "sku": "ZZA3",
+     "listBrand": "Retail Display Direct",
+     "productId": 1010,
+     "name": "A3 Portable Brochure Stand",
+     "price": 153.91,
+     "url": "https://www.retaildisplaydirect.com.au/portable-brochure-stands-a3/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1010/images/2902/main__86515.1458192271.1280.1280_clipped_rev_1__49829.1776941962.500.750.jpg?c=2",
+     "category": "Magazine Stand and Brochure Stand",
+     "inventoryLevel": 11,
+     "listOnHandAt1019": 13
+    },
+    {
+     "sku": "IDSWNB1890GRE",
+     "listBrand": "Retail Display Direct",
+     "productId": 1473,
+     "name": "Fabric Bulletin Board- 1800x900 Grey",
+     "price": 503,
+     "url": "https://www.retaildisplaydirect.com.au/fabric-bulletin-board-1800x900-grey/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1473/images/4740/A__00191.1708576547.500.750.jpg?c=2",
+     "category": "Lockable Notice Board",
+     "inventoryLevel": 14,
+     "listOnHandAt1019": 17
+    },
+    {
+     "sku": "IDNB15WB",
+     "listBrand": "Retail Display Direct",
+     "productId": 1374,
+     "name": "Lockable Notice board 15xA4 Indoor Whiteboard",
+     "price": 234.6,
+     "url": "https://www.retaildisplaydirect.com.au/lockable-notice-board-15xa4-indoor-whiteboard/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1374/images/3479/A__72593.1663137644.500.750.jpg?c=2",
+     "category": "Indoor Notice Boards",
+     "inventoryLevel": 67,
+     "listOnHandAt1019": 13
+    },
+    {
+     "sku": "LEC02A",
+     "listBrand": "Retail Display Direct",
+     "productId": 1000,
+     "name": "Lectern Portable",
+     "price": 134.24,
+     "url": "https://www.retaildisplaydirect.com.au/lectern-for-sale/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1000/images/3120/DSC00996_clipped_rev_1__84188.1710581992.500.750.jpg?c=2",
+     "category": "Lectern and Podiums",
+     "inventoryLevel": 23,
+     "listOnHandAt1019": 30
+    },
+    {
+     "sku": "GBW1260A",
+     "listBrand": "Retail Display Direct",
+     "productId": 980,
+     "name": "Glass Whiteboard 1200x600mm WHITE",
+     "price": 121.63,
+     "url": "https://www.retaildisplaydirect.com.au/glass-whiteboard-for-sale/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/980/images/3145/GBW1296__58914.1776963946.500.750.jpg?c=2",
+     "category": "Glass Whiteboard",
+     "inventoryLevel": 34,
+     "listOnHandAt1019": 35
+    },
+    {
+     "sku": "WB1590",
+     "listBrand": "Retail Display Direct",
+     "productId": 1021,
+     "name": "Magnetic Whiteboard 1500x900mm",
+     "price": 119.15,
+     "url": "https://www.retaildisplaydirect.com.au/magnetic-whiteboard-for-sale-1500x900mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1021/images/3889/WB1590a__16333.1776941971.500.750.jpg?c=2",
+     "category": "Magnetic Whiteboard",
+     "inventoryLevel": 24,
+     "listOnHandAt1019": 38
+    },
+    {
+     "sku": "TVSCA55",
+     "listBrand": "Retail Display Direct",
+     "productId": 1224,
+     "name": "Floor TV Stand- Mobile",
+     "price": 116.39,
+     "url": "https://www.retaildisplaydirect.com.au/floor-tv-stand-mobile/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1224/images/10052/5_15__56557.1794793154.500.750.jpg?c=2",
+     "category": "Mobile TV Stand",
+     "inventoryLevel": 25,
+     "listOnHandAt1019": 36
+    },
+    {
+     "sku": "CORK1590",
+     "listBrand": "Retail Display Direct",
+     "productId": 897,
+     "name": "Corkboard & Pinboard 1500x900mm",
+     "price": 100.86,
+     "url": "https://www.retaildisplaydirect.com.au/cork-notice-board-for-sale-1500x900mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/897/images/8740/CORK1590__040061__66957.1786330719.500.750.jpg?c=2",
+     "category": "Cork Board & Pinboard",
+     "inventoryLevel": 56,
+     "listOnHandAt1019": 58
+    },
+    {
+     "sku": "CIG101",
+     "listBrand": "Retail Display Direct",
+     "productId": 1040,
+     "name": "Wall Cigarette Bins",
+     "price": 81.53,
+     "url": "https://www.retaildisplaydirect.com.au/wall-cigarette-bins/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1040/images/3045/CIG101__84701.1777858119.500.750.JPG?c=2",
+     "category": "Outdoor Cigarette Bin",
+     "inventoryLevel": 42,
+     "listOnHandAt1019": 10
+    },
+    {
+     "sku": "AFRAMEW02D",
+     "listBrand": "Retail Display Direct",
+     "productId": 874,
+     "name": "Aframe Black Board-Brown Wood",
+     "price": 56.31,
+     "url": "https://www.retaildisplaydirect.com.au/blackboard-aframe-signs/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/874/images/2675/AFRAME-W03D_A_clipped_rev_1__53268.1777847254.500.750.jpg?c=2",
+     "category": "Aframe Sign and Sandwich Board",
+     "inventoryLevel": 26,
+     "listOnHandAt1019": 28
+    },
+    {
+     "sku": "83103",
+     "listBrand": "Retail Display Direct",
+     "productId": 945,
+     "name": "A3 Menu Poster Stand",
+     "price": 45.07,
+     "url": "https://www.retaildisplaydirect.com.au/a3-menu-poster-stand/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/945/images/2992/83103_AA_clipped_rev_1__45925.1777172435.500.750.jpg?c=2",
+     "category": "Floor Poster Stand",
+     "inventoryLevel": 82,
+     "listOnHandAt1019": 97
+    },
+    {
+     "sku": "SNAPA1HD32BLACK",
+     "listBrand": "Retail Display Direct",
+     "productId": 1548,
+     "name": "A1 Heavy Duty Clip Frames Black 32mm",
+     "price": 38.99,
+     "url": "https://www.retaildisplaydirect.com.au/a1-heavy-duty-clip-frames-black-32mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1548/images/5598/A1_BLA_clipped_rev_1__10821.1741845450.500.750.jpg?c=2",
+     "category": "Snap Frames",
+     "inventoryLevel": 77,
+     "listOnHandAt1019": 93
+    },
+    {
+     "sku": "CSBBA4L",
+     "listBrand": "Retail Display Direct",
+     "productId": 1097,
+     "name": "A4 Landscape Sign Frame- Black Retractable Barrier",
+     "price": 35.95,
+     "url": "https://www.retaildisplaydirect.com.au/a4-black-retractable-barrier/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1097/images/2776/CSBBA4L_AA__81766.1777658038.500.750.jpg?c=2",
+     "category": "Rope & Retractable Barriers Sign Holders",
+     "inventoryLevel": 36,
+     "listOnHandAt1019": 51
+    },
+    {
+     "sku": "CROWBR",
+     "listBrand": "Retail Display Direct",
+     "productId": 1089,
+     "name": "Retractable Posts- Black Post Red Belt",
+     "price": 32.9,
+     "url": "https://www.retaildisplaydirect.com.au/black-retractable-barrier/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1089/images/2741/CROW_BR_AA__78763.1711203347.500.750.jpg?c=2",
+     "category": "Retractable Barriers and Posts",
+     "inventoryLevel": 81,
+     "listOnHandAt1019": 121
+    },
+    {
+     "sku": "SSDDBBLA",
+     "listBrand": "ErgoDC",
+     "productId": 1398,
+     "name": "ErgoDC Under Desk CPU Mount",
+     "price": 30.46,
+     "url": "https://www.retaildisplaydirect.com.au/ergodc-under-desk-cpu-mount/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1398/images/3884/A__83896.1672120816.500.750.jpg?c=2",
+     "category": "Sit Stand Desk",
+     "inventoryLevel": 346,
+     "listOnHandAt1019": 364
+    },
+    {
+     "sku": "ABS2",
+     "listBrand": "Retail Display Direct",
+     "productId": 935,
+     "name": "Large Suggestion Box Counter or Wall Mount",
+     "price": 18.41,
+     "url": "https://www.retaildisplaydirect.com.au/wall-mounted-suggestion-box/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/935/images/2597/ABS2__15581.1660798508.500.750.jpg?c=2",
+     "category": "Donation Box and Suggestion Box",
+     "inventoryLevel": 48,
+     "listOnHandAt1019": 61
+    },
+    {
+     "sku": "HANGSN1189",
+     "listBrand": "Retail Display Direct",
+     "productId": 990,
+     "name": "Snap Poster Hanger- Sets Top and Bottom 1189mm",
+     "price": 16.52,
+     "url": "https://www.retaildisplaydirect.com.au/snap-poster-hanger-sets-top-and-bottom-1189mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/990/images/3266/DSC01033_clipped_rev_1__36099.1776809741.500.750.jpg?c=2",
+     "category": "Hook Hanging Display System",
+     "inventoryLevel": 28,
+     "listOnHandAt1019": 37
+    },
+    {
+     "sku": "OBH2",
+     "listBrand": "Retail Display Direct",
+     "productId": 914,
+     "name": "Outdoor A4 Brochure Holder",
+     "price": 12.9,
+     "url": "https://www.retaildisplaydirect.com.au/a4-outdoor-brochure-holder/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/914/images/2471/OBH-2__27331.1777733426.500.750.jpg?c=2",
+     "category": "Counter Top Brochure Holders",
+     "inventoryLevel": 145,
+     "listOnHandAt1019": 49
+    },
+    {
+     "sku": "OBHA5",
+     "listBrand": "Retail Display Direct",
+     "productId": 1168,
+     "name": "A5 Outdoor Brochure Holder Waterproof",
+     "price": 12.66,
+     "url": "https://www.retaildisplaydirect.com.au/a4-outdoor-brochure-holder-waterproof/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1168/images/2573/A5_outdoor_brochure_holder__41148.1777268826.500.750.JPG?c=2",
+     "category": "Wall Mounted Brochure Holders",
+     "inventoryLevel": 78,
+     "listOnHandAt1019": 82
+    },
+    {
+     "sku": "47601",
+     "listBrand": "Retail Display Direct",
+     "productId": 846,
+     "name": "A3 Acrylic Menu Holder Slant Back",
+     "price": 10.46,
+     "url": "https://www.retaildisplaydirect.com.au/a3-acrylic-menu-holder-slant-back/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/846/images/2537/47601A__78463.1777340490.500.750.jpg?c=2",
+     "category": "Acrylic Sign Holder",
+     "inventoryLevel": 90,
+     "listOnHandAt1019": 93
+    }
+   ]
+  },
+  {
+   "key": "RDD-1127",
+   "brand": "RDD",
+   "date": "2026-11-27",
+   "variant": "BF Reminder",
+   "target": 20,
+   "count": 20,
+   "shortage": 0,
+   "leadMatchedBannerTheme": true,
+   "categories": [
+    "Magnetic Whiteboard",
+    "Lockable Notice Board",
+    "Mobile TV Stand",
+    "Indoor Notice Boards",
+    "Lectern and Podiums",
+    "Magazine Stand and Brochure Stand",
+    "Outdoor Cigarette Bin",
+    "Glass Whiteboard",
+    "Cork Board & Pinboard",
+    "Aframe Sign and Sandwich Board",
+    "Floor Poster Stand",
+    "Rope & Retractable Barriers Sign Holders",
+    "Retractable Barriers and Posts",
+    "Sit Stand Desk",
+    "Snap Frames",
+    "Acrylic Sign Holder",
+    "Hook Hanging Display System",
+    "Counter Top Brochure Holders",
+    "Wall Mounted Brochure Holders",
+    "Donation Box and Suggestion Box"
+   ],
+   "products": [
+    {
+     "sku": "WBMOB1590",
+     "listBrand": "Retail Display Direct",
+     "productId": 1311,
+     "name": "Freestanding Whiteboard 1500x900mm Magnetic",
+     "price": 182.67,
+     "url": "https://www.retaildisplaydirect.com.au/freestanding-whiteboard-1500x900mm-magnetic/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1311/images/1976/WBMOB1590A__34217.1656378736.500.750.jpg?c=2",
+     "category": "Magnetic Whiteboard",
+     "inventoryLevel": 21,
+     "listOnHandAt1019": 28
+    },
+    {
+     "sku": "IDSWNB1590CO",
+     "listBrand": "Retail Display Direct",
+     "productId": 1471,
+     "name": "Public Bulletin Board- 1500x900 Cork",
+     "price": 346.8,
+     "url": "https://www.retaildisplaydirect.com.au/public-bulletin-board-1500x900-cork/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1471/images/4714/A__11346.1708412309.500.750.jpg?c=2",
+     "category": "Lockable Notice Board",
+     "inventoryLevel": 22,
+     "listOnHandAt1019": 19
+    },
+    {
+     "sku": "TVS60100",
+     "listBrand": "Retail Display Direct",
+     "productId": 1314,
+     "name": "TV Floor Stand 65-100\"",
+     "price": 326.63,
+     "url": "https://www.retaildisplaydirect.com.au/tv-floor-stand-65-100/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1314/images/9751/1_19__57384.1792127010.500.750.jpg?c=2",
+     "category": "Mobile TV Stand",
+     "inventoryLevel": 40,
+     "listOnHandAt1019": 55
+    },
+    {
+     "sku": "IDNB8",
+     "listBrand": "Retail Display Direct",
+     "productId": 1222,
+     "name": "Lockable Notice Board 8xA4 Indoor",
+     "price": 179.68,
+     "url": "https://www.retaildisplaydirect.com.au/lockable-cork-board-8xa4-indoor/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1222/images/3073/IDNB8_A__00148.1777855382.500.750.jpg?c=2",
+     "category": "Indoor Notice Boards",
+     "inventoryLevel": 50,
+     "listOnHandAt1019": 23
+    },
+    {
+     "sku": "LEC02A",
+     "listBrand": "Retail Display Direct",
+     "productId": 1000,
+     "name": "Lectern Portable",
+     "price": 134.24,
+     "url": "https://www.retaildisplaydirect.com.au/lectern-for-sale/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1000/images/3120/DSC00996_clipped_rev_1__84188.1710581992.500.750.jpg?c=2",
+     "category": "Lectern and Podiums",
+     "inventoryLevel": 23,
+     "listOnHandAt1019": 30
+    },
+    {
+     "sku": "MAGAZ02",
+     "listBrand": "Retail Display Direct",
+     "productId": 1008,
+     "name": "5 Pockets Multi-Layers Magazine Stand Large",
+     "price": 100.12,
+     "url": "https://www.retaildisplaydirect.com.au/5-pockets-multi-layers-magazine-stand-2/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1008/images/3753/A__80049.1710661932.500.750.jpg?c=2",
+     "category": "Magazine Stand and Brochure Stand",
+     "inventoryLevel": 18,
+     "listOnHandAt1019": 22
+    },
+    {
+     "sku": "CIG202",
+     "listBrand": "Retail Display Direct",
+     "productId": 1043,
+     "name": "Wall Mounted Ashtrays",
+     "price": 96.75,
+     "url": "https://www.retaildisplaydirect.com.au/wall-mounted-ashtrays/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1043/images/3030/dsadaw__95192.1777855376.500.750.jpg?c=2",
+     "category": "Outdoor Cigarette Bin",
+     "inventoryLevel": 34,
+     "listOnHandAt1019": 16
+    },
+    {
+     "sku": "GBB1260",
+     "listBrand": "Retail Display Direct",
+     "productId": 970,
+     "name": "Glass Whiteboard 1200x600mm BLACK",
+     "price": 91.44,
+     "url": "https://www.retaildisplaydirect.com.au/glass-white-board-for-sale/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/970/images/3157/GBB1260__42340.1777172439.500.750.jpg?c=2",
+     "category": "Glass Whiteboard",
+     "inventoryLevel": 15,
+     "listOnHandAt1019": 17
+    },
+    {
+     "sku": "CORK1290A",
+     "listBrand": "Retail Display Direct",
+     "productId": 896,
+     "name": "Corkboard & Pinboard 1200x900mm",
+     "price": 70.25,
+     "url": "https://www.retaildisplaydirect.com.au/Pinboard-for-sale-in-1200x900mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/896/images/3117/CORK1290__03192.1710726541.500.750.jpg?c=2",
+     "category": "Cork Board & Pinboard",
+     "inventoryLevel": 96,
+     "listOnHandAt1019": 90
+    },
+    {
+     "sku": "AFRAMEW01AA",
+     "listBrand": "Retail Display Direct",
+     "productId": 873,
+     "name": "Wooden Aframe Black Board",
+     "price": 53.33,
+     "url": "https://www.retaildisplaydirect.com.au/wooden-aframe-blackboard/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/873/images/2680/AFRAME-W01A_A_clipped_rev_1__87614.1710083861.500.750.jpg?c=2",
+     "category": "Aframe Sign and Sandwich Board",
+     "inventoryLevel": 44,
+     "listOnHandAt1019": 52
+    },
+    {
+     "sku": "83104",
+     "listBrand": "Retail Display Direct",
+     "productId": 946,
+     "name": "A4 Menu Poster Stand",
+     "price": 37.02,
+     "url": "https://www.retaildisplaydirect.com.au/a4-menu-poster-stand/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/946/images/2981/83104_AA__14696.1710983258.500.750.jpg?c=2",
+     "category": "Floor Poster Stand",
+     "inventoryLevel": 94,
+     "listOnHandAt1019": 104
+    },
+    {
+     "sku": "CSBBA4P",
+     "listBrand": "Retail Display Direct",
+     "productId": 1098,
+     "name": "A4 Portrait Sign Frame- Black Retractable Barrier",
+     "price": 35.95,
+     "url": "https://www.retaildisplaydirect.com.au/a4-head-frame-black-retractable-barrier/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1098/images/2774/CSBBA4P_AA__18145.1777071015.500.750.jpg?c=2",
+     "category": "Rope & Retractable Barriers Sign Holders",
+     "inventoryLevel": 122,
+     "listOnHandAt1019": 143
+    },
+    {
+     "sku": "CSRA4PPREM",
+     "listBrand": "Retail Display Direct",
+     "productId": 1320,
+     "name": "A4 Portrait Sign Frame- For Brushed Finish Retractable Barrier",
+     "price": 30,
+     "url": "https://www.retaildisplaydirect.com.au/a4-portrait-sign-frame-retractable-barrier-Brushed/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1320/images/2701/CSRA4P-PREM_A__75881.1659587891.500.750.jpg?c=2",
+     "category": "Retractable Barriers and Posts",
+     "inventoryLevel": 14,
+     "listOnHandAt1019": 17
+    },
+    {
+     "sku": "SSDHPBLA",
+     "listBrand": "ErgoDC",
+     "productId": 1393,
+     "name": "ErgoDC Heated Mouse Pad- Black",
+     "price": 28.9,
+     "url": "https://www.retaildisplaydirect.com.au/ergodc-heated-mouse-pad-black/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1393/images/3868/A__78235.1662694226.500.750.jpg?c=2",
+     "category": "Sit Stand Desk",
+     "inventoryLevel": 403,
+     "listOnHandAt1019": 425
+    },
+    {
+     "sku": "SNAPA1A",
+     "listBrand": "Retail Display Direct",
+     "productId": 1130,
+     "name": "A1 Snap Lock Frames",
+     "price": 28.84,
+     "url": "https://www.retaildisplaydirect.com.au/a1-snap-lock-frames/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1130/images/2882/Untitled_clipped_rev_1__16421.1777256275.500.750.jpg?c=2",
+     "category": "Snap Frames",
+     "inventoryLevel": 191,
+     "listOnHandAt1019": 259
+    },
+    {
+     "sku": "48001A",
+     "listBrand": "Retail Display Direct",
+     "productId": 851,
+     "name": "A3 Acrylic Sign Holder",
+     "price": 17.42,
+     "url": "https://www.retaildisplaydirect.com.au/a3-acrylic-sign-holder-en/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/851/images/2527/48001__92894.1777858090.500.750.jpg?c=2",
+     "category": "Acrylic Sign Holder",
+     "inventoryLevel": 187,
+     "listOnHandAt1019": 252
+    },
+    {
+     "sku": "HANGSN1189",
+     "listBrand": "Retail Display Direct",
+     "productId": 990,
+     "name": "Snap Poster Hanger- Sets Top and Bottom 1189mm",
+     "price": 16.52,
+     "url": "https://www.retaildisplaydirect.com.au/snap-poster-hanger-sets-top-and-bottom-1189mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/990/images/3266/DSC01033_clipped_rev_1__36099.1776809741.500.750.jpg?c=2",
+     "category": "Hook Hanging Display System",
+     "inventoryLevel": 28,
+     "listOnHandAt1019": 37
+    },
+    {
+     "sku": "OBH2",
+     "listBrand": "Retail Display Direct",
+     "productId": 914,
+     "name": "Outdoor A4 Brochure Holder",
+     "price": 12.9,
+     "url": "https://www.retaildisplaydirect.com.au/a4-outdoor-brochure-holder/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/914/images/2471/OBH-2__27331.1777733426.500.750.jpg?c=2",
+     "category": "Counter Top Brochure Holders",
+     "inventoryLevel": 145,
+     "listOnHandAt1019": 49
+    },
+    {
+     "sku": "OBHA5",
+     "listBrand": "Retail Display Direct",
+     "productId": 1168,
+     "name": "A5 Outdoor Brochure Holder Waterproof",
+     "price": 12.66,
+     "url": "https://www.retaildisplaydirect.com.au/a4-outdoor-brochure-holder-waterproof/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1168/images/2573/A5_outdoor_brochure_holder__41148.1777268826.500.750.JPG?c=2",
+     "category": "Wall Mounted Brochure Holders",
+     "inventoryLevel": 78,
+     "listOnHandAt1019": 82
+    },
+    {
+     "sku": "ABS1",
+     "listBrand": "Retail Display Direct",
+     "productId": 933,
+     "name": "Suggestion Box Counter or Wall Mount",
+     "price": 11.77,
+     "url": "https://www.retaildisplaydirect.com.au/suggestion-box-counter-or-wall-mount/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/933/images/2602/ABS1__05082.1777721086.500.750.jpg?c=2",
+     "category": "Donation Box and Suggestion Box",
+     "inventoryLevel": 95,
+     "listOnHandAt1019": 99
+    }
+   ]
+  },
+  {
+   "key": "RDD-1130",
+   "brand": "RDD",
+   "date": "2026-11-30",
+   "variant": "Cyber Monday / Last Chance",
+   "target": 20,
+   "count": 20,
+   "shortage": 0,
+   "leadMatchedBannerTheme": true,
+   "categories": [
+    "Indoor Notice Boards",
+    "Lockable Notice Board",
+    "Mobile TV Stand",
+    "Aframe Sign and Sandwich Board",
+    "Magazine Stand and Brochure Stand",
+    "Lectern and Podiums",
+    "Outdoor Cigarette Bin",
+    "Magnetic Whiteboard",
+    "Cork Board & Pinboard",
+    "Glass Whiteboard",
+    "Floor Poster Stand",
+    "Rope & Retractable Barriers Sign Holders",
+    "Donation Box and Suggestion Box",
+    "Retractable Barriers and Posts",
+    "Sit Stand Desk",
+    "Snap Frames",
+    "Hook Hanging Display System",
+    "Counter Top Brochure Holders",
+    "Wall Mounted Brochure Holders",
+    "Acrylic Sign Holder"
+   ],
+   "products": [
+    {
+     "sku": "IDNB15BLA",
+     "listBrand": "Retail Display Direct",
+     "productId": 1373,
+     "name": "Notice Board Cabinets 15xA4 Indoor Black",
+     "price": 268,
+     "url": "https://www.retaildisplaydirect.com.au/notice-board-cabinets-15xa4-indoor-black/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1373/images/7133/1_53__67616.1773824168.500.750.jpg?c=2",
+     "category": "Indoor Notice Boards",
+     "inventoryLevel": 76,
+     "listOnHandAt1019": 101
+    },
+    {
+     "sku": "IDSWNB1890GRE",
+     "listBrand": "Retail Display Direct",
+     "productId": 1473,
+     "name": "Fabric Bulletin Board- 1800x900 Grey",
+     "price": 503,
+     "url": "https://www.retaildisplaydirect.com.au/fabric-bulletin-board-1800x900-grey/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1473/images/4740/A__00191.1708576547.500.750.jpg?c=2",
+     "category": "Lockable Notice Board",
+     "inventoryLevel": 14,
+     "listOnHandAt1019": 17
+    },
+    {
+     "sku": "TVS5580",
+     "listBrand": "Retail Display Direct",
+     "productId": 1254,
+     "name": "Mobile TV Trolley",
+     "price": 242,
+     "url": "https://www.retaildisplaydirect.com.au/mobile-tv-trolley/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1254/images/9748/1_17__87696.1792126919.500.750.jpg?c=2",
+     "category": "Mobile TV Stand",
+     "inventoryLevel": 18,
+     "listOnHandAt1019": 34
+    },
+    {
+     "sku": "SNAPWB",
+     "listBrand": "Retail Display Direct",
+     "productId": 878,
+     "name": "Outdoor A1 Poster Stand",
+     "price": 162.76,
+     "url": "https://www.retaildisplaydirect.com.au/outdoor-poster-stand-a1/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/878/images/2658/SNAPWB_AA__82739.1777866160.500.750.jpg?c=2",
+     "category": "Aframe Sign and Sandwich Board",
+     "inventoryLevel": 25,
+     "listOnHandAt1019": 48
+    },
+    {
+     "sku": "ZZA3",
+     "listBrand": "Retail Display Direct",
+     "productId": 1010,
+     "name": "A3 Portable Brochure Stand",
+     "price": 153.91,
+     "url": "https://www.retaildisplaydirect.com.au/portable-brochure-stands-a3/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1010/images/2902/main__86515.1458192271.1280.1280_clipped_rev_1__49829.1776941962.500.750.jpg?c=2",
+     "category": "Magazine Stand and Brochure Stand",
+     "inventoryLevel": 11,
+     "listOnHandAt1019": 13
+    },
+    {
+     "sku": "LEC02A",
+     "listBrand": "Retail Display Direct",
+     "productId": 1000,
+     "name": "Lectern Portable",
+     "price": 134.24,
+     "url": "https://www.retaildisplaydirect.com.au/lectern-for-sale/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1000/images/3120/DSC00996_clipped_rev_1__84188.1710581992.500.750.jpg?c=2",
+     "category": "Lectern and Podiums",
+     "inventoryLevel": 23,
+     "listOnHandAt1019": 30
+    },
+    {
+     "sku": "CIG201A",
+     "listBrand": "Retail Display Direct",
+     "productId": 1042,
+     "name": "Wall Mounted Ashtray",
+     "price": 93.87,
+     "url": "https://www.retaildisplaydirect.com.au/wall-mounted-ashtray/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1042/images/3034/cig001a__61014.1777727314.500.750.JPG?c=2",
+     "category": "Outdoor Cigarette Bin",
+     "inventoryLevel": 28,
+     "listOnHandAt1019": 20
+    },
+    {
+     "sku": "WB1290",
+     "listBrand": "Retail Display Direct",
+     "productId": 1020,
+     "name": "Magnetic Whiteboard 1200x900mm",
+     "price": 81.68,
+     "url": "https://www.retaildisplaydirect.com.au/whiteboard-for-sale-size-in-1200x900mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1020/images/3165/WB1290A__20906.1777681629.500.750.jpg?c=2",
+     "category": "Magnetic Whiteboard",
+     "inventoryLevel": 26,
+     "listOnHandAt1019": 29
+    },
+    {
+     "sku": "COMB1290",
+     "listBrand": "Retail Display Direct",
+     "productId": 1018,
+     "name": "Whiteboard & Corkboard 1200x900mm",
+     "price": 65.2,
+     "url": "https://www.retaildisplaydirect.com.au/whiteboard-and-corkboard-1200x900mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1018/images/3169/COMBI__35304.1777048652.500.750.jpg?c=2",
+     "category": "Cork Board & Pinboard",
+     "inventoryLevel": 38,
+     "listOnHandAt1019": 39
+    },
+    {
+     "sku": "GBB96",
+     "listBrand": "Retail Display Direct",
+     "productId": 972,
+     "name": "Glass Whiteboard 900x600mm BLACK",
+     "price": 64.34,
+     "url": "https://www.retaildisplaydirect.com.au/glass-whiteboards-for-sale/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/972/images/3154/GBB96__21369.1777592893.500.750.jpg?c=2",
+     "category": "Glass Whiteboard",
+     "inventoryLevel": 34,
+     "listOnHandAt1019": 36
+    },
+    {
+     "sku": "83103",
+     "listBrand": "Retail Display Direct",
+     "productId": 945,
+     "name": "A3 Menu Poster Stand",
+     "price": 45.07,
+     "url": "https://www.retaildisplaydirect.com.au/a3-menu-poster-stand/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/945/images/2992/83103_AA_clipped_rev_1__45925.1777172435.500.750.jpg?c=2",
+     "category": "Floor Poster Stand",
+     "inventoryLevel": 82,
+     "listOnHandAt1019": 97
+    },
+    {
+     "sku": "CSRA3P",
+     "listBrand": "Retail Display Direct",
+     "productId": 1102,
+     "name": "A3 Portrait Sign Frame- Retractable Barrier",
+     "price": 43.95,
+     "url": "https://www.retaildisplaydirect.com.au/a3-portrait-sign-frame-retractable-barrier/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1102/images/2765/CSRA3P_AA__43234.1777060025.500.750.jpg?c=2",
+     "category": "Rope & Retractable Barriers Sign Holders",
+     "inventoryLevel": 33,
+     "listOnHandAt1019": 40
+    },
+    {
+     "sku": "86112",
+     "listBrand": "Retail Display Direct",
+     "productId": 924,
+     "name": "Large Suggestion Box or Ballot Box with A4 Header Smoke",
+     "price": 42.67,
+     "url": "https://www.retaildisplaydirect.com.au/large-suggestion-box-or-ballot-box-with-a4-header-smoke/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/924/images/2610/86112A__42220.1776976081.500.750.jpg?c=2",
+     "category": "Donation Box and Suggestion Box",
+     "inventoryLevel": 98,
+     "listOnHandAt1019": 104
+    },
+    {
+     "sku": "CROWBR",
+     "listBrand": "Retail Display Direct",
+     "productId": 1089,
+     "name": "Retractable Posts- Black Post Red Belt",
+     "price": 32.9,
+     "url": "https://www.retaildisplaydirect.com.au/black-retractable-barrier/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1089/images/2741/CROW_BR_AA__78763.1711203347.500.750.jpg?c=2",
+     "category": "Retractable Barriers and Posts",
+     "inventoryLevel": 81,
+     "listOnHandAt1019": 121
+    },
+    {
+     "sku": "SSDFR",
+     "listBrand": "ErgoDC",
+     "productId": 1397,
+     "name": "ErgoDC Under Desk Adjustable Footrest",
+     "price": 23.77,
+     "url": "https://www.retaildisplaydirect.com.au/ergodc-under-desk-adjustable-footrest/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1397/images/3878/A__66092.1672119945.500.750.jpg?c=2",
+     "category": "Sit Stand Desk",
+     "inventoryLevel": 343,
+     "listOnHandAt1019": 375
+    },
+    {
+     "sku": "SNAPA2BLACKA",
+     "listBrand": "Retail Display Direct",
+     "productId": 1213,
+     "name": "Black Snap Lock Frame A2",
+     "price": 23.62,
+     "url": "https://www.retaildisplaydirect.com.au/black-snap-lock-frame-a2/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1213/images/2864/SNAP-BA2_clipped_rev_1__17835.1777218964.500.750.jpg?c=2",
+     "category": "Snap Frames",
+     "inventoryLevel": 151,
+     "listOnHandAt1019": 154
+    },
+    {
+     "sku": "HANGSN1189",
+     "listBrand": "Retail Display Direct",
+     "productId": 990,
+     "name": "Snap Poster Hanger- Sets Top and Bottom 1189mm",
+     "price": 16.52,
+     "url": "https://www.retaildisplaydirect.com.au/snap-poster-hanger-sets-top-and-bottom-1189mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/990/images/3266/DSC01033_clipped_rev_1__36099.1776809741.500.750.jpg?c=2",
+     "category": "Hook Hanging Display System",
+     "inventoryLevel": 28,
+     "listOnHandAt1019": 37
+    },
+    {
+     "sku": "OBH2",
+     "listBrand": "Retail Display Direct",
+     "productId": 914,
+     "name": "Outdoor A4 Brochure Holder",
+     "price": 12.9,
+     "url": "https://www.retaildisplaydirect.com.au/a4-outdoor-brochure-holder/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/914/images/2471/OBH-2__27331.1777733426.500.750.jpg?c=2",
+     "category": "Counter Top Brochure Holders",
+     "inventoryLevel": 145,
+     "listOnHandAt1019": 49
+    },
+    {
+     "sku": "OBHA5",
+     "listBrand": "Retail Display Direct",
+     "productId": 1168,
+     "name": "A5 Outdoor Brochure Holder Waterproof",
+     "price": 12.66,
+     "url": "https://www.retaildisplaydirect.com.au/a4-outdoor-brochure-holder-waterproof/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1168/images/2573/A5_outdoor_brochure_holder__41148.1777268826.500.750.JPG?c=2",
+     "category": "Wall Mounted Brochure Holders",
+     "inventoryLevel": 78,
+     "listOnHandAt1019": 82
+    },
+    {
+     "sku": "60101DL",
+     "listBrand": "Retail Display Direct",
+     "productId": 854,
+     "name": "DL Menu Sign Holder Three Sided",
+     "price": 10.87,
+     "url": "https://www.retaildisplaydirect.com.au/dl-menu-sign-holder-three-sided/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/854/images/2520/60101DLA__31393.1776957433.500.750.jpg?c=2",
+     "category": "Acrylic Sign Holder",
+     "inventoryLevel": 146,
+     "listOnHandAt1019": 188
+    }
+   ]
+  },
+  {
+   "key": "SS-1121-EA",
+   "brand": "SS",
+   "date": "2026-11-21",
+   "variant": "Early Access - Past Customers",
+   "target": 20,
+   "count": 20,
+   "shortage": 0,
+   "leadMatchedBannerTheme": true,
+   "categories": [
+    "Expandable Barriers",
+    "Access Ramp",
+    "Safety Bollards",
+    "Platform Trolley",
+    "Speed Humps",
+    "Dock Bumper",
+    "Convex Mirror",
+    "Surface Mounted Safety Bollard",
+    "Wheel Stops",
+    "Cable Protector",
+    "Key Lock Box",
+    "Rubber Wheel Chock"
+   ],
+   "products": [
+    {
+     "sku": "EXPBAR04BLA",
+     "listBrand": "Safety Sector",
+     "productId": 693,
+     "name": "Expandable Barrier 7.5 Metre- Black",
+     "price": 546,
+     "url": "https://www.safetysector.com.au/expandable-barrier-7-5-metre-black/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/693/images/2275/A__94106.1741843421.386.513.jpg?c=2",
+     "category": "Expandable Barriers",
+     "inventoryLevel": 12,
+     "listOnHandAt1019": 20
+    },
+    {
+     "sku": "EXPBAR04GRE",
+     "listBrand": "Safety Sector",
+     "productId": 559,
+     "name": "Expandable Barrier 7.5 Metre",
+     "price": 370,
+     "url": "https://www.safetysector.com.au/Expandable-barrier-for-sale/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/559/images/1711/AA__82019.1741843412.386.513.jpg?c=2",
+     "category": "Expandable Barriers",
+     "inventoryLevel": 45,
+     "listOnHandAt1019": 54
+    },
+    {
+     "sku": "RTRRUB150",
+     "listBrand": "Safety Sector",
+     "productId": 621,
+     "name": "Wheelchair Ramp 150mm High",
+     "price": 286.2,
+     "url": "https://www.safetysector.com.au/wheelchair-ramp-150mm-high/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/621/images/1591/IMG_3813_clipped_rev_2__28183.1741843415.386.513.jpg?c=2",
+     "category": "Access Ramp",
+     "inventoryLevel": 18,
+     "listOnHandAt1019": 29
+    },
+    {
+     "sku": "RTRRUB125",
+     "listBrand": "Safety Sector",
+     "productId": 620,
+     "name": "Door Threshold Ramp 125mm High",
+     "price": 192.1,
+     "url": "https://www.safetysector.com.au/door-threshold-ramp-125mm-high/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/620/images/1587/IMG_3813_clipped_rev_1__48580.1741843415.386.513.jpg?c=2",
+     "category": "Access Ramp",
+     "inventoryLevel": 65,
+     "listOnHandAt1019": 27
+    },
+    {
+     "sku": "BFGYEL140",
+     "listBrand": "Safety Sector",
+     "productId": 115,
+     "name": "Inground Parking Bollard 1200mm",
+     "price": 161.5,
+     "url": "https://www.safetysector.com.au/inground-security-bollard-1400mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/115/images/786/BFGYEL140__22577.1741843403.386.513.jpg?c=2",
+     "category": "Safety Bollards",
+     "inventoryLevel": 27,
+     "listOnHandAt1019": 52
+    },
+    {
+     "sku": "BFDSQU",
+     "listBrand": "Safety Sector",
+     "productId": 547,
+     "name": "Fold Down Parking Bollard",
+     "price": 156.56,
+     "url": "https://www.safetysector.com.au/fold-down-parking-bollard/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/547/images/1038/A__46437.1741843411.386.513.jpg?c=2",
+     "category": "Safety Bollards",
+     "inventoryLevel": 34,
+     "listOnHandAt1019": 47
+    },
+    {
+     "sku": "TROPL150S",
+     "listBrand": "Safety Sector",
+     "productId": 694,
+     "name": "Platform Trolley 150kg High Handle & Ultra Silent Wheels",
+     "price": 121.89,
+     "url": "https://www.safetysector.com.au/platform-trolley-150kg-high-handle-ultra-silent-wheels/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/694/images/2283/a__57962.1741843421.386.513.jpg?c=2",
+     "category": "Platform Trolley",
+     "inventoryLevel": 14,
+     "listOnHandAt1019": 17
+    },
+    {
+     "sku": "SPETC90EN",
+     "listBrand": "Safety Sector",
+     "productId": 682,
+     "name": "Traffic Calming Rubber Speed Hump- End Section Pair",
+     "price": 89.1,
+     "url": "https://www.safetysector.com.au/traffic-calming-rubber-speed-hump-end-section-pair/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/682/images/2168/A-cover_page__25013.1741843419.386.513.jpg?c=2",
+     "category": "Speed Humps",
+     "inventoryLevel": 29,
+     "listOnHandAt1019": 31
+    },
+    {
+     "sku": "RUBSPEHP2535",
+     "listBrand": "Safety Sector",
+     "productId": 553,
+     "name": "Rubber Speed Hump- 250mm Module",
+     "price": 13.06,
+     "url": "https://www.safetysector.com.au/rubber-speed-hump/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/553/images/1082/SPEED_HUMP_RUBBER_Aa__44355.1592887057.386.513.jpg?c=2",
+     "category": "Speed Humps",
+     "inventoryLevel": 229,
+     "listOnHandAt1019": 382
+    },
+    {
+     "sku": "RDB1001515",
+     "listBrand": "Safety Sector",
+     "productId": 678,
+     "name": "Rubber Dock Bumper D Type 1000mm",
+     "price": 65.12,
+     "url": "https://www.safetysector.com.au/rubber-dock-bumper-d-type-1000mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/678/images/2138/A-cover__04774.1741839763.386.513.jpg?c=2",
+     "category": "Dock Bumper",
+     "inventoryLevel": 21,
+     "listOnHandAt1019": 25
+    },
+    {
+     "sku": "RDB100165",
+     "listBrand": "Safety Sector",
+     "productId": 675,
+     "name": "Wall Bumper Rubber 1000mm",
+     "price": 33.42,
+     "url": "https://www.safetysector.com.au/wall-bumper-rubber-1000mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/675/images/2134/A-cover___74193.1741839763.386.513.jpg?c=2",
+     "category": "Dock Bumper",
+     "inventoryLevel": 10,
+     "listOnHandAt1019": 16
+    },
+    {
+     "sku": "MIR600IND",
+     "listBrand": "Safety Sector",
+     "productId": 522,
+     "name": "Indoor Safety Mirror- 600mm",
+     "price": 60.19,
+     "url": "https://www.safetysector.com.au/indoor-safety-mirror-600mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/522/images/948/MIRIND_A__25672.1556862336.386.513.jpg?c=2",
+     "category": "Convex Mirror",
+     "inventoryLevel": 26,
+     "listOnHandAt1019": 38
+    },
+    {
+     "sku": "MIR450AC",
+     "listBrand": "Safety Sector",
+     "productId": 514,
+     "name": "Safety Convex Mirror Outdoor/Indoor 450mm",
+     "price": 52.49,
+     "url": "https://www.safetysector.com.au/safety-convex-mirror-outdoor-indoor-450mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/514/images/983/MIRR450ACN__49370.1673238765.386.513.jpg?c=2",
+     "category": "Convex Mirror",
+     "inventoryLevel": 45,
+     "listOnHandAt1019": 50
+    },
+    {
+     "sku": "BSMYEL90ECO",
+     "listBrand": "Safety Sector",
+     "productId": 912,
+     "name": "Safety Sector Surface Mount Fixed Bollard 89mm",
+     "price": 47.02,
+     "url": "https://www.safetysector.com.au/safety-sector-surface-mount-fixed-bollard-89mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/912/images/4634/1__60110.1782206447.386.513.jpg?c=2",
+     "category": "Surface Mounted Safety Bollard",
+     "inventoryLevel": 85,
+     "listOnHandAt1019": 97
+    },
+    {
+     "sku": "WHEST165010",
+     "listBrand": "Safety Sector",
+     "productId": 623,
+     "name": "Rubber Wheel Stop 1650mm",
+     "price": 45,
+     "url": "https://www.safetysector.com.au/rubber-wheel-stop-1650mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/623/images/2186/A__87941.1741843415.386.513.jpg?c=2",
+     "category": "Wheel Stops",
+     "inventoryLevel": 69,
+     "listOnHandAt1019": 102
+    },
+    {
+     "sku": "CABL03",
+     "listBrand": "Safety Sector",
+     "productId": 548,
+     "name": "Cable Protector 5 channel",
+     "price": 42.55,
+     "url": "https://www.safetysector.com.au/cable-protector-5-channel/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/548/images/5161/CABL03__33037.1785486202.386.513.jpg?c=2",
+     "category": "Cable Protector",
+     "inventoryLevel": 78,
+     "listOnHandAt1019": 40
+    },
+    {
+     "sku": "CABL04",
+     "listBrand": "Safety Sector",
+     "productId": 636,
+     "name": "Cable Protector 4 channel",
+     "price": 38.91,
+     "url": "https://www.safetysector.com.au/cable-protector-4-channel/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/636/images/1782/A_-_COVER_PAGE___52173.1741843416.386.513.jpg?c=2",
+     "category": "Cable Protector",
+     "inventoryLevel": 52,
+     "listOnHandAt1019": 63
+    },
+    {
+     "sku": "PLB65H",
+     "listBrand": "Safety Sector",
+     "productId": 613,
+     "name": "Portable Key Safe Extra Large",
+     "price": 36.74,
+     "url": "https://www.safetysector.com.au/portable-key-safe-extra-large/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/613/images/1547/A__27072.1741843415.386.513.jpg?c=2",
+     "category": "Key Lock Box",
+     "inventoryLevel": 125,
+     "listOnHandAt1019": 162
+    },
+    {
+     "sku": "PLB44H",
+     "listBrand": "Safety Sector",
+     "productId": 612,
+     "name": "Portable Key Safe Box Large",
+     "price": 21.69,
+     "url": "https://www.safetysector.com.au/portable-key-safe-box-large/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/612/images/1542/A__43667.1741843415.386.513.jpg?c=2",
+     "category": "Key Lock Box",
+     "inventoryLevel": 162,
+     "listOnHandAt1019": 185
+    },
+    {
+     "sku": "RWC180",
+     "listBrand": "Safety Sector",
+     "productId": 720,
+     "name": "Industrial Rubber Wheel Chock 250x250x180mm",
+     "price": 22.16,
+     "url": "https://www.safetysector.com.au/industrial-rubber-wheel-chock-250x250x180mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/720/images/2449/A-Overview__01432.1746079261.386.513.jpg?c=2",
+     "category": "Rubber Wheel Chock",
+     "inventoryLevel": 23,
+     "listOnHandAt1019": 25
+    }
+   ]
+  },
+  {
+   "key": "SS-1121-PREVIEW",
+   "brand": "SS",
+   "date": "2026-11-21",
+   "variant": "BF Preview - Other Subscribers",
+   "target": 20,
+   "count": 20,
+   "shortage": 0,
+   "leadMatchedBannerTheme": true,
+   "categories": [
+    "Safety Bollards",
+    "Expandable Barriers",
+    "Access Ramp",
+    "Platform Trolley",
+    "Dock Bumper",
+    "Surface Mounted Safety Bollard",
+    "Wheel Stops",
+    "Cable Protector",
+    "Rubber Wheel Chock",
+    "Key Lock Box",
+    "Convex Mirror",
+    "Speed Humps"
+   ],
+   "products": [
+    {
+     "sku": "BSMYEL140",
+     "listBrand": "Safety Sector",
+     "productId": 113,
+     "name": "Surface Mounted Parking Bollard 140mm x 1200mm",
+     "price": 153.38,
+     "url": "https://www.safetysector.com.au/Parking-bollard-for-sale-Sydney/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/113/images/781/BSMYEL140__15199.1542078497.386.513.jpg?c=2",
+     "category": "Safety Bollards",
+     "inventoryLevel": 178,
+     "listOnHandAt1019": 239
+    },
+    {
+     "sku": "EXPBAR03BY",
+     "listBrand": "Safety Sector",
+     "productId": 558,
+     "name": "Expanding Barrier 5 Metre",
+     "price": 330.75,
+     "url": "https://www.safetysector.com.au/Expanding-safety-barriers/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/558/images/3759/1_51__26037.1773820417.386.513.jpg?c=2",
+     "category": "Expandable Barriers",
+     "inventoryLevel": 37,
+     "listOnHandAt1019": 19
+    },
+    {
+     "sku": "EXPBAR01RW",
+     "listBrand": "Safety Sector",
+     "productId": 557,
+     "name": "Expandable Safety Barrier 3 Metre",
+     "price": 137.8,
+     "url": "https://www.safetysector.com.au/expandable-safety-barrier/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/557/images/1105/AA__61526.1741843412.386.513.jpg?c=2",
+     "category": "Expandable Barriers",
+     "inventoryLevel": 18,
+     "listOnHandAt1019": 25
+    },
+    {
+     "sku": "WCRT21319TEL",
+     "listBrand": "Safety Sector",
+     "productId": 633,
+     "name": "Telescopic Wheelchair Ramp- 7ft",
+     "price": 171.87,
+     "url": "https://www.safetysector.com.au/telescopic-wheelchair-ramp-7ft/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/633/images/1751/A__29376.1741843416.386.513.jpg?c=2",
+     "category": "Access Ramp",
+     "inventoryLevel": 24,
+     "listOnHandAt1019": 30
+    },
+    {
+     "sku": "RKR5820",
+     "listBrand": "Safety Sector",
+     "productId": 711,
+     "name": "Rubber Threshold Ramp 500x800x200mm",
+     "price": 162.45,
+     "url": "https://www.safetysector.com.au/rubber-threshold-ramp-500x800x200mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/711/images/2387/A-Overview__41699.1746073854.386.513.jpg?c=2",
+     "category": "Access Ramp",
+     "inventoryLevel": 11,
+     "listOnHandAt1019": 15
+    },
+    {
+     "sku": "TROPL150S",
+     "listBrand": "Safety Sector",
+     "productId": 694,
+     "name": "Platform Trolley 150kg High Handle & Ultra Silent Wheels",
+     "price": 121.89,
+     "url": "https://www.safetysector.com.au/platform-trolley-150kg-high-handle-ultra-silent-wheels/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/694/images/2283/a__57962.1741843421.386.513.jpg?c=2",
+     "category": "Platform Trolley",
+     "inventoryLevel": 14,
+     "listOnHandAt1019": 17
+    },
+    {
+     "sku": "BRCYEL90",
+     "listBrand": "Safety Sector",
+     "productId": 117,
+     "name": "Removable Security Bollard 950mm",
+     "price": 108.76,
+     "url": "https://www.safetysector.com.au/removable-security-bollard-Sydney/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/117/images/792/BRC__44204.1741843403.386.513.jpg?c=2",
+     "category": "Safety Bollards",
+     "inventoryLevel": 47,
+     "listOnHandAt1019": 88
+    },
+    {
+     "sku": "RDB1001515",
+     "listBrand": "Safety Sector",
+     "productId": 678,
+     "name": "Rubber Dock Bumper D Type 1000mm",
+     "price": 65.12,
+     "url": "https://www.safetysector.com.au/rubber-dock-bumper-d-type-1000mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/678/images/2138/A-cover__04774.1741839763.386.513.jpg?c=2",
+     "category": "Dock Bumper",
+     "inventoryLevel": 21,
+     "listOnHandAt1019": 25
+    },
+    {
+     "sku": "RDB100165",
+     "listBrand": "Safety Sector",
+     "productId": 675,
+     "name": "Wall Bumper Rubber 1000mm",
+     "price": 33.42,
+     "url": "https://www.safetysector.com.au/wall-bumper-rubber-1000mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/675/images/2134/A-cover___74193.1741839763.386.513.jpg?c=2",
+     "category": "Dock Bumper",
+     "inventoryLevel": 10,
+     "listOnHandAt1019": 16
+    },
+    {
+     "sku": "BSMYEL90ECO",
+     "listBrand": "Safety Sector",
+     "productId": 912,
+     "name": "Safety Sector Surface Mount Fixed Bollard 89mm",
+     "price": 47.02,
+     "url": "https://www.safetysector.com.au/safety-sector-surface-mount-fixed-bollard-89mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/912/images/4634/1__60110.1782206447.386.513.jpg?c=2",
+     "category": "Surface Mounted Safety Bollard",
+     "inventoryLevel": 85,
+     "listOnHandAt1019": 97
+    },
+    {
+     "sku": "WHEST165010",
+     "listBrand": "Safety Sector",
+     "productId": 623,
+     "name": "Rubber Wheel Stop 1650mm",
+     "price": 45,
+     "url": "https://www.safetysector.com.au/rubber-wheel-stop-1650mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/623/images/2186/A__87941.1741843415.386.513.jpg?c=2",
+     "category": "Wheel Stops",
+     "inventoryLevel": 69,
+     "listOnHandAt1019": 102
+    },
+    {
+     "sku": "CABL02",
+     "listBrand": "Safety Sector",
+     "productId": 520,
+     "name": "Cable Protector 2 channel",
+     "price": 36.29,
+     "url": "https://www.safetysector.com.au/cable-protector-2-channel/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/520/images/5163/CABL02__24933.1785488002.386.513.jpg?c=2",
+     "category": "Cable Protector",
+     "inventoryLevel": 192,
+     "listOnHandAt1019": 41
+    },
+    {
+     "sku": "CABL033A",
+     "listBrand": "Safety Sector",
+     "productId": 635,
+     "name": "Cable Protector 3 channel",
+     "price": 33.46,
+     "url": "https://www.safetysector.com.au/cable-protector-3-channel/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/635/images/1770/A_-_cover_page___20308.1741843416.386.513.jpg?c=2",
+     "category": "Cable Protector",
+     "inventoryLevel": 42,
+     "listOnHandAt1019": 48
+    },
+    {
+     "sku": "RWC180",
+     "listBrand": "Safety Sector",
+     "productId": 720,
+     "name": "Industrial Rubber Wheel Chock 250x250x180mm",
+     "price": 22.16,
+     "url": "https://www.safetysector.com.au/industrial-rubber-wheel-chock-250x250x180mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/720/images/2449/A-Overview__01432.1746079261.386.513.jpg?c=2",
+     "category": "Rubber Wheel Chock",
+     "inventoryLevel": 23,
+     "listOnHandAt1019": 25
+    },
+    {
+     "sku": "PLB72BLA",
+     "listBrand": "Safety Sector",
+     "productId": 614,
+     "name": "Key Locker Box Extra Large Portable",
+     "price": 14.54,
+     "url": "https://www.safetysector.com.au/key-locker-box-extra-large-portable/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/614/images/1552/a__61839.1741843415.386.513.jpg?c=2",
+     "category": "Key Lock Box",
+     "inventoryLevel": 54,
+     "listOnHandAt1019": 56
+    },
+    {
+     "sku": "PLP60",
+     "listBrand": "Safety Sector",
+     "productId": 706,
+     "name": "Brass High-Security Passcode Padlock – 105x60x14mm",
+     "price": 12.75,
+     "url": "https://www.safetysector.com.au/brass-high-security-passcode-padlock-105x60x14mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/706/images/2368/A-Overview__81569.1746069290.386.513.jpg?c=2",
+     "category": "Key Lock Box",
+     "inventoryLevel": 56,
+     "listOnHandAt1019": 67
+    },
+    {
+     "sku": "MIRWH70",
+     "listBrand": "Safety Sector",
+     "productId": 550,
+     "name": "Convex Mirror Wall Attachment Large",
+     "price": 12.55,
+     "url": "https://www.safetysector.com.au/convex-mirror-wall-attachment-large/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/550/images/1052/se01900-04-thumbnail-1080x1080-70__33399.1563273686.386.513.jpg?c=2",
+     "category": "Convex Mirror",
+     "inventoryLevel": 26,
+     "listOnHandAt1019": 29
+    },
+    {
+     "sku": "MIRWH50",
+     "listBrand": "Safety Sector",
+     "productId": 549,
+     "name": "Convex Mirror Wall Attachment Small",
+     "price": 10.97,
+     "url": "https://www.safetysector.com.au/convex-mirror-wall-attachment-small/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/549/images/1051/se01900-04-thumbnail-1080x1080-70__36829.1563273648.386.513.jpg?c=2",
+     "category": "Convex Mirror",
+     "inventoryLevel": 53,
+     "listOnHandAt1019": 57
+    },
+    {
+     "sku": "RUBSPEHP25ENBLA",
+     "listBrand": "Safety Sector",
+     "productId": 555,
+     "name": "Rubber Speed Hump End Cap- Black",
+     "price": 12,
+     "url": "https://www.safetysector.com.au/rubber-speed-hump-end-cap-black/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/555/images/1097/SPEED_HUMP_RUBBER_END_CAP_BLA__26349.1592888300.386.513.jpg?c=2",
+     "category": "Speed Humps",
+     "inventoryLevel": 115,
+     "listOnHandAt1019": 129
+    },
+    {
+     "sku": "RUBSPEHP25ENYEL",
+     "listBrand": "Safety Sector",
+     "productId": 554,
+     "name": "Rubber Speed Hump End Cap- Yellow",
+     "price": 12,
+     "url": "https://www.safetysector.com.au/rubber-speed-hump-end-cap-yellow/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/554/images/1085/SPEED_HUMP_RUBBER_END_CAP_YEL__96005.1592887932.386.513.jpg?c=2",
+     "category": "Speed Humps",
+     "inventoryLevel": 71,
+     "listOnHandAt1019": 99
+    }
+   ]
+  },
+  {
+   "key": "SS-1124",
+   "brand": "SS",
+   "date": "2026-11-24",
+   "variant": "Main BF",
+   "target": 20,
+   "count": 20,
+   "shortage": 0,
+   "leadMatchedBannerTheme": true,
+   "categories": [
+    "Access Ramp",
+    "Expandable Barriers",
+    "Platform Trolley",
+    "Safety Bollards",
+    "Dock Bumper",
+    "Convex Mirror",
+    "Surface Mounted Safety Bollard",
+    "Wheel Stops",
+    "Key Lock Box",
+    "Rubber Wheel Chock",
+    "Cable Protector",
+    "Speed Humps"
+   ],
+   "products": [
+    {
+     "sku": "RKR5818",
+     "listBrand": "Safety Sector",
+     "productId": 710,
+     "name": "Robust Rubber Access Ramp 500x800x180mm",
+     "price": 141.08,
+     "url": "https://www.safetysector.com.au/robust-rubber-access-ramp-500x800x180mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/710/images/2382/A-Overview__40414.1746073464.386.513.jpg?c=2",
+     "category": "Access Ramp",
+     "inventoryLevel": 11,
+     "listOnHandAt1019": 17
+    },
+    {
+     "sku": "EXPBAR04BLA",
+     "listBrand": "Safety Sector",
+     "productId": 693,
+     "name": "Expandable Barrier 7.5 Metre- Black",
+     "price": 546,
+     "url": "https://www.safetysector.com.au/expandable-barrier-7-5-metre-black/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/693/images/2275/A__94106.1741843421.386.513.jpg?c=2",
+     "category": "Expandable Barriers",
+     "inventoryLevel": 12,
+     "listOnHandAt1019": 20
+    },
+    {
+     "sku": "EXPBAR04GRE",
+     "listBrand": "Safety Sector",
+     "productId": 559,
+     "name": "Expandable Barrier 7.5 Metre",
+     "price": 370,
+     "url": "https://www.safetysector.com.au/Expandable-barrier-for-sale/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/559/images/1711/AA__82019.1741843412.386.513.jpg?c=2",
+     "category": "Expandable Barriers",
+     "inventoryLevel": 45,
+     "listOnHandAt1019": 54
+    },
+    {
+     "sku": "RKRBLA12SI",
+     "listBrand": "Safety Sector",
+     "productId": 628,
+     "name": "Rubber Driveway Kerb Ramp 1.2m Side Section",
+     "price": 132.18,
+     "url": "https://www.safetysector.com.au/rubber-driveway-kerb-ramp-1-2m-side-section/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/628/images/1666/A-COVER_PAGE___99894.1741843416.386.513.jpg?c=2",
+     "category": "Access Ramp",
+     "inventoryLevel": 17,
+     "listOnHandAt1019": 31
+    },
+    {
+     "sku": "TROPL150S",
+     "listBrand": "Safety Sector",
+     "productId": 694,
+     "name": "Platform Trolley 150kg High Handle & Ultra Silent Wheels",
+     "price": 121.89,
+     "url": "https://www.safetysector.com.au/platform-trolley-150kg-high-handle-ultra-silent-wheels/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/694/images/2283/a__57962.1741843421.386.513.jpg?c=2",
+     "category": "Platform Trolley",
+     "inventoryLevel": 14,
+     "listOnHandAt1019": 17
+    },
+    {
+     "sku": "BRCGAL90",
+     "listBrand": "Safety Sector",
+     "productId": 601,
+     "name": "Removable Security Bollard 950mm Galvanized",
+     "price": 88.2,
+     "url": "https://www.safetysector.com.au/removable-security-bollard-950mm-galvanized/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/601/images/1472/A__15811.1741843414.386.513.jpg?c=2",
+     "category": "Safety Bollards",
+     "inventoryLevel": 14,
+     "listOnHandAt1019": 16
+    },
+    {
+     "sku": "BFGYEL90",
+     "listBrand": "Safety Sector",
+     "productId": 114,
+     "name": "Inground Safety Bollard 900mm",
+     "price": 64.01,
+     "url": "https://www.safetysector.com.au/inground-safety-bollard-900mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/114/images/783/BFGYEL90_A__79673.1542078671.386.513.jpg?c=2",
+     "category": "Safety Bollards",
+     "inventoryLevel": 23,
+     "listOnHandAt1019": 31
+    },
+    {
+     "sku": "RDB1001515",
+     "listBrand": "Safety Sector",
+     "productId": 678,
+     "name": "Rubber Dock Bumper D Type 1000mm",
+     "price": 65.12,
+     "url": "https://www.safetysector.com.au/rubber-dock-bumper-d-type-1000mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/678/images/2138/A-cover__04774.1741839763.386.513.jpg?c=2",
+     "category": "Dock Bumper",
+     "inventoryLevel": 21,
+     "listOnHandAt1019": 25
+    },
+    {
+     "sku": "RDB100165",
+     "listBrand": "Safety Sector",
+     "productId": 675,
+     "name": "Wall Bumper Rubber 1000mm",
+     "price": 33.42,
+     "url": "https://www.safetysector.com.au/wall-bumper-rubber-1000mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/675/images/2134/A-cover___74193.1741839763.386.513.jpg?c=2",
+     "category": "Dock Bumper",
+     "inventoryLevel": 10,
+     "listOnHandAt1019": 16
+    },
+    {
+     "sku": "MIR600IND",
+     "listBrand": "Safety Sector",
+     "productId": 522,
+     "name": "Indoor Safety Mirror- 600mm",
+     "price": 60.19,
+     "url": "https://www.safetysector.com.au/indoor-safety-mirror-600mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/522/images/948/MIRIND_A__25672.1556862336.386.513.jpg?c=2",
+     "category": "Convex Mirror",
+     "inventoryLevel": 26,
+     "listOnHandAt1019": 38
+    },
+    {
+     "sku": "MIR450AC",
+     "listBrand": "Safety Sector",
+     "productId": 514,
+     "name": "Safety Convex Mirror Outdoor/Indoor 450mm",
+     "price": 52.49,
+     "url": "https://www.safetysector.com.au/safety-convex-mirror-outdoor-indoor-450mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/514/images/983/MIRR450ACN__49370.1673238765.386.513.jpg?c=2",
+     "category": "Convex Mirror",
+     "inventoryLevel": 45,
+     "listOnHandAt1019": 50
+    },
+    {
+     "sku": "BSMYEL90ECO",
+     "listBrand": "Safety Sector",
+     "productId": 912,
+     "name": "Safety Sector Surface Mount Fixed Bollard 89mm",
+     "price": 47.02,
+     "url": "https://www.safetysector.com.au/safety-sector-surface-mount-fixed-bollard-89mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/912/images/4634/1__60110.1782206447.386.513.jpg?c=2",
+     "category": "Surface Mounted Safety Bollard",
+     "inventoryLevel": 85,
+     "listOnHandAt1019": 97
+    },
+    {
+     "sku": "WHEST165010",
+     "listBrand": "Safety Sector",
+     "productId": 623,
+     "name": "Rubber Wheel Stop 1650mm",
+     "price": 45,
+     "url": "https://www.safetysector.com.au/rubber-wheel-stop-1650mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/623/images/2186/A__87941.1741843415.386.513.jpg?c=2",
+     "category": "Wheel Stops",
+     "inventoryLevel": 69,
+     "listOnHandAt1019": 102
+    },
+    {
+     "sku": "PLB65H",
+     "listBrand": "Safety Sector",
+     "productId": 613,
+     "name": "Portable Key Safe Extra Large",
+     "price": 36.74,
+     "url": "https://www.safetysector.com.au/portable-key-safe-extra-large/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/613/images/1547/A__27072.1741843415.386.513.jpg?c=2",
+     "category": "Key Lock Box",
+     "inventoryLevel": 125,
+     "listOnHandAt1019": 162
+    },
+    {
+     "sku": "PLB44H",
+     "listBrand": "Safety Sector",
+     "productId": 612,
+     "name": "Portable Key Safe Box Large",
+     "price": 21.69,
+     "url": "https://www.safetysector.com.au/portable-key-safe-box-large/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/612/images/1542/A__43667.1741843415.386.513.jpg?c=2",
+     "category": "Key Lock Box",
+     "inventoryLevel": 162,
+     "listOnHandAt1019": 185
+    },
+    {
+     "sku": "RWC180",
+     "listBrand": "Safety Sector",
+     "productId": 720,
+     "name": "Industrial Rubber Wheel Chock 250x250x180mm",
+     "price": 22.16,
+     "url": "https://www.safetysector.com.au/industrial-rubber-wheel-chock-250x250x180mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/720/images/2449/A-Overview__01432.1746079261.386.513.jpg?c=2",
+     "category": "Rubber Wheel Chock",
+     "inventoryLevel": 23,
+     "listOnHandAt1019": 25
+    },
+    {
+     "sku": "CABL01L",
+     "listBrand": "Safety Sector",
+     "productId": 838,
+     "name": "Cable Ramp Protector",
+     "price": 21.38,
+     "url": "https://www.safetysector.com.au/cable-ramp-protector/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/838/images/5164/CABL01L__73278.1785813504.386.513.jpg?c=2",
+     "category": "Cable Protector",
+     "inventoryLevel": 201,
+     "listOnHandAt1019": 260
+    },
+    {
+     "sku": "CABL01",
+     "listBrand": "Safety Sector",
+     "productId": 519,
+     "name": "Cable Protector Drop-Over",
+     "price": 18.46,
+     "url": "https://www.safetysector.com.au/cable-protector-drop-over/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/519/images/5160/CABL01__30417.1785486082.386.513.jpg?c=2",
+     "category": "Cable Protector",
+     "inventoryLevel": 31,
+     "listOnHandAt1019": 162
+    },
+    {
+     "sku": "SPEHP25ENBLA",
+     "listBrand": "Safety Sector",
+     "productId": 125,
+     "name": "Speed Hump Polyethylene End Cap Black",
+     "price": 12,
+     "url": "https://www.safetysector.com.au/speed-hump-polyethylene-end-cap-black/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/125/images/893/speed_hump_end_black__65478.1547631974.386.513.jpg?c=2",
+     "category": "Speed Humps",
+     "inventoryLevel": 71,
+     "listOnHandAt1019": 53
+    },
+    {
+     "sku": "SPEHP25ENYEL",
+     "listBrand": "Safety Sector",
+     "productId": 124,
+     "name": "Speed Hump Polyethylene End Cap Yellow",
+     "price": 12,
+     "url": "https://www.safetysector.com.au/speed-hump-polyethylene-end-cap-yellow/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/124/images/891/speed_hump_end_Yellow__72931.1547631858.386.513.jpg?c=2",
+     "category": "Speed Humps",
+     "inventoryLevel": 58,
+     "listOnHandAt1019": 13
+    }
+   ]
+  },
+  {
+   "key": "SS-1127",
+   "brand": "SS",
+   "date": "2026-11-27",
+   "variant": "BF Reminder",
+   "target": 20,
+   "count": 20,
+   "shortage": 0,
+   "leadMatchedBannerTheme": true,
+   "categories": [
+    "Cable Protector",
+    "Expandable Barriers",
+    "Safety Bollards",
+    "Access Ramp",
+    "Platform Trolley",
+    "Speed Humps",
+    "Dock Bumper",
+    "Surface Mounted Safety Bollard",
+    "Wheel Stops",
+    "Rubber Wheel Chock",
+    "Key Lock Box",
+    "Convex Mirror"
+   ],
+   "products": [
+    {
+     "sku": "CABL03",
+     "listBrand": "Safety Sector",
+     "productId": 548,
+     "name": "Cable Protector 5 channel",
+     "price": 42.55,
+     "url": "https://www.safetysector.com.au/cable-protector-5-channel/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/548/images/5161/CABL03__33037.1785486202.386.513.jpg?c=2",
+     "category": "Cable Protector",
+     "inventoryLevel": 78,
+     "listOnHandAt1019": 40
+    },
+    {
+     "sku": "EXPBAR03BY",
+     "listBrand": "Safety Sector",
+     "productId": 558,
+     "name": "Expanding Barrier 5 Metre",
+     "price": 330.75,
+     "url": "https://www.safetysector.com.au/Expanding-safety-barriers/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/558/images/3759/1_51__26037.1773820417.386.513.jpg?c=2",
+     "category": "Expandable Barriers",
+     "inventoryLevel": 37,
+     "listOnHandAt1019": 19
+    },
+    {
+     "sku": "EXPBAR01RW",
+     "listBrand": "Safety Sector",
+     "productId": 557,
+     "name": "Expandable Safety Barrier 3 Metre",
+     "price": 137.8,
+     "url": "https://www.safetysector.com.au/expandable-safety-barrier/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/557/images/1105/AA__61526.1741843412.386.513.jpg?c=2",
+     "category": "Expandable Barriers",
+     "inventoryLevel": 18,
+     "listOnHandAt1019": 25
+    },
+    {
+     "sku": "BFGYEL140",
+     "listBrand": "Safety Sector",
+     "productId": 115,
+     "name": "Inground Parking Bollard 1200mm",
+     "price": 161.5,
+     "url": "https://www.safetysector.com.au/inground-security-bollard-1400mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/115/images/786/BFGYEL140__22577.1741843403.386.513.jpg?c=2",
+     "category": "Safety Bollards",
+     "inventoryLevel": 27,
+     "listOnHandAt1019": 52
+    },
+    {
+     "sku": "BSMYEL63",
+     "listBrand": "Safety Sector",
+     "productId": 604,
+     "name": "Surface Mounted Safety Bollard 63mm x 900mm",
+     "price": 37.28,
+     "url": "https://www.safetysector.com.au/surface-mounted-safety-bollard-63mm-x-900mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/604/images/1480/A__83144.1741843414.386.513.jpg?c=2",
+     "category": "Safety Bollards",
+     "inventoryLevel": 91,
+     "listOnHandAt1019": 95
+    },
+    {
+     "sku": "RTRRUB100",
+     "listBrand": "Safety Sector",
+     "productId": 619,
+     "name": "Door Entrance Ramp 100mm High",
+     "price": 125.2,
+     "url": "https://www.safetysector.com.au/door-entrance-ramp-100mm-high/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/619/images/1585/IMG_3807_clipped_rev_1__87089.1741843415.386.513.jpg?c=2",
+     "category": "Access Ramp",
+     "inventoryLevel": 170,
+     "listOnHandAt1019": 48
+    },
+    {
+     "sku": "RKRBLA12M",
+     "listBrand": "Safety Sector",
+     "productId": 627,
+     "name": "Rubber Driveway Kerb Ramp 1.2m Mid Section",
+     "price": 104.18,
+     "url": "https://www.safetysector.com.au/rubber-driveway-kerb-ramp-1-2m-mid-section/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/627/images/1658/A-COVER_PAGE__97447.1741843416.386.513.jpg?c=2",
+     "category": "Access Ramp",
+     "inventoryLevel": 58,
+     "listOnHandAt1019": 70
+    },
+    {
+     "sku": "TROPL150S",
+     "listBrand": "Safety Sector",
+     "productId": 694,
+     "name": "Platform Trolley 150kg High Handle & Ultra Silent Wheels",
+     "price": 121.89,
+     "url": "https://www.safetysector.com.au/platform-trolley-150kg-high-handle-ultra-silent-wheels/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/694/images/2283/a__57962.1741843421.386.513.jpg?c=2",
+     "category": "Platform Trolley",
+     "inventoryLevel": 14,
+     "listOnHandAt1019": 17
+    },
+    {
+     "sku": "SPETC90EN",
+     "listBrand": "Safety Sector",
+     "productId": 682,
+     "name": "Traffic Calming Rubber Speed Hump- End Section Pair",
+     "price": 89.1,
+     "url": "https://www.safetysector.com.au/traffic-calming-rubber-speed-hump-end-section-pair/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/682/images/2168/A-cover_page__25013.1741843419.386.513.jpg?c=2",
+     "category": "Speed Humps",
+     "inventoryLevel": 29,
+     "listOnHandAt1019": 31
+    },
+    {
+     "sku": "RUBSPEHP2535",
+     "listBrand": "Safety Sector",
+     "productId": 553,
+     "name": "Rubber Speed Hump- 250mm Module",
+     "price": 13.06,
+     "url": "https://www.safetysector.com.au/rubber-speed-hump/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/553/images/1082/SPEED_HUMP_RUBBER_Aa__44355.1592887057.386.513.jpg?c=2",
+     "category": "Speed Humps",
+     "inventoryLevel": 229,
+     "listOnHandAt1019": 382
+    },
+    {
+     "sku": "RDB1001515",
+     "listBrand": "Safety Sector",
+     "productId": 678,
+     "name": "Rubber Dock Bumper D Type 1000mm",
+     "price": 65.12,
+     "url": "https://www.safetysector.com.au/rubber-dock-bumper-d-type-1000mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/678/images/2138/A-cover__04774.1741839763.386.513.jpg?c=2",
+     "category": "Dock Bumper",
+     "inventoryLevel": 21,
+     "listOnHandAt1019": 25
+    },
+    {
+     "sku": "RDB100165",
+     "listBrand": "Safety Sector",
+     "productId": 675,
+     "name": "Wall Bumper Rubber 1000mm",
+     "price": 33.42,
+     "url": "https://www.safetysector.com.au/wall-bumper-rubber-1000mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/675/images/2134/A-cover___74193.1741839763.386.513.jpg?c=2",
+     "category": "Dock Bumper",
+     "inventoryLevel": 10,
+     "listOnHandAt1019": 16
+    },
+    {
+     "sku": "BSMYEL90ECO",
+     "listBrand": "Safety Sector",
+     "productId": 912,
+     "name": "Safety Sector Surface Mount Fixed Bollard 89mm",
+     "price": 47.02,
+     "url": "https://www.safetysector.com.au/safety-sector-surface-mount-fixed-bollard-89mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/912/images/4634/1__60110.1782206447.386.513.jpg?c=2",
+     "category": "Surface Mounted Safety Bollard",
+     "inventoryLevel": 85,
+     "listOnHandAt1019": 97
+    },
+    {
+     "sku": "WHEST165010",
+     "listBrand": "Safety Sector",
+     "productId": 623,
+     "name": "Rubber Wheel Stop 1650mm",
+     "price": 45,
+     "url": "https://www.safetysector.com.au/rubber-wheel-stop-1650mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/623/images/2186/A__87941.1741843415.386.513.jpg?c=2",
+     "category": "Wheel Stops",
+     "inventoryLevel": 69,
+     "listOnHandAt1019": 102
+    },
+    {
+     "sku": "CABL04",
+     "listBrand": "Safety Sector",
+     "productId": 636,
+     "name": "Cable Protector 4 channel",
+     "price": 38.91,
+     "url": "https://www.safetysector.com.au/cable-protector-4-channel/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/636/images/1782/A_-_COVER_PAGE___52173.1741843416.386.513.jpg?c=2",
+     "category": "Cable Protector",
+     "inventoryLevel": 52,
+     "listOnHandAt1019": 63
+    },
+    {
+     "sku": "RWC180",
+     "listBrand": "Safety Sector",
+     "productId": 720,
+     "name": "Industrial Rubber Wheel Chock 250x250x180mm",
+     "price": 22.16,
+     "url": "https://www.safetysector.com.au/industrial-rubber-wheel-chock-250x250x180mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/720/images/2449/A-Overview__01432.1746079261.386.513.jpg?c=2",
+     "category": "Rubber Wheel Chock",
+     "inventoryLevel": 23,
+     "listOnHandAt1019": 25
+    },
+    {
+     "sku": "PLB72BLA",
+     "listBrand": "Safety Sector",
+     "productId": 614,
+     "name": "Key Locker Box Extra Large Portable",
+     "price": 14.54,
+     "url": "https://www.safetysector.com.au/key-locker-box-extra-large-portable/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/614/images/1552/a__61839.1741843415.386.513.jpg?c=2",
+     "category": "Key Lock Box",
+     "inventoryLevel": 54,
+     "listOnHandAt1019": 56
+    },
+    {
+     "sku": "PLP60",
+     "listBrand": "Safety Sector",
+     "productId": 706,
+     "name": "Brass High-Security Passcode Padlock – 105x60x14mm",
+     "price": 12.75,
+     "url": "https://www.safetysector.com.au/brass-high-security-passcode-padlock-105x60x14mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/706/images/2368/A-Overview__81569.1746069290.386.513.jpg?c=2",
+     "category": "Key Lock Box",
+     "inventoryLevel": 56,
+     "listOnHandAt1019": 67
+    },
+    {
+     "sku": "MIRWH70",
+     "listBrand": "Safety Sector",
+     "productId": 550,
+     "name": "Convex Mirror Wall Attachment Large",
+     "price": 12.55,
+     "url": "https://www.safetysector.com.au/convex-mirror-wall-attachment-large/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/550/images/1052/se01900-04-thumbnail-1080x1080-70__33399.1563273686.386.513.jpg?c=2",
+     "category": "Convex Mirror",
+     "inventoryLevel": 26,
+     "listOnHandAt1019": 29
+    },
+    {
+     "sku": "MIRWH50",
+     "listBrand": "Safety Sector",
+     "productId": 549,
+     "name": "Convex Mirror Wall Attachment Small",
+     "price": 10.97,
+     "url": "https://www.safetysector.com.au/convex-mirror-wall-attachment-small/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/549/images/1051/se01900-04-thumbnail-1080x1080-70__36829.1563273648.386.513.jpg?c=2",
+     "category": "Convex Mirror",
+     "inventoryLevel": 53,
+     "listOnHandAt1019": 57
+    }
+   ]
+  },
+  {
+   "key": "SS-1130",
+   "brand": "SS",
+   "date": "2026-11-30",
+   "variant": "Last Chance",
+   "target": 20,
+   "count": 20,
+   "shortage": 0,
+   "leadMatchedBannerTheme": true,
+   "categories": [
+    "Rubber Wheel Chock",
+    "Expandable Barriers",
+    "Safety Bollards",
+    "Platform Trolley",
+    "Access Ramp",
+    "Dock Bumper",
+    "Convex Mirror",
+    "Surface Mounted Safety Bollard",
+    "Wheel Stops",
+    "Key Lock Box",
+    "Cable Protector",
+    "Speed Humps"
+   ],
+   "products": [
+    {
+     "sku": "RWC180",
+     "listBrand": "Safety Sector",
+     "productId": 720,
+     "name": "Industrial Rubber Wheel Chock 250x250x180mm",
+     "price": 22.16,
+     "url": "https://www.safetysector.com.au/industrial-rubber-wheel-chock-250x250x180mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/720/images/2449/A-Overview__01432.1746079261.386.513.jpg?c=2",
+     "category": "Rubber Wheel Chock",
+     "inventoryLevel": 23,
+     "listOnHandAt1019": 25
+    },
+    {
+     "sku": "EXPBAR04BLA",
+     "listBrand": "Safety Sector",
+     "productId": 693,
+     "name": "Expandable Barrier 7.5 Metre- Black",
+     "price": 546,
+     "url": "https://www.safetysector.com.au/expandable-barrier-7-5-metre-black/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/693/images/2275/A__94106.1741843421.386.513.jpg?c=2",
+     "category": "Expandable Barriers",
+     "inventoryLevel": 12,
+     "listOnHandAt1019": 20
+    },
+    {
+     "sku": "EXPBAR04GRE",
+     "listBrand": "Safety Sector",
+     "productId": 559,
+     "name": "Expandable Barrier 7.5 Metre",
+     "price": 370,
+     "url": "https://www.safetysector.com.au/Expandable-barrier-for-sale/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/559/images/1711/AA__82019.1741843412.386.513.jpg?c=2",
+     "category": "Expandable Barriers",
+     "inventoryLevel": 45,
+     "listOnHandAt1019": 54
+    },
+    {
+     "sku": "BFDSQU",
+     "listBrand": "Safety Sector",
+     "productId": 547,
+     "name": "Fold Down Parking Bollard",
+     "price": 156.56,
+     "url": "https://www.safetysector.com.au/fold-down-parking-bollard/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/547/images/1038/A__46437.1741843411.386.513.jpg?c=2",
+     "category": "Safety Bollards",
+     "inventoryLevel": 34,
+     "listOnHandAt1019": 47
+    },
+    {
+     "sku": "BSMYEL140",
+     "listBrand": "Safety Sector",
+     "productId": 113,
+     "name": "Surface Mounted Parking Bollard 140mm x 1200mm",
+     "price": 153.38,
+     "url": "https://www.safetysector.com.au/Parking-bollard-for-sale-Sydney/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/113/images/781/BSMYEL140__15199.1542078497.386.513.jpg?c=2",
+     "category": "Safety Bollards",
+     "inventoryLevel": 178,
+     "listOnHandAt1019": 239
+    },
+    {
+     "sku": "TROPL150S",
+     "listBrand": "Safety Sector",
+     "productId": 694,
+     "name": "Platform Trolley 150kg High Handle & Ultra Silent Wheels",
+     "price": 121.89,
+     "url": "https://www.safetysector.com.au/platform-trolley-150kg-high-handle-ultra-silent-wheels/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/694/images/2283/a__57962.1741843421.386.513.jpg?c=2",
+     "category": "Platform Trolley",
+     "inventoryLevel": 14,
+     "listOnHandAt1019": 17
+    },
+    {
+     "sku": "RTRRUB88",
+     "listBrand": "Safety Sector",
+     "productId": 618,
+     "name": "Rubber Wheelchair Ramp 88mm High",
+     "price": 102.6,
+     "url": "https://www.safetysector.com.au/rubber-wheelchair-ramp-88mm-high/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/618/images/1581/A__02999.1741843415.386.513.jpg?c=2",
+     "category": "Access Ramp",
+     "inventoryLevel": 35,
+     "listOnHandAt1019": 47
+    },
+    {
+     "sku": "RTRN70700",
+     "listBrand": "Safety Sector",
+     "productId": 718,
+     "name": "Rubber Loading and Access Platform Ramp 1000x700x70mm",
+     "price": 100.34,
+     "url": "https://www.safetysector.com.au/rubber-loading-and-access-platform-ramp-1000x700x70mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/718/images/2434/A-Overview__09160.1746077534.386.513.jpg?c=2",
+     "category": "Access Ramp",
+     "inventoryLevel": 14,
+     "listOnHandAt1019": 23
+    },
+    {
+     "sku": "RDB1001515",
+     "listBrand": "Safety Sector",
+     "productId": 678,
+     "name": "Rubber Dock Bumper D Type 1000mm",
+     "price": 65.12,
+     "url": "https://www.safetysector.com.au/rubber-dock-bumper-d-type-1000mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/678/images/2138/A-cover__04774.1741839763.386.513.jpg?c=2",
+     "category": "Dock Bumper",
+     "inventoryLevel": 21,
+     "listOnHandAt1019": 25
+    },
+    {
+     "sku": "RDB100165",
+     "listBrand": "Safety Sector",
+     "productId": 675,
+     "name": "Wall Bumper Rubber 1000mm",
+     "price": 33.42,
+     "url": "https://www.safetysector.com.au/wall-bumper-rubber-1000mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/675/images/2134/A-cover___74193.1741839763.386.513.jpg?c=2",
+     "category": "Dock Bumper",
+     "inventoryLevel": 10,
+     "listOnHandAt1019": 16
+    },
+    {
+     "sku": "MIR600IND",
+     "listBrand": "Safety Sector",
+     "productId": 522,
+     "name": "Indoor Safety Mirror- 600mm",
+     "price": 60.19,
+     "url": "https://www.safetysector.com.au/indoor-safety-mirror-600mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/522/images/948/MIRIND_A__25672.1556862336.386.513.jpg?c=2",
+     "category": "Convex Mirror",
+     "inventoryLevel": 26,
+     "listOnHandAt1019": 38
+    },
+    {
+     "sku": "MIR450AC",
+     "listBrand": "Safety Sector",
+     "productId": 514,
+     "name": "Safety Convex Mirror Outdoor/Indoor 450mm",
+     "price": 52.49,
+     "url": "https://www.safetysector.com.au/safety-convex-mirror-outdoor-indoor-450mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/514/images/983/MIRR450ACN__49370.1673238765.386.513.jpg?c=2",
+     "category": "Convex Mirror",
+     "inventoryLevel": 45,
+     "listOnHandAt1019": 50
+    },
+    {
+     "sku": "BSMYEL90ECO",
+     "listBrand": "Safety Sector",
+     "productId": 912,
+     "name": "Safety Sector Surface Mount Fixed Bollard 89mm",
+     "price": 47.02,
+     "url": "https://www.safetysector.com.au/safety-sector-surface-mount-fixed-bollard-89mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/912/images/4634/1__60110.1782206447.386.513.jpg?c=2",
+     "category": "Surface Mounted Safety Bollard",
+     "inventoryLevel": 85,
+     "listOnHandAt1019": 97
+    },
+    {
+     "sku": "WHEST165010",
+     "listBrand": "Safety Sector",
+     "productId": 623,
+     "name": "Rubber Wheel Stop 1650mm",
+     "price": 45,
+     "url": "https://www.safetysector.com.au/rubber-wheel-stop-1650mm/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/623/images/2186/A__87941.1741843415.386.513.jpg?c=2",
+     "category": "Wheel Stops",
+     "inventoryLevel": 69,
+     "listOnHandAt1019": 102
+    },
+    {
+     "sku": "PLB65H",
+     "listBrand": "Safety Sector",
+     "productId": 613,
+     "name": "Portable Key Safe Extra Large",
+     "price": 36.74,
+     "url": "https://www.safetysector.com.au/portable-key-safe-extra-large/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/613/images/1547/A__27072.1741843415.386.513.jpg?c=2",
+     "category": "Key Lock Box",
+     "inventoryLevel": 125,
+     "listOnHandAt1019": 162
+    },
+    {
+     "sku": "PLB44H",
+     "listBrand": "Safety Sector",
+     "productId": 612,
+     "name": "Portable Key Safe Box Large",
+     "price": 21.69,
+     "url": "https://www.safetysector.com.au/portable-key-safe-box-large/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/612/images/1542/A__43667.1741843415.386.513.jpg?c=2",
+     "category": "Key Lock Box",
+     "inventoryLevel": 162,
+     "listOnHandAt1019": 185
+    },
+    {
+     "sku": "CABL02",
+     "listBrand": "Safety Sector",
+     "productId": 520,
+     "name": "Cable Protector 2 channel",
+     "price": 36.29,
+     "url": "https://www.safetysector.com.au/cable-protector-2-channel/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/520/images/5163/CABL02__24933.1785488002.386.513.jpg?c=2",
+     "category": "Cable Protector",
+     "inventoryLevel": 192,
+     "listOnHandAt1019": 41
+    },
+    {
+     "sku": "CABL033A",
+     "listBrand": "Safety Sector",
+     "productId": 635,
+     "name": "Cable Protector 3 channel",
+     "price": 33.46,
+     "url": "https://www.safetysector.com.au/cable-protector-3-channel/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/635/images/1770/A_-_cover_page___20308.1741843416.386.513.jpg?c=2",
+     "category": "Cable Protector",
+     "inventoryLevel": 42,
+     "listOnHandAt1019": 48
+    },
+    {
+     "sku": "RUBSPEHP25ENBLA",
+     "listBrand": "Safety Sector",
+     "productId": 555,
+     "name": "Rubber Speed Hump End Cap- Black",
+     "price": 12,
+     "url": "https://www.safetysector.com.au/rubber-speed-hump-end-cap-black/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/555/images/1097/SPEED_HUMP_RUBBER_END_CAP_BLA__26349.1592888300.386.513.jpg?c=2",
+     "category": "Speed Humps",
+     "inventoryLevel": 115,
+     "listOnHandAt1019": 129
+    },
+    {
+     "sku": "RUBSPEHP25ENYEL",
+     "listBrand": "Safety Sector",
+     "productId": 554,
+     "name": "Rubber Speed Hump End Cap- Yellow",
+     "price": 12,
+     "url": "https://www.safetysector.com.au/rubber-speed-hump-end-cap-yellow/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/554/images/1085/SPEED_HUMP_RUBBER_END_CAP_YEL__96005.1592887932.386.513.jpg?c=2",
+     "category": "Speed Humps",
+     "inventoryLevel": 71,
+     "listOnHandAt1019": 99
+    }
+   ]
+  },
+  {
+   "key": "SC-1121-EA",
+   "brand": "SC",
+   "date": "2026-11-21",
+   "variant": "Early Access - Past Customers",
+   "target": 20,
+   "count": 20,
+   "shortage": 0,
+   "leadMatchedBannerTheme": true,
+   "categories": [
+    "Bath Aids",
+    "Walker Frame",
+    "Rollators",
+    "Walking Aid",
+    "Toilet Aids",
+    "Bed Aids",
+    "Manual Wheelchair"
+   ],
+   "products": [
+    {
+     "sku": "CMAL01MSIL",
+     "listBrand": "SectorCare",
+     "productId": 876,
+     "name": "SectorCare Lightweight Aluminium Commode Chair with Removable Armrests",
+     "price": 61.2,
+     "url": "https://sectorcare.com.au/sectorcare-lightweight-aluminium-commode-chair-with-removable-armrests/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/876/images/4294/1_-_2026-06-09T111229.718__55696.1782189817.386.513.jpg?c=2",
+     "category": "Bath Aids",
+     "inventoryLevel": 42,
+     "listOnHandAt1019": 44
+    },
+    {
+     "sku": "WAIR01BLA",
+     "listBrand": "SectorCare",
+     "productId": 929,
+     "name": "SectorCare Height-Adjustable Indoor Walker with Two Trays",
+     "price": 175.1,
+     "url": "https://sectorcare.com.au/sectorcare-height-adjustable-indoor-walker-with-two-trays/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/929/images/4860/1__26979.1785927949.386.513.jpg?c=2",
+     "category": "Walker Frame",
+     "inventoryLevel": 23,
+     "listOnHandAt1019": 29
+    },
+    {
+     "sku": "FWALSSIL",
+     "listBrand": "SectorCare",
+     "productId": 868,
+     "name": "SectorCare Foldable Aluminium Walker",
+     "price": 70.4,
+     "url": "https://sectorcare.com.au/sectorcare-foldable-aluminium-walker/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/868/images/4374/1_-_2026-06-10T132012.988__06833.1782187519.386.513.jpg?c=2",
+     "category": "Walker Frame",
+     "inventoryLevel": 46,
+     "listOnHandAt1019": 56
+    },
+    {
+     "sku": "FWALSEATMSIL",
+     "listBrand": "SectorCare",
+     "productId": 871,
+     "name": "SectorCare Foldable Aluminium Walker with Detachable Seat",
+     "price": 59.81,
+     "url": "https://sectorcare.com.au/sectorcare-foldable-aluminium-walker-with-detachable-seat/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/871/images/4344/1_-_2026-06-10T124832.025__47352.1782187896.386.513.jpg?c=2",
+     "category": "Walker Frame",
+     "inventoryLevel": 66,
+     "listOnHandAt1019": 80
+    },
+    {
+     "sku": "RLT02CHA",
+     "listBrand": "SectorCare",
+     "productId": 861,
+     "name": "SectorCare GlideRoll Premium Rollator Walker - Champagne",
+     "price": 243.9,
+     "url": "https://sectorcare.com.au/sectorcare-glideroll-premium-rollator-walker-champagne/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/861/images/4103/1_-_2026-05-08T121853.035__69661.1778214476.386.513.jpg?c=2",
+     "category": "Rollators",
+     "inventoryLevel": 48,
+     "listOnHandAt1019": 52
+    },
+    {
+     "sku": "RLT04BLA",
+     "listBrand": "SectorCare",
+     "productId": 864,
+     "name": "SectorCare TrailGlide Suspension Rollator Walker - Black",
+     "price": 243,
+     "url": "https://sectorcare.com.au/sectorcare-trailglide-suspension-rollator-walker-black/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/864/images/4151/1_-_2026-05-08T131852.010__42427.1778218017.386.513.jpg?c=2",
+     "category": "Rollators",
+     "inventoryLevel": 18,
+     "listOnHandAt1019": 21
+    },
+    {
+     "sku": "RLT03GRE",
+     "listBrand": "SectorCare",
+     "productId": 863,
+     "name": "SectorCare ComfortRoll Rollator Walker with Backrest - Grey",
+     "price": 141.83,
+     "url": "https://sectorcare.com.au/sectorcare-comfortroll-rollator-walker-with-backrest-grey/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/863/images/4135/1_-_2026-05-08T130315.395__06511.1778217043.386.513.jpg?c=2",
+     "category": "Rollators",
+     "inventoryLevel": 29,
+     "listOnHandAt1019": 32
+    },
+    {
+     "sku": "BQCALBRO",
+     "listBrand": "SectorCare",
+     "productId": 874,
+     "name": "SectorCare Adjustable Quad Cane",
+     "price": 29.89,
+     "url": "https://sectorcare.com.au/sectorcare-adjustable-quad-cane/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/874/images/4314/1_-_2026-06-10T094017.412__42980.1782188400.386.513.jpg?c=2",
+     "category": "Walking Aid",
+     "inventoryLevel": 61,
+     "listOnHandAt1019": 69
+    },
+    {
+     "sku": "CTALMSILM",
+     "listBrand": "SectorCare",
+     "productId": 875,
+     "name": "SectorCare Aluminium Underarm Crutches",
+     "price": 29.34,
+     "url": "https://sectorcare.com.au/sectorcare-aluminium-underarm-crutches/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/875/images/4304/1_-_2026-06-09T130332.813__13335.1782189194.386.513.jpg?c=2",
+     "category": "Walking Aid",
+     "inventoryLevel": 65,
+     "listOnHandAt1019": 88
+    },
+    {
+     "sku": "FCTAL01",
+     "listBrand": "SectorCare",
+     "productId": 922,
+     "name": "SectorCare Adjustable Forearm Crutch",
+     "price": 23.47,
+     "url": "https://sectorcare.com.au/sectorcare-adjustable-forearm-crutch/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/922/images/4792/1__38834.1784560426.386.513.jpg?c=2",
+     "category": "Walking Aid",
+     "inventoryLevel": 85,
+     "listOnHandAt1019": 94
+    },
+    {
+     "sku": "SBAL02HDSSIL",
+     "listBrand": "SectorCare",
+     "productId": 932,
+     "name": "SectorCare Heavy Duty Transfer Bath Bench with Backrest",
+     "price": 67.5,
+     "url": "https://sectorcare.com.au/sectorcare-heavy-duty-transfer-bath-bench-with-backrest/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/932/images/4889/1__03757.1784102073.386.513.jpg?c=2",
+     "category": "Bath Aids",
+     "inventoryLevel": 95,
+     "listOnHandAt1019": 98
+    },
+    {
+     "sku": "SCAL36001SSIL",
+     "listBrand": "SectorCare",
+     "productId": 934,
+     "name": "SectorCare 360° Swivel Shower Chair with Backrest and Handles",
+     "price": 67.5,
+     "url": "https://sectorcare.com.au/sectorcare-360-swivel-shower-chair-with-backrest-and-handles/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/934/images/4911/1__64156.1785141593.386.513.jpg?c=2",
+     "category": "Bath Aids",
+     "inventoryLevel": 89,
+     "listOnHandAt1019": 94
+    },
+    {
+     "sku": "SCAL03SSIL",
+     "listBrand": "SectorCare",
+     "productId": 933,
+     "name": "SectorCare Foldable Shower Chair with Backrest and Handles",
+     "price": 55.8,
+     "url": "https://sectorcare.com.au/sectorcare-foldable-shower-chair-with-backrest-and-handles/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/933/images/4897/1__34662.1784102556.386.513.jpg?c=2",
+     "category": "Bath Aids",
+     "inventoryLevel": 83,
+     "listOnHandAt1019": 92
+    },
+    {
+     "sku": "THRAL02SSIL",
+     "listBrand": "SectorCare",
+     "productId": 940,
+     "name": "SectorCare Height-Adjustable Raised Toilet Seat with Flip-Up Armrests",
+     "price": 101.27,
+     "url": "https://sectorcare.com.au/sectorcare-height-adjustable-raised-toilet-seat-with-flip-up-armrests/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/940/images/4968/3__66782.1784559374.386.513.jpg?c=2",
+     "category": "Toilet Aids",
+     "inventoryLevel": 60,
+     "listOnHandAt1019": 69
+    },
+    {
+     "sku": "THRAL01SSIL",
+     "listBrand": "SectorCare",
+     "productId": 939,
+     "name": "SectorCare Raised Toilet Seat with Flip-Up Armrests",
+     "price": 51.83,
+     "url": "https://sectorcare.com.au/sectorcare-raised-toilet-seat-with-flip-up-armrests/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/939/images/4961/1__72525.1784559662.386.513.jpg?c=2",
+     "category": "Toilet Aids",
+     "inventoryLevel": 34,
+     "listOnHandAt1019": 40
+    },
+    {
+     "sku": "TSCAL01",
+     "listBrand": "SectorCare",
+     "productId": 938,
+     "name": "SectorCare Toilet Aid with Support Legs and Armrests",
+     "price": 47.97,
+     "url": "https://sectorcare.com.au/sectorcare-toilet-aid-with-support-legs-and-armrests/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/938/images/4951/1__43222.1785138493.386.513.jpg?c=2",
+     "category": "Toilet Aids",
+     "inventoryLevel": 42,
+     "listOnHandAt1019": 45
+    },
+    {
+     "sku": "BTST01",
+     "listBrand": "SectorCare",
+     "productId": 942,
+     "name": "SectorCare Portable Bedside Table",
+     "price": 72,
+     "url": "https://sectorcare.com.au/sectorcare-portable-bedside-table/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/942/images/4988/5__66000.1784133155.386.513.jpg?c=2",
+     "category": "Bed Aids",
+     "inventoryLevel": 25,
+     "listOnHandAt1019": 39
+    },
+    {
+     "sku": "SSFAL01WHI",
+     "listBrand": "SectorCare",
+     "productId": 883,
+     "name": "SectorCare Standing Assist Frame",
+     "price": 38.69,
+     "url": "https://sectorcare.com.au/sectorcare-standing-assist-frame/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/883/images/4224/1_-_2026-06-08T142426.018__20829.1782190581.386.513.jpg?c=2",
+     "category": "Bed Aids",
+     "inventoryLevel": 14,
+     "listOnHandAt1019": 25
+    },
+    {
+     "sku": "FBRST01WHI",
+     "listBrand": "SectorCare",
+     "productId": 884,
+     "name": "SectorCare Folding Bed Rail with Safety Handle",
+     "price": 34.2,
+     "url": "https://sectorcare.com.au/sectorcare-folding-bed-rail-with-safety-handle/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/884/images/4214/1_-_2026-06-08T133940.050__95111.1782190470.386.513.jpg?c=2",
+     "category": "Bed Aids",
+     "inventoryLevel": 16,
+     "listOnHandAt1019": 34
+    },
+    {
+     "sku": "WCSPCR2",
+     "listBrand": "SectorCare",
+     "productId": 776,
+     "name": "SectorCare Propel Wheelchair - Reclining",
+     "price": 546,
+     "url": "https://sectorcare.com.au/sectorcare-propel-wheelchair-reclining/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/776/images/3564/1_-_2026-01-16T170458.656__97891.1773202769.386.513.jpg?c=2",
+     "category": "Manual Wheelchair",
+     "inventoryLevel": 20,
+     "listOnHandAt1019": 23
+    }
+   ]
+  },
+  {
+   "key": "SC-1121-PREVIEW",
+   "brand": "SC",
+   "date": "2026-11-21",
+   "variant": "Gift Guide Preview - Other Subscribers",
+   "target": 20,
+   "count": 20,
+   "shortage": 0,
+   "leadMatchedBannerTheme": true,
+   "categories": [
+    "Rollators",
+    "Walker Frame",
+    "Walking Aid",
+    "Bath Aids",
+    "Toilet Aids",
+    "Bed Aids",
+    "Manual Wheelchair"
+   ],
+   "products": [
+    {
+     "sku": "RLT02CHA",
+     "listBrand": "SectorCare",
+     "productId": 861,
+     "name": "SectorCare GlideRoll Premium Rollator Walker - Champagne",
+     "price": 243.9,
+     "url": "https://sectorcare.com.au/sectorcare-glideroll-premium-rollator-walker-champagne/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/861/images/4103/1_-_2026-05-08T121853.035__69661.1778214476.386.513.jpg?c=2",
+     "category": "Rollators",
+     "inventoryLevel": 48,
+     "listOnHandAt1019": 52
+    },
+    {
+     "sku": "WAIR01BLA",
+     "listBrand": "SectorCare",
+     "productId": 929,
+     "name": "SectorCare Height-Adjustable Indoor Walker with Two Trays",
+     "price": 175.1,
+     "url": "https://sectorcare.com.au/sectorcare-height-adjustable-indoor-walker-with-two-trays/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/929/images/4860/1__26979.1785927949.386.513.jpg?c=2",
+     "category": "Walker Frame",
+     "inventoryLevel": 23,
+     "listOnHandAt1019": 29
+    },
+    {
+     "sku": "FWALWBMSIL",
+     "listBrand": "SectorCare",
+     "productId": 870,
+     "name": "SectorCare Foldable Aluminium Walker with Wheels and Hand Brakes",
+     "price": 56.7,
+     "url": "https://sectorcare.com.au/sectorcare-foldable-aluminium-walker-with-wheels-and-hand-brakes/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/870/images/4354/1_-_2026-06-10T125821.594__00807.1782187791.386.513.jpg?c=2",
+     "category": "Walker Frame",
+     "inventoryLevel": 81,
+     "listOnHandAt1019": 85
+    },
+    {
+     "sku": "FWALWMSIL",
+     "listBrand": "SectorCare",
+     "productId": 869,
+     "name": "SectorCare Foldable Aluminium Walker with Wheels",
+     "price": 46.06,
+     "url": "https://sectorcare.com.au/sectorcare-foldable-aluminium-walker-with-wheels/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/869/images/4364/1_-_2026-06-10T131159.629__25925.1782187616.386.513.jpg?c=2",
+     "category": "Walker Frame",
+     "inventoryLevel": 51,
+     "listOnHandAt1019": 66
+    },
+    {
+     "sku": "RLT04BLA",
+     "listBrand": "SectorCare",
+     "productId": 864,
+     "name": "SectorCare TrailGlide Suspension Rollator Walker - Black",
+     "price": 243,
+     "url": "https://sectorcare.com.au/sectorcare-trailglide-suspension-rollator-walker-black/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/864/images/4151/1_-_2026-05-08T131852.010__42427.1778218017.386.513.jpg?c=2",
+     "category": "Rollators",
+     "inventoryLevel": 18,
+     "listOnHandAt1019": 21
+    },
+    {
+     "sku": "RLT03GRE",
+     "listBrand": "SectorCare",
+     "productId": 863,
+     "name": "SectorCare ComfortRoll Rollator Walker with Backrest - Grey",
+     "price": 141.83,
+     "url": "https://sectorcare.com.au/sectorcare-comfortroll-rollator-walker-with-backrest-grey/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/863/images/4135/1_-_2026-05-08T130315.395__06511.1778217043.386.513.jpg?c=2",
+     "category": "Rollators",
+     "inventoryLevel": 29,
+     "listOnHandAt1019": 32
+    },
+    {
+     "sku": "CALTR01BRO",
+     "listBrand": "SectorCare",
+     "productId": 926,
+     "name": "SectorCare Large Rubber Tip Adjustable Walking Cane  – Bronze",
+     "price": 21.6,
+     "url": "https://sectorcare.com.au/sectorcare-large-rubber-tip-adjustable-walking-cane-bronze/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/926/images/4830/1__16150.1784048014.386.513.jpg?c=2",
+     "category": "Walking Aid",
+     "inventoryLevel": 94,
+     "listOnHandAt1019": 96
+    },
+    {
+     "sku": "CALTR02BLA",
+     "listBrand": "SectorCare",
+     "productId": 927,
+     "name": "SectorCare Adjustable Walking Cane with TPR Grip – Black",
+     "price": 20.14,
+     "url": "https://sectorcare.com.au/sectorcare-adjustable-walking-cane-with-tpr-grip-black/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/927/images/4840/2__30713.1784646426.386.513.jpg?c=2",
+     "category": "Walking Aid",
+     "inventoryLevel": 94,
+     "listOnHandAt1019": 96
+    },
+    {
+     "sku": "CALTR03BRO",
+     "listBrand": "SectorCare",
+     "productId": 928,
+     "name": "SectorCare Adjustable Walking Cane with TPR Grip – Bronze",
+     "price": 20.14,
+     "url": "https://sectorcare.com.au/sectorcare-adjustable-walking-cane-with-tpr-grip-bronze/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/928/images/4847/2__04908.1784097921.386.513.jpg?c=2",
+     "category": "Walking Aid",
+     "inventoryLevel": 92,
+     "listOnHandAt1019": 96
+    },
+    {
+     "sku": "CSW01MSIL",
+     "listBrand": "SectorCare",
+     "productId": 872,
+     "name": "SectorCare 3-in-1 Folding Shower Chair, Commode and Walker – Blue",
+     "price": 49.68,
+     "url": "https://sectorcare.com.au/sectorcare-3-in-1-folding-shower-chair-commode-and-walker-blue/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/872/images/4334/1_-_2026-06-10T123845.348__61301.1782187996.386.513.jpg?c=2",
+     "category": "Bath Aids",
+     "inventoryLevel": 77,
+     "listOnHandAt1019": 85
+    },
+    {
+     "sku": "BB02WHI",
+     "listBrand": "SectorCare",
+     "productId": 937,
+     "name": "SectorCare Adjustable Bath Board with Soft Grip Handle",
+     "price": 45.49,
+     "url": "https://sectorcare.com.au/sectorcare-adjustable-bath-board-with-soft-grip-handle/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/937/images/4939/1__07581.1784130814.386.513.jpg?c=2",
+     "category": "Bath Aids",
+     "inventoryLevel": 32,
+     "listOnHandAt1019": 41
+    },
+    {
+     "sku": "SCAL02MSIL",
+     "listBrand": "SectorCare",
+     "productId": 880,
+     "name": "SectorCare Wall Mounted Folding Shower Seat",
+     "price": 39.47,
+     "url": "https://sectorcare.com.au/sectorcare-wall-mounted-folding-shower-seat/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/880/images/4254/1_-_2026-06-08T161326.518__66400.1782190846.386.513.jpg?c=2",
+     "category": "Bath Aids",
+     "inventoryLevel": 31,
+     "listOnHandAt1019": 39
+    },
+    {
+     "sku": "BB01WHI",
+     "listBrand": "SectorCare",
+     "productId": 936,
+     "name": "SectorCare Adjustable Bath Board with Dual Support Rails",
+     "price": 30.49,
+     "url": "https://sectorcare.com.au/sectorcare-adjustable-bath-board-with-dual-support-rails/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/936/images/4928/3__82857.1785221224.386.513.jpg?c=2",
+     "category": "Bath Aids",
+     "inventoryLevel": 42,
+     "listOnHandAt1019": 45
+    },
+    {
+     "sku": "THRAL02SSIL",
+     "listBrand": "SectorCare",
+     "productId": 940,
+     "name": "SectorCare Height-Adjustable Raised Toilet Seat with Flip-Up Armrests",
+     "price": 101.27,
+     "url": "https://sectorcare.com.au/sectorcare-height-adjustable-raised-toilet-seat-with-flip-up-armrests/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/940/images/4968/3__66782.1784559374.386.513.jpg?c=2",
+     "category": "Toilet Aids",
+     "inventoryLevel": 60,
+     "listOnHandAt1019": 69
+    },
+    {
+     "sku": "TSFST01WHI",
+     "listBrand": "SectorCare",
+     "productId": 885,
+     "name": "SectorCare Height Adjustable Toilet Safety Frame with Suction Feet",
+     "price": 41.38,
+     "url": "https://sectorcare.com.au/sectorcare-height-adjustable-toilet-safety-frame-with-suction-feet/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/885/images/4204/1_-_2026-06-08T090152.122__64124.1782190399.386.513.jpg?c=2",
+     "category": "Toilet Aids",
+     "inventoryLevel": 22,
+     "listOnHandAt1019": 28
+    },
+    {
+     "sku": "TSFAL01MSIL",
+     "listBrand": "SectorCare",
+     "productId": 882,
+     "name": "SectorCare Height Adjustable Toilet Safety Frame with Large Suction Feet",
+     "price": 37.97,
+     "url": "https://sectorcare.com.au/sectorcare-height-adjustable-toilet-safety-frame-with-large-suction-feet/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/882/images/4234/1_-_2026-06-08T150500.828__29245.1782190658.386.513.jpg?c=2",
+     "category": "Toilet Aids",
+     "inventoryLevel": 66,
+     "listOnHandAt1019": 84
+    },
+    {
+     "sku": "BTST01",
+     "listBrand": "SectorCare",
+     "productId": 942,
+     "name": "SectorCare Portable Bedside Table",
+     "price": 72,
+     "url": "https://sectorcare.com.au/sectorcare-portable-bedside-table/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/942/images/4988/5__66000.1784133155.386.513.jpg?c=2",
+     "category": "Bed Aids",
+     "inventoryLevel": 25,
+     "listOnHandAt1019": 39
+    },
+    {
+     "sku": "SSFAL01WHI",
+     "listBrand": "SectorCare",
+     "productId": 883,
+     "name": "SectorCare Standing Assist Frame",
+     "price": 38.69,
+     "url": "https://sectorcare.com.au/sectorcare-standing-assist-frame/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/883/images/4224/1_-_2026-06-08T142426.018__20829.1782190581.386.513.jpg?c=2",
+     "category": "Bed Aids",
+     "inventoryLevel": 14,
+     "listOnHandAt1019": 25
+    },
+    {
+     "sku": "FBRST01WHI",
+     "listBrand": "SectorCare",
+     "productId": 884,
+     "name": "SectorCare Folding Bed Rail with Safety Handle",
+     "price": 34.2,
+     "url": "https://sectorcare.com.au/sectorcare-folding-bed-rail-with-safety-handle/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/884/images/4214/1_-_2026-06-08T133940.050__95111.1782190470.386.513.jpg?c=2",
+     "category": "Bed Aids",
+     "inventoryLevel": 16,
+     "listOnHandAt1019": 34
+    },
+    {
+     "sku": "WCSPCR2",
+     "listBrand": "SectorCare",
+     "productId": 776,
+     "name": "SectorCare Propel Wheelchair - Reclining",
+     "price": 546,
+     "url": "https://sectorcare.com.au/sectorcare-propel-wheelchair-reclining/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/776/images/3564/1_-_2026-01-16T170458.656__97891.1773202769.386.513.jpg?c=2",
+     "category": "Manual Wheelchair",
+     "inventoryLevel": 20,
+     "listOnHandAt1019": 23
+    }
+   ]
+  },
+  {
+   "key": "SC-1124",
+   "brand": "SC",
+   "date": "2026-11-24",
+   "variant": "BF Gift Guide",
+   "target": 20,
+   "count": 20,
+   "shortage": 0,
+   "leadMatchedBannerTheme": true,
+   "categories": [
+    "Bath Aids",
+    "Walker Frame",
+    "Rollators",
+    "Walking Aid",
+    "Toilet Aids",
+    "Bed Aids",
+    "Manual Wheelchair"
+   ],
+   "products": [
+    {
+     "sku": "SCAL36001SSIL",
+     "listBrand": "SectorCare",
+     "productId": 934,
+     "name": "SectorCare 360° Swivel Shower Chair with Backrest and Handles",
+     "price": 67.5,
+     "url": "https://sectorcare.com.au/sectorcare-360-swivel-shower-chair-with-backrest-and-handles/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/934/images/4911/1__64156.1785141593.386.513.jpg?c=2",
+     "category": "Bath Aids",
+     "inventoryLevel": 89,
+     "listOnHandAt1019": 94
+    },
+    {
+     "sku": "FWALSSIL",
+     "listBrand": "SectorCare",
+     "productId": 868,
+     "name": "SectorCare Foldable Aluminium Walker",
+     "price": 70.4,
+     "url": "https://sectorcare.com.au/sectorcare-foldable-aluminium-walker/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/868/images/4374/1_-_2026-06-10T132012.988__06833.1782187519.386.513.jpg?c=2",
+     "category": "Walker Frame",
+     "inventoryLevel": 46,
+     "listOnHandAt1019": 56
+    },
+    {
+     "sku": "FWALSEATMSIL",
+     "listBrand": "SectorCare",
+     "productId": 871,
+     "name": "SectorCare Foldable Aluminium Walker with Detachable Seat",
+     "price": 59.81,
+     "url": "https://sectorcare.com.au/sectorcare-foldable-aluminium-walker-with-detachable-seat/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/871/images/4344/1_-_2026-06-10T124832.025__47352.1782187896.386.513.jpg?c=2",
+     "category": "Walker Frame",
+     "inventoryLevel": 66,
+     "listOnHandAt1019": 80
+    },
+    {
+     "sku": "FWALWBMSIL",
+     "listBrand": "SectorCare",
+     "productId": 870,
+     "name": "SectorCare Foldable Aluminium Walker with Wheels and Hand Brakes",
+     "price": 56.7,
+     "url": "https://sectorcare.com.au/sectorcare-foldable-aluminium-walker-with-wheels-and-hand-brakes/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/870/images/4354/1_-_2026-06-10T125821.594__00807.1782187791.386.513.jpg?c=2",
+     "category": "Walker Frame",
+     "inventoryLevel": 81,
+     "listOnHandAt1019": 85
+    },
+    {
+     "sku": "RLT02CHA",
+     "listBrand": "SectorCare",
+     "productId": 861,
+     "name": "SectorCare GlideRoll Premium Rollator Walker - Champagne",
+     "price": 243.9,
+     "url": "https://sectorcare.com.au/sectorcare-glideroll-premium-rollator-walker-champagne/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/861/images/4103/1_-_2026-05-08T121853.035__69661.1778214476.386.513.jpg?c=2",
+     "category": "Rollators",
+     "inventoryLevel": 48,
+     "listOnHandAt1019": 52
+    },
+    {
+     "sku": "RLT04BLA",
+     "listBrand": "SectorCare",
+     "productId": 864,
+     "name": "SectorCare TrailGlide Suspension Rollator Walker - Black",
+     "price": 243,
+     "url": "https://sectorcare.com.au/sectorcare-trailglide-suspension-rollator-walker-black/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/864/images/4151/1_-_2026-05-08T131852.010__42427.1778218017.386.513.jpg?c=2",
+     "category": "Rollators",
+     "inventoryLevel": 18,
+     "listOnHandAt1019": 21
+    },
+    {
+     "sku": "RLT03GRE",
+     "listBrand": "SectorCare",
+     "productId": 863,
+     "name": "SectorCare ComfortRoll Rollator Walker with Backrest - Grey",
+     "price": 141.83,
+     "url": "https://sectorcare.com.au/sectorcare-comfortroll-rollator-walker-with-backrest-grey/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/863/images/4135/1_-_2026-05-08T130315.395__06511.1778217043.386.513.jpg?c=2",
+     "category": "Rollators",
+     "inventoryLevel": 29,
+     "listOnHandAt1019": 32
+    },
+    {
+     "sku": "BQCALBRO",
+     "listBrand": "SectorCare",
+     "productId": 874,
+     "name": "SectorCare Adjustable Quad Cane",
+     "price": 29.89,
+     "url": "https://sectorcare.com.au/sectorcare-adjustable-quad-cane/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/874/images/4314/1_-_2026-06-10T094017.412__42980.1782188400.386.513.jpg?c=2",
+     "category": "Walking Aid",
+     "inventoryLevel": 61,
+     "listOnHandAt1019": 69
+    },
+    {
+     "sku": "CAL01BLA",
+     "listBrand": "SectorCare",
+     "productId": 924,
+     "name": "SectorCare Adjustable Walking Cane – Black",
+     "price": 13.3,
+     "url": "https://sectorcare.com.au/sectorcare-adjustable-walking-cane-black/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/924/images/4812/1__86400.1784046887.386.513.jpg?c=2",
+     "category": "Walking Aid",
+     "inventoryLevel": 92,
+     "listOnHandAt1019": 94
+    },
+    {
+     "sku": "CAL02BRO",
+     "listBrand": "SectorCare",
+     "productId": 925,
+     "name": "SectorCare Adjustable Walking Cane – Bronze",
+     "price": 13.3,
+     "url": "https://sectorcare.com.au/sectorcare-adjustable-walking-cane-bronze/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/925/images/4820/2__25353.1784047474.386.513.jpg?c=2",
+     "category": "Walking Aid",
+     "inventoryLevel": 94,
+     "listOnHandAt1019": 96
+    },
+    {
+     "sku": "SBAL02HDSSIL",
+     "listBrand": "SectorCare",
+     "productId": 932,
+     "name": "SectorCare Heavy Duty Transfer Bath Bench with Backrest",
+     "price": 67.5,
+     "url": "https://sectorcare.com.au/sectorcare-heavy-duty-transfer-bath-bench-with-backrest/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/932/images/4889/1__03757.1784102073.386.513.jpg?c=2",
+     "category": "Bath Aids",
+     "inventoryLevel": 95,
+     "listOnHandAt1019": 98
+    },
+    {
+     "sku": "SSAL02MSIL",
+     "listBrand": "SectorCare",
+     "productId": 930,
+     "name": "SectorCare U-Shaped Shower Seat",
+     "price": 28.43,
+     "url": "https://sectorcare.com.au/sectorcare-u-shaped-shower-seat/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/930/images/4869/1__68547.1784100994.386.513.jpg?c=2",
+     "category": "Bath Aids",
+     "inventoryLevel": 34,
+     "listOnHandAt1019": 41
+    },
+    {
+     "sku": "SSAL01MSIL",
+     "listBrand": "SectorCare",
+     "productId": 881,
+     "name": "SectorCare Height Adjustable Aluminium Shower Stool",
+     "price": 22.56,
+     "url": "https://sectorcare.com.au/sectorcare-height-adjustable-aluminium-shower-stool/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/881/images/4244/1_-_2026-06-08T151610.319__88023.1782190749.386.513.jpg?c=2",
+     "category": "Bath Aids",
+     "inventoryLevel": 61,
+     "listOnHandAt1019": 77
+    },
+    {
+     "sku": "THRAL01SSIL",
+     "listBrand": "SectorCare",
+     "productId": 939,
+     "name": "SectorCare Raised Toilet Seat with Flip-Up Armrests",
+     "price": 51.83,
+     "url": "https://sectorcare.com.au/sectorcare-raised-toilet-seat-with-flip-up-armrests/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/939/images/4961/1__72525.1784559662.386.513.jpg?c=2",
+     "category": "Toilet Aids",
+     "inventoryLevel": 34,
+     "listOnHandAt1019": 40
+    },
+    {
+     "sku": "TSCAL01",
+     "listBrand": "SectorCare",
+     "productId": 938,
+     "name": "SectorCare Toilet Aid with Support Legs and Armrests",
+     "price": 47.97,
+     "url": "https://sectorcare.com.au/sectorcare-toilet-aid-with-support-legs-and-armrests/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/938/images/4951/1__43222.1785138493.386.513.jpg?c=2",
+     "category": "Toilet Aids",
+     "inventoryLevel": 42,
+     "listOnHandAt1019": 45
+    },
+    {
+     "sku": "TSFST01WHI",
+     "listBrand": "SectorCare",
+     "productId": 885,
+     "name": "SectorCare Height Adjustable Toilet Safety Frame with Suction Feet",
+     "price": 41.38,
+     "url": "https://sectorcare.com.au/sectorcare-height-adjustable-toilet-safety-frame-with-suction-feet/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/885/images/4204/1_-_2026-06-08T090152.122__64124.1782190399.386.513.jpg?c=2",
+     "category": "Toilet Aids",
+     "inventoryLevel": 22,
+     "listOnHandAt1019": 28
+    },
+    {
+     "sku": "BTST01",
+     "listBrand": "SectorCare",
+     "productId": 942,
+     "name": "SectorCare Portable Bedside Table",
+     "price": 72,
+     "url": "https://sectorcare.com.au/sectorcare-portable-bedside-table/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/942/images/4988/5__66000.1784133155.386.513.jpg?c=2",
+     "category": "Bed Aids",
+     "inventoryLevel": 25,
+     "listOnHandAt1019": 39
+    },
+    {
+     "sku": "SSFAL01WHI",
+     "listBrand": "SectorCare",
+     "productId": 883,
+     "name": "SectorCare Standing Assist Frame",
+     "price": 38.69,
+     "url": "https://sectorcare.com.au/sectorcare-standing-assist-frame/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/883/images/4224/1_-_2026-06-08T142426.018__20829.1782190581.386.513.jpg?c=2",
+     "category": "Bed Aids",
+     "inventoryLevel": 14,
+     "listOnHandAt1019": 25
+    },
+    {
+     "sku": "FBRST01WHI",
+     "listBrand": "SectorCare",
+     "productId": 884,
+     "name": "SectorCare Folding Bed Rail with Safety Handle",
+     "price": 34.2,
+     "url": "https://sectorcare.com.au/sectorcare-folding-bed-rail-with-safety-handle/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/884/images/4214/1_-_2026-06-08T133940.050__95111.1782190470.386.513.jpg?c=2",
+     "category": "Bed Aids",
+     "inventoryLevel": 16,
+     "listOnHandAt1019": 34
+    },
+    {
+     "sku": "WCSPCR2",
+     "listBrand": "SectorCare",
+     "productId": 776,
+     "name": "SectorCare Propel Wheelchair - Reclining",
+     "price": 546,
+     "url": "https://sectorcare.com.au/sectorcare-propel-wheelchair-reclining/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/776/images/3564/1_-_2026-01-16T170458.656__97891.1773202769.386.513.jpg?c=2",
+     "category": "Manual Wheelchair",
+     "inventoryLevel": 20,
+     "listOnHandAt1019": 23
+    }
+   ]
+  },
+  {
+   "key": "SC-1130",
+   "brand": "SC",
+   "date": "2026-11-30",
+   "variant": "Gentle Last Chance",
+   "target": 20,
+   "count": 20,
+   "shortage": 0,
+   "leadMatchedBannerTheme": true,
+   "categories": [
+    "Toilet Aids",
+    "Walker Frame",
+    "Rollators",
+    "Walking Aid",
+    "Bath Aids",
+    "Bed Aids",
+    "Manual Wheelchair"
+   ],
+   "products": [
+    {
+     "sku": "TSFAL01MSIL",
+     "listBrand": "SectorCare",
+     "productId": 882,
+     "name": "SectorCare Height Adjustable Toilet Safety Frame with Large Suction Feet",
+     "price": 37.97,
+     "url": "https://sectorcare.com.au/sectorcare-height-adjustable-toilet-safety-frame-with-large-suction-feet/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/882/images/4234/1_-_2026-06-08T150500.828__29245.1782190658.386.513.jpg?c=2",
+     "category": "Toilet Aids",
+     "inventoryLevel": 66,
+     "listOnHandAt1019": 84
+    },
+    {
+     "sku": "WAIR01BLA",
+     "listBrand": "SectorCare",
+     "productId": 929,
+     "name": "SectorCare Height-Adjustable Indoor Walker with Two Trays",
+     "price": 175.1,
+     "url": "https://sectorcare.com.au/sectorcare-height-adjustable-indoor-walker-with-two-trays/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/929/images/4860/1__26979.1785927949.386.513.jpg?c=2",
+     "category": "Walker Frame",
+     "inventoryLevel": 23,
+     "listOnHandAt1019": 29
+    },
+    {
+     "sku": "FWALSSIL",
+     "listBrand": "SectorCare",
+     "productId": 868,
+     "name": "SectorCare Foldable Aluminium Walker",
+     "price": 70.4,
+     "url": "https://sectorcare.com.au/sectorcare-foldable-aluminium-walker/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/868/images/4374/1_-_2026-06-10T132012.988__06833.1782187519.386.513.jpg?c=2",
+     "category": "Walker Frame",
+     "inventoryLevel": 46,
+     "listOnHandAt1019": 56
+    },
+    {
+     "sku": "FWALWMSIL",
+     "listBrand": "SectorCare",
+     "productId": 869,
+     "name": "SectorCare Foldable Aluminium Walker with Wheels",
+     "price": 46.06,
+     "url": "https://sectorcare.com.au/sectorcare-foldable-aluminium-walker-with-wheels/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/869/images/4364/1_-_2026-06-10T131159.629__25925.1782187616.386.513.jpg?c=2",
+     "category": "Walker Frame",
+     "inventoryLevel": 51,
+     "listOnHandAt1019": 66
+    },
+    {
+     "sku": "RLT02CHA",
+     "listBrand": "SectorCare",
+     "productId": 861,
+     "name": "SectorCare GlideRoll Premium Rollator Walker - Champagne",
+     "price": 243.9,
+     "url": "https://sectorcare.com.au/sectorcare-glideroll-premium-rollator-walker-champagne/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/861/images/4103/1_-_2026-05-08T121853.035__69661.1778214476.386.513.jpg?c=2",
+     "category": "Rollators",
+     "inventoryLevel": 48,
+     "listOnHandAt1019": 52
+    },
+    {
+     "sku": "RLT04BLA",
+     "listBrand": "SectorCare",
+     "productId": 864,
+     "name": "SectorCare TrailGlide Suspension Rollator Walker - Black",
+     "price": 243,
+     "url": "https://sectorcare.com.au/sectorcare-trailglide-suspension-rollator-walker-black/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/864/images/4151/1_-_2026-05-08T131852.010__42427.1778218017.386.513.jpg?c=2",
+     "category": "Rollators",
+     "inventoryLevel": 18,
+     "listOnHandAt1019": 21
+    },
+    {
+     "sku": "RLT03GRE",
+     "listBrand": "SectorCare",
+     "productId": 863,
+     "name": "SectorCare ComfortRoll Rollator Walker with Backrest - Grey",
+     "price": 141.83,
+     "url": "https://sectorcare.com.au/sectorcare-comfortroll-rollator-walker-with-backrest-grey/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/863/images/4135/1_-_2026-05-08T130315.395__06511.1778217043.386.513.jpg?c=2",
+     "category": "Rollators",
+     "inventoryLevel": 29,
+     "listOnHandAt1019": 32
+    },
+    {
+     "sku": "CTALMSILM",
+     "listBrand": "SectorCare",
+     "productId": 875,
+     "name": "SectorCare Aluminium Underarm Crutches",
+     "price": 29.34,
+     "url": "https://sectorcare.com.au/sectorcare-aluminium-underarm-crutches/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/875/images/4304/1_-_2026-06-09T130332.813__13335.1782189194.386.513.jpg?c=2",
+     "category": "Walking Aid",
+     "inventoryLevel": 65,
+     "listOnHandAt1019": 88
+    },
+    {
+     "sku": "FCTAL01",
+     "listBrand": "SectorCare",
+     "productId": 922,
+     "name": "SectorCare Adjustable Forearm Crutch",
+     "price": 23.47,
+     "url": "https://sectorcare.com.au/sectorcare-adjustable-forearm-crutch/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/922/images/4792/1__38834.1784560426.386.513.jpg?c=2",
+     "category": "Walking Aid",
+     "inventoryLevel": 85,
+     "listOnHandAt1019": 94
+    },
+    {
+     "sku": "CALTR01BRO",
+     "listBrand": "SectorCare",
+     "productId": 926,
+     "name": "SectorCare Large Rubber Tip Adjustable Walking Cane  – Bronze",
+     "price": 21.6,
+     "url": "https://sectorcare.com.au/sectorcare-large-rubber-tip-adjustable-walking-cane-bronze/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/926/images/4830/1__16150.1784048014.386.513.jpg?c=2",
+     "category": "Walking Aid",
+     "inventoryLevel": 94,
+     "listOnHandAt1019": 96
+    },
+    {
+     "sku": "CMAL01MSIL",
+     "listBrand": "SectorCare",
+     "productId": 876,
+     "name": "SectorCare Lightweight Aluminium Commode Chair with Removable Armrests",
+     "price": 61.2,
+     "url": "https://sectorcare.com.au/sectorcare-lightweight-aluminium-commode-chair-with-removable-armrests/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/876/images/4294/1_-_2026-06-09T111229.718__55696.1782189817.386.513.jpg?c=2",
+     "category": "Bath Aids",
+     "inventoryLevel": 42,
+     "listOnHandAt1019": 44
+    },
+    {
+     "sku": "SCAL03SSIL",
+     "listBrand": "SectorCare",
+     "productId": 933,
+     "name": "SectorCare Foldable Shower Chair with Backrest and Handles",
+     "price": 55.8,
+     "url": "https://sectorcare.com.au/sectorcare-foldable-shower-chair-with-backrest-and-handles/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/933/images/4897/1__34662.1784102556.386.513.jpg?c=2",
+     "category": "Bath Aids",
+     "inventoryLevel": 83,
+     "listOnHandAt1019": 92
+    },
+    {
+     "sku": "CSW01MSIL",
+     "listBrand": "SectorCare",
+     "productId": 872,
+     "name": "SectorCare 3-in-1 Folding Shower Chair, Commode and Walker – Blue",
+     "price": 49.68,
+     "url": "https://sectorcare.com.au/sectorcare-3-in-1-folding-shower-chair-commode-and-walker-blue/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/872/images/4334/1_-_2026-06-10T123845.348__61301.1782187996.386.513.jpg?c=2",
+     "category": "Bath Aids",
+     "inventoryLevel": 77,
+     "listOnHandAt1019": 85
+    },
+    {
+     "sku": "THRAL02SSIL",
+     "listBrand": "SectorCare",
+     "productId": 940,
+     "name": "SectorCare Height-Adjustable Raised Toilet Seat with Flip-Up Armrests",
+     "price": 101.27,
+     "url": "https://sectorcare.com.au/sectorcare-height-adjustable-raised-toilet-seat-with-flip-up-armrests/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/940/images/4968/3__66782.1784559374.386.513.jpg?c=2",
+     "category": "Toilet Aids",
+     "inventoryLevel": 60,
+     "listOnHandAt1019": 69
+    },
+    {
+     "sku": "THRAL01SSIL",
+     "listBrand": "SectorCare",
+     "productId": 939,
+     "name": "SectorCare Raised Toilet Seat with Flip-Up Armrests",
+     "price": 51.83,
+     "url": "https://sectorcare.com.au/sectorcare-raised-toilet-seat-with-flip-up-armrests/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/939/images/4961/1__72525.1784559662.386.513.jpg?c=2",
+     "category": "Toilet Aids",
+     "inventoryLevel": 34,
+     "listOnHandAt1019": 40
+    },
+    {
+     "sku": "TSCAL01",
+     "listBrand": "SectorCare",
+     "productId": 938,
+     "name": "SectorCare Toilet Aid with Support Legs and Armrests",
+     "price": 47.97,
+     "url": "https://sectorcare.com.au/sectorcare-toilet-aid-with-support-legs-and-armrests/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/938/images/4951/1__43222.1785138493.386.513.jpg?c=2",
+     "category": "Toilet Aids",
+     "inventoryLevel": 42,
+     "listOnHandAt1019": 45
+    },
+    {
+     "sku": "BTST01",
+     "listBrand": "SectorCare",
+     "productId": 942,
+     "name": "SectorCare Portable Bedside Table",
+     "price": 72,
+     "url": "https://sectorcare.com.au/sectorcare-portable-bedside-table/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/942/images/4988/5__66000.1784133155.386.513.jpg?c=2",
+     "category": "Bed Aids",
+     "inventoryLevel": 25,
+     "listOnHandAt1019": 39
+    },
+    {
+     "sku": "SSFAL01WHI",
+     "listBrand": "SectorCare",
+     "productId": 883,
+     "name": "SectorCare Standing Assist Frame",
+     "price": 38.69,
+     "url": "https://sectorcare.com.au/sectorcare-standing-assist-frame/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/883/images/4224/1_-_2026-06-08T142426.018__20829.1782190581.386.513.jpg?c=2",
+     "category": "Bed Aids",
+     "inventoryLevel": 14,
+     "listOnHandAt1019": 25
+    },
+    {
+     "sku": "FBRST01WHI",
+     "listBrand": "SectorCare",
+     "productId": 884,
+     "name": "SectorCare Folding Bed Rail with Safety Handle",
+     "price": 34.2,
+     "url": "https://sectorcare.com.au/sectorcare-folding-bed-rail-with-safety-handle/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/884/images/4214/1_-_2026-06-08T133940.050__95111.1782190470.386.513.jpg?c=2",
+     "category": "Bed Aids",
+     "inventoryLevel": 16,
+     "listOnHandAt1019": 34
+    },
+    {
+     "sku": "WCSPCR2",
+     "listBrand": "SectorCare",
+     "productId": 776,
+     "name": "SectorCare Propel Wheelchair - Reclining",
+     "price": 546,
+     "url": "https://sectorcare.com.au/sectorcare-propel-wheelchair-reclining/",
+     "imageUrl": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/776/images/3564/1_-_2026-01-16T170458.656__97891.1773202769.386.513.jpg?c=2",
+     "category": "Manual Wheelchair",
+     "inventoryLevel": 20,
+     "listOnHandAt1019": 23
+    }
+   ]
+  }
+ ]
+}

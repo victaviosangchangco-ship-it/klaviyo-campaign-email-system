@@ -1,0 +1,840 @@
+{
+  "Nov21": [
+    {
+      "id": 1473,
+      "sku": "IDSWNB1890GRE",
+      "name": "Fabric Bulletin Board- 1800x900 Grey",
+      "price": 503,
+      "custom_url": "/fabric-bulletin-board-1800x900-grey/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 15,
+      "categories": [
+        "Lockable Notice Board",
+        "Glass and Poly Notice Boards"
+      ],
+      "category_ids": [
+        572,
+        573
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1473/images/4740/A__00191.1708576547.500.750.jpg?c=2",
+      "_category": "Lockable Notice Board"
+    },
+    {
+      "id": 1537,
+      "sku": "PSF100WF169",
+      "name": "ErgoDC Floor Projector Screen 100\" 16:9",
+      "price": 372.75,
+      "custom_url": "/ergodc-floor-projector-screen-100-16-9/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 6,
+      "categories": [
+        "Projector Screen"
+      ],
+      "category_ids": [
+        580
+      ],
+      "brand_id": 69,
+      "brand_name": "ERGO DC",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1537/images/7142/1_55__01939.1773821274.500.750.jpg?c=2",
+      "_category": "Projector Screen"
+    },
+    {
+      "id": 1223,
+      "sku": "IDNB15",
+      "name": "Lockable Notice Board 15xA4 Indoor",
+      "price": 262,
+      "custom_url": "/lockable-notice-boards/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 45,
+      "categories": [
+        "Indoor Notice Boards",
+        "Lockable Notice Board"
+      ],
+      "category_ids": [
+        540,
+        572
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1223/images/3071/IDNB15_A__76694.1777119991.500.750.jpg?c=2",
+      "_category": "Indoor Notice Boards"
+    },
+    {
+      "id": 1301,
+      "sku": "PIN1512GREY",
+      "name": "Freestanding Pinboard 1500x1200mm- Grey",
+      "price": 253,
+      "custom_url": "/freestanding-pinboard-1500x1200mm-grey/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 10,
+      "categories": [
+        "Cork Board & Pinboard",
+        "Indoor Notice Boards"
+      ],
+      "category_ids": [
+        466,
+        540
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1301/images/3085/MOBILE_PINBOARD_GREY__90605.1655701910.500.750.jpg?c=2",
+      "_category": "Cork Board & Pinboard"
+    },
+    {
+      "id": 1251,
+      "sku": "GBW1590",
+      "name": "Glass Whiteboard 1500x900mm WHITE",
+      "price": 191.25,
+      "custom_url": "/magnetic-glass-whiteboard/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 39,
+      "categories": [
+        "Glass Whiteboard"
+      ],
+      "category_ids": [
+        474
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1251/images/3140/GBW1590__76944.1674521508.500.750.jpg?c=2",
+      "_category": "Glass Whiteboard"
+    },
+    {
+      "id": 1022,
+      "sku": "WB1890",
+      "name": "Magnetic Whiteboard 1800x900mm",
+      "price": 143.77,
+      "custom_url": "/magnetic-white-board-for-sale-1800x900mm/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 40,
+      "categories": [
+        "Magnetic Whiteboard"
+      ],
+      "category_ids": [
+        485
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1022/images/3161/WB1890A__97541.1776970088.500.750.jpg?c=2",
+      "_category": "Magnetic Whiteboard"
+    },
+    {
+      "id": 1000,
+      "sku": "LEC02A",
+      "name": "Lectern Portable",
+      "price": 134.24,
+      "custom_url": "/lectern-for-sale/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 26,
+      "categories": [
+        "Lectern and Podiums"
+      ],
+      "category_ids": [
+        455
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1000/images/3120/DSC00996_clipped_rev_1__84188.1710581992.500.750.jpg?c=2",
+      "_category": "Lectern and Podiums"
+    },
+    {
+      "id": 1102,
+      "sku": "CSRA3P",
+      "name": "A3 Portrait Sign Frame- Retractable Barrier",
+      "price": 43.95,
+      "custom_url": "/a3-portrait-sign-frame-retractable-barrier/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 33,
+      "categories": [
+        "Rope & Retractable Barriers Sign Holders"
+      ],
+      "category_ids": [
+        500
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1102/images/2765/CSRA3P_AA__43234.1777060025.500.750.jpg?c=2",
+      "_category": "Rope & Retractable Barriers Sign Holders"
+    },
+    {
+      "id": 851,
+      "sku": "48001A",
+      "name": "A3 Acrylic Sign Holder",
+      "price": 17.42,
+      "custom_url": "/a3-acrylic-sign-holder-en/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 191,
+      "categories": [
+        "Acrylic Sign Holder"
+      ],
+      "category_ids": [
+        457
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/851/images/2527/48001__92894.1777858090.500.750.jpg?c=2",
+      "_category": "Acrylic Sign Holder"
+    },
+    {
+      "id": 914,
+      "sku": "OBH2",
+      "name": "Outdoor A4 Brochure Holder",
+      "price": 12.9,
+      "custom_url": "/a4-outdoor-brochure-holder/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 150,
+      "categories": [
+        "Counter Top Brochure Holders",
+        "Wall Mounted Brochure Holders"
+      ],
+      "category_ids": [
+        456,
+        459
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/914/images/2471/OBH-2__27331.1777733426.500.750.jpg?c=2",
+      "_category": "Counter Top Brochure Holders"
+    }
+  ],
+  "Nov24": [
+    {
+      "id": 1314,
+      "sku": "TVS60100",
+      "name": "TV Floor Stand 65-100\"",
+      "price": 326.63,
+      "custom_url": "/tv-floor-stand-65-100/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 43,
+      "categories": [
+        "Deals",
+        "Mobile TV Stand"
+      ],
+      "category_ids": [
+        561,
+        538
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1314/images/9751/1_19__57384.1792127010.500.750.jpg?c=2",
+      "_category": "Deals"
+    },
+    {
+      "id": 1010,
+      "sku": "ZZA3",
+      "name": "A3 Portable Brochure Stand",
+      "price": 153.91,
+      "custom_url": "/portable-brochure-stands-a3/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 11,
+      "categories": [
+        "Magazine Stand and Brochure Stand"
+      ],
+      "category_ids": [
+        482
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1010/images/2902/main__86515.1458192271.1280.1280_clipped_rev_1__49829.1776941962.500.750.jpg?c=2",
+      "_category": "Magazine Stand and Brochure Stand"
+    },
+    {
+      "id": 1021,
+      "sku": "WB1590",
+      "name": "Magnetic Whiteboard 1500x900mm",
+      "price": 119.15,
+      "custom_url": "/magnetic-whiteboard-for-sale-1500x900mm/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 25,
+      "categories": [
+        "Magnetic Whiteboard"
+      ],
+      "category_ids": [
+        485
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1021/images/3889/WB1590a__16333.1776941971.500.750.jpg?c=2",
+      "_category": "Magnetic Whiteboard"
+    },
+    {
+      "id": 871,
+      "sku": "AFRAMER1",
+      "name": "Real Estate Aframe Sign Board 600x450mm",
+      "price": 88.15,
+      "custom_url": "/real-estate-aframe-sign-board/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 5,
+      "categories": [
+        "Aframe Sign and Sandwich Board"
+      ],
+      "category_ids": [
+        460
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/871/images/2686/main__72241__25876.1776809734.500.750.jpg?c=2",
+      "_category": "Aframe Sign and Sandwich Board"
+    },
+    {
+      "id": 1128,
+      "sku": "SNAPA0",
+      "name": "A0 Heavy Duty Snap Frames 32mm",
+      "price": 66.56,
+      "custom_url": "/a0-heavy-duty-snap-frames-32mm/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 86,
+      "categories": [
+        "Snap Frames"
+      ],
+      "category_ids": [
+        505
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1128/images/5501/SNAP-A0__19037.1777256257.500.750.jpg?c=2",
+      "_category": "Snap Frames"
+    },
+    {
+      "id": 1104,
+      "sku": "",
+      "name": "Rope Barriers",
+      "price": 47.28,
+      "custom_url": "/rope-barrier/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 16,
+      "categories": [
+        "Rope Barriers and Posts"
+      ],
+      "category_ids": [
+        501
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1104/images/5633/CROW_NR_RED_B__24565__35258.1777858124.500.750.jpg?c=2",
+      "_category": "Rope Barriers and Posts"
+    },
+    {
+      "id": 924,
+      "sku": "86112",
+      "name": "Large Suggestion Box or Ballot Box with A4 Header Smoke",
+      "price": 42.67,
+      "custom_url": "/large-suggestion-box-or-ballot-box-with-a4-header-smoke/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 98,
+      "categories": [
+        "Donation Box and Suggestion Box"
+      ],
+      "category_ids": [
+        469
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/924/images/2610/86112A__42220.1776976081.500.750.jpg?c=2",
+      "_category": "Donation Box and Suggestion Box"
+    },
+    {
+      "id": 1093,
+      "sku": "CROWRB",
+      "name": "Retractable Barriers- Stainless Steel Black",
+      "price": 40.31,
+      "custom_url": "/cheap-retractable-bollard-for-sale/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 3,
+      "categories": [
+        "Retractable Barriers and Posts"
+      ],
+      "category_ids": [
+        499
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1093/images/2723/CROW_RB_AA__87053.1709861269.500.750.jpg?c=2",
+      "_category": "Retractable Barriers and Posts"
+    },
+    {
+      "id": 1394,
+      "sku": "SSDHPGRE",
+      "name": "ErgoDC Hand Warmer Mouse Pad- Grey",
+      "price": 40.09,
+      "custom_url": "/ergodc-hand-warmer-mouse-pad-grey/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 93,
+      "categories": [
+        "Sit Stand Desk",
+        "Desk Accessories ",
+        "On Sale Now"
+      ],
+      "category_ids": [
+        541,
+        554,
+        579
+      ],
+      "brand_id": 69,
+      "brand_name": "ERGO DC",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1394/images/3869/AA__53230.1662694351.500.750.jpg?c=2",
+      "_category": "Sit Stand Desk"
+    },
+    {
+      "id": 990,
+      "sku": "HANGSN1189",
+      "name": "Snap Poster Hanger- Sets Top and Bottom 1189mm",
+      "price": 15.61,
+      "custom_url": "/snap-poster-hanger-sets-top-and-bottom-1189mm/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 30,
+      "categories": [
+        "Hook Hanging Display System"
+      ],
+      "category_ids": [
+        477
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/990/images/3266/DSC01033_clipped_rev_1__36099.1776809741.500.750.jpg?c=2",
+      "_category": "Hook Hanging Display System"
+    }
+  ],
+  "Nov27": [
+    {
+      "id": 1472,
+      "sku": "IDSWNB1890CO",
+      "name": "Bulletin Board Lockable- 1800x900 Cork",
+      "price": 503,
+      "custom_url": "/bulletin-board-lockable-1800x900-cork/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 3,
+      "categories": [
+        "Lockable Notice Board",
+        "Glass and Poly Notice Boards"
+      ],
+      "category_ids": [
+        572,
+        573
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1472/images/4735/A__86127.1708574025.500.750.jpg?c=2",
+      "_category": "Lockable Notice Board"
+    },
+    {
+      "id": 1373,
+      "sku": "IDNB15BLA",
+      "name": "Notice Board Cabinets 15xA4 Indoor Black",
+      "price": 281.4,
+      "custom_url": "/notice-board-cabinets-15xa4-indoor-black/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 47,
+      "categories": [
+        "Indoor Notice Boards",
+        "Lockable Notice Board"
+      ],
+      "category_ids": [
+        540,
+        572
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1373/images/7133/1_53__67616.1773824168.500.750.jpg?c=2",
+      "_category": "Indoor Notice Boards"
+    },
+    {
+      "id": 1254,
+      "sku": "TVS5580",
+      "name": "Mobile TV Trolley",
+      "price": 242,
+      "custom_url": "/mobile-tv-trolley/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 23,
+      "categories": [
+        "Mobile TV Stand"
+      ],
+      "category_ids": [
+        538
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1254/images/9748/1_17__87696.1792126919.500.750.jpg?c=2",
+      "_category": "Mobile TV Stand"
+    },
+    {
+      "id": 1299,
+      "sku": "PIN1512BLU",
+      "name": "Mobile Pinboard 1500x1200mm- Blue",
+      "price": 227.7,
+      "custom_url": "/mobile-pinboard-1500x1200mm-blue/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 16,
+      "categories": [
+        "Cork Board & Pinboard",
+        "Indoor Notice Boards"
+      ],
+      "category_ids": [
+        466,
+        540
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1299/images/3093/MOBILE_PINBOARD_BLUE__30135.1661841529.500.750.jpg?c=2",
+      "_category": "Cork Board & Pinboard"
+    },
+    {
+      "id": 1311,
+      "sku": "WBMOB1590",
+      "name": "Freestanding Whiteboard 1500x900mm Magnetic",
+      "price": 182.67,
+      "custom_url": "/freestanding-whiteboard-1500x900mm-magnetic/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 21,
+      "categories": [
+        "Magnetic Whiteboard"
+      ],
+      "category_ids": [
+        485
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1311/images/1976/WBMOB1590A__34217.1656378736.500.750.jpg?c=2",
+      "_category": "Magnetic Whiteboard"
+    },
+    {
+      "id": 1538,
+      "sku": "PSW100WF43",
+      "name": "ErgoDC Wall Pojector Screen 100\" 4:3",
+      "price": 167.32,
+      "custom_url": "/ergodc-wall-pojector-screen-100-4-3/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 9,
+      "categories": [
+        "Projector Screen"
+      ],
+      "category_ids": [
+        580
+      ],
+      "brand_id": 69,
+      "brand_name": "ERGO DC",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1538/images/5428/A__30278.1741845449.500.750.jpg?c=2",
+      "_category": "Projector Screen"
+    },
+    {
+      "id": 971,
+      "sku": "GBB1290A",
+      "name": "Glass Whiteboard 1200x900mm BLACK",
+      "price": 129.96,
+      "custom_url": "/glass-blackboard-for-sale/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 24,
+      "categories": [
+        "Glass Whiteboard"
+      ],
+      "category_ids": [
+        474
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/971/images/3156/GBB96__28840.1777855349.500.750.jpg?c=2",
+      "_category": "Glass Whiteboard"
+    },
+    {
+      "id": 955,
+      "sku": "DSMA4",
+      "name": "A4 Stainless Steel Floor Poster Display Stand",
+      "price": 107.92,
+      "custom_url": "/a4-stainless-steel-floor-poster-display-stand/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 0,
+      "categories": [
+        "Floor Poster Stand"
+      ],
+      "category_ids": [
+        473
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/955/images/2976/DS-MA4__11106.1777655084.500.750.jpg?c=2",
+      "_category": "Floor Poster Stand"
+    },
+    {
+      "id": 1043,
+      "sku": "CIG202",
+      "name": "Wall Mounted Ashtrays",
+      "price": 96.75,
+      "custom_url": "/wall-mounted-ashtrays/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 34,
+      "categories": [
+        "Outdoor Cigarette Bin"
+      ],
+      "category_ids": [
+        488
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1043/images/3030/dsadaw__95192.1777855376.500.750.jpg?c=2",
+      "_category": "Outdoor Cigarette Bin"
+    },
+    {
+      "id": 854,
+      "sku": "60101DL",
+      "name": "DL Menu Sign Holder Three Sided",
+      "price": 10.87,
+      "custom_url": "/dl-menu-sign-holder-three-sided/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 146,
+      "categories": [
+        "Acrylic Sign Holder"
+      ],
+      "category_ids": [
+        457
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/854/images/2520/60101DLA__31393.1776957433.500.750.jpg?c=2",
+      "_category": "Acrylic Sign Holder"
+    }
+  ],
+  "Nov30": [
+    {
+      "id": 1342,
+      "sku": "CABIN01BLA",
+      "name": "Mobile Pedestal Cabinet 3 Drawer",
+      "price": 200.15,
+      "custom_url": "/mobile-pedestal-cabinet-3-drawer/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 5,
+      "categories": [
+        "Mobile Pedestal"
+      ],
+      "category_ids": [
+        558
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1342/images/3098/A__30444.1670987521.500.750.jpg?c=2",
+      "_category": "Mobile Pedestal"
+    },
+    {
+      "id": 878,
+      "sku": "SNAPWB",
+      "name": "Outdoor A1 Poster Stand",
+      "price": 146.48,
+      "custom_url": "/outdoor-poster-stand-a1/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 27,
+      "categories": [
+        "Aframe Sign and Sandwich Board"
+      ],
+      "category_ids": [
+        460
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/878/images/2658/SNAPWB_AA__82739.1777866160.500.750.jpg?c=2",
+      "_category": "Aframe Sign and Sandwich Board"
+    },
+    {
+      "id": 1224,
+      "sku": "TVSCA55",
+      "name": "Floor TV Stand- Mobile",
+      "price": 116.39,
+      "custom_url": "/floor-tv-stand-mobile/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 27,
+      "categories": [
+        "Mobile TV Stand"
+      ],
+      "category_ids": [
+        538
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1224/images/10052/5_15__56557.1794793154.500.750.jpg?c=2",
+      "_category": "Mobile TV Stand"
+    },
+    {
+      "id": 1549,
+      "sku": "SNAPA0HD32BLACK",
+      "name": "A0 Heavy Duty Clip Frames Black 32mm",
+      "price": 65.23,
+      "custom_url": "/a0-heavy-duty-clip-frames-black-32mm/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 84,
+      "categories": [
+        "Snap Frames"
+      ],
+      "category_ids": [
+        505
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1549/images/5593/A0_BLA_clipped_rev_1__17900.1741845450.500.750.jpg?c=2",
+      "_category": "Snap Frames"
+    },
+    {
+      "id": 1229,
+      "sku": "",
+      "name": "Rope Queue Barriers Black",
+      "price": 60,
+      "custom_url": "/Black-rope-queue-barriers/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 873,
+      "categories": [
+        "Rope Barriers and Posts"
+      ],
+      "category_ids": [
+        501
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1229/images/5651/CROWNRBLA__02831__90835.1774602244.500.750.jpg?c=2",
+      "_category": "Rope Barriers and Posts"
+    },
+    {
+      "id": 1095,
+      "sku": "CROWYB",
+      "name": "Safety Retractable Barriers- Black and Yellow",
+      "price": 39.63,
+      "custom_url": "/safety-retractable-barriers-black-and-yellow/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 6,
+      "categories": [
+        "Retractable Barriers and Posts"
+      ],
+      "category_ids": [
+        499
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1095/images/8460/DSC00543_clipped_rev_1__405471__11069.1785049575.500.750.jpg?c=2",
+      "_category": "Retractable Barriers and Posts"
+    },
+    {
+      "id": 923,
+      "sku": "86111",
+      "name": "Large Suggestion Box or Ballot Box with A4 Header Clear",
+      "price": 38.4,
+      "custom_url": "/large-suggestion-box-or-ballot-box-with-a4-header-clear/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 65,
+      "categories": [
+        "Donation Box and Suggestion Box"
+      ],
+      "category_ids": [
+        469
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/923/images/2612/86111A__87930.1777863480.500.750.jpg?c=2",
+      "_category": "Donation Box and Suggestion Box"
+    },
+    {
+      "id": 1399,
+      "sku": "SSDDWBW",
+      "name": "ErgoDC Desktop Whiteboard",
+      "price": 35.84,
+      "custom_url": "/ergodc-desktop-whiteboard/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 6,
+      "categories": [
+        "Sit Stand Desk",
+        "Desk Accessories ",
+        "On Sale Now"
+      ],
+      "category_ids": [
+        541,
+        554,
+        579
+      ],
+      "brand_id": 69,
+      "brand_name": "ERGO DC",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1399/images/3893/A__59521.1682481679.500.750.jpg?c=2",
+      "_category": "Sit Stand Desk"
+    },
+    {
+      "id": 1393,
+      "sku": "SSDHPBLA",
+      "name": "ErgoDC Heated Mouse Pad- Black",
+      "price": 28.9,
+      "custom_url": "/ergodc-heated-mouse-pad-black/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 408,
+      "categories": [
+        "On Sale Now",
+        "Deals",
+        "Sit Stand Desk",
+        "Desk Accessories "
+      ],
+      "category_ids": [
+        579,
+        561,
+        541,
+        554
+      ],
+      "brand_id": 69,
+      "brand_name": "ERGO DC",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1393/images/3868/A__78235.1662694226.500.750.jpg?c=2",
+      "_category": "On Sale Now"
+    },
+    {
+      "id": 1168,
+      "sku": "OBHA5",
+      "name": "A5 Outdoor Brochure Holder Waterproof",
+      "price": 12.66,
+      "custom_url": "/a4-outdoor-brochure-holder-waterproof/",
+      "is_visible": true,
+      "availability": "available",
+      "inventory_level": 79,
+      "categories": [
+        "Wall Mounted Brochure Holders"
+      ],
+      "category_ids": [
+        459
+      ],
+      "brand_id": 90,
+      "brand_name": "Retail Display Direct",
+      "image_url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1168/images/2573/A5_outdoor_brochure_holder__41148.1777268826.500.750.JPG?c=2",
+      "_category": "Wall Mounted Brochure Holders"
+    }
+  ]
+}

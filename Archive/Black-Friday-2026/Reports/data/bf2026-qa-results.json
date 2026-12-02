@@ -1,0 +1,476 @@
+[
+ {
+  "key": "RDD-1121-EA",
+  "brand": "RDD",
+  "file": "Brands/RDD/Campaigns/Black-Friday-2026/Draft/RDD-BF2026-Nov21-EarlyAccess-Customers-REVISED.html",
+  "banner": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/2026-11-21/rdd-bf2026-2026-11-21-early-access-past-customers-email-1200.jpg",
+  "products": 20,
+  "issues": [],
+  "notes": [],
+  "bytes": 56727,
+  "urlCount": 74,
+  "desktop-700": {
+   "sw": 700,
+   "cw": 700,
+   "broken": [],
+   "hero": {
+    "w": 600,
+    "h": 338,
+    "nw": 1200,
+    "nh": 676
+   },
+   "height": 5175
+  },
+  "mobile-375": {
+   "sw": 375,
+   "cw": 375,
+   "broken": [],
+   "hero": {
+    "w": 375,
+    "h": 211,
+    "nw": 1200,
+    "nh": 676
+   },
+   "height": 7759
+  }
+ },
+ {
+  "key": "RDD-1121-PREVIEW",
+  "brand": "RDD",
+  "file": "Brands/RDD/Campaigns/Black-Friday-2026/Draft/RDD-BF2026-Nov21-Preview-Subscribers-REVISED.html",
+  "banner": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/2026-11-21/rdd-bf2026-2026-11-21-bf-preview-other-subscribers-email-1200.jpg",
+  "products": 20,
+  "issues": [],
+  "notes": [],
+  "bytes": 56832,
+  "urlCount": 74,
+  "desktop-700": {
+   "sw": 700,
+   "cw": 700,
+   "broken": [],
+   "hero": {
+    "w": 600,
+    "h": 338,
+    "nw": 1200,
+    "nh": 676
+   },
+   "height": 5355
+  },
+  "mobile-375": {
+   "sw": 375,
+   "cw": 375,
+   "broken": [],
+   "hero": {
+    "w": 375,
+    "h": 211,
+    "nw": 1200,
+    "nh": 676
+   },
+   "height": 7759
+  }
+ },
+ {
+  "key": "RDD-1124",
+  "brand": "RDD",
+  "file": "Brands/RDD/Campaigns/Black-Friday-2026/Draft/RDD-BF2026-Nov24-BFWeek-REVISED.html",
+  "banner": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/2026-11-24/rdd-bf2026-2026-11-24-main-bf-email-1200.jpg",
+  "products": 20,
+  "issues": [],
+  "notes": [],
+  "bytes": 56556,
+  "urlCount": 74,
+  "desktop-700": {
+   "sw": 700,
+   "cw": 700,
+   "broken": [],
+   "hero": {
+    "w": 600,
+    "h": 338,
+    "nw": 1200,
+    "nh": 675
+   },
+   "height": 5127
+  },
+  "mobile-375": {
+   "sw": 375,
+   "cw": 375,
+   "broken": [],
+   "hero": {
+    "w": 375,
+    "h": 211,
+    "nw": 1200,
+    "nh": 675
+   },
+   "height": 7671
+  }
+ },
+ {
+  "key": "RDD-1127",
+  "brand": "RDD",
+  "file": "Brands/RDD/Campaigns/Black-Friday-2026/Draft/RDD-BF2026-Nov27-BlackFriday-REVISED.html",
+  "banner": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/2026-11-27/rdd-bf2026-2026-11-27-bf-reminder-email-1200.jpg",
+  "products": 20,
+  "issues": [],
+  "notes": [],
+  "bytes": 56582,
+  "urlCount": 74,
+  "desktop-700": {
+   "sw": 700,
+   "cw": 700,
+   "broken": [],
+   "hero": {
+    "w": 600,
+    "h": 338,
+    "nw": 1200,
+    "nh": 675
+   },
+   "height": 5331
+  },
+  "mobile-375": {
+   "sw": 375,
+   "cw": 375,
+   "broken": [],
+   "hero": {
+    "w": 375,
+    "h": 211,
+    "nw": 1200,
+    "nh": 675
+   },
+   "height": 7736
+  }
+ },
+ {
+  "key": "RDD-1130",
+  "brand": "RDD",
+  "file": "Brands/RDD/Campaigns/Black-Friday-2026/Draft/RDD-BF2026-Nov30-CyberMonday-REVISED.html",
+  "banner": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/2026-11-30/rdd-bf2026-2026-11-30-cyber-monday-last-chance-email-1200.jpg",
+  "products": 20,
+  "issues": [],
+  "notes": [],
+  "bytes": 56613,
+  "urlCount": 74,
+  "desktop-700": {
+   "sw": 700,
+   "cw": 700,
+   "broken": [],
+   "hero": {
+    "w": 600,
+    "h": 338,
+    "nw": 1200,
+    "nh": 675
+   },
+   "height": 5187
+  },
+  "mobile-375": {
+   "sw": 375,
+   "cw": 375,
+   "broken": [],
+   "hero": {
+    "w": 375,
+    "h": 211,
+    "nw": 1200,
+    "nh": 675
+   },
+   "height": 7737
+  }
+ },
+ {
+  "key": "SS-1121-EA",
+  "brand": "SS",
+  "file": "Brands/SS/Campaigns/Black-Friday-2026/Draft/SS-BF2026-Nov21-REVISED.html",
+  "banner": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/2026-11-21/ss-bf2026-2026-11-21-early-access-past-customers-email-1200.jpg",
+  "products": 20,
+  "issues": [],
+  "notes": [],
+  "bytes": 66665,
+  "urlCount": 91,
+  "desktop-700": {
+   "sw": 700,
+   "cw": 700,
+   "broken": [],
+   "hero": {
+    "w": 600,
+    "h": 338,
+    "nw": 1200,
+    "nh": 675
+   },
+   "height": 5056
+  },
+  "mobile-375": {
+   "sw": 375,
+   "cw": 375,
+   "broken": [],
+   "hero": {
+    "w": 351,
+    "h": 197,
+    "nw": 1200,
+    "nh": 675
+   },
+   "height": 7695
+  }
+ },
+ {
+  "key": "SS-1121-PREVIEW",
+  "brand": "SS",
+  "file": "Brands/SS/Campaigns/Black-Friday-2026/Draft/SS-BF2026-Nov21-Preview-Subscribers-REVISED.html",
+  "banner": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/2026-11-21/ss-bf2026-2026-11-21-bf-preview-other-subscribers-email-1200.jpg",
+  "products": 20,
+  "issues": [],
+  "notes": [],
+  "bytes": 67204,
+  "urlCount": 91,
+  "desktop-700": {
+   "sw": 700,
+   "cw": 700,
+   "broken": [],
+   "hero": {
+    "w": 600,
+    "h": 338,
+    "nw": 1200,
+    "nh": 676
+   },
+   "height": 5003
+  },
+  "mobile-375": {
+   "sw": 375,
+   "cw": 375,
+   "broken": [],
+   "hero": {
+    "w": 351,
+    "h": 198,
+    "nw": 1200,
+    "nh": 676
+   },
+   "height": 7607
+  }
+ },
+ {
+  "key": "SS-1124",
+  "brand": "SS",
+  "file": "Brands/SS/Campaigns/Black-Friday-2026/Draft/SS-BF2026-Nov24-REVISED.html",
+  "banner": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/2026-11-24/ss-bf2026-2026-11-24-main-bf-email-1200.jpg",
+  "products": 20,
+  "issues": [],
+  "notes": [],
+  "bytes": 66691,
+  "urlCount": 91,
+  "desktop-700": {
+   "sw": 700,
+   "cw": 700,
+   "broken": [],
+   "hero": {
+    "w": 600,
+    "h": 338,
+    "nw": 1200,
+    "nh": 675
+   },
+   "height": 5011
+  },
+  "mobile-375": {
+   "sw": 375,
+   "cw": 375,
+   "broken": [],
+   "hero": {
+    "w": 351,
+    "h": 197,
+    "nw": 1200,
+    "nh": 675
+   },
+   "height": 7645
+  }
+ },
+ {
+  "key": "SS-1127",
+  "brand": "SS",
+  "file": "Brands/SS/Campaigns/Black-Friday-2026/Draft/SS-BF2026-Nov27-REVISED.html",
+  "banner": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/2026-11-27/ss-bf2026-2026-11-27-bf-reminder-email-1200.jpg",
+  "products": 20,
+  "issues": [],
+  "notes": [],
+  "bytes": 66843,
+  "urlCount": 91,
+  "desktop-700": {
+   "sw": 700,
+   "cw": 700,
+   "broken": [],
+   "hero": {
+    "w": 600,
+    "h": 338,
+    "nw": 1200,
+    "nh": 675
+   },
+   "height": 4980
+  },
+  "mobile-375": {
+   "sw": 375,
+   "cw": 375,
+   "broken": [],
+   "hero": {
+    "w": 351,
+    "h": 197,
+    "nw": 1200,
+    "nh": 675
+   },
+   "height": 7605
+  }
+ },
+ {
+  "key": "SS-1130",
+  "brand": "SS",
+  "file": "Brands/SS/Campaigns/Black-Friday-2026/Draft/SS-BF2026-Nov30-REVISED.html",
+  "banner": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/2026-11-30/ss-bf2026-2026-11-30-last-chance-email-1200.jpg",
+  "products": 20,
+  "issues": [],
+  "notes": [],
+  "bytes": 66943,
+  "urlCount": 91,
+  "desktop-700": {
+   "sw": 700,
+   "cw": 700,
+   "broken": [],
+   "hero": {
+    "w": 600,
+    "h": 338,
+    "nw": 1200,
+    "nh": 675
+   },
+   "height": 5034
+  },
+  "mobile-375": {
+   "sw": 375,
+   "cw": 375,
+   "broken": [],
+   "hero": {
+    "w": 351,
+    "h": 197,
+    "nw": 1200,
+    "nh": 675
+   },
+   "height": 7622
+  }
+ },
+ {
+  "key": "SC-1121-EA",
+  "brand": "SC",
+  "file": "Brands/SC/Campaigns/Black-Friday-2026/Draft/SC-BF2026-Nov21-EarlyAccess-PastCustomers-REVISED.html",
+  "banner": "https://ik.imagekit.io/5jjsemhse/sc/black-friday-2026/2026-11-21/sc-bf2026-2026-11-21-early-access-past-customers-email-1200.jpg",
+  "products": 20,
+  "issues": [],
+  "notes": [],
+  "bytes": 79008,
+  "urlCount": 92,
+  "desktop-700": {
+   "sw": 700,
+   "cw": 700,
+   "broken": [],
+   "hero": {
+    "w": 600,
+    "h": 338,
+    "nw": 1200,
+    "nh": 675
+   },
+   "height": 6122
+  },
+  "mobile-375": {
+   "sw": 375,
+   "cw": 375,
+   "broken": [],
+   "hero": {
+    "w": 375,
+    "h": 211,
+    "nw": 1200,
+    "nh": 675
+   },
+   "height": 10162
+  }
+ },
+ {
+  "key": "SC-1121-PREVIEW",
+  "brand": "SC",
+  "file": "Brands/SC/Campaigns/Black-Friday-2026/Draft/SC-BF2026-Nov21-GiftGuide-Preview-Subscribers-REVISED.html",
+  "banner": "https://ik.imagekit.io/5jjsemhse/sc/black-friday-2026/2026-11-21/sc-bf2026-2026-11-21-bf-preview-other-subscribers-email-1200.jpg",
+  "products": 20,
+  "issues": [],
+  "notes": [],
+  "bytes": 80858,
+  "urlCount": 92,
+  "desktop-700": {
+   "sw": 700,
+   "cw": 700,
+   "broken": [],
+   "hero": {
+    "w": 600,
+    "h": 338,
+    "nw": 1200,
+    "nh": 675
+   },
+   "height": 6273
+  },
+  "mobile-375": {
+   "sw": 375,
+   "cw": 375,
+   "broken": [],
+   "hero": {
+    "w": 375,
+    "h": 211,
+    "nw": 1200,
+    "nh": 675
+   },
+   "height": 10379
+  }
+ },
+ {
+  "key": "SC-1124",
+  "brand": "SC",
+  "file": "Brands/SC/Campaigns/Black-Friday-2026/Draft/SC-BF2026-Nov24-GiftGuide-BFWeek-REVISED.html",
+  "banner": null,
+  "products": 20,
+  "issues": [],
+  "notes": [
+   "HERO BANNER MISSING (no finalized banner supplied) - placeholder block present"
+  ],
+  "bytes": 78705,
+  "urlCount": 90,
+  "desktop-700": {
+   "sw": 700,
+   "cw": 700,
+   "broken": [],
+   "hero": null,
+   "height": 5958
+  },
+  "mobile-375": {
+   "sw": 375,
+   "cw": 375,
+   "broken": [],
+   "hero": null,
+   "height": 10135
+  }
+ },
+ {
+  "key": "SC-1130",
+  "brand": "SC",
+  "file": "Brands/SC/Campaigns/Black-Friday-2026/Draft/SC-BF2026-Nov30-GentleReminder-REVISED.html",
+  "banner": null,
+  "products": 20,
+  "issues": [],
+  "notes": [
+   "HERO BANNER MISSING (no finalized banner supplied) - placeholder block present"
+  ],
+  "bytes": 78954,
+  "urlCount": 90,
+  "desktop-700": {
+   "sw": 700,
+   "cw": 700,
+   "broken": [],
+   "hero": null,
+   "height": 5929
+  },
+  "mobile-375": {
+   "sw": 375,
+   "cw": 375,
+   "broken": [],
+   "hero": null,
+   "height": 10118
+  }
+ }
+]

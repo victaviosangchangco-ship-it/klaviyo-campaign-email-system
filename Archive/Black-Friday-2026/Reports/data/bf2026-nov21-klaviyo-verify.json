@@ -1,0 +1,235 @@
+[
+ {
+  "key": "RDD-EA",
+  "id": "01M7ETQAZH1FAFDPGK8C38Q744",
+  "name": "RDD-BF2026-EarlyAccess-Customers-v1 Email",
+  "status": "Draft",
+  "scheduled_at": null,
+  "included": [
+   "SrNMNT"
+  ],
+  "excluded": [
+   "XYFRUs"
+  ],
+  "subject": "Your Black Friday Early Access Is Live",
+  "preview": "Use RDDEARLY26 for 15% off eligible products, today and tomorrow only.",
+  "from": "Retail Display Direct <sales@retaildisplaydirect.com.au>",
+  "replyTo": "sales@retaildisplaydirect.com.au",
+  "messageId": "01M7ETQB0K13VB6MPNKH2FXSHB",
+  "templateId": "Tq2MYB",
+  "html": {
+   "bytes": 55710,
+   "banner": true,
+   "code": true,
+   "cards": 20,
+   "unsubscribe": true,
+   "privacy": true,
+   "comingSoon": false,
+   "draftText": false,
+   "freeGift": false,
+   "emDashVisible": false,
+   "localPaths": false,
+   "oldLocalDraftComment": false
+  },
+  "estimate": {
+   "available": true,
+   "count": 38102,
+   "status": "complete"
+  }
+ },
+ {
+  "key": "RDD-PREVIEW",
+  "id": "01M7ETQHN0G5HMAFB6ZSWBPSE1",
+  "name": "RDD-BF2026-EarlyAccess-Subscribers-v1 Email",
+  "status": "Draft",
+  "scheduled_at": null,
+  "included": [
+   "SgePwp"
+  ],
+  "excluded": [
+   "SrNMNT",
+   "XYFRUs"
+  ],
+  "subject": "Your Black Friday Preview",
+  "preview": "A first look at Black Friday. Your code RDDBF26 starts on 23 November.",
+  "from": "Retail Display Direct <sales@retaildisplaydirect.com.au>",
+  "replyTo": "sales@retaildisplaydirect.com.au",
+  "messageId": "01M7ETQHNPKEYXDB6TEZ5HK5Q8",
+  "templateId": "YnaaM6",
+  "html": {
+   "bytes": 55857,
+   "banner": true,
+   "code": true,
+   "cards": 20,
+   "unsubscribe": true,
+   "privacy": true,
+   "comingSoon": false,
+   "draftText": false,
+   "freeGift": false,
+   "emDashVisible": false,
+   "localPaths": false,
+   "oldLocalDraftComment": false
+  },
+  "estimate": {
+   "available": true,
+   "count": 1042,
+   "status": "complete"
+  }
+ },
+ {
+  "key": "SS-EA",
+  "id": "01M7XRVX95PF7QY8H1MZCT3T3C",
+  "name": "SS-BF2026-Nov21-EarlyAccess-Customers: Black Friday Early Access Is Open",
+  "status": "Draft",
+  "scheduled_at": null,
+  "included": [
+   "RUu7bA"
+  ],
+  "excluded": [
+   "RJ9SqN",
+   "SNbT7E"
+  ],
+  "subject": "Black Friday Early Access Is Open",
+  "preview": "Use SSEARLY26 for 15% off eligible products on 21 and 22 November.",
+  "from": "Safety Sector <sales@safetysector.com.au>",
+  "replyTo": "sales@safetysector.com.au",
+  "messageId": "01M7XRVX9GZ5KAEVG6PT9EVFPH",
+  "templateId": "Yk9aCz",
+  "html": {
+   "bytes": 65459,
+   "banner": true,
+   "code": true,
+   "cards": 20,
+   "unsubscribe": true,
+   "privacy": true,
+   "comingSoon": false,
+   "draftText": false,
+   "freeGift": false,
+   "emDashVisible": false,
+   "localPaths": false,
+   "oldLocalDraftComment": false
+  },
+  "estimate": {
+   "available": true,
+   "count": 8611,
+   "status": "complete"
+  }
+ },
+ {
+  "key": "SS-PREVIEW",
+  "id": "01M7XRWDEJ7SFF9CW18XJB6W4H",
+  "name": "SS-BF2026-Nov21-Preview-Subscribers: Black Friday Is Almost Here",
+  "status": "Draft",
+  "scheduled_at": null,
+  "included": [
+   "UuyeSE"
+  ],
+  "excluded": [
+   "RJ9SqN",
+   "RUu7bA",
+   "SNbT7E"
+  ],
+  "subject": "Black Friday Is Almost Here",
+  "preview": "Preview eligible products. Your SSBF26 code starts on 23 November.",
+  "from": "Safety Sector <sales@safetysector.com.au>",
+  "replyTo": "sales@safetysector.com.au",
+  "messageId": "01M7XRWDF0340079B5DGZDC3R4",
+  "templateId": "UaSBbR",
+  "html": {
+   "bytes": 66124,
+   "banner": true,
+   "code": true,
+   "cards": 20,
+   "unsubscribe": true,
+   "privacy": true,
+   "comingSoon": false,
+   "draftText": false,
+   "freeGift": false,
+   "emDashVisible": false,
+   "localPaths": false,
+   "oldLocalDraftComment": false
+  },
+  "estimate": {
+   "available": true,
+   "count": 8747,
+   "status": "complete"
+  }
+ },
+ {
+  "key": "SC-EA",
+  "id": "01M7XSFVBAATEKKTR2NE2CQS86",
+  "name": "SC November 21 Early Access - AUDIENCE PENDING",
+  "status": "Draft",
+  "scheduled_at": null,
+  "included": [
+   "Xy2wrD"
+  ],
+  "excluded": [
+   "Vy5qj7"
+  ],
+  "subject": "A Thank You: Early Access to Care Essentials",
+  "preview": "Use SCEARLY26 for 15% off eligible products on 21 and 22 November.",
+  "from": "SectorCare <sales@sectorcare.com.au>",
+  "replyTo": "sales@sectorcare.com.au",
+  "messageId": "01M7XSFVBS39QHECQ0GT0TZ99W",
+  "templateId": "VMdHTe",
+  "html": {
+   "bytes": 78631,
+   "banner": true,
+   "code": true,
+   "cards": 20,
+   "unsubscribe": true,
+   "privacy": true,
+   "comingSoon": false,
+   "draftText": false,
+   "freeGift": false,
+   "emDashVisible": false,
+   "localPaths": false,
+   "oldLocalDraftComment": false
+  },
+  "estimate": {
+   "available": false,
+   "count": null,
+   "status": "error",
+   "error": "Klaviyo resource not found (404) on GET /campaign-recipient-estimation-jobs/01M7XSFVBAATEKKTR2NE2CQS86/. — No results or results were out of date. Schedule a new estimation."
+  }
+ },
+ {
+  "key": "SC-PREVIEW",
+  "id": "01M7XRWZMTT281571Y45HEFGMY",
+  "name": "SC-BF2026-Nov21-GiftGuide-Preview-Subscribers: A Gentle Gift Guide Preview",
+  "status": "Draft",
+  "scheduled_at": null,
+  "included": [
+   "Vetxku"
+  ],
+  "excluded": [
+   "Vy5qj7"
+  ],
+  "subject": "A Gentle Gift Guide Preview",
+  "preview": "Browse gift ideas now. Your SCBF26 code starts on 23 November.",
+  "from": "SectorCare <sales@sectorcare.com.au>",
+  "replyTo": "sales@sectorcare.com.au",
+  "messageId": "01M7XRWZN6N3XDZ2V4SQAWZV2Y",
+  "templateId": "XysRmw",
+  "html": {
+   "bytes": 80460,
+   "banner": true,
+   "code": true,
+   "cards": 20,
+   "unsubscribe": true,
+   "privacy": true,
+   "comingSoon": false,
+   "draftText": false,
+   "freeGift": false,
+   "emDashVisible": false,
+   "localPaths": false,
+   "oldLocalDraftComment": false
+  },
+  "estimate": {
+   "available": true,
+   "count": 315,
+   "status": "complete"
+  }
+ }
+]

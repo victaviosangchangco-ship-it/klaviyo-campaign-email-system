@@ -1,0 +1,27 @@
+{
+ "at": "2026-11-24T00:07:14.205Z",
+ "results": [
+  {
+   "brand": "RDD",
+   "error": "Klaviyo denied access (403) on GET /campaign-messages/01M85E08MRQ9Y9SMN7RHAGYW91/relationships/template/. The key likely lacks a required scope (e.g. Accounts:Read). — Your API key is missing required scopes: campaigns:read, templates:read"
+  },
+  {
+   "brand": "SS",
+   "name": "SS-BF2026-Nov24-MainBF",
+   "draftId": "01M85E0NYKT1S9AXESFPJ15WNP",
+   "templateId": "QUZXVj",
+   "status": "Draft",
+   "verified": true,
+   "url": "https://www.klaviyo.com/campaign/01M85E0NYKT1S9AXESFPJ15WNP/wizard"
+  },
+  {
+   "brand": "SC",
+   "name": "SC-BF2026-Nov24-GiftGuide",
+   "draftId": "01M85E17FSCQ7FAX76YW2ZE0J2",
+   "templateId": "X2xbt9",
+   "status": "Draft",
+   "verified": true,
+   "url": "https://www.klaviyo.com/campaign/01M85E17FSCQ7FAX76YW2ZE0J2/wizard"
+  }
+ ]
+}

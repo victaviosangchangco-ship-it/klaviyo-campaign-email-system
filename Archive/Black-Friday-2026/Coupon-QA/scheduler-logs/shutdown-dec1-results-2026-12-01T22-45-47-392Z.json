@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-01T22:45:47.393Z",
+  "results": [
+    {
+      "code": "RDDBF26",
+      "promoId": 101,
+      "codeId": 94,
+      "previous": "ENABLED",
+      "final": "DISABLED",
+      "action": "DISABLED",
+      "uses": 5,
+      "max_uses": 0
+    },
+    {
+      "code": "SSBF26",
+      "promoId": 45,
+      "codeId": 74,
+      "previous": "ENABLED",
+      "final": "DISABLED",
+      "action": "DISABLED",
+      "uses": 0,
+      "max_uses": 0
+    },
+    {
+      "code": "SCBF26",
+      "promoId": 46,
+      "codeId": 73,
+      "previous": "ENABLED",
+      "final": "DISABLED",
+      "action": "DISABLED",
+      "uses": 1,
+      "max_uses": 0
+    }
+  ],
+  "guard": {
+    "rddPromo100": "ENABLED",
+    "sharedPromo47": "ENABLED"
+  }
+}

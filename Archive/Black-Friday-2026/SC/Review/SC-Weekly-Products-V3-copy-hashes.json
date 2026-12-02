@@ -1,0 +1,41 @@
+{
+  "copies": [
+    {
+      "path": "C:\\Users\\Win11\\Desktop\\Klaviyo Campaign Email System\\Brands\\SC\\Campaigns\\Black-Friday-2026\\Draft\\SC-2026-Weekly-Products-draft-v3.html",
+      "sha256": "4f849f3e0bbace11f31fab84e79e71b3d51e0d57a5c38661cff297c3fa5d7841",
+      "bytes": 91232
+    },
+    {
+      "path": "C:\\Users\\Win11\\Desktop\\FRG Black Friday Campaign Previews\\Revise\\SC-Weekly-Products-V3.html",
+      "sha256": "4f849f3e0bbace11f31fab84e79e71b3d51e0d57a5c38661cff297c3fa5d7841",
+      "bytes": 91232
+    },
+    {
+      "path": "C:\\Users\\Win11\\Desktop\\SC-Weekly-Products-V3.html",
+      "sha256": "4f849f3e0bbace11f31fab84e79e71b3d51e0d57a5c38661cff297c3fa5d7841",
+      "bytes": 91232
+    }
+  ],
+  "preservation": [
+    {
+      "path": "C:\\Users\\Win11\\Desktop\\Klaviyo Campaign Email System\\Brands\\SC\\Campaigns\\Black-Friday-2026\\Draft\\SC-BF2026-W45-Product-Discovery-draft-v5.html",
+      "sha256": "2b401e25702cde12d2d1cc83a8b09ad0e32024f9d5f50a8350aef1694dbbd326",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Win11\\Desktop\\FRG Black Friday Campaign Previews\\Revise\\SC-Weekly-Products-V2.html",
+      "sha256": "c50023a8be877cd366bf329773ec95b05fcdce8575040a4c655de4516beb33a7",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Win11\\Desktop\\SC-Weekly-Products-V2.html",
+      "sha256": "c50023a8be877cd366bf329773ec95b05fcdce8575040a4c655de4516beb33a7",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Win11\\Desktop\\Klaviyo Campaign Email System\\Brands\\SC\\Campaigns\\Black-Friday-2026\\Draft\\SC-Weekly-Products-V2.html",
+      "sha256": "c50023a8be877cd366bf329773ec95b05fcdce8575040a4c655de4516beb33a7",
+      "unchanged": true
+    }
+  ]
+}

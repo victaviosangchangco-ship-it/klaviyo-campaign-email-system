@@ -1,0 +1,146 @@
+[
+  {
+    "viewport": 600,
+    "documentScrollWidth": 600,
+    "documentHeight": 9990,
+    "horizontalOverflow": false,
+    "hero": {
+      "x": 0,
+      "y": 94.515625,
+      "width": 600,
+      "height": 200
+    },
+    "support": {
+      "x": 0,
+      "y": 8822.296875,
+      "width": 600,
+      "height": 200
+    },
+    "heroCta": {
+      "x": 165.859375,
+      "y": 483.53125,
+      "width": 268.265625,
+      "height": 48
+    },
+    "standaloneCta": {
+      "x": 156.46875,
+      "y": 8739.296875,
+      "width": 287.0625,
+      "height": 49
+    },
+    "productCards": 20,
+    "productImages": 20,
+    "ctaCount": 2,
+    "brokenImages": [],
+    "titleOverflow": 0,
+    "descOverflow": 0
+  },
+  {
+    "viewport": 414,
+    "documentScrollWidth": 414,
+    "documentHeight": 10283,
+    "horizontalOverflow": false,
+    "hero": {
+      "x": 0,
+      "y": 94.515625,
+      "width": 414,
+      "height": 138
+    },
+    "support": {
+      "x": 0,
+      "y": 9124.046875,
+      "width": 414,
+      "height": 138
+    },
+    "heroCta": {
+      "x": 72.859375,
+      "y": 421.53125,
+      "width": 268.265625,
+      "height": 48
+    },
+    "standaloneCta": {
+      "x": 63.46875,
+      "y": 9041.046875,
+      "width": 287.0625,
+      "height": 49
+    },
+    "productCards": 20,
+    "productImages": 20,
+    "ctaCount": 2,
+    "brokenImages": [],
+    "titleOverflow": 0,
+    "descOverflow": 0
+  },
+  {
+    "viewport": 375,
+    "documentScrollWidth": 375,
+    "documentHeight": 10312,
+    "horizontalOverflow": false,
+    "hero": {
+      "x": 0,
+      "y": 94.515625,
+      "width": 375,
+      "height": 125
+    },
+    "support": {
+      "x": 0,
+      "y": 9143.515625,
+      "width": 375,
+      "height": 125
+    },
+    "heroCta": {
+      "x": 53.359375,
+      "y": 441,
+      "width": 268.265625,
+      "height": 48
+    },
+    "standaloneCta": {
+      "x": 43.96875,
+      "y": 9060.515625,
+      "width": 287.0625,
+      "height": 49
+    },
+    "productCards": 20,
+    "productImages": 20,
+    "ctaCount": 2,
+    "brokenImages": [],
+    "titleOverflow": 0,
+    "descOverflow": 0
+  },
+  {
+    "viewport": 320,
+    "documentScrollWidth": 320,
+    "documentHeight": 10464,
+    "horizontalOverflow": false,
+    "hero": {
+      "x": 0,
+      "y": 94.515625,
+      "width": 320,
+      "height": 106.65625
+    },
+    "support": {
+      "x": 0,
+      "y": 9313.1875,
+      "width": 320,
+      "height": 106.65625
+    },
+    "heroCta": {
+      "x": 25.859375,
+      "y": 459.34375,
+      "width": 268.265625,
+      "height": 48
+    },
+    "standaloneCta": {
+      "x": 24,
+      "y": 9211.1875,
+      "width": 272,
+      "height": 68
+    },
+    "productCards": 20,
+    "productImages": 20,
+    "ctaCount": 2,
+    "brokenImages": [],
+    "titleOverflow": 0,
+    "descOverflow": 0
+  }
+]

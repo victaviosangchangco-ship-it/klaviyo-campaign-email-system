@@ -1,0 +1,465 @@
+{
+ "at": "2026-11-24T01:33:12.160Z",
+ "note": "Guest carts only; no orders; carts deleted. Public BF/Early codes only.",
+ "results": [
+  {
+   "brand": "RDD",
+   "test": "below $200, no code",
+   "sku": "A3 Portable Brochure Stand (ZZA3)",
+   "qty": 1,
+   "listSubtotal": 153.91,
+   "before": {
+    "base": 153.91,
+    "auto": 0,
+    "coupon": 0,
+    "cartAmount": 153.91,
+    "couponsApplied": [],
+    "subtotal": 153.91,
+    "taxTotal": 13.99,
+    "shipping": 0,
+    "grandTotal": 153.91,
+    "effectivePct": 0,
+    "discountAmountField": 0
+   },
+   "cartDeleted": true
+  },
+  {
+   "brand": "RDD",
+   "test": "above $200, no code",
+   "sku": "A3 Portable Brochure Stand (ZZA3)",
+   "qty": 2,
+   "listSubtotal": 307.82,
+   "before": {
+    "base": 307.82,
+    "auto": 10,
+    "coupon": 0,
+    "cartAmount": 297.82,
+    "couponsApplied": [],
+    "subtotal": 307.82,
+    "taxTotal": 27.07,
+    "shipping": 0,
+    "grandTotal": 297.82,
+    "effectivePct": 3.25,
+    "discountAmountField": 10
+   },
+   "cartDeleted": true
+  },
+  {
+   "brand": "RDD",
+   "test": "below $200 + BF code",
+   "sku": "A3 Portable Brochure Stand (ZZA3)",
+   "qty": 1,
+   "listSubtotal": 153.91,
+   "before": {
+    "base": 153.91,
+    "auto": 0,
+    "coupon": 0,
+    "cartAmount": 153.91,
+    "couponsApplied": [],
+    "subtotal": 153.91,
+    "taxTotal": 13.99,
+    "shipping": 0,
+    "grandTotal": 153.91,
+    "effectivePct": 0,
+    "discountAmountField": 0
+   },
+   "apply": {
+    "status": 200,
+    "accepted": true,
+    "message": null
+   },
+   "after": {
+    "base": 153.91,
+    "auto": 23.09,
+    "coupon": 23.09,
+    "cartAmount": 130.82,
+    "couponsApplied": [
+     "RDDBF26"
+    ],
+    "subtotal": 153.91,
+    "taxTotal": 11.89,
+    "shipping": 0,
+    "grandTotal": 130.82,
+    "effectivePct": 15,
+    "discountAmountField": 0
+   },
+   "removeStatus": 200,
+   "afterRemove": {
+    "base": 153.91,
+    "auto": 0,
+    "coupon": 0,
+    "cartAmount": 153.91,
+    "couponsApplied": [],
+    "subtotal": 153.91,
+    "taxTotal": 13.99,
+    "shipping": 0,
+    "grandTotal": 153.91,
+    "effectivePct": 0,
+    "discountAmountField": 0
+   },
+   "cartDeleted": true
+  },
+  {
+   "brand": "RDD",
+   "test": "above $200 + BF code",
+   "sku": "A3 Portable Brochure Stand (ZZA3)",
+   "qty": 2,
+   "listSubtotal": 307.82,
+   "before": {
+    "base": 307.82,
+    "auto": 10,
+    "coupon": 0,
+    "cartAmount": 297.82,
+    "couponsApplied": [],
+    "subtotal": 307.82,
+    "taxTotal": 27.07,
+    "shipping": 0,
+    "grandTotal": 297.82,
+    "effectivePct": 3.25,
+    "discountAmountField": 10
+   },
+   "apply": {
+    "status": 200,
+    "accepted": true,
+    "message": null
+   },
+   "after": {
+    "base": 307.82,
+    "auto": 54.67,
+    "coupon": 44.67,
+    "cartAmount": 253.15,
+    "couponsApplied": [
+     "RDDBF26"
+    ],
+    "subtotal": 307.82,
+    "taxTotal": 23.01,
+    "shipping": 0,
+    "grandTotal": 253.15,
+    "effectivePct": 17.76,
+    "discountAmountField": 10
+   },
+   "removeStatus": 200,
+   "afterRemove": {
+    "base": 307.82,
+    "auto": 10,
+    "coupon": 0,
+    "cartAmount": 297.82,
+    "couponsApplied": [],
+    "subtotal": 307.82,
+    "taxTotal": 27.07,
+    "shipping": 0,
+    "grandTotal": 297.82,
+    "effectivePct": 3.25,
+    "discountAmountField": 10
+   },
+   "cartDeleted": true
+  },
+  {
+   "brand": "RDD",
+   "test": "early-access code",
+   "code": "RDDEARLY26",
+   "status": 400,
+   "accepted": false
+  },
+  {
+   "brand": "SS",
+   "test": "below $500, no code",
+   "sku": "Robust Rubber Access Ramp (RKR5818)",
+   "qty": 3,
+   "listSubtotal": 423.24,
+   "before": {
+    "base": 423.24,
+    "auto": 0,
+    "coupon": 0,
+    "cartAmount": 423.24,
+    "couponsApplied": [],
+    "subtotal": 423.24,
+    "taxTotal": 38.48,
+    "shipping": 0,
+    "grandTotal": 423.24,
+    "effectivePct": 0,
+    "discountAmountField": 0
+   },
+   "cartDeleted": true
+  },
+  {
+   "brand": "SS",
+   "test": "above $500, no code",
+   "sku": "Robust Rubber Access Ramp (RKR5818)",
+   "qty": 4,
+   "listSubtotal": 564.32,
+   "before": {
+    "base": 564.32,
+    "auto": 30,
+    "coupon": 0,
+    "cartAmount": 534.32,
+    "couponsApplied": [],
+    "subtotal": 564.32,
+    "taxTotal": 48.57,
+    "shipping": 0,
+    "grandTotal": 534.32,
+    "effectivePct": 5.32,
+    "discountAmountField": 30
+   },
+   "cartDeleted": true
+  },
+  {
+   "brand": "SS",
+   "test": "below $500 + BF code",
+   "sku": "Robust Rubber Access Ramp (RKR5818)",
+   "qty": 3,
+   "listSubtotal": 423.24,
+   "before": {
+    "base": 423.24,
+    "auto": 0,
+    "coupon": 0,
+    "cartAmount": 423.24,
+    "couponsApplied": [],
+    "subtotal": 423.24,
+    "taxTotal": 38.48,
+    "shipping": 0,
+    "grandTotal": 423.24,
+    "effectivePct": 0,
+    "discountAmountField": 0
+   },
+   "apply": {
+    "status": 200,
+    "accepted": true,
+    "message": null
+   },
+   "after": {
+    "base": 423.24,
+    "auto": 63.49,
+    "coupon": 63.49,
+    "cartAmount": 359.75,
+    "couponsApplied": [
+     "SSBF26"
+    ],
+    "subtotal": 423.24,
+    "taxTotal": 32.7,
+    "shipping": 0,
+    "grandTotal": 359.75,
+    "effectivePct": 15,
+    "discountAmountField": 0
+   },
+   "removeStatus": 200,
+   "afterRemove": {
+    "base": 423.24,
+    "auto": 0,
+    "coupon": 0,
+    "cartAmount": 423.24,
+    "couponsApplied": [],
+    "subtotal": 423.24,
+    "taxTotal": 38.48,
+    "shipping": 0,
+    "grandTotal": 423.24,
+    "effectivePct": 0,
+    "discountAmountField": 0
+   },
+   "cartDeleted": true
+  },
+  {
+   "brand": "SS",
+   "test": "above $500 + BF code",
+   "sku": "Robust Rubber Access Ramp (RKR5818)",
+   "qty": 4,
+   "listSubtotal": 564.32,
+   "before": {
+    "base": 564.32,
+    "auto": 30,
+    "coupon": 0,
+    "cartAmount": 534.32,
+    "couponsApplied": [],
+    "subtotal": 564.32,
+    "taxTotal": 48.57,
+    "shipping": 0,
+    "grandTotal": 534.32,
+    "effectivePct": 5.32,
+    "discountAmountField": 30
+   },
+   "apply": {
+    "status": 400,
+    "accepted": false,
+    "message": "Invalid coupon"
+   },
+   "after": {
+    "base": 564.32,
+    "auto": 30,
+    "coupon": 0,
+    "cartAmount": 534.32,
+    "couponsApplied": [],
+    "subtotal": 564.32,
+    "taxTotal": 48.57,
+    "shipping": 0,
+    "grandTotal": 534.32,
+    "effectivePct": 5.32,
+    "discountAmountField": 30
+   },
+   "cartDeleted": true
+  },
+  {
+   "brand": "SS",
+   "test": "early-access code",
+   "code": "SSEARLY26",
+   "status": 400,
+   "accepted": false
+  },
+  {
+   "brand": "SS",
+   "test": "other brand code",
+   "code": "SCBF26",
+   "status": 400,
+   "accepted": false
+  },
+  {
+   "brand": "SC",
+   "test": "below $500, no code",
+   "sku": "Heavy Duty Transfer Bath Bench (SBAL02HDSSIL)",
+   "qty": 7,
+   "listSubtotal": 472.5,
+   "before": {
+    "base": 472.5,
+    "auto": 0,
+    "coupon": 0,
+    "cartAmount": 472.5,
+    "couponsApplied": [],
+    "subtotal": 472.5,
+    "taxTotal": 0,
+    "shipping": 0,
+    "grandTotal": 472.5,
+    "effectivePct": 0,
+    "discountAmountField": 0
+   },
+   "cartDeleted": true
+  },
+  {
+   "brand": "SC",
+   "test": "above $500, no code",
+   "sku": "Heavy Duty Transfer Bath Bench (SBAL02HDSSIL)",
+   "qty": 8,
+   "listSubtotal": 540,
+   "before": {
+    "base": 540,
+    "auto": 30,
+    "coupon": 0,
+    "cartAmount": 510,
+    "couponsApplied": [],
+    "subtotal": 540,
+    "taxTotal": 0,
+    "shipping": 0,
+    "grandTotal": 510,
+    "effectivePct": 5.56,
+    "discountAmountField": 30
+   },
+   "cartDeleted": true
+  },
+  {
+   "brand": "SC",
+   "test": "below $500 + BF code",
+   "sku": "Heavy Duty Transfer Bath Bench (SBAL02HDSSIL)",
+   "qty": 7,
+   "listSubtotal": 472.5,
+   "before": {
+    "base": 472.5,
+    "auto": 0,
+    "coupon": 0,
+    "cartAmount": 472.5,
+    "couponsApplied": [],
+    "subtotal": 472.5,
+    "taxTotal": 0,
+    "shipping": 0,
+    "grandTotal": 472.5,
+    "effectivePct": 0,
+    "discountAmountField": 0
+   },
+   "apply": {
+    "status": 200,
+    "accepted": true,
+    "message": null
+   },
+   "after": {
+    "base": 472.5,
+    "auto": 70.88,
+    "coupon": 70.88,
+    "cartAmount": 401.62,
+    "couponsApplied": [
+     "SCBF26"
+    ],
+    "subtotal": 472.5,
+    "taxTotal": 0,
+    "shipping": 0,
+    "grandTotal": 401.62,
+    "effectivePct": 15,
+    "discountAmountField": 0
+   },
+   "removeStatus": 200,
+   "afterRemove": {
+    "base": 472.5,
+    "auto": 0,
+    "coupon": 0,
+    "cartAmount": 472.5,
+    "couponsApplied": [],
+    "subtotal": 472.5,
+    "taxTotal": 0,
+    "shipping": 0,
+    "grandTotal": 472.5,
+    "effectivePct": 0,
+    "discountAmountField": 0
+   },
+   "cartDeleted": true
+  },
+  {
+   "brand": "SC",
+   "test": "above $500 + BF code",
+   "sku": "Heavy Duty Transfer Bath Bench (SBAL02HDSSIL)",
+   "qty": 8,
+   "listSubtotal": 540,
+   "before": {
+    "base": 540,
+    "auto": 30,
+    "coupon": 0,
+    "cartAmount": 510,
+    "couponsApplied": [],
+    "subtotal": 540,
+    "taxTotal": 0,
+    "shipping": 0,
+    "grandTotal": 510,
+    "effectivePct": 5.56,
+    "discountAmountField": 30
+   },
+   "apply": {
+    "status": 400,
+    "accepted": false,
+    "message": "Invalid coupon"
+   },
+   "after": {
+    "base": 540,
+    "auto": 30,
+    "coupon": 0,
+    "cartAmount": 510,
+    "couponsApplied": [],
+    "subtotal": 540,
+    "taxTotal": 0,
+    "shipping": 0,
+    "grandTotal": 510,
+    "effectivePct": 5.56,
+    "discountAmountField": 30
+   },
+   "cartDeleted": true
+  },
+  {
+   "brand": "SC",
+   "test": "early-access code",
+   "code": "SCEARLY26",
+   "status": 400,
+   "accepted": false
+  },
+  {
+   "brand": "SC",
+   "test": "other brand code",
+   "code": "SSBF26",
+   "status": 400,
+   "accepted": false
+  }
+ ]
+}

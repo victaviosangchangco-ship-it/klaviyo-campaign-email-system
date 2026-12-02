@@ -1,0 +1,60 @@
+{
+ "at": "2026-11-21T01:36:57.771Z",
+ "dry": false,
+ "results": [
+  {
+   "key": "SS-EA",
+   "brand": "SS",
+   "draftId": "01M7XRVX95PF7QY8H1MZCT3T3C",
+   "verified": true,
+   "name": "SS-BF2026-Nov21-EarlyAccess-Customers: Black Friday Early Access Is Open",
+   "url": "https://www.klaviyo.com/campaign/01M7XRVX95PF7QY8H1MZCT3T3C/wizard"
+  },
+  {
+   "key": "SS-PREVIEW",
+   "brand": "SS",
+   "draftId": "01M7XRWDEJ7SFF9CW18XJB6W4H",
+   "verified": true,
+   "name": "SS-BF2026-Nov21-Preview-Subscribers: Black Friday Is Almost Here",
+   "url": "https://www.klaviyo.com/campaign/01M7XRWDEJ7SFF9CW18XJB6W4H/wizard"
+  },
+  {
+   "key": "SC-PREVIEW",
+   "brand": "SC",
+   "draftId": "01M7XRWZMTT281571Y45HEFGMY",
+   "verified": true,
+   "name": "SC-BF2026-Nov21-GiftGuide-Preview-Subscribers: A Gentle Gift Guide Preview",
+   "url": "https://www.klaviyo.com/campaign/01M7XRWZMTT281571Y45HEFGMY/wizard"
+  },
+  {
+   "key": "SC-EA",
+   "brand": "SC",
+   "draftId": "01M7XSFVBAATEKKTR2NE2CQS86",
+   "verified": true,
+   "name": "SC November 21 Early Access - AUDIENCE PENDING",
+   "url": "https://www.klaviyo.com/campaign/01M7XSFVBAATEKKTR2NE2CQS86/wizard"
+  },
+  {
+   "key": "RDD-EA",
+   "brand": "RDD",
+   "draftId": "01M7XVWTB4CR9F9P1X81BKNQBK",
+   "messageId": "01M7XVWTEEMD71H9QA8WNQX2WR",
+   "verified": true,
+   "name": "RDD-BF2026-Nov21-EarlyAccess-PastCustomers",
+   "templateId": "Wzh2Z8",
+   "url": "https://www.klaviyo.com/campaign/01M7XVWTB4CR9F9P1X81BKNQBK/wizard",
+   "note": "recreated 2026-11-21 after user deleted originals; verified via MCP"
+  },
+  {
+   "key": "RDD-PREVIEW",
+   "brand": "RDD",
+   "draftId": "01M7XVZEVM2JJG84DX8E19EJ8J",
+   "messageId": "01M7XVZEZ3GNZC7CYVDM4KQ8G1",
+   "verified": true,
+   "name": "RDD-BF2026-Nov21-Preview-OtherSubscribers-AUDIENCE-PENDING",
+   "templateId": "Yy9Vh7",
+   "url": "https://www.klaviyo.com/campaign/01M7XVZEVM2JJG84DX8E19EJ8J/wizard",
+   "note": "recreated 2026-11-21 after user deleted originals; verified via MCP"
+  }
+ ]
+}

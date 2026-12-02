@@ -1,0 +1,55 @@
+{
+  "id": "01M8JZ5670BBDXSCFSCG5E3VMW",
+  "name": "SS | Cyber Monday Last Chance | 30 Nov 2026",
+  "status": "Draft",
+  "audiences": {
+    "included": [
+      "Tdv6tq",
+      "Y6Axmi"
+    ],
+    "excluded": [
+      "RJ9SqN",
+      "SNbT7E"
+    ]
+  },
+  "send_options": {
+    "use_smart_sending": true,
+    "ignore_unsubscribes": false
+  },
+  "tracking_options": {
+    "add_tracking_params": true,
+    "custom_tracking_params": [],
+    "is_tracking_clicks": true,
+    "is_tracking_opens": true
+  },
+  "send_strategy": {
+    "method": "static",
+    "options_static": {
+      "datetime": "2026-11-29T06:16:26.041620+00:00",
+      "is_local": false,
+      "send_past_recipients_immediately": null
+    },
+    "options_throttled": null,
+    "options_sto": null
+  },
+  "scheduled_at": null,
+  "send_time": null,
+  "messageId": "01M8JZ567C58MFZN457QYTYX6F",
+  "messageAttrs": {
+    "label": "SS | Cyber Monday Last Chance | 30 Nov 2026",
+    "channel": "email",
+    "content": {
+      "subject": "Final Chance! Save 15% on Eligible Safety Products",
+      "preview_text": "Explore our latest safety picks before the offer ends tomorrow.",
+      "from_email": "hello@safetysector.com.au",
+      "from_label": "Safety Sector",
+      "reply_to_email": null,
+      "cc_email": null,
+      "bcc_email": null
+    },
+    "send_times": [],
+    "render_options": null,
+    "created_at": "2026-11-29T06:16:25.583006+00:00",
+    "updated_at": "2026-11-29T06:16:26.121171+00:00"
+  }
+}

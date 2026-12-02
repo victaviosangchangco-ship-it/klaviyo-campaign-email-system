@@ -340,8 +340,59 @@ campaign-generation context.
 | `Standards/gif-contract.md` | GIF campaigns only |
 | `Standards/navigation-contract.md` | When nav is requested |
 
+## 17. Repository Housekeeping (permanent)
+
+Added 2026-12-02 after the first full post-Black-Friday repository maintenance pass
+(`Repository-Maintenance-Report-2026-12-02.md`, `Archive/ARCHIVE-INDEX.md`).
+
+- **Keep the active workspace clean and campaign-focused.** A completed project hub (e.g. a
+  concluded seasonal event's planning/build/reports folder) does not stay at the repo root
+  once its promotional period ends — archive it as a unit under `Archive/<Project-Name>/`,
+  preserving its internal structure rather than flattening it.
+- **Archive completed campaign files after their promotional period**, once send, verification,
+  and shutdown/wind-down steps are confirmed. Preserve final approved versions distinctly from
+  historical revisions in the archive manifest.
+- **Never delete historical records.** Moving superseded drafts or completed campaign material
+  out of the repository entirely (e.g. to a personal/local folder outside git) is not archiving —
+  it breaks the in-repo historical trail. If material must leave the active tree, it goes to
+  `Archive/` inside this repository, git-tracked, with a manifest entry — never to an external
+  folder as the only remaining copy. See `Archive/ARCHIVE-INDEX.md` for the current manifest
+  and `Archive/Black-Friday-2026/` for a worked example.
+  - 2026-12-02 finding: a prior (never-committed) cleanup pass on 2026-11-09 moved ~112 superseded
+    draft HTML files out of the repo into a personal `Documents/` folder instead of `Archive/`,
+    leaving the working tree showing them as deleted with no in-repo archive trail. This was left
+    unresolved (flagged, not silently committed or restored) pending an explicit decision — restore
+    from the external backup into `Archive/` (preferred) or approve the deletion outright. Do not
+    repeat this pattern: always archive within the repo.
+- **Keep unrelated projects outside this repository.** Housekeeping for the Klaviyo Campaign
+  Email System never touches the separate Klaviyo Flows Automation System or other repositories.
+- **Maintain consistent brand, date and version naming conventions** (§10) when archiving, not
+  just when generating new campaigns.
+- **Avoid unnecessary duplicate files** (e.g. redundant exports/snapshots of the same report at
+  the repo root) — consolidate into the relevant `Reports/` or `Archive/` location instead.
+- **Review dependencies before moving files.** Before archiving anything, check whether a script,
+  test, or generation path reads it (calendar exports, draft-version indices, hero resolvers,
+  component includes). If a file's relevance or live dependency is uncertain, retain it in place
+  and flag it for review rather than moving or deleting it.
+- **Update relevant project documentation after significant changes** — including this file,
+  when a housekeeping pass changes where something canonical now lives.
+- **Perform repository housekeeping before major GitHub updates**, and **perform the standard
+  security validation (§6A, credential/secret scan, `.gitignore` coverage check) before every
+  commit and push** — not only during a dedicated housekeeping pass.
+- **Never expose credentials, API tokens, or customer information** during housekeeping, including
+  inside archived reports, manifests, or completion summaries — redact as `<REDACTED>` per §6A.
+- **Do not modify live production systems (Klaviyo, BigCommerce, ImageKit-hosted assets) during
+  repository housekeeping.** Housekeeping is a local/git-only operation unless a task explicitly
+  authorizes a production write.
+- **A blocked or ambiguous destructive action during housekeeping is a hard stop**, same as §6
+  rule 12 — flag it in the maintenance report rather than guessing or silently proceeding.
+
 ---
 
 _Refactored 2026-09-17 from 2,170-line monolith to lean router. Full legacy preserved in
 `Archive/CLAUDE-LEGACY.md`. Zero knowledge deleted — redistributed to runtime contracts and
 canonical standard homes. 332/332 tests pass before and after._
+
+_§17 (Repository Housekeeping) added 2026-12-02 after the first full post-Black-Friday
+maintenance pass. See `Archive/ARCHIVE-INDEX.md` for the archive manifest and
+`Repository-Maintenance-Report-2026-12-02.md` for the full report._

@@ -1,0 +1,787 @@
+{
+ "at": "2026-11-25T01:25:45.835Z",
+ "note": "Guest carts only; no orders; carts deleted. Amounts exclude shipping; GST is included in AU prices.",
+ "results": [
+  {
+   "id": "RDD-1",
+   "brand": "RDD",
+   "desc": "below $200",
+   "items": "1010x1",
+   "lines": [
+    {
+     "pid": 1010,
+     "qty": 1,
+     "unit": 153.91,
+     "eligibleForCode": true
+    }
+   ],
+   "listTotal": 153.91,
+   "eligibleSubtotal": 153.91,
+   "coupon15": 23.09,
+   "before": {
+    "base": 153.91,
+    "totalDisc": 0,
+    "coupon": 0,
+    "auto": 0,
+    "cartAmount": 153.91,
+    "grand": 153.91,
+    "tax": 13.99,
+    "ship": 0,
+    "coupons": []
+   },
+   "accepted": true,
+   "applyMsg": null,
+   "after": {
+    "base": 153.91,
+    "totalDisc": 23.09,
+    "coupon": 23.09,
+    "auto": 0,
+    "cartAmount": 130.82,
+    "grand": 130.82,
+    "tax": 11.89,
+    "ship": 0,
+    "coupons": [
+     "RDDBF26"
+    ]
+   },
+   "removeStatus": 200,
+   "afterRemove": {
+    "base": 153.91,
+    "totalDisc": 0,
+    "coupon": 0,
+    "auto": 0,
+    "cartAmount": 153.91,
+    "grand": 153.91,
+    "tax": 13.99,
+    "ship": 0,
+    "coupons": []
+   },
+   "cartDeleted": true,
+   "offerCheck": "PASS",
+   "expectedWithCode": 23.09,
+   "codeVerdict": "PASS",
+   "removeVerdict": "PASS (automatic restored)",
+   "effectivePct": 15
+  },
+  {
+   "id": "RDD-2",
+   "brand": "RDD",
+   "desc": "above $200",
+   "items": "1010x2",
+   "lines": [
+    {
+     "pid": 1010,
+     "qty": 2,
+     "unit": 153.91,
+     "eligibleForCode": true
+    }
+   ],
+   "listTotal": 307.82,
+   "eligibleSubtotal": 307.82,
+   "coupon15": 46.17,
+   "before": {
+    "base": 307.82,
+    "totalDisc": 10,
+    "coupon": 0,
+    "auto": 10,
+    "cartAmount": 297.82,
+    "grand": 297.82,
+    "tax": 27.07,
+    "ship": 0,
+    "coupons": []
+   },
+   "accepted": true,
+   "applyMsg": null,
+   "after": {
+    "base": 307.82,
+    "totalDisc": 54.67,
+    "coupon": 44.67,
+    "auto": 10,
+    "cartAmount": 253.15,
+    "grand": 253.15,
+    "tax": 23.01,
+    "ship": 0,
+    "coupons": [
+     "RDDBF26"
+    ]
+   },
+   "removeStatus": 200,
+   "afterRemove": {
+    "base": 307.82,
+    "totalDisc": 10,
+    "coupon": 0,
+    "auto": 10,
+    "cartAmount": 297.82,
+    "grand": 297.82,
+    "tax": 27.07,
+    "ship": 0,
+    "coupons": []
+   },
+   "cartDeleted": true,
+   "offerCheck": "PASS",
+   "expectedWithCode": 46.17,
+   "codeVerdict": "FAIL (stacking: total discount 54.67 > 46.17)",
+   "removeVerdict": "PASS (automatic restored)",
+   "effectivePct": 17.76
+  },
+  {
+   "id": "RDD-3",
+   "brand": "RDD",
+   "desc": "desk (promo 97 gifts) + eligible stand",
+   "items": "1010x1+1228x1",
+   "lines": [
+    {
+     "pid": 1010,
+     "qty": 1,
+     "unit": 153.91,
+     "eligibleForCode": true
+    },
+    {
+     "pid": 1228,
+     "qty": 1,
+     "unit": 399,
+     "eligibleForCode": false
+    }
+   ],
+   "listTotal": 552.91,
+   "eligibleSubtotal": 153.91,
+   "coupon15": 23.09,
+   "before": {
+    "base": 552.91,
+    "totalDisc": 10,
+    "coupon": 0,
+    "auto": 10,
+    "cartAmount": 542.91,
+    "grand": 542.91,
+    "tax": 49.36,
+    "ship": 0,
+    "coupons": []
+   },
+   "accepted": true,
+   "applyMsg": null,
+   "after": {
+    "base": 552.91,
+    "totalDisc": 32.67,
+    "coupon": 22.67,
+    "auto": 10,
+    "cartAmount": 520.24,
+    "grand": 520.24,
+    "tax": 47.3,
+    "ship": 0,
+    "coupons": [
+     "RDDBF26"
+    ]
+   },
+   "removeStatus": 200,
+   "afterRemove": {
+    "base": 552.91,
+    "totalDisc": 10,
+    "coupon": 0,
+    "auto": 10,
+    "cartAmount": 542.91,
+    "grand": 542.91,
+    "tax": 49.36,
+    "ship": 0,
+    "coupons": []
+   },
+   "cartDeleted": true,
+   "offerCheck": "recorded (10)",
+   "expectedWithCode": 23.09,
+   "codeVerdict": "FAIL (stacking: total discount 32.67 > 23.09)",
+   "removeVerdict": "PASS (automatic restored)",
+   "effectivePct": 5.91
+  },
+  {
+   "id": "RDD-4",
+   "brand": "RDD",
+   "desc": "sign-frame trigger (promos 98/99) + eligible stand",
+   "items": "1010x1+1088x1+1098x1",
+   "lines": [
+    {
+     "pid": 1010,
+     "qty": 1,
+     "unit": 153.91,
+     "eligibleForCode": true
+    }
+   ],
+   "error": "product 1088 not purchasable on this storefront: 422 {\"title\":\"Not enough stock\",\"type\":\"about:blank\",\"status\":422,\"detail\":\"Item (d5d1c1d0-b175-4b1c-9bf1-09435246dfed) Blac"
+  },
+  {
+   "id": "SS-1",
+   "brand": "SS",
+   "desc": "below $500",
+   "items": "710x3",
+   "lines": [
+    {
+     "pid": 710,
+     "qty": 3,
+     "unit": 141.08,
+     "eligibleForCode": true
+    }
+   ],
+   "listTotal": 423.24,
+   "eligibleSubtotal": 423.24,
+   "coupon15": 63.49,
+   "before": {
+    "base": 423.24,
+    "totalDisc": 0,
+    "coupon": 0,
+    "auto": 0,
+    "cartAmount": 423.24,
+    "grand": 423.24,
+    "tax": 38.48,
+    "ship": 0,
+    "coupons": []
+   },
+   "accepted": true,
+   "applyMsg": null,
+   "after": {
+    "base": 423.24,
+    "totalDisc": 63.49,
+    "coupon": 63.49,
+    "auto": 0,
+    "cartAmount": 359.75,
+    "grand": 359.75,
+    "tax": 32.7,
+    "ship": 0,
+    "coupons": [
+     "SSBF26"
+    ]
+   },
+   "removeStatus": 200,
+   "afterRemove": {
+    "base": 423.24,
+    "totalDisc": 0,
+    "coupon": 0,
+    "auto": 0,
+    "cartAmount": 423.24,
+    "grand": 423.24,
+    "tax": 38.48,
+    "ship": 0,
+    "coupons": []
+   },
+   "cartDeleted": true,
+   "offerCheck": "PASS",
+   "expectedWithCode": 63.49,
+   "codeVerdict": "PASS",
+   "removeVerdict": "PASS (automatic restored)",
+   "effectivePct": 15
+  },
+  {
+   "id": "SS-2",
+   "brand": "SS",
+   "desc": "above $500",
+   "items": "710x4",
+   "lines": [
+    {
+     "pid": 710,
+     "qty": 4,
+     "unit": 141.08,
+     "eligibleForCode": true
+    }
+   ],
+   "listTotal": 564.32,
+   "eligibleSubtotal": 564.32,
+   "coupon15": 84.65,
+   "before": {
+    "base": 564.32,
+    "totalDisc": 30,
+    "coupon": 0,
+    "auto": 30,
+    "cartAmount": 534.32,
+    "grand": 534.32,
+    "tax": 48.57,
+    "ship": 0,
+    "coupons": []
+   },
+   "accepted": false,
+   "applyMsg": "Invalid coupon",
+   "after": {
+    "base": 564.32,
+    "totalDisc": 30,
+    "coupon": 0,
+    "auto": 30,
+    "cartAmount": 534.32,
+    "grand": 534.32,
+    "tax": 48.57,
+    "ship": 0,
+    "coupons": []
+   },
+   "cartDeleted": true,
+   "offerCheck": "PASS",
+   "expectedWithCode": 84.65,
+   "codeVerdict": "FAIL (code rejected although BF 84.65 > automatic 30)",
+   "removeVerdict": "n/a (code not applied)",
+   "effectivePct": 5.32
+  },
+  {
+   "id": "SS-3",
+   "brand": "SS",
+   "desc": "mixed: eligible $282 + excluded $337 (BF 15% > $30)",
+   "items": "710x2+932x5",
+   "lines": [
+    {
+     "pid": 710,
+     "qty": 2,
+     "unit": 141.08,
+     "eligibleForCode": true
+    },
+    {
+     "pid": 932,
+     "qty": 5,
+     "unit": 67.5,
+     "eligibleForCode": false
+    }
+   ],
+   "listTotal": 619.66,
+   "eligibleSubtotal": 282.16,
+   "coupon15": 42.32,
+   "before": {
+    "base": 619.66,
+    "totalDisc": 30,
+    "coupon": 0,
+    "auto": 30,
+    "cartAmount": 589.66,
+    "grand": 589.66,
+    "tax": 24.41,
+    "ship": 0,
+    "coupons": []
+   },
+   "accepted": false,
+   "applyMsg": "Invalid coupon",
+   "after": {
+    "base": 619.66,
+    "totalDisc": 30,
+    "coupon": 0,
+    "auto": 30,
+    "cartAmount": 589.66,
+    "grand": 589.66,
+    "tax": 24.41,
+    "ship": 0,
+    "coupons": []
+   },
+   "cartDeleted": true,
+   "offerCheck": "PASS",
+   "expectedWithCode": 42.32,
+   "codeVerdict": "FAIL (code rejected although BF 42.32 > automatic 30)",
+   "removeVerdict": "n/a (code not applied)",
+   "effectivePct": 4.84
+  },
+  {
+   "id": "SS-4",
+   "brand": "SS",
+   "desc": "mixed: eligible $141 + excluded $473 (BF 15% < $30)",
+   "items": "710x1+932x7",
+   "lines": [
+    {
+     "pid": 710,
+     "qty": 1,
+     "unit": 141.08,
+     "eligibleForCode": true
+    },
+    {
+     "pid": 932,
+     "qty": 7,
+     "unit": 67.5,
+     "eligibleForCode": false
+    }
+   ],
+   "listTotal": 613.58,
+   "eligibleSubtotal": 141.08,
+   "coupon15": 21.16,
+   "before": {
+    "base": 613.58,
+    "totalDisc": 30,
+    "coupon": 0,
+    "auto": 30,
+    "cartAmount": 583.58,
+    "grand": 583.58,
+    "tax": 12.2,
+    "ship": 0,
+    "coupons": []
+   },
+   "accepted": false,
+   "applyMsg": "Invalid coupon",
+   "after": {
+    "base": 613.58,
+    "totalDisc": 30,
+    "coupon": 0,
+    "auto": 30,
+    "cartAmount": 583.58,
+    "grand": 583.58,
+    "tax": 12.2,
+    "ship": 0,
+    "coupons": []
+   },
+   "cartDeleted": true,
+   "offerCheck": "PASS",
+   "expectedWithCode": 30,
+   "codeVerdict": "LIMITATION (code rejected; customer keeps higher automatic 30 vs BF 21.16; no stacking)",
+   "removeVerdict": "n/a (code not applied)",
+   "effectivePct": 4.89
+  },
+  {
+   "id": "SC-1",
+   "brand": "SC",
+   "desc": "below $500",
+   "items": "932x7",
+   "lines": [
+    {
+     "pid": 932,
+     "qty": 7,
+     "unit": 67.5,
+     "eligibleForCode": true
+    }
+   ],
+   "listTotal": 472.5,
+   "eligibleSubtotal": 472.5,
+   "coupon15": 70.88,
+   "before": {
+    "base": 472.5,
+    "totalDisc": 0,
+    "coupon": 0,
+    "auto": 0,
+    "cartAmount": 472.5,
+    "grand": 472.5,
+    "tax": 0,
+    "ship": 0,
+    "coupons": []
+   },
+   "accepted": true,
+   "applyMsg": null,
+   "after": {
+    "base": 472.5,
+    "totalDisc": 70.88,
+    "coupon": 70.88,
+    "auto": 0,
+    "cartAmount": 401.62,
+    "grand": 401.62,
+    "tax": 0,
+    "ship": 0,
+    "coupons": [
+     "SCBF26"
+    ]
+   },
+   "removeStatus": 200,
+   "afterRemove": {
+    "base": 472.5,
+    "totalDisc": 0,
+    "coupon": 0,
+    "auto": 0,
+    "cartAmount": 472.5,
+    "grand": 472.5,
+    "tax": 0,
+    "ship": 0,
+    "coupons": []
+   },
+   "cartDeleted": true,
+   "offerCheck": "PASS",
+   "expectedWithCode": 70.88,
+   "codeVerdict": "PASS",
+   "removeVerdict": "PASS (automatic restored)",
+   "effectivePct": 15
+  },
+  {
+   "id": "SC-2",
+   "brand": "SC",
+   "desc": "above $500",
+   "items": "932x8",
+   "lines": [
+    {
+     "pid": 932,
+     "qty": 8,
+     "unit": 67.5,
+     "eligibleForCode": true
+    }
+   ],
+   "listTotal": 540,
+   "eligibleSubtotal": 540,
+   "coupon15": 81,
+   "before": {
+    "base": 540,
+    "totalDisc": 30,
+    "coupon": 0,
+    "auto": 30,
+    "cartAmount": 510,
+    "grand": 510,
+    "tax": 0,
+    "ship": 0,
+    "coupons": []
+   },
+   "accepted": false,
+   "applyMsg": "Invalid coupon",
+   "after": {
+    "base": 540,
+    "totalDisc": 30,
+    "coupon": 0,
+    "auto": 30,
+    "cartAmount": 510,
+    "grand": 510,
+    "tax": 0,
+    "ship": 0,
+    "coupons": []
+   },
+   "cartDeleted": true,
+   "offerCheck": "PASS",
+   "expectedWithCode": 81,
+   "codeVerdict": "FAIL (code rejected although BF 81 > automatic 30)",
+   "removeVerdict": "n/a (code not applied)",
+   "effectivePct": 5.56
+  },
+  {
+   "id": "SC-3",
+   "brand": "SC",
+   "desc": "mixed: eligible $270 + excluded $564 (BF 15% > $30)",
+   "items": "932x4+710x4",
+   "lines": [
+    {
+     "pid": 932,
+     "qty": 4,
+     "unit": 67.5,
+     "eligibleForCode": true
+    },
+    {
+     "pid": 710,
+     "qty": 4,
+     "unit": 141.08,
+     "eligibleForCode": false
+    }
+   ],
+   "listTotal": 834.32,
+   "eligibleSubtotal": 270,
+   "coupon15": 40.5,
+   "before": {
+    "base": 834.32,
+    "totalDisc": 30,
+    "coupon": 0,
+    "auto": 30,
+    "cartAmount": 804.32,
+    "grand": 804.32,
+    "tax": 49.46,
+    "ship": 0,
+    "coupons": []
+   },
+   "accepted": false,
+   "applyMsg": "Invalid coupon",
+   "after": {
+    "base": 834.32,
+    "totalDisc": 30,
+    "coupon": 0,
+    "auto": 30,
+    "cartAmount": 804.32,
+    "grand": 804.32,
+    "tax": 49.46,
+    "ship": 0,
+    "coupons": []
+   },
+   "cartDeleted": true,
+   "offerCheck": "PASS",
+   "expectedWithCode": 40.5,
+   "codeVerdict": "FAIL (code rejected although BF 40.5 > automatic 30)",
+   "removeVerdict": "n/a (code not applied)",
+   "effectivePct": 3.6
+  },
+  {
+   "id": "SC-4",
+   "brand": "SC",
+   "desc": "mixed: eligible $67.50 + excluded $564 (BF 15% < $30)",
+   "items": "932x1+710x4",
+   "lines": [
+    {
+     "pid": 932,
+     "qty": 1,
+     "unit": 67.5,
+     "eligibleForCode": true
+    },
+    {
+     "pid": 710,
+     "qty": 4,
+     "unit": 141.08,
+     "eligibleForCode": false
+    }
+   ],
+   "listTotal": 631.82,
+   "eligibleSubtotal": 67.5,
+   "coupon15": 10.13,
+   "before": {
+    "base": 631.82,
+    "totalDisc": 30,
+    "coupon": 0,
+    "auto": 30,
+    "cartAmount": 601.82,
+    "grand": 601.82,
+    "tax": 48.87,
+    "ship": 0,
+    "coupons": []
+   },
+   "accepted": false,
+   "applyMsg": "Invalid coupon",
+   "after": {
+    "base": 631.82,
+    "totalDisc": 30,
+    "coupon": 0,
+    "auto": 30,
+    "cartAmount": 601.82,
+    "grand": 601.82,
+    "tax": 48.87,
+    "ship": 0,
+    "coupons": []
+   },
+   "cartDeleted": true,
+   "offerCheck": "PASS",
+   "expectedWithCode": 30,
+   "codeVerdict": "LIMITATION (code rejected; customer keeps higher automatic 30 vs BF 10.13; no stacking)",
+   "removeVerdict": "n/a (code not applied)",
+   "effectivePct": 4.75
+  },
+  {
+   "id": "SC-U1",
+   "brand": "SC",
+   "desc": "upsell: trigger 783 + reward 799 (promo 28, 20% off 799)",
+   "items": "783x1+799x1",
+   "lines": [
+    {
+     "pid": 783,
+     "qty": 1,
+     "unit": 1299,
+     "eligibleForCode": true
+    },
+    {
+     "pid": 799,
+     "qty": 1,
+     "unit": 304.95,
+     "eligibleForCode": false
+    }
+   ],
+   "listTotal": 1603.95,
+   "eligibleSubtotal": 1299,
+   "coupon15": 194.85,
+   "before": {
+    "base": 1603.95,
+    "totalDisc": 90.99,
+    "coupon": 0,
+    "auto": 90.99,
+    "cartAmount": 1512.96,
+    "grand": 1512.96,
+    "tax": 0,
+    "ship": 0,
+    "coupons": []
+   },
+   "accepted": false,
+   "applyMsg": "Invalid coupon",
+   "after": {
+    "base": 1603.95,
+    "totalDisc": 90.99,
+    "coupon": 0,
+    "auto": 90.99,
+    "cartAmount": 1512.96,
+    "grand": 1512.96,
+    "tax": 0,
+    "ship": 0,
+    "coupons": []
+   },
+   "cartDeleted": true,
+   "offerCheck": "recorded (90.99)",
+   "expectedWithCode": 194.85,
+   "codeVerdict": "FAIL (code rejected although BF 194.85 > automatic 90.99)",
+   "removeVerdict": "n/a (code not applied)",
+   "effectivePct": 5.67
+  },
+  {
+   "id": "SC-U2",
+   "brand": "SC",
+   "desc": "upsell + $500+ (promo 28 and $30)",
+   "items": "783x1+799x1+932x7",
+   "lines": [
+    {
+     "pid": 783,
+     "qty": 1,
+     "unit": 1299,
+     "eligibleForCode": true
+    },
+    {
+     "pid": 799,
+     "qty": 1,
+     "unit": 304.95,
+     "eligibleForCode": false
+    },
+    {
+     "pid": 932,
+     "qty": 7,
+     "unit": 67.5,
+     "eligibleForCode": true
+    }
+   ],
+   "listTotal": 2076.45,
+   "eligibleSubtotal": 1771.5,
+   "coupon15": 265.72,
+   "before": {
+    "base": 2076.45,
+    "totalDisc": 90.99,
+    "coupon": 0,
+    "auto": 90.99,
+    "cartAmount": 1985.46,
+    "grand": 1985.46,
+    "tax": 0,
+    "ship": 0,
+    "coupons": []
+   },
+   "accepted": false,
+   "applyMsg": "Invalid coupon",
+   "after": {
+    "base": 2076.45,
+    "totalDisc": 90.99,
+    "coupon": 0,
+    "auto": 90.99,
+    "cartAmount": 1985.46,
+    "grand": 1985.46,
+    "tax": 0,
+    "ship": 0,
+    "coupons": []
+   },
+   "cartDeleted": true,
+   "offerCheck": "recorded (90.99)",
+   "expectedWithCode": 265.72,
+   "codeVerdict": "FAIL (code rejected although BF 265.72 > automatic 90.99)",
+   "removeVerdict": "n/a (code not applied)",
+   "effectivePct": 4.38
+  }
+ ],
+ "isolation": [
+  {
+   "brand": "RDD",
+   "test": "Early Access",
+   "code": "RDDEARLY26",
+   "status": 400,
+   "verdict": "PASS (rejected)"
+  },
+  {
+   "brand": "SS",
+   "test": "Early Access",
+   "code": "SSEARLY26",
+   "status": 400,
+   "verdict": "PASS (rejected)"
+  },
+  {
+   "brand": "SS",
+   "test": "other brand",
+   "code": "SCBF26",
+   "status": 400,
+   "verdict": "PASS (rejected)"
+  },
+  {
+   "brand": "SC",
+   "test": "Early Access",
+   "code": "SCEARLY26",
+   "status": 400,
+   "verdict": "PASS (rejected)"
+  },
+  {
+   "brand": "SC",
+   "test": "other brand",
+   "code": "SSBF26",
+   "status": 400,
+   "verdict": "PASS (rejected)"
+  }
+ ]
+}

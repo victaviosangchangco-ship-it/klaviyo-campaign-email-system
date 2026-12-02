@@ -1,0 +1,26 @@
+brand,campaign_id,position,sku_or_id,product_name,price_aud,stock,stock_verified_date,category,product_url,image_url,bf_sku_list_feature_ok,bf_sku_list_code_ok,status,notes
+RDD,RDD-2026-44,1 (LEAD),,Corkboard & Pinboard 1200x900mm,70.25,88,2026-10-15,Cork Board & Pinboard,https://www.retaildisplaydirect.com.au/Pinboard-for-sale-in-1200x900mm/,NEEDS VERIFICATION,N/A,N/A,VERIFIED,Lead product - highest value in category
+RDD,RDD-2026-44,2,,Corkboard & Pinboard 1500x900mm,100.86,59,2026-10-15,Cork Board & Pinboard,https://www.retaildisplaydirect.com.au/cork-notice-board-for-sale-1500x900mm/,NEEDS VERIFICATION,N/A,N/A,VERIFIED,
+RDD,RDD-2026-44,3,,Whiteboard & Corkboard 1200x900mm,65.20,38,2026-10-15,Cork Board & Pinboard,https://www.retaildisplaydirect.com.au/whiteboard-and-corkboard-1200x900mm/,NEEDS VERIFICATION,N/A,N/A,VERIFIED,Combo whiteboard/cork
+RDD,RDD-2026-44,4,,Corkboard & Pinboard 900x600mm,30.05,54,2026-10-15,Cork Board & Pinboard,https://www.retaildisplaydirect.com.au/corkboard-and-pinboard-for-sale-900x600mm/,NEEDS VERIFICATION,N/A,N/A,VERIFIED,
+RDD,RDD-2026-44,5,,Whiteboard & Corkboard 900x600mm,32.38,46,2026-10-15,Cork Board & Pinboard,https://www.retaildisplaydirect.com.au/whiteboard-and-corkboard-for-sale-sydney/,NEEDS VERIFICATION,N/A,N/A,VERIFIED,
+RDD,RDD-2026-44,6,,Freestanding Pinboard 1500x1200mm Grey,215.05,21,2026-10-15,Cork Board & Pinboard,https://www.retaildisplaydirect.com.au/freestanding-pinboard-1500x1200mm-grey/,NEEDS VERIFICATION,N/A,N/A,VERIFIED,Premium product
+RDD,RDD-2026-44,REJECTED,,Floor Pinboard 1500x1200mm Red,286.00,0,2026-10-15,Cork Board & Pinboard,,,N/A,N/A,REJECTED - OOS,Out of stock
+RDD,RDD-2026-44,AVAILABLE,,Mobile Pinboard 1500x1200mm Blue,227.70,17,2026-10-15,Cork Board & Pinboard,,,N/A,N/A,AVAILABLE - NOT USED,Could be 7th product if approved
+SS,SS-2026-39,1,,Surface Mounted Safety Bollard 900mm,61.69,156,2026-10-15,Bollards,NEEDS VERIFICATION,NEEDS VERIFICATION,N/A,N/A,CANDIDATE,Awaiting Bruce approval
+SS,SS-2026-39,2,,Safety Convex Mirror 450mm,52.49,48,2026-10-15,Convex Mirrors,NEEDS VERIFICATION,NEEDS VERIFICATION,N/A,N/A,CANDIDATE,
+SS,SS-2026-39,3,,Expandable Barrier 3 Metre,124.02,95,2026-10-15,Expandable Barriers,NEEDS VERIFICATION,NEEDS VERIFICATION,N/A,N/A,CANDIDATE,
+SS,SS-2026-39,4,,Retractable Belt Barrier Post Black/Red,32.90,119,2026-10-15,Retractable Posts,NEEDS VERIFICATION,NEEDS VERIFICATION,N/A,N/A,CANDIDATE,
+SS,SS-2026-39,5,,A Frame Sign Sandwich Board 900x600,91.20,46,2026-10-15,Safety Signs,NEEDS VERIFICATION,NEEDS VERIFICATION,N/A,N/A,CANDIDATE,
+SS,SS-2026-39,6,,Cable Protector 2 Channel,42.34,39,2026-10-15,Cable Protectors,NEEDS VERIFICATION,NEEDS VERIFICATION,N/A,N/A,CANDIDATE,
+SS,SS-2026-39,7,,Rubber Wheel Stop 1650mm,45.00,96,2026-10-15,Wheel Stops,NEEDS VERIFICATION,NEEDS VERIFICATION,N/A,N/A,CANDIDATE,
+SS,SS-2026-39,8,,Lockable Notice Board 4xA4,174.42,28,2026-10-15,Notice Boards,NEEDS VERIFICATION,NEEDS VERIFICATION,N/A,N/A,CANDIDATE,
+SS,SS-2026-39,9,,Rubber Speed Hump 250mm Module,11.75,380,2026-10-15,Speed Humps,NEEDS VERIFICATION,NEEDS VERIFICATION,N/A,N/A,CANDIDATE,
+SS,SS-2026-39,10,,Anti Slip Stair Nosing 10mm,28.35,56,2026-10-15,Anti-Slip,NEEDS VERIFICATION,NEEDS VERIFICATION,N/A,N/A,CANDIDATE,
+SS,SS-2026-39,11,,Key Safe Lock Box Wall Mounted,12.21,67,2026-10-15,Key Storage,NEEDS VERIFICATION,NEEDS VERIFICATION,N/A,N/A,CANDIDATE,
+SS,SS-2026-39,12,,Bike Rack Galvanized Circular,132.00,1,2026-10-15,Bike Racks,NEEDS VERIFICATION,NEEDS VERIFICATION,N/A,N/A,FLAG - STOCK 1,Swap recommended
+SS,SS-2026-39,13,,Indoor Convex Mirror 450mm,58.81,27,2026-10-15,Convex Mirrors,NEEDS VERIFICATION,NEEDS VERIFICATION,N/A,N/A,CANDIDATE,
+SS,SS-2026-39,14,,Wall Cigarette Bins,95.92,8,2026-10-15,Waste Management,NEEDS VERIFICATION,NEEDS VERIFICATION,N/A,N/A,FLAG - LOW STOCK,Stock 8 - borderline
+SS,SS-2026-39,15,,Cable Protector Drop-Over,15.82,150,2026-10-15,Cable Protectors,NEEDS VERIFICATION,NEEDS VERIFICATION,N/A,N/A,CANDIDATE,
+SS,SS-2026-39,16,,Skateboard Deterrent,5.09,238,2026-10-15,Deterrents,NEEDS VERIFICATION,NEEDS VERIFICATION,N/A,N/A,CANDIDATE,Under $10 - OK for weekly
+SC,UNASSIGNED,,,THEME AND PRODUCTS PENDING,,,,,,,,,BLOCKED,No calendar entry - awaiting Bruce theme confirmation

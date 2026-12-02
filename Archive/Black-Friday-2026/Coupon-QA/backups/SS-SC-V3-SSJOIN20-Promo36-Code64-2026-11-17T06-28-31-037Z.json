@@ -1,0 +1,9 @@
+{
+  "id": 64,
+  "code": "SSJOIN20",
+  "current_uses": 26,
+  "max_uses": 0,
+  "created": "2026-11-02T05:16:07+00:00",
+  "max_uses_per_customer": 1,
+  "schedule": null
+}

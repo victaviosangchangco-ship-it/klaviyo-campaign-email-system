@@ -1,0 +1,1915 @@
+{
+  "RDD": {
+    "productIds": [
+      1161,
+      1162,
+      1163,
+      839,
+      842,
+      843,
+      844,
+      846,
+      852,
+      853,
+      884,
+      885,
+      888,
+      899,
+      1184,
+      901,
+      902,
+      905,
+      889,
+      907,
+      945,
+      946,
+      923,
+      924,
+      1341,
+      1342,
+      1393,
+      1396,
+      1397,
+      1398,
+      1399,
+      1400,
+      1537,
+      1538,
+      840,
+      1394,
+      847,
+      848,
+      849,
+      851,
+      854,
+      855,
+      860,
+      887,
+      903,
+      869,
+      871,
+      873,
+      933,
+      935,
+      874,
+      896,
+      897,
+      898,
+      1018,
+      1019,
+      1040,
+      1042,
+      1043,
+      1044,
+      1089,
+      1093,
+      1095,
+      1097,
+      1098,
+      1114,
+      954,
+      955,
+      970,
+      971,
+      972,
+      980,
+      1102,
+      1103,
+      1251,
+      1320,
+      990,
+      991,
+      992,
+      1220,
+      1223,
+      1367,
+      1368,
+      1369,
+      1373,
+      1374,
+      1000,
+      1222,
+      1370,
+      1371,
+      1466,
+      1468,
+      1469,
+      1471,
+      1472,
+      1473,
+      914,
+      1008,
+      1168,
+      1215,
+      1299,
+      1301,
+      876,
+      1128,
+      1130,
+      1214,
+      1549,
+      1131,
+      1132,
+      1133,
+      1213,
+      1541,
+      1542,
+      1543,
+      1544,
+      1547,
+      1548,
+      878,
+      1020,
+      1021,
+      1022,
+      1023,
+      1224,
+      1254,
+      1310,
+      1314,
+      1545,
+      1010,
+      1311,
+      1104,
+      1229,
+      1109,
+      1317,
+      1115,
+      1116,
+      1318,
+      1319
+    ],
+    "resolved": {
+      "39510": {
+        "id": 1161,
+        "name": "A4 Wall Brochure Holder",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "39511": {
+        "id": 1162,
+        "name": "A5 Wall Brochure Holder",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "39512": {
+        "id": 1163,
+        "name": "DL Wall Brochure Holder",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "45101": {
+        "id": 839,
+        "name": "DL Acrylic Sign Holder",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "47301": {
+        "id": 842,
+        "name": "A4 Acrylic Menu Holder Slant Back Landscape",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "47401": {
+        "id": 843,
+        "name": "A4 Acrylic Menu Holder Slant Back",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "47501": {
+        "id": 844,
+        "name": "A5 Acrylic Menu Holder Slant Back",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "47601": {
+        "id": 846,
+        "name": "A3 Acrylic Menu Holder Slant Back",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "48601": {
+        "id": 852,
+        "name": "A4 Plastic Sign Holder Landscape Counter Top",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "48701": {
+        "id": 853,
+        "name": "A5 Plastic Sign Holder Landscape Counter Top",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "70101": {
+        "id": 884,
+        "name": "Business Card Holder",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "70401": {
+        "id": 885,
+        "name": "Business Card Holder Two Pockets",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "70841": {
+        "id": 888,
+        "name": "Acrylic Business Card Holder Four Tier",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "74901": {
+        "id": 899,
+        "name": "A5 Acrylic Brochure Holder One Tier",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "77001": {
+        "id": 1184,
+        "name": "A4 Acrylic Brochure Holder One Tier",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "77301": {
+        "id": 901,
+        "name": "A4 Acrylic Brochure Holder Three Tier",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "77441": {
+        "id": 902,
+        "name": "A4 Acrylic Brochure Holder Four Tier",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "77701": {
+        "id": 905,
+        "name": "DL Acrylic Brochure Holder Four Tier",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "77862": {
+        "id": 889,
+        "name": "DL Acrylic Brochure Holder Two Tier",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "77901": {
+        "id": 907,
+        "name": "A5 Acrylic Brochure Holder Four Tier",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "83103": {
+        "id": 945,
+        "name": "A3 Menu Poster Stand",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "83104": {
+        "id": 946,
+        "name": "A4 Menu Poster Stand",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "86111": {
+        "id": 923,
+        "name": "Large Suggestion Box or Ballot Box with A4 Header Clear",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "86112": {
+        "id": 924,
+        "name": "Large Suggestion Box or Ballot Box with A4 Header Smoke",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CABIN01WHI": {
+        "id": 1341,
+        "name": "Mobile Pedestal 3 Drawer",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CABIN01BLA": {
+        "id": 1342,
+        "name": "Mobile Pedestal Cabinet 3 Drawer",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SSDHPBLA": {
+        "id": 1393,
+        "name": "ErgoDC Heated Mouse Pad- Black",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SSDDA06": {
+        "id": 1396,
+        "name": "ErgoDC Desktop Pegboard Organizer",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SSDFR": {
+        "id": 1397,
+        "name": "ErgoDC Under Desk Adjustable Footrest",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SSDDBBLA": {
+        "id": 1398,
+        "name": "ErgoDC Under Desk CPU Mount",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SSDDWBW": {
+        "id": 1399,
+        "name": "ErgoDC Desktop Whiteboard",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SSDDWBCALW": {
+        "id": 1400,
+        "name": "ErgoDC Desktop Buddy",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "PSF100WF169": {
+        "id": 1537,
+        "name": "ErgoDC Floor Projector Screen 100\" 16:9",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "PSW100WF43": {
+        "id": 1538,
+        "name": "ErgoDC Wall Pojector Screen 100\" 4:3",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "45201A": {
+        "id": 840,
+        "name": "DL Acrylic Menu Holder Slant Back",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SSDHPGRE": {
+        "id": 1394,
+        "name": "ErgoDC Hand Warmer Mouse Pad- Grey",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "47701A": {
+        "id": 847,
+        "name": "A4 Acrylic Sign Holder Landscape",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "47801A": {
+        "id": 848,
+        "name": "A4 Acrylic Sign Holder",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "47901A": {
+        "id": 849,
+        "name": "A5 Acrylic Sign Holder",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "48001A": {
+        "id": 851,
+        "name": "A3 Acrylic Sign Holder",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "60101DL": {
+        "id": 854,
+        "name": "DL Menu Sign Holder Three Sided",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "69001A": {
+        "id": 855,
+        "name": "A6 Acrylic Sign Holder",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "60101a6": {
+        "id": 860,
+        "name": "A6 Menu Sign Holder Three Sided",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "70801A": {
+        "id": 887,
+        "name": "Acrylic Business Card Holder Eight Tier",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "77501A": {
+        "id": 903,
+        "name": "DL Acrylic Brochure Holder",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "AFRAMEC1A": {
+        "id": 869,
+        "name": "Double Sided Corflute A Frame",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "AFRAMER1": {
+        "id": 871,
+        "name": "Real Estate Aframe Sign Board 600x450mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "AFRAMEW01AA": {
+        "id": 873,
+        "name": "Wooden Aframe Black Board",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "ABS1": {
+        "id": 933,
+        "name": "Suggestion Box Counter or Wall Mount",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "ABS2": {
+        "id": 935,
+        "name": "Large Suggestion Box Counter or Wall Mount",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "AFRAMEW02D": {
+        "id": 874,
+        "name": "Aframe Black Board-Brown Wood",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CORK1290A": {
+        "id": 896,
+        "name": "Corkboard & Pinboard 1200x900mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CORK1590": {
+        "id": 897,
+        "name": "Corkboard & Pinboard 1500x900mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CORK96": {
+        "id": 898,
+        "name": "Corkboard & Pinboard 900x600mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "COMB1290": {
+        "id": 1018,
+        "name": "Whiteboard & Corkboard 1200x900mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "COMB96": {
+        "id": 1019,
+        "name": "Whiteboard & Corkboard 900x600mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CIG101": {
+        "id": 1040,
+        "name": "Wall Cigarette Bins",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CIG201A": {
+        "id": 1042,
+        "name": "Wall Mounted Ashtray",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CIG202": {
+        "id": 1043,
+        "name": "Wall Mounted Ashtrays",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CIG301": {
+        "id": 1044,
+        "name": "Cigarette Butt Bin",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CROWBR": {
+        "id": 1089,
+        "name": "Retractable Posts- Black Post Red Belt",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CROWRB": {
+        "id": 1093,
+        "name": "Retractable Barriers- Stainless Steel Black",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CROWYB": {
+        "id": 1095,
+        "name": "Safety Retractable Barriers- Black and Yellow",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CSBBA4L": {
+        "id": 1097,
+        "name": "A4 Landscape Sign Frame- Black Retractable Barrier",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CSBBA4P": {
+        "id": 1098,
+        "name": "A4 Portrait Sign Frame- Black Retractable Barrier",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CSGRA4P": {
+        "id": 1114,
+        "name": "A4 Portrait Sign Frame- Gold Rope Barrier",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "DSMA3": {
+        "id": 954,
+        "name": "A3 Stainless Steel Floor Poster Display Stand",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "DSMA4": {
+        "id": 955,
+        "name": "A4 Stainless Steel Floor Poster Display Stand",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "GBB1260": {
+        "id": 970,
+        "name": "Glass Whiteboard 1200x600mm BLACK",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "GBB1290A": {
+        "id": 971,
+        "name": "Glass Whiteboard 1200x900mm BLACK",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "GBB96": {
+        "id": 972,
+        "name": "Glass Whiteboard 900x600mm BLACK",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "GBW1260A": {
+        "id": 980,
+        "name": "Glass Whiteboard 1200x600mm WHITE",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CSRA3P": {
+        "id": 1102,
+        "name": "A3 Portrait Sign Frame- Retractable Barrier",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CSRA4P": {
+        "id": 1103,
+        "name": "A4 Portrait Sign Frame- Retractable Barrier",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "GBW1590": {
+        "id": 1251,
+        "name": "Glass Whiteboard 1500x900mm WHITE",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CSRA4PPREM": {
+        "id": 1320,
+        "name": "A4 Portrait Sign Frame- For Brushed Finish Retractable Barrier",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "HANGSN1189": {
+        "id": 990,
+        "name": "Snap Poster Hanger- Sets Top and Bottom 1189mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "HANGSN420": {
+        "id": 991,
+        "name": "Snap Poster Hanger- Sets Top and Bottom 420mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "HANGSN594": {
+        "id": 992,
+        "name": "Snap Poster Hanger- Sets Top and Bottom 594mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "IDNB4": {
+        "id": 1220,
+        "name": "Lockable Notice Board 4xA4 Indoor",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "IDNB15": {
+        "id": 1223,
+        "name": "Lockable Notice Board 15xA4 Indoor",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "IDNB4BLA": {
+        "id": 1367,
+        "name": "Enclosed CorkBoard 4xA4 Indoor Black",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "IDNB4WB": {
+        "id": 1368,
+        "name": "Lockable Notice Board 4xA4 Indoor Whiteboard",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "IDNB6BLA": {
+        "id": 1369,
+        "name": "Enclosed Bulletin Board 6xA4 Indoor Black",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "IDNB15BLA": {
+        "id": 1373,
+        "name": "Notice Board Cabinets 15xA4 Indoor Black",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "IDNB15WB": {
+        "id": 1374,
+        "name": "Lockable Notice board 15xA4 Indoor Whiteboard",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "LEC02A": {
+        "id": 1000,
+        "name": "Lectern Portable",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "IDNB8": {
+        "id": 1222,
+        "name": "Lockable Notice Board 8xA4 Indoor",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "IDNB6WB": {
+        "id": 1370,
+        "name": "Magnetic Notice Board 6xA4 Indoor Whiteboard",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "IDNB8BLA": {
+        "id": 1371,
+        "name": "Notice Board 8xA4 Indoor Black",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "IDSNB1290CO": {
+        "id": 1466,
+        "name": "Glass Notice Board- 1200x900 Cork Finish",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "IDSNB1290FGRE": {
+        "id": 1468,
+        "name": "Fabric Notice Board- 1200x900 Grey",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "IDSNB1590FGRE": {
+        "id": 1469,
+        "name": "Fabric Bulletin Board- 1500x900 Grey",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "IDSWNB1590CO": {
+        "id": 1471,
+        "name": "Public Bulletin Board- 1500x900 Cork",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "IDSWNB1890CO": {
+        "id": 1472,
+        "name": "Bulletin Board Lockable- 1800x900 Cork",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "IDSWNB1890GRE": {
+        "id": 1473,
+        "name": "Fabric Bulletin Board- 1800x900 Grey",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "OBH2": {
+        "id": 914,
+        "name": "Outdoor A4 Brochure Holder",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "MAGAZ02": {
+        "id": 1008,
+        "name": "5 Pockets Multi-Layers Magazine Stand Large",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "OBHA5": {
+        "id": 1168,
+        "name": "A5 Outdoor Brochure Holder Waterproof",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "MESHS01": {
+        "id": 1215,
+        "name": "Portable Mesh 4xA4 Brochure Stand",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "PIN1512BLU": {
+        "id": 1299,
+        "name": "Mobile Pinboard 1500x1200mm- Blue",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "PIN1512GREY": {
+        "id": 1301,
+        "name": "Freestanding Pinboard 1500x1200mm- Grey",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SNAP02A": {
+        "id": 876,
+        "name": "Double Sided A1 Snap Aframe",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SNAPA0": {
+        "id": 1128,
+        "name": "A0 Heavy Duty Snap Frames 32mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SNAPA1A": {
+        "id": 1130,
+        "name": "A1 Snap Lock Frames",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SNAPA1BLACKA": {
+        "id": 1214,
+        "name": "Black Snap Lock Frame A1",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SNAPA0HD32BLACK": {
+        "id": 1549,
+        "name": "A0 Heavy Duty Clip Frames Black 32mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SNAPA2": {
+        "id": 1131,
+        "name": "A2 Snap Lock Frames",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SNAPA3": {
+        "id": 1132,
+        "name": "A3 Snap Lock Frames",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SNAPA4": {
+        "id": 1133,
+        "name": "A4 Snap Lock Frames",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SNAPA2BLACKA": {
+        "id": 1213,
+        "name": "Black Snap Lock Frame A2",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SNAPA4HD32": {
+        "id": 1541,
+        "name": "A4 Heavy Duty Snap Frames 32mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SNAPA3HD32": {
+        "id": 1542,
+        "name": "A3 Heavy Duty Snap Frames 32mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SNAPA2HD32": {
+        "id": 1543,
+        "name": "A2 Heavy Duty Snap Frames 32mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SNAPA1HD32": {
+        "id": 1544,
+        "name": "A1 Heavy Duty Snap Frames 32mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SNAPA2HD32BLACK": {
+        "id": 1547,
+        "name": "A2 Heavy Duty Clip Frames Black 32mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SNAPA1HD32BLACK": {
+        "id": 1548,
+        "name": "A1 Heavy Duty Clip Frames Black 32mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SNAPWB": {
+        "id": 878,
+        "name": "Outdoor A1 Poster Stand",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "WB1290": {
+        "id": 1020,
+        "name": "Magnetic Whiteboard 1200x900mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "WB1590": {
+        "id": 1021,
+        "name": "Magnetic Whiteboard 1500x900mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "WB1890": {
+        "id": 1022,
+        "name": "Magnetic Whiteboard 1800x900mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "WB96": {
+        "id": 1023,
+        "name": "Magnetic Whiteboard 900x600mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "TVSCA55": {
+        "id": 1224,
+        "name": "Floor TV Stand- Mobile",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "TVS5580": {
+        "id": 1254,
+        "name": "Mobile TV Trolley",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "WBMOB1290": {
+        "id": 1310,
+        "name": "Mobile Whiteboard 1200x900mm Magnetic",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "TVS60100": {
+        "id": 1314,
+        "name": "TV Floor Stand 65-100\"",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SNAPA4HD32BLACK": {
+        "id": 1545,
+        "name": "A4 Heavy Duty Clip Frames Black 32mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "ZZA3": {
+        "id": 1010,
+        "name": "A3 Portable Brochure Stand",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "WBMOB1590": {
+        "id": 1311,
+        "name": "Freestanding Whiteboard 1500x900mm Magnetic",
+        "is_visible": true,
+        "availability": "available"
+      }
+    },
+    "unresolved": [],
+    "_note": "All 142 SKUs resolved: 129 direct + 4 parent-without-sku + 9 variant-to-parent (8 unique additional IDs)"
+  },
+  "SS": {
+    "productIds": [
+      113,
+      114,
+      115,
+      116,
+      117,
+      545,
+      547,
+      562,
+      601,
+      604,
+      519,
+      520,
+      548,
+      557,
+      558,
+      635,
+      636,
+      637,
+      838,
+      912,
+      514,
+      521,
+      522,
+      549,
+      559,
+      693,
+      909,
+      910,
+      911,
+      916,
+      550,
+      609,
+      610,
+      611,
+      612,
+      613,
+      614,
+      675,
+      678,
+      706,
+      627,
+      628,
+      629,
+      630,
+      708,
+      710,
+      711,
+      722,
+      723,
+      724,
+      615,
+      616,
+      619,
+      620,
+      621,
+      712,
+      715,
+      716,
+      717,
+      718,
+      124,
+      125,
+      140,
+      553,
+      554,
+      555,
+      617,
+      618,
+      682,
+      720,
+      137,
+      139,
+      510,
+      523,
+      524,
+      526,
+      528,
+      531,
+      543,
+      679,
+      532,
+      574,
+      623,
+      632,
+      633,
+      640,
+      641,
+      694
+    ],
+    "resolved": {
+      "BSMYEL140": {
+        "id": 113,
+        "name": "Surface Mounted Parking Bollard 140mm x 1200mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "BFGYEL90": {
+        "id": 114,
+        "name": "Inground Safety Bollard 900mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "BFGYEL140": {
+        "id": 115,
+        "name": "Inground Parking Bollard 1200mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "BRSMYEL90": {
+        "id": 116,
+        "name": "Removable Safety Bollard 1000mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "BRCYEL90": {
+        "id": 117,
+        "name": "Removable Security Bollard 950mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "BFDECO": {
+        "id": 545,
+        "name": "Parking Space Protector",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "BFDSQU": {
+        "id": 547,
+        "name": "Fold Down Parking Bollard",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "BIKRAC02GAL": {
+        "id": 562,
+        "name": "Bike Rack Galvanized Circular",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "BRCGAL90": {
+        "id": 601,
+        "name": "Removable Security Bollard 950mm Galvanized",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "BSMYEL63": {
+        "id": 604,
+        "name": "Surface Mounted Safety Bollard 63mm x 900mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CABL01": {
+        "id": 519,
+        "name": "Cable Protector Drop-Over",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CABL02": {
+        "id": 520,
+        "name": "Cable Protector 2 channel",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CABL03": {
+        "id": 548,
+        "name": "Cable Protector 5 channel",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "EXPBAR01RW": {
+        "id": 557,
+        "name": "Expandable Safety Barrier 3 Metre",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "EXPBAR03BY": {
+        "id": 558,
+        "name": "Expanding Barrier 5 Metre",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CABL033A": {
+        "id": 635,
+        "name": "Cable Protector 3 channel",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CABL04": {
+        "id": 636,
+        "name": "Cable Protector 4 channel",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CABL06": {
+        "id": 637,
+        "name": "Cable Protector 6 channel",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CABL01L": {
+        "id": 838,
+        "name": "Cable Ramp Protector",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "BSMYEL90ECO": {
+        "id": 912,
+        "name": "Safety Sector Surface Mount Fixed Bollard 89mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "MIR450AC": {
+        "id": 514,
+        "name": "Safety Convex Mirror Outdoor/Indoor 450mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "MIR450IND": {
+        "id": 521,
+        "name": "Indoor Convex Mirror- 450mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "MIR600IND": {
+        "id": 522,
+        "name": "Indoor Safety Mirror- 600mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "MIRWH50": {
+        "id": 549,
+        "name": "Convex Mirror Wall Attachment Small",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "EXPBAR04GRE": {
+        "id": 559,
+        "name": "Expandable Barrier 7.5 Metre",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "EXPBAR04BLA": {
+        "id": 693,
+        "name": "Expandable Barrier 7.5 Metre- Black",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "MDRRUB75": {
+        "id": 909,
+        "name": "Modular Recycled Rubber Threshold Ramp 75mm",
+        "is_visible": false,
+        "availability": "available"
+      },
+      "MDRRUB88": {
+        "id": 910,
+        "name": "Modular Recycled Rubber Threshold Ramp 88mm",
+        "is_visible": false,
+        "availability": "available"
+      },
+      "MDRRUB100": {
+        "id": 911,
+        "name": "Modular Recycled Rubber Threshold Ramp 100mm",
+        "is_visible": false,
+        "availability": "available"
+      },
+      "EXPBAR05BLAHD": {
+        "id": 916,
+        "name": "Heavy Duty 2m High Expandable Barrier – Black – 3.5m",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "MIRWH70": {
+        "id": 550,
+        "name": "Convex Mirror Wall Attachment Large",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "PLB40GRE": {
+        "id": 609,
+        "name": "Key Safe Lock Box Wall Mounted",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "PLB44": {
+        "id": 610,
+        "name": "Key Lock Box Wall Mounted",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "PLB65": {
+        "id": 611,
+        "name": "Key Lock Box Wall Mounted Extra Large",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "PLB44H": {
+        "id": 612,
+        "name": "Portable Key Safe Box Large",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "PLB65H": {
+        "id": 613,
+        "name": "Portable Key Safe Extra Large",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "PLB72BLA": {
+        "id": 614,
+        "name": "Key Locker Box Extra Large Portable",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RDB100165": {
+        "id": 675,
+        "name": "Wall Bumper Rubber 1000mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RDB1001515": {
+        "id": 678,
+        "name": "Rubber Dock Bumper D Type 1000mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "PLP60": {
+        "id": 706,
+        "name": "Brass High-Security Passcode Padlock – 105x60x14mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RKRBLA12M": {
+        "id": 627,
+        "name": "Rubber Driveway Kerb Ramp 1.2m Mid Section",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RKRBLA12SI": {
+        "id": 628,
+        "name": "Rubber Driveway Kerb Ramp 1.2m Side Section",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RKRBYEL12M": {
+        "id": 629,
+        "name": "Rubber Driveway Curb Ramp 1.2m Yellow Strips",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RKRBYELBS": {
+        "id": 630,
+        "name": "Rubber Driveway Curb Ramp- Curve Section",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RKR5812": {
+        "id": 708,
+        "name": "Rubber Access Ramp 500x800x120mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RKR5818": {
+        "id": 710,
+        "name": "Robust Rubber Access Ramp 500x800x180mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RKR5820": {
+        "id": 711,
+        "name": "Rubber Threshold Ramp 500x800x200mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RPKR110": {
+        "id": 722,
+        "name": "Portable Kerb Ramp 500X310X110mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RPKR160": {
+        "id": 723,
+        "name": "Rubber Portable Kerb Ramp 300x600x160mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RPKR190": {
+        "id": 724,
+        "name": "Portable Gradient Ramp for Kerbs and Edges 300x600x190mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RTRRUB38": {
+        "id": 615,
+        "name": "Rubber Threshold Ramp 38mm High",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RTRRUB50": {
+        "id": 616,
+        "name": "Rubber Wheelchair Ramp 50mm High",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RTRRUB100": {
+        "id": 619,
+        "name": "Door Entrance Ramp 100mm High",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RTRRUB125": {
+        "id": 620,
+        "name": "Door Threshold Ramp 125mm High",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RTRRUB150": {
+        "id": 621,
+        "name": "Wheelchair Ramp 150mm High",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RTRN15140": {
+        "id": 712,
+        "name": "Rubber Threshold Access Ramp 900x140x15mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RTRN30300": {
+        "id": 715,
+        "name": "Industrial Rubber Threshold Ramp 1000x300x30mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RTRN50500": {
+        "id": 716,
+        "name": "Rubber Loading  Access Ramp 1000x500x50mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RTRN60600": {
+        "id": 717,
+        "name": "Rubber Surface Access Ramp 1000x600x60mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RTRN70700": {
+        "id": 718,
+        "name": "Rubber Loading and Access Platform Ramp 1000x700x70mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SPEHP25ENYEL": {
+        "id": 124,
+        "name": "Speed Hump Polyethylene End Cap Yellow",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SPEHP25ENBLA": {
+        "id": 125,
+        "name": "Speed Hump Polyethylene End Cap Black",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "TACBLA01": {
+        "id": 140,
+        "name": "Black Tactile Indicator",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RUBSPEHP2535": {
+        "id": 553,
+        "name": "Rubber Speed Hump- 250mm Module",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RUBSPEHP25ENYEL": {
+        "id": 554,
+        "name": "Rubber Speed Hump End Cap- Yellow",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RUBSPEHP25ENBLA": {
+        "id": 555,
+        "name": "Rubber Speed Hump End Cap- Black",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RTRRUB75": {
+        "id": 617,
+        "name": "Doorway Ramp 75mm High",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RTRRUB88": {
+        "id": 618,
+        "name": "Rubber Wheelchair Ramp 88mm High",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SPETC90EN": {
+        "id": 682,
+        "name": "Traffic Calming Rubber Speed Hump- End Section Pair",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RWC180": {
+        "id": 720,
+        "name": "Industrial Rubber Wheel Chock 250x250x180mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "TACS01": {
+        "id": 137,
+        "name": "Tactile Indicator- Stainless Steel",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "TACCAR01": {
+        "id": 139,
+        "name": "Tactile Indicator- Carborundum Insert",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "TACPSDIRYELLOW": {
+        "id": 510,
+        "name": "Tactile Pad Directional- Peel and Stick 300x300mm Yellow",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "TACPOYEL": {
+        "id": 523,
+        "name": "Plastic Tactile Indicator- Yellow",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "TACPOBLA": {
+        "id": 524,
+        "name": "Plastic Tactile Indicator- Black",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "TACPEELCA01": {
+        "id": 526,
+        "name": "Tactile Indicator Peel and Stick - Carborundum",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "TACPLACAR": {
+        "id": 528,
+        "name": "Stainless Steel Tactile Plate Carborundum- 300x600mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "TACTEMP01": {
+        "id": 531,
+        "name": "Tactile Installation Template-Warning 300x600mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "TACPODRBLA": {
+        "id": 543,
+        "name": "Plastic Tactile Indicator Directional- Black",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "TACPLAST3030": {
+        "id": 679,
+        "name": "Stainless Steel Tactile Plate- 300x300mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "TACTEMP02": {
+        "id": 532,
+        "name": "Tactile Installation Template-Peel and stick 300x300mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "TRARAM25045": {
+        "id": 574,
+        "name": "3000KG Loading Ramps Heavy Duty 2.5M- Pair",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "WHEST165010": {
+        "id": 623,
+        "name": "Rubber Wheel Stop 1650mm",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "WCRT18319TEL": {
+        "id": 632,
+        "name": "Telescopic Wheelchair Ramps- 6ft",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "WCRT21319TEL": {
+        "id": 633,
+        "name": "Telescopic Wheelchair Ramp- 7ft",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "TRARAM215105": {
+        "id": 640,
+        "name": "Removalist Loading Ramp 2.15m x 1.05m Foldable- Heavy Duty",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "TRARAM18077": {
+        "id": 641,
+        "name": "Truck Loading Ramp 1.8m x 0.77m- 600kg",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "TROPL150S": {
+        "id": 694,
+        "name": "Platform Trolley 150kg High Handle & Ultra Silent Wheels",
+        "is_visible": true,
+        "availability": "available"
+      }
+    },
+    "unresolved": []
+  },
+  "SC": {
+    "productIds": [
+      777,
+      778,
+      779,
+      780,
+      783,
+      790,
+      805,
+      886,
+      936,
+      937,
+      872,
+      874,
+      875,
+      876,
+      924,
+      925,
+      926,
+      927,
+      928,
+      942,
+      868,
+      869,
+      870,
+      871,
+      884,
+      887,
+      888,
+      889,
+      891,
+      922,
+      861,
+      862,
+      863,
+      864,
+      880,
+      881,
+      930,
+      932,
+      933,
+      934,
+      772,
+      773,
+      774,
+      882,
+      883,
+      885,
+      929,
+      938,
+      939,
+      940,
+      775,
+      776
+    ],
+    "resolved": {
+      "EWCP1": {
+        "id": 777,
+        "name": "Infinity Air 1 Electric Wheelchair",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "EWCP2": {
+        "id": 778,
+        "name": "Infinity Air 2 Electric Wheelchair",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "EWCS1": {
+        "id": 779,
+        "name": "Infinity Comfort Electric Wheelchair - Blue",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "EWCS1R": {
+        "id": 780,
+        "name": "Infinity Comfort Electric Wheelchair – Blue",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "EMSLB2": {
+        "id": 783,
+        "name": "Infinity Motion Electric Mobility Scooter",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "EWCS1MR": {
+        "id": 790,
+        "name": "Infinity Comfort Electric Wheelchair Grey",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "EMSLB1WHI": {
+        "id": 805,
+        "name": "Infinity Ultra Lite Mobility Scooter- White",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "EWCCF4": {
+        "id": 886,
+        "name": "Infinity Solo Self Propelled Electric Wheelchair 150kg Capacity - Black",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "BB01WHI": {
+        "id": 936,
+        "name": "SectorCare Adjustable Bath Board with Dual Support Rails",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "BB02WHI": {
+        "id": 937,
+        "name": "SectorCare Adjustable Bath Board with Soft Grip Handle",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CSW01MSIL": {
+        "id": 872,
+        "name": "SectorCare 3-in-1 Folding Shower Chair, Commode and Walker – Blue",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "BQCALBRO": {
+        "id": 874,
+        "name": "SectorCare Adjustable Quad Cane",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CTALMSILM": {
+        "id": 875,
+        "name": "SectorCare Aluminium Underarm Crutches",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CMAL01MSIL": {
+        "id": 876,
+        "name": "SectorCare Lightweight Aluminium Commode Chair with Removable Armrests",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CAL01BLA": {
+        "id": 924,
+        "name": "SectorCare Adjustable Walking Cane – Black",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CAL02BRO": {
+        "id": 925,
+        "name": "SectorCare Adjustable Walking Cane – Bronze",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CALTR01BRO": {
+        "id": 926,
+        "name": "SectorCare Large Rubber Tip Adjustable Walking Cane  – Bronze",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CALTR02BLA": {
+        "id": 927,
+        "name": "SectorCare Adjustable Walking Cane with TPR Grip – Black",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "CALTR03BRO": {
+        "id": 928,
+        "name": "SectorCare Adjustable Walking Cane with TPR Grip – Bronze",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "BTST01": {
+        "id": 942,
+        "name": "SectorCare Portable Bedside Table",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "FWALSSIL": {
+        "id": 868,
+        "name": "SectorCare Foldable Aluminium Walker",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "FWALWMSIL": {
+        "id": 869,
+        "name": "SectorCare Foldable Aluminium Walker with Wheels",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "FWALWBMSIL": {
+        "id": 870,
+        "name": "SectorCare Foldable Aluminium Walker with Wheels and Hand Brakes",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "FWALSEATMSIL": {
+        "id": 871,
+        "name": "SectorCare Foldable Aluminium Walker with Detachable Seat",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "FBRST01WHI": {
+        "id": 884,
+        "name": "SectorCare Folding Bed Rail with Safety Handle",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "EMSLA2RED": {
+        "id": 887,
+        "name": "SectorCare Urban Mobility Scooter 4 Wheel 135kg Capacity - Red",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "EMSLA3RED": {
+        "id": 888,
+        "name": "SectorCare Cruise Mobility Scooter - Red",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "EMSLA4RED": {
+        "id": 889,
+        "name": "SectorCare Cruise LR Mobility Scooter 400W 180kg Capacity - Red",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "EMSLA1HDBLU": {
+        "id": 891,
+        "name": "SectorCare Everyday Mobility Scooter - Blue",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "FCTAL01": {
+        "id": 922,
+        "name": "SectorCare Adjustable Forearm Crutch",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RLT02CHA": {
+        "id": 861,
+        "name": "SectorCare GlideRoll Premium Rollator Walker - Champagne",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RLT02HDBLA": {
+        "id": 862,
+        "name": "SectorCare GlideRoll Heavy Duty Rollator Walker - Black",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RLT03GRE": {
+        "id": 863,
+        "name": "SectorCare ComfortRoll Rollator Walker with Backrest - Grey",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "RLT04BLA": {
+        "id": 864,
+        "name": "SectorCare TrailGlide Suspension Rollator Walker - Black",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SCAL02MSIL": {
+        "id": 880,
+        "name": "SectorCare Wall Mounted Folding Shower Seat",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SSAL01MSIL": {
+        "id": 881,
+        "name": "SectorCare Height Adjustable Aluminium Shower Stool",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SSAL02MSIL": {
+        "id": 930,
+        "name": "SectorCare U-Shaped Shower Seat",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SBAL02HDSSIL": {
+        "id": 932,
+        "name": "SectorCare Heavy Duty Transfer Bath Bench with Backrest",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SCAL03SSIL": {
+        "id": 933,
+        "name": "SectorCare Foldable Shower Chair with Backrest and Handles",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SCAL36001SSIL": {
+        "id": 934,
+        "name": "SectorCare 360° Swivel Shower Chair with Backrest and Handles",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "WCP1": {
+        "id": 772,
+        "name": "SectorCare Airflex  1 Portable Wheelchair",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "WCP1H": {
+        "id": 773,
+        "name": "SectorCare Airflex 2 Portable Wheelchair- Headrest",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "WCSP3": {
+        "id": 774,
+        "name": "SectorCare Aero Portable Wheelchair",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "TSFAL01MSIL": {
+        "id": 882,
+        "name": "SectorCare Height Adjustable Toilet Safety Frame with Large Suction Feet",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "SSFAL01WHI": {
+        "id": 883,
+        "name": "SectorCare Standing Assist Frame",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "TSFST01WHI": {
+        "id": 885,
+        "name": "SectorCare Height Adjustable Toilet Safety Frame with Suction Feet",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "WAIR01BLA": {
+        "id": 929,
+        "name": "SectorCare Height-Adjustable Indoor Walker with Two Trays",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "TSCAL01": {
+        "id": 938,
+        "name": "SectorCare Toilet Aid with Support Legs and Armrests",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "THRAL01SSIL": {
+        "id": 939,
+        "name": "SectorCare Raised Toilet Seat with Flip-Up Armrests",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "THRAL02SSIL": {
+        "id": 940,
+        "name": "SectorCare Height-Adjustable Raised Toilet Seat with Flip-Up Armrests",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "WCSPC2": {
+        "id": 775,
+        "name": "SectorCare Propel Wheelchair- Self Propelled",
+        "is_visible": true,
+        "availability": "available"
+      },
+      "WCSPCR2": {
+        "id": 776,
+        "name": "SectorCare Propel Wheelchair - Reclining",
+        "is_visible": true,
+        "availability": "available"
+      }
+    },
+    "unresolved": []
+  }
+}

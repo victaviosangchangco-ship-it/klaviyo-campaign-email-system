@@ -1,0 +1,121 @@
+{
+ "action": "c2",
+ "promo": 46,
+ "at": "2026-11-25T01:36:23.858Z",
+ "approval": "Bruce Guo approved 25 Nov 2026 (relayed by user): SS/SC coupon override test and non-stacking objective; C2 = promo 46 override-when-higher false to true (BigCommerce couples coupon_overrides_other_promotions); C1 verified on SS first",
+ "before": {
+  "id": 46,
+  "name": "SC BF2026 Main 15%",
+  "channels": [
+   {
+    "id": 1786273
+   }
+  ],
+  "created_from": "api",
+  "customer": {
+   "group_ids": [],
+   "minimum_order_count": 0,
+   "excluded_group_ids": [],
+   "segments": null
+  },
+  "rules": [
+   {
+    "action": {
+     "cart_items": {
+      "discount": {
+       "percentage_amount": "15"
+      },
+      "strategy": "LEAST_EXPENSIVE",
+      "add_free_item": false,
+      "as_total": false,
+      "include_items_considered_by_condition": true,
+      "exclude_items_on_sale": false
+     }
+    },
+    "apply_once": false,
+    "stop": false,
+    "condition": {
+     "cart": {
+      "items": {
+       "products": [
+        777,
+        778,
+        779,
+        780,
+        783,
+        790,
+        805,
+        886,
+        936,
+        937,
+        872,
+        874,
+        875,
+        876,
+        924,
+        925,
+        926,
+        927,
+        928,
+        942,
+        868,
+        869,
+        870,
+        871,
+        884,
+        887,
+        888,
+        889,
+        891,
+        922,
+        861,
+        862,
+        863,
+        864,
+        880,
+        881,
+        930,
+        932,
+        933,
+        934,
+        772,
+        773,
+        774,
+        882,
+        883,
+        885,
+        929,
+        938,
+        939,
+        940,
+        775,
+        776
+       ]
+      },
+      "minimum_quantity": 1
+     }
+    }
+   }
+  ],
+  "notifications": [],
+  "stop": false,
+  "currency_code": "AUD",
+  "redemption_type": "COUPON",
+  "promotion_category": "cart",
+  "shipping_address": null,
+  "current_uses": 0,
+  "max_uses": 100,
+  "start_date": "2026-11-22T13:00:00+00:00",
+  "end_date": "2026-12-01T12:59:59+00:00",
+  "status": "ENABLED",
+  "schedule": null,
+  "can_be_used_with_other_promotions": false,
+  "coupon_overrides_other_promotions": false,
+  "coupon_overrides_automatic_when_offering_higher_discounts": false,
+  "coupon_type": "SINGLE",
+  "display_name": "",
+  "is_featured_promotion": false,
+  "featured_promotion_callout_message": "",
+  "is_archived": false
+ }
+}

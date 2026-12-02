@@ -1,0 +1,482 @@
+{
+ "at": "2026-11-25T02:37:59.119Z",
+ "semantics": "always",
+ "note": "Guest carts only; no orders; carts deleted. Amounts exclude shipping; GST is included in AU prices.",
+ "results": [
+  {
+   "id": "RDD-1",
+   "brand": "RDD",
+   "desc": "eligible only, below $200",
+   "items": "1010x1",
+   "products": [
+    {
+     "pid": 1010,
+     "qty": 1,
+     "unit": 153.91,
+     "eligible": true
+    }
+   ],
+   "listTotal": 153.91,
+   "eligibleSubtotal": 153.91,
+   "bf15Expected": 23.09,
+   "before": {
+    "base": 153.91,
+    "totalDisc": 0,
+    "coupon": 0,
+    "auto": 0,
+    "cartAmount": 153.91,
+    "grand": 153.91,
+    "tax": 13.99,
+    "ship": 0,
+    "coupons": [],
+    "lines": [
+     {
+      "pid": 1010,
+      "qty": 1,
+      "list": 153.91,
+      "coupon": 0,
+      "auto": 0,
+      "final": 153.91
+     }
+    ]
+   },
+   "accepted": true,
+   "applyMsg": null,
+   "after": {
+    "base": 153.91,
+    "totalDisc": 23.09,
+    "coupon": 23.09,
+    "auto": 0,
+    "cartAmount": 130.82,
+    "grand": 130.82,
+    "tax": 11.89,
+    "ship": 0,
+    "coupons": [
+     "RDDBF26"
+    ],
+    "lines": [
+     {
+      "pid": 1010,
+      "qty": 1,
+      "list": 153.91,
+      "coupon": 23.09,
+      "auto": 0,
+      "final": 153.91
+     }
+    ]
+   },
+   "removeStatus": 200,
+   "afterRemove": {
+    "base": 153.91,
+    "totalDisc": 0,
+    "coupon": 0,
+    "auto": 0,
+    "cartAmount": 153.91,
+    "grand": 153.91,
+    "tax": 13.99,
+    "ship": 0,
+    "coupons": [],
+    "lines": [
+     {
+      "pid": 1010,
+      "qty": 1,
+      "list": 153.91,
+      "coupon": 0,
+      "auto": 0,
+      "final": 153.91
+     }
+    ]
+   },
+   "cartDeleted": true,
+   "offerCheck": "PASS",
+   "excludedLineCoupon": 0,
+   "codeVerdict": "PASS",
+   "removeVerdict": "PASS (automatic restored)",
+   "effectivePct": 15
+  },
+  {
+   "id": "RDD-2",
+   "brand": "RDD",
+   "desc": "eligible only, above $200",
+   "items": "1010x2",
+   "products": [
+    {
+     "pid": 1010,
+     "qty": 2,
+     "unit": 153.91,
+     "eligible": true
+    }
+   ],
+   "listTotal": 307.82,
+   "eligibleSubtotal": 307.82,
+   "bf15Expected": 46.17,
+   "before": {
+    "base": 307.82,
+    "totalDisc": 10,
+    "coupon": 0,
+    "auto": 10,
+    "cartAmount": 297.82,
+    "grand": 297.82,
+    "tax": 27.07,
+    "ship": 0,
+    "coupons": [],
+    "lines": [
+     {
+      "pid": 1010,
+      "qty": 2,
+      "list": 307.82,
+      "coupon": 0,
+      "auto": 0,
+      "final": 307.82
+     }
+    ]
+   },
+   "accepted": true,
+   "applyMsg": null,
+   "after": {
+    "base": 307.82,
+    "totalDisc": 46.17,
+    "coupon": 46.17,
+    "auto": 0,
+    "cartAmount": 261.65,
+    "grand": 261.65,
+    "tax": 23.79,
+    "ship": 0,
+    "coupons": [
+     "RDDBF26"
+    ],
+    "lines": [
+     {
+      "pid": 1010,
+      "qty": 2,
+      "list": 307.82,
+      "coupon": 46.17,
+      "auto": 0,
+      "final": 307.82
+     }
+    ]
+   },
+   "removeStatus": 200,
+   "afterRemove": {
+    "base": 307.82,
+    "totalDisc": 10,
+    "coupon": 0,
+    "auto": 10,
+    "cartAmount": 297.82,
+    "grand": 297.82,
+    "tax": 27.07,
+    "ship": 0,
+    "coupons": [],
+    "lines": [
+     {
+      "pid": 1010,
+      "qty": 2,
+      "list": 307.82,
+      "coupon": 0,
+      "auto": 0,
+      "final": 307.82
+     }
+    ]
+   },
+   "cartDeleted": true,
+   "offerCheck": "PASS",
+   "excludedLineCoupon": 0,
+   "codeVerdict": "PASS",
+   "removeVerdict": "PASS (automatic restored)",
+   "effectivePct": 15
+  },
+  {
+   "id": "RDD-3",
+   "brand": "RDD",
+   "desc": "desk (promo 97 gifts, excluded) + eligible stand",
+   "items": "1010x1+1228x1",
+   "products": [
+    {
+     "pid": 1010,
+     "qty": 1,
+     "unit": 153.91,
+     "eligible": true
+    },
+    {
+     "pid": 1228,
+     "qty": 1,
+     "unit": 399,
+     "eligible": false
+    }
+   ],
+   "listTotal": 552.91,
+   "eligibleSubtotal": 153.91,
+   "bf15Expected": 23.09,
+   "before": {
+    "base": 552.91,
+    "totalDisc": 10,
+    "coupon": 0,
+    "auto": 10,
+    "cartAmount": 542.91,
+    "grand": 542.91,
+    "tax": 49.36,
+    "ship": 0,
+    "coupons": [],
+    "lines": [
+     {
+      "pid": 1010,
+      "qty": 1,
+      "list": 153.91,
+      "coupon": 0,
+      "auto": 0,
+      "final": 153.91
+     },
+     {
+      "pid": 1228,
+      "qty": 1,
+      "list": 399,
+      "coupon": 0,
+      "auto": 0,
+      "final": 399
+     },
+     {
+      "pid": 1393,
+      "qty": 1,
+      "list": 0,
+      "coupon": 0,
+      "auto": 0,
+      "final": 0
+     },
+     {
+      "pid": 1397,
+      "qty": 1,
+      "list": 0,
+      "coupon": 0,
+      "auto": 0,
+      "final": 0
+     },
+     {
+      "pid": 1398,
+      "qty": 1,
+      "list": 0,
+      "coupon": 0,
+      "auto": 0,
+      "final": 0
+     }
+    ]
+   },
+   "accepted": true,
+   "applyMsg": null,
+   "after": {
+    "base": 552.91,
+    "totalDisc": 23.09,
+    "coupon": 23.09,
+    "auto": 0,
+    "cartAmount": 529.82,
+    "grand": 529.82,
+    "tax": 48.16,
+    "ship": 0,
+    "coupons": [
+     "RDDBF26"
+    ],
+    "lines": [
+     {
+      "pid": 1010,
+      "qty": 1,
+      "list": 153.91,
+      "coupon": 23.09,
+      "auto": 0,
+      "final": 153.91
+     },
+     {
+      "pid": 1228,
+      "qty": 1,
+      "list": 399,
+      "coupon": 0,
+      "auto": 0,
+      "final": 399
+     }
+    ]
+   },
+   "removeStatus": 200,
+   "afterRemove": {
+    "base": 552.91,
+    "totalDisc": 10,
+    "coupon": 0,
+    "auto": 10,
+    "cartAmount": 542.91,
+    "grand": 542.91,
+    "tax": 49.36,
+    "ship": 0,
+    "coupons": [],
+    "lines": [
+     {
+      "pid": 1010,
+      "qty": 1,
+      "list": 153.91,
+      "coupon": 0,
+      "auto": 0,
+      "final": 153.91
+     },
+     {
+      "pid": 1228,
+      "qty": 1,
+      "list": 399,
+      "coupon": 0,
+      "auto": 0,
+      "final": 399
+     },
+     {
+      "pid": 1393,
+      "qty": 1,
+      "list": 0,
+      "coupon": 0,
+      "auto": 0,
+      "final": 0
+     },
+     {
+      "pid": 1397,
+      "qty": 1,
+      "list": 0,
+      "coupon": 0,
+      "auto": 0,
+      "final": 0
+     },
+     {
+      "pid": 1398,
+      "qty": 1,
+      "list": 0,
+      "coupon": 0,
+      "auto": 0,
+      "final": 0
+     }
+    ]
+   },
+   "cartDeleted": true,
+   "offerCheck": "recorded (10)",
+   "excludedLineCoupon": 0,
+   "codeVerdict": "PASS",
+   "removeVerdict": "PASS (automatic restored)",
+   "effectivePct": 4.18
+  },
+  {
+   "id": "RDD-5",
+   "brand": "RDD",
+   "desc": "excluded only (desk), above $200",
+   "items": "1228x1",
+   "products": [
+    {
+     "pid": 1228,
+     "qty": 1,
+     "unit": 399,
+     "eligible": false
+    }
+   ],
+   "listTotal": 399,
+   "eligibleSubtotal": 0,
+   "bf15Expected": 0,
+   "before": {
+    "base": 399,
+    "totalDisc": 10,
+    "coupon": 0,
+    "auto": 10,
+    "cartAmount": 389,
+    "grand": 389,
+    "tax": 35.36,
+    "ship": 0,
+    "coupons": [],
+    "lines": [
+     {
+      "pid": 1228,
+      "qty": 1,
+      "list": 399,
+      "coupon": 0,
+      "auto": 0,
+      "final": 399
+     },
+     {
+      "pid": 1393,
+      "qty": 1,
+      "list": 0,
+      "coupon": 0,
+      "auto": 0,
+      "final": 0
+     },
+     {
+      "pid": 1397,
+      "qty": 1,
+      "list": 0,
+      "coupon": 0,
+      "auto": 0,
+      "final": 0
+     },
+     {
+      "pid": 1398,
+      "qty": 1,
+      "list": 0,
+      "coupon": 0,
+      "auto": 0,
+      "final": 0
+     }
+    ]
+   },
+   "accepted": false,
+   "applyMsg": "Invalid coupon",
+   "after": {
+    "base": 399,
+    "totalDisc": 10,
+    "coupon": 0,
+    "auto": 10,
+    "cartAmount": 389,
+    "grand": 389,
+    "tax": 35.36,
+    "ship": 0,
+    "coupons": [],
+    "lines": [
+     {
+      "pid": 1228,
+      "qty": 1,
+      "list": 399,
+      "coupon": 0,
+      "auto": 0,
+      "final": 399
+     },
+     {
+      "pid": 1393,
+      "qty": 1,
+      "list": 0,
+      "coupon": 0,
+      "auto": 0,
+      "final": 0
+     },
+     {
+      "pid": 1397,
+      "qty": 1,
+      "list": 0,
+      "coupon": 0,
+      "auto": 0,
+      "final": 0
+     },
+     {
+      "pid": 1398,
+      "qty": 1,
+      "list": 0,
+      "coupon": 0,
+      "auto": 0,
+      "final": 0
+     }
+    ]
+   },
+   "cartDeleted": true,
+   "offerCheck": "recorded (10)",
+   "excludedLineCoupon": 0,
+   "codeVerdict": "PASS (no eligible product: code refused, automatic kept)",
+   "removeVerdict": "n/a (code not applied)",
+   "effectivePct": 2.51
+  }
+ ],
+ "isolation": [
+  {
+   "brand": "RDD",
+   "test": "Early Access",
+   "code": "RDDEARLY26",
+   "status": 400,
+   "verdict": "PASS (rejected)"
+  }
+ ]
+}

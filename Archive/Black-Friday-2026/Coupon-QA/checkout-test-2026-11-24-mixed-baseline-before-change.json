@@ -1,0 +1,77 @@
+{
+ "at": "2026-11-24T01:36:05.735Z",
+ "results": [
+  {
+   "brand": "SS",
+   "note": "SS: 1 eligible ramp ($141.08) + 7 non-SS-eligible benches ($472.50), total > $500",
+   "before": {
+    "base": 613.58,
+    "auto": 30,
+    "coupon": 0,
+    "cartAmount": 583.58,
+    "couponsApplied": [],
+    "subtotal": 613.58,
+    "taxTotal": 12.2,
+    "shipping": 0,
+    "grandTotal": 583.58,
+    "effectivePct": 4.89,
+    "discountAmountField": 30
+   },
+   "apply": {
+    "status": 400,
+    "accepted": false,
+    "message": "Invalid coupon"
+   },
+   "after": {
+    "base": 613.58,
+    "auto": 30,
+    "coupon": 0,
+    "cartAmount": 583.58,
+    "couponsApplied": [],
+    "subtotal": 613.58,
+    "taxTotal": 12.2,
+    "shipping": 0,
+    "grandTotal": 583.58,
+    "effectivePct": 4.89,
+    "discountAmountField": 30
+   },
+   "cartDeleted": true
+  },
+  {
+   "brand": "SC",
+   "note": "SC: 1 eligible bench ($67.50) + 4 non-SC-eligible ramps ($564.32), total > $500",
+   "before": {
+    "base": 631.82,
+    "auto": 30,
+    "coupon": 0,
+    "cartAmount": 601.82,
+    "couponsApplied": [],
+    "subtotal": 631.82,
+    "taxTotal": 48.87,
+    "shipping": 0,
+    "grandTotal": 601.82,
+    "effectivePct": 4.75,
+    "discountAmountField": 30
+   },
+   "apply": {
+    "status": 400,
+    "accepted": false,
+    "message": "Invalid coupon"
+   },
+   "after": {
+    "base": 631.82,
+    "auto": 30,
+    "coupon": 0,
+    "cartAmount": 601.82,
+    "couponsApplied": [],
+    "subtotal": 631.82,
+    "taxTotal": 48.87,
+    "shipping": 0,
+    "grandTotal": 601.82,
+    "effectivePct": 4.75,
+    "discountAmountField": 30
+   },
+   "cartDeleted": true
+  }
+ ]
+}

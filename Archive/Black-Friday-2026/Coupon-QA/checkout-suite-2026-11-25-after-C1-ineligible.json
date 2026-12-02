@@ -1,0 +1,404 @@
+{
+ "at": "2026-11-25T01:38:45.178Z",
+ "note": "Guest carts only; no orders; carts deleted. Amounts exclude shipping; GST is included in AU prices.",
+ "results": [
+  {
+   "id": "SS-1",
+   "brand": "SS",
+   "desc": "below $500",
+   "items": "710x3",
+   "lines": [
+    {
+     "pid": 710,
+     "qty": 3,
+     "unit": 141.08,
+     "eligibleForCode": true
+    }
+   ],
+   "listTotal": 423.24,
+   "eligibleSubtotal": 423.24,
+   "coupon15": 63.49,
+   "before": {
+    "base": 423.24,
+    "totalDisc": 0,
+    "coupon": 0,
+    "auto": 0,
+    "cartAmount": 423.24,
+    "grand": 423.24,
+    "tax": 38.48,
+    "ship": 0,
+    "coupons": []
+   },
+   "accepted": true,
+   "applyMsg": null,
+   "after": {
+    "base": 423.24,
+    "totalDisc": 63.49,
+    "coupon": 63.49,
+    "auto": 0,
+    "cartAmount": 359.75,
+    "grand": 359.75,
+    "tax": 32.7,
+    "ship": 0,
+    "coupons": [
+     "SSBF26"
+    ]
+   },
+   "removeStatus": 200,
+   "afterRemove": {
+    "base": 423.24,
+    "totalDisc": 0,
+    "coupon": 0,
+    "auto": 0,
+    "cartAmount": 423.24,
+    "grand": 423.24,
+    "tax": 38.48,
+    "ship": 0,
+    "coupons": []
+   },
+   "cartDeleted": true,
+   "bf15Expected": 63.49,
+   "offerCheck": "PASS",
+   "expectedWithCode": 63.49,
+   "codeVerdict": "PASS",
+   "eligibilityNote": null,
+   "removeVerdict": "PASS (automatic restored)",
+   "effectivePct": 15
+  },
+  {
+   "id": "SS-2",
+   "brand": "SS",
+   "desc": "above $500",
+   "items": "710x4",
+   "lines": [
+    {
+     "pid": 710,
+     "qty": 4,
+     "unit": 141.08,
+     "eligibleForCode": true
+    }
+   ],
+   "listTotal": 564.32,
+   "eligibleSubtotal": 564.32,
+   "coupon15": 84.65,
+   "before": {
+    "base": 564.32,
+    "totalDisc": 30,
+    "coupon": 0,
+    "auto": 30,
+    "cartAmount": 534.32,
+    "grand": 534.32,
+    "tax": 48.57,
+    "ship": 0,
+    "coupons": []
+   },
+   "accepted": true,
+   "applyMsg": null,
+   "after": {
+    "base": 564.32,
+    "totalDisc": 84.65,
+    "coupon": 84.65,
+    "auto": 0,
+    "cartAmount": 479.67,
+    "grand": 479.67,
+    "tax": 43.61,
+    "ship": 0,
+    "coupons": [
+     "SSBF26"
+    ]
+   },
+   "removeStatus": 200,
+   "afterRemove": {
+    "base": 564.32,
+    "totalDisc": 30,
+    "coupon": 0,
+    "auto": 30,
+    "cartAmount": 534.32,
+    "grand": 534.32,
+    "tax": 48.57,
+    "ship": 0,
+    "coupons": []
+   },
+   "cartDeleted": true,
+   "bf15Expected": 84.65,
+   "offerCheck": "PASS",
+   "expectedWithCode": 84.65,
+   "codeVerdict": "PASS",
+   "eligibilityNote": null,
+   "removeVerdict": "PASS (automatic restored)",
+   "effectivePct": 15
+  },
+  {
+   "id": "SS-3",
+   "brand": "SS",
+   "desc": "mixed: eligible $282 + excluded $337 (BF 15% > $30)",
+   "items": "710x2+932x5",
+   "lines": [
+    {
+     "pid": 710,
+     "qty": 2,
+     "unit": 141.08,
+     "eligibleForCode": true
+    },
+    {
+     "pid": 932,
+     "qty": 5,
+     "unit": 67.5,
+     "eligibleForCode": false
+    }
+   ],
+   "listTotal": 619.66,
+   "eligibleSubtotal": 282.16,
+   "coupon15": 42.32,
+   "before": {
+    "base": 619.66,
+    "totalDisc": 30,
+    "coupon": 0,
+    "auto": 30,
+    "cartAmount": 589.66,
+    "grand": 589.66,
+    "tax": 24.41,
+    "ship": 0,
+    "coupons": []
+   },
+   "accepted": true,
+   "applyMsg": null,
+   "after": {
+    "base": 619.66,
+    "totalDisc": 92.95,
+    "coupon": 92.95,
+    "auto": 0,
+    "cartAmount": 526.71,
+    "grand": 526.71,
+    "tax": 21.8,
+    "ship": 0,
+    "coupons": [
+     "SSBF26"
+    ]
+   },
+   "removeStatus": 200,
+   "afterRemove": {
+    "base": 619.66,
+    "totalDisc": 30,
+    "coupon": 0,
+    "auto": 30,
+    "cartAmount": 589.66,
+    "grand": 589.66,
+    "tax": 24.41,
+    "ship": 0,
+    "coupons": []
+   },
+   "cartDeleted": true,
+   "bf15Expected": 92.95,
+   "offerCheck": "PASS",
+   "expectedWithCode": 92.95,
+   "codeVerdict": "PASS",
+   "eligibilityNote": "coupon discounted non-eligible items too: coupon 92.95 vs eligible-only 42.32",
+   "removeVerdict": "PASS (automatic restored)",
+   "effectivePct": 15
+  },
+  {
+   "id": "SS-4",
+   "brand": "SS",
+   "desc": "mixed: eligible $141 + excluded $473 (BF 15% < $30)",
+   "items": "710x1+932x7",
+   "lines": [
+    {
+     "pid": 710,
+     "qty": 1,
+     "unit": 141.08,
+     "eligibleForCode": true
+    },
+    {
+     "pid": 932,
+     "qty": 7,
+     "unit": 67.5,
+     "eligibleForCode": false
+    }
+   ],
+   "listTotal": 613.58,
+   "eligibleSubtotal": 141.08,
+   "coupon15": 21.16,
+   "before": {
+    "base": 613.58,
+    "totalDisc": 30,
+    "coupon": 0,
+    "auto": 30,
+    "cartAmount": 583.58,
+    "grand": 583.58,
+    "tax": 12.2,
+    "ship": 0,
+    "coupons": []
+   },
+   "accepted": true,
+   "applyMsg": null,
+   "after": {
+    "base": 613.58,
+    "totalDisc": 92.04,
+    "coupon": 92.04,
+    "auto": 0,
+    "cartAmount": 521.54,
+    "grand": 521.54,
+    "tax": 10.9,
+    "ship": 0,
+    "coupons": [
+     "SSBF26"
+    ]
+   },
+   "removeStatus": 200,
+   "afterRemove": {
+    "base": 613.58,
+    "totalDisc": 30,
+    "coupon": 0,
+    "auto": 30,
+    "cartAmount": 583.58,
+    "grand": 583.58,
+    "tax": 12.2,
+    "ship": 0,
+    "coupons": []
+   },
+   "cartDeleted": true,
+   "bf15Expected": 92.04,
+   "offerCheck": "PASS",
+   "expectedWithCode": 92.04,
+   "codeVerdict": "PASS",
+   "eligibilityNote": "coupon discounted non-eligible items too: coupon 92.04 vs eligible-only 21.16",
+   "removeVerdict": "PASS (automatic restored)",
+   "effectivePct": 15
+  },
+  {
+   "id": "SS-6",
+   "brand": "SS",
+   "desc": "above $500, NO code-eligible product (SC bench only)",
+   "items": "932x8",
+   "lines": [
+    {
+     "pid": 932,
+     "qty": 8,
+     "unit": 67.5,
+     "eligibleForCode": false
+    }
+   ],
+   "listTotal": 540,
+   "eligibleSubtotal": 0,
+   "coupon15": 0,
+   "before": {
+    "base": 540,
+    "totalDisc": 30,
+    "coupon": 0,
+    "auto": 30,
+    "cartAmount": 510,
+    "grand": 510,
+    "tax": 0,
+    "ship": 0,
+    "coupons": []
+   },
+   "accepted": false,
+   "applyMsg": "Invalid coupon",
+   "after": {
+    "base": 540,
+    "totalDisc": 30,
+    "coupon": 0,
+    "auto": 30,
+    "cartAmount": 510,
+    "grand": 510,
+    "tax": 0,
+    "ship": 0,
+    "coupons": []
+   },
+   "cartDeleted": true,
+   "bf15Expected": 81,
+   "offerCheck": "PASS",
+   "expectedWithCode": 81,
+   "codeVerdict": "PASS (no eligible product: code correctly rejected, automatic offer kept)",
+   "eligibilityNote": null,
+   "removeVerdict": "n/a (code not applied)",
+   "effectivePct": 5.56
+  },
+  {
+   "id": "SS-5",
+   "brand": "SS",
+   "desc": "below $500 mixed: eligible $141 + excluded $135 (eligibility check, no automatic offer)",
+   "items": "710x1+932x2",
+   "lines": [
+    {
+     "pid": 710,
+     "qty": 1,
+     "unit": 141.08,
+     "eligibleForCode": true
+    },
+    {
+     "pid": 932,
+     "qty": 2,
+     "unit": 67.5,
+     "eligibleForCode": false
+    }
+   ],
+   "listTotal": 276.08,
+   "eligibleSubtotal": 141.08,
+   "coupon15": 21.16,
+   "before": {
+    "base": 276.08,
+    "totalDisc": 0,
+    "coupon": 0,
+    "auto": 0,
+    "cartAmount": 276.08,
+    "grand": 276.08,
+    "tax": 12.83,
+    "ship": 0,
+    "coupons": []
+   },
+   "accepted": true,
+   "applyMsg": null,
+   "after": {
+    "base": 276.08,
+    "totalDisc": 41.41,
+    "coupon": 41.41,
+    "auto": 0,
+    "cartAmount": 234.67,
+    "grand": 234.67,
+    "tax": 10.9,
+    "ship": 0,
+    "coupons": [
+     "SSBF26"
+    ]
+   },
+   "removeStatus": 200,
+   "afterRemove": {
+    "base": 276.08,
+    "totalDisc": 0,
+    "coupon": 0,
+    "auto": 0,
+    "cartAmount": 276.08,
+    "grand": 276.08,
+    "tax": 12.83,
+    "ship": 0,
+    "coupons": []
+   },
+   "cartDeleted": true,
+   "bf15Expected": 41.41,
+   "offerCheck": "PASS",
+   "expectedWithCode": 41.41,
+   "codeVerdict": "PASS",
+   "eligibilityNote": "coupon discounted non-eligible items too: coupon 41.41 vs eligible-only 21.16",
+   "removeVerdict": "PASS (automatic restored)",
+   "effectivePct": 15
+  }
+ ],
+ "isolation": [
+  {
+   "brand": "SS",
+   "test": "Early Access",
+   "code": "SSEARLY26",
+   "status": 400,
+   "verdict": "PASS (rejected)"
+  },
+  {
+   "brand": "SS",
+   "test": "other brand",
+   "code": "SCBF26",
+   "status": 400,
+   "verdict": "PASS (rejected)"
+  }
+ ]
+}
