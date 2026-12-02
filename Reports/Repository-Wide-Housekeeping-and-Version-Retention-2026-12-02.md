@@ -217,11 +217,18 @@ in-progress `platform/` credential-routing feature, and the entire untracked
 ## Previous and Latest Git Commit Hashes
 
 - Previous (before this pass): `4ccf17bd08db7dac3d2861bdc723f22040c275af`
-- Latest: see the addendum below, filled in after commit/push.
+- Latest: `d3a60d156836dbca70d9df93292e2feb61a0ca4a` — "chore: enforce repository-wide version
+  retention and archive superseded resources"
 
 ## GitHub Push and Remote Synchronisation Verification
 
-See addendum below (filled in after push).
+`git push origin main` reported `4ccf17b..d3a60d1 main -> main` — no force, no conflicts, no
+branch-protection issues. `git fetch origin` + `git log origin/main -1` confirms `origin/main` is
+at `d3a60d1`, matching local `main` exactly. `CLAUDE.md`'s separate, pre-existing unrelated pending
+edit (credential-protection wording, coupon-contract reference, content-rule changes) was isolated
+before this commit (reset to HEAD, new §17A–E applied cleanly, committed) and restored as a
+working-tree-only change afterward, byte-for-byte, so it remains exactly as the owner left it —
+uncommitted, untouched, not bundled into this commit.
 
 ## Outstanding Issues and Limitations
 
