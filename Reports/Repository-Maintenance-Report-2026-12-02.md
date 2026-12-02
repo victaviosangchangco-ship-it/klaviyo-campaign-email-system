@@ -248,7 +248,9 @@ skipped — the 7 BF-regression tests now run for real, against the archived fix
 sections added for the recovery operation and this follow-up pass.
 
 ### Latest commit hash
-See GitHub Verification addendum below (filled in after push).
+`3f0c18695120a7cb1afe4c4c1bb1ed1aeffa180e` — "chore: resolve remaining archive and repository
+housekeeping issues". Pushed cleanly (`c33949f..3f0c186 main -> main`, no force, no conflicts).
+`git fetch origin` + `git log origin/main -1` confirms `origin/main` matches exactly.
 
 ### Remaining staged/unstaged changes, classified
 - **Committed by this pass:** `Archive/Recovered-2026-11-09-Deletions/` (111 new files),
