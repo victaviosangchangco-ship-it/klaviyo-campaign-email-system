@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>SS Welcome 10% Popup — Redesign Preview v1</title>
+<style>
+/* ============================================================
+   LOCAL PREVIEW ONLY — NOT A KLAVIYO FORM, NOT LIVE
+   Brand: Safety Sector (SS)
+   Account: T7SuPP | Form: WuQdnA (draft)
+   Date: 2026-10-27
+   ============================================================ */
+:root {
+  --ss-red: #E11B22;
+  --ss-red-hover: #c4151b;
+  --ss-black: #000000;
+  --ss-charcoal: #1a1a1a;
+  --ss-dark-gray: #3a3a3a;
+  --ss-mid-gray: #666666;
+  --ss-light-gray: #f5f5f5;
+  --ss-border: #dddddd;
+  --ss-white: #ffffff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  background: #f0f0f0;
+  color: #333;
+  padding: 40px 20px;
+}
+
+.preview-header {
+  max-width: 900px;
+  margin: 0 auto 32px;
+  text-align: center;
+}
+.preview-header h1 { font-size: 22px; color: #333; margin-bottom: 6px; }
+.preview-header p { font-size: 13px; color: #888; }
+.preview-header .badge {
+  display: inline-block;
+  background: #fde8e8;
+  color: var(--ss-red);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 4px;
+  margin-top: 8px;
+  letter-spacing: 0.5px;
+}
+
+.preview-row {
+  display: flex;
+  gap: 48px;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.device-frame { text-align: center; }
+.device-frame .label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #aaa;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.overlay {
+  position: relative;
+  background: rgba(20,20,20,0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.overlay.desktop { width: 520px; height: 480px; }
+.overlay.mobile { width: 340px; height: 540px; }
+
+.popup {
+  position: relative;
+  background: var(--ss-white);
+  border-radius: 8px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+  overflow: hidden;
+  width: 420px;
+  max-width: 92%;
+}
+.overlay.mobile .popup { width: 300px; }
+
+.popup .close-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(0,0,0,0.08);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  transition: background 0.15s;
+}
+.popup .close-btn:hover { background: rgba(0,0,0,0.15); }
+.popup .close-btn svg { width: 12px; height: 12px; }
+
+/* SS Logo bar */
+.logo-bar {
+  background: var(--ss-white);
+  padding: 24px 36px 16px;
+  text-align: center;
+  border-bottom: 1px solid #f0f0f0;
+}
+.logo-bar img { height: 32px; width: auto; }
+
+.popup-content {
+  padding: 28px 36px 32px;
+  text-align: center;
+}
+.overlay.mobile .popup-content {
+  padding: 24px 22px 28px;
+}
+
+/* Red accent line at top */
+.accent-bar {
+  height: 4px;
+  background: var(--ss-red);
+}
+
+.eyebrow {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--ss-red);
+  margin-bottom: 14px;
+}
+
+.headline {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  font-weight: 800;
+  color: var(--ss-charcoal);
+  line-height: 1.15;
+  margin-bottom: 12px;
+}
+.overlay.mobile .headline { font-size: 26px; }
+
+.intro {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  color: var(--ss-mid-gray);
+  line-height: 1.55;
+  margin-bottom: 24px;
+}
+.overlay.mobile .intro { font-size: 14px; margin-bottom: 20px; }
+
+.email-input {
+  width: 100%;
+  height: 50px;
+  border: 1.5px solid var(--ss-border);
+  border-radius: 4px;
+  padding: 0 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  color: var(--ss-charcoal);
+  background: var(--ss-white);
+  outline: none;
+  transition: border-color 0.15s;
+  margin-bottom: 14px;
+}
+.email-input:focus { border-color: var(--ss-charcoal); }
+.email-input::placeholder { color: #b0b0b0; }
+
+.cta-btn {
+  display: block;
+  width: 100%;
+  height: 50px;
+  background: var(--ss-red);
+  color: var(--ss-white);
+  border: none;
+  border-radius: 4px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.cta-btn:hover { background: var(--ss-red-hover); }
+
+.consent {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  color: #999;
+  line-height: 1.55;
+  margin-top: 16px;
+}
+.consent a { color: #777; text-decoration: underline; }
+</style>
+</head>
+<body>
+
+<div class="preview-header">
+  <h1>Safety Sector — Welcome 10% Popup Redesign</h1>
+  <p>Form ID: WuQdnA · Account: T7SuPP · Status: Draft</p>
+  <div class="badge">PHASE 1 — LOCAL PREVIEW ONLY</div>
+</div>
+
+<div class="preview-row">
+  <!-- DESKTOP -->
+  <div class="device-frame">
+    <div class="label">Desktop</div>
+    <div class="overlay desktop">
+      <div class="popup">
+        <div class="accent-bar"></div>
+        <button class="close-btn" aria-label="Close">
+          <svg viewBox="0 0 12 12" fill="none" stroke="#333" stroke-width="2.2" stroke-linecap="round"><line x1="2" y1="2" x2="10" y2="10"/><line x1="10" y1="2" x2="2" y2="10"/></svg>
+        </button>
+        <div class="logo-bar">
+          <img src="https://d3k81ch9hvuctc.cloudfront.net/company/T7SuPP/images/f4045d61-0ee2-41a3-8fbf-6281da7b3891.gif" alt="Safety Sector" height="32"/>
+        </div>
+        <div class="popup-content">
+          <div class="eyebrow">Safety Starts Here</div>
+          <h2 class="headline">Get 10% Off<br/>Your First Order</h2>
+          <p class="intro">Join for workplace safety tips, product updates and exclusive offers.</p>
+          <input type="email" class="email-input" placeholder="Enter your email address" disabled/>
+          <button class="cta-btn">Unlock My 10% Off</button>
+          <p class="consent">By subscribing you agree to receive marketing emails from Safety Sector. One welcome discount per customer; cannot be combined with other offers. <a href="#">Privacy Policy</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MOBILE -->
+  <div class="device-frame">
+    <div class="label">Mobile</div>
+    <div class="overlay mobile">
+      <div class="popup">
+        <div class="accent-bar"></div>
+        <button class="close-btn" aria-label="Close">
+          <svg viewBox="0 0 12 12" fill="none" stroke="#333" stroke-width="2.2" stroke-linecap="round"><line x1="2" y1="2" x2="10" y2="10"/><line x1="10" y1="2" x2="2" y2="10"/></svg>
+        </button>
+        <div class="logo-bar">
+          <img src="https://d3k81ch9hvuctc.cloudfront.net/company/T7SuPP/images/f4045d61-0ee2-41a3-8fbf-6281da7b3891.gif" alt="Safety Sector" height="28"/>
+        </div>
+        <div class="popup-content">
+          <div class="eyebrow">Safety Starts Here</div>
+          <h2 class="headline">Get 10% Off<br/>Your First Order</h2>
+          <p class="intro">Join for workplace safety tips, product updates and exclusive offers.</p>
+          <input type="email" class="email-input" placeholder="Enter your email address" disabled/>
+          <button class="cta-btn">Unlock My 10% Off</button>
+          <p class="consent">By subscribing you agree to receive marketing emails from Safety Sector. One welcome discount per customer; cannot be combined with other offers. <a href="#">Privacy Policy</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

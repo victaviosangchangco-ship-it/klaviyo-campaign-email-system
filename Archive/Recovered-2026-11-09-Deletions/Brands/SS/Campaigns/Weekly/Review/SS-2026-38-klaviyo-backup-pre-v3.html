@@ -1,0 +1,589 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="en" xml:lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta name="x-apple-disable-message-reformatting"/>
+<meta content="telephone=no,address=no,email=no,date=no,url=no" name="format-detection"/>
+<meta content="light dark" name="color-scheme"/>
+<meta content="light dark" name="supported-color-schemes"/>
+<title>Control the Queue. Define the Space.</title>
+<!--[if mso]>
+  <noscript>
+    <xml>
+      <o:OfficeDocumentSettings>
+        <o:PixelsPerInch>96</o:PixelsPerInch>
+      </o:OfficeDocumentSettings>
+    </xml>
+  </noscript>
+  <![endif]-->
+<style>:root {color-scheme:light dark;supported-color-schemes:light dark}
+div[style*="margin: 16px 0"] {margin:0 !important}</style><style>body {
+    margin: 0;
+    padding: 0;
+    width: 100% !important;
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%
+    }
+* {
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%
+    }
+table {
+    border-collapse: collapse;
+    mso-table-lspace: 0;
+    mso-table-rspace: 0
+    }
+img {
+    border: 0;
+    height: auto;
+    line-height: 100%;
+    outline: none;
+    text-decoration: none;
+    -ms-interpolation-mode: bicubic
+    }
+a {
+    text-decoration: none
+    }
+#outlook a {
+    padding: 0
+    }
+th {
+    font-weight: normal
+    }
+#MessageViewBody, #MessageWebViewDiv {
+    width: 100% !important
+    }
+.a6S {
+    display: none !important;
+    opacity: 0.01 !important
+    }
+img.g-img + div {
+    display: none !important
+    }
+.im {
+    color: inherit !important
+    }
+a[x-apple-data-detectors], .unstyle-auto-detected-links a, .aBn {
+    border-bottom: 0 !important;
+    cursor: default !important;
+    color: inherit !important;
+    text-decoration: none !important;
+    font-size: inherit !important;
+    font-family: inherit !important;
+    font-weight: inherit !important;
+    line-height: inherit !important
+    }
+@media only screen and (min-device-width: 320px) and (max-device-width: 374px) {
+    u ~ div .email-container {
+        min-width: 320px !important
+        }
+    }
+@media only screen and (min-device-width: 375px) and (max-device-width: 413px) {
+    u ~ div .email-container {
+        min-width: 375px !important
+        }
+    }
+@media only screen and (min-device-width: 414px) {
+    u ~ div .email-container {
+        min-width: 414px !important
+        }
+    }
+.email-container {
+    width: 600px;
+    max-width: 600px;
+    margin: 0 auto
+    }
+.hero-img {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important
+    }
+.prod-name {
+    min-height: 34px
+    }
+.prod-sub {
+    min-height: 52px
+    }
+@media screen and (max-width: 600px) {
+    .email-container {
+        width: 100% !important
+        }
+    .stack-col, .pc {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box !important
+        }
+    .pc img {
+        width: 100% !important;
+        height: auto !important
+        }
+    .pc img.brandmark {
+        width: 15px !important;
+        max-width: 15px !important;
+        height: auto !important
+        }
+    .pimg, .pnc, .pdc {
+        height: auto !important
+        }
+    .pricebtn {
+        display: inline-block !important;
+        width: auto !important;
+        padding: 12px 26px !important
+        }
+    .center-sm {
+        text-align: center !important
+        }
+    .mp {
+        padding-left: 16px !important;
+        padding-right: 16px !important
+        }
+    .hh {
+        font-size: 28px !important
+        }
+    .tap {
+        padding-top: 16px !important;
+        padding-bottom: 16px !important
+        }
+    .cat-td {
+        display: inline-block !important;
+        width: 50% !important;
+        box-sizing: border-box !important;
+        padding: 4px !important;
+        text-align: center !important;
+        vertical-align: top !important
+        }
+    .pill {
+        display: block !important;
+        padding: 14px 8px !important
+        }
+    .trust-card {
+        width: 50% !important;
+        padding: 6px !important
+        }
+    .coupon-code {
+        font-size: 24px !important;
+        letter-spacing: 2px !important;
+        word-break: break-all !important
+        }
+    .prod-name {
+        min-height: 0 !important
+        }
+    .prod-sub {
+        min-height: 0 !important;
+        font-size: 14px !important;
+        line-height: 1.5 !important
+        }
+    .stack-column, .stack-column-center {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        direction: ltr !important
+        }
+    .stack-column-center {
+        text-align: center !important
+        }
+    .center-on-narrow {
+        text-align: center !important;
+        display: block !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+        float: none !important
+        }
+    table.center-on-narrow {
+        display: inline-block !important
+        }
+    .center-half {
+        width: 100% !important
+        }
+    /* [SS-only] Hybrid 2-up product card (product-grid.ss.html) collapses to one
+             column on mobile. No other component/brand emits class="col-2". */
+    .col-2 {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 100% !important
+        }
+    }
+@media (prefers-color-scheme: dark) {
+    .dm-bg {
+        background: #111 !important
+        }
+    .dm-text {
+        color: #fff !important
+        }
+    .dm-logo-light {
+        display: none !important
+        }
+    .dm-logo-dark {
+        display: block !important
+        }
+    }
+[data-ogsc] .dm-bg {
+    background: #111 !important
+    }
+[data-ogsc] .dm-text {
+    color: #fff !important
+    }
+[data-ogsc] .dm-logo-light {
+    display: none !important
+    }
+[data-ogsc] .dm-logo-dark {
+    display: block !important
+    }</style></head>
+<body class="dm-bg" style="margin:0; padding:0; background:#f0f0f0;">
+<div style="display:none; max-height:0; overflow:hidden; mso-hide:all; font-size:1px; line-height:1px; opacity:0;">
+  Improve pedestrian safety and traffic flow with crowd control barrier solutions. Compare 18 Crowd Control Barriers options, in stock now and ready…
+  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ 
+</div>
+<center style="width:100%; background:#f0f0f0;">
+<table bgcolor="#f0f0f0" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; margin:0; padding:0; background:#f0f0f0;" width="100%">
+<tr>
+<td align="center" style="padding:26px 12px 34px 12px;">
+<!--[if mso]><table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" align="center"><tr><td><![endif]-->
+<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="email-container dm-bg" role="presentation" style="width:100%; max-width:600px; margin:0 auto; background:#ffffff;" width="100%">
+<tr>
+<td>
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="width:100%; background:#ffffff; border-bottom:1px solid #ececec;" width="100%">
+<tr>
+<td align="left" bgcolor="#ffffff" style="padding:24px 24px 22px 24px; background:#ffffff; text-align:left; border-bottom:1px solid #ececec;"><a href="https://www.safetysector.com.au/" style="text-decoration:none;" target="_blank"><img alt="Safety Sector" border="0" class="dm-logo-light" height="" src="https://d3k81ch9hvuctc.cloudfront.net/company/T7SuPP/images/f4045d61-0ee2-41a3-8fbf-6281da7b3891.gif" style="display:inline-block; width:122px; max-width:122px; height:auto; border:0; outline:none; text-decoration:none; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:18px; color:#000000;" width="122"/></a><!--[if !mso]><!--><a href="https://www.safetysector.com.au/" style="text-decoration:none;" target="_blank"><img alt="Safety Sector" border="0" class="dm-logo-dark" height="" src="https://d3k81ch9hvuctc.cloudfront.net/company/T7SuPP/images/f649010e-1543-4913-83fe-9c37cbcef1c3.png" style="display:none; width:122px; max-width:122px; height:auto; border:0; outline:none; text-decoration:none;" width="122"/></a><!--<![endif]--></td>
+</tr>
+</table>
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="width:100%; background:#ffffff;" width="100%">
+<tr>
+<td align="center" bgcolor="#ffffff" style="padding:0; margin:0; background:#ffffff; font-size:0; line-height:0; mso-line-height-rule:exactly;"><a href="https://www.safetysector.com.au/retractable-barriers/" style="text-decoration:none;" target="_blank"><img alt="Control the Queue. Define the Space. Durable retractable belt barriers for retail, events, workplaces and public venues." border="0" class="hero-img g-img" height="300" src="https://ik.imagekit.io/5jjsemhse/ss/hero-banners/Control_the_Queue__Define_the_Space_SS-2026-38.png" style="display:block; width:100%; max-width:600px; height:auto; margin:0 auto; border:0; outline:none; text-decoration:none; font-family:Arial,Helvetica,sans-serif; font-size:15px; line-height:20px; color:#000000;" width="600"/></a></td>
+</tr>
+</table>
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="width:100%; background:#ffffff;" width="100%">
+<tr>
+<td align="left" bgcolor="#ffffff" class="mp" style="padding:30px 28px 8px 28px; background:#ffffff; text-align:left;">
+<p style="margin:0 0 12px 0; font-family:Arial,Helvetica,sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; line-height:1.2; color:#e11b22;">PRODUCT INSIGHTS</p>
+<h1 class="hh dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:30px; font-weight:800; line-height:1.15; letter-spacing:-0.3px; color:#000000;">Control the Queue. Define the Space.</h1>
+</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#ffffff" class="mp" style="padding:12px 28px 24px 28px; background:#ffffff; text-align:left;">
+<p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:16px; line-height:1.6; color:#000000;">Improve pedestrian safety and traffic flow with crowd control barrier solutions.</p>
+</td>
+</tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="background:#ffffff;" width="100%">
+<tr>
+<td align="left" class="mp" style="padding:14px 28px 24px 28px;">
+<p class="dm-text" style="margin:0 0 14px 0; font-family:Arial,Helvetica,sans-serif; font-size:16px; line-height:1.7; color:#000000;">Browse the Crowd Control Barriers range below. Every product is in stock and ready to ship across Australia.</p>
+</td>
+</tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="background:#ffffff;" width="100%">
+<tr>
+<td align="center" style="padding:8px 28px 32px 28px;">
+<!--[if mso]>
+      <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="https://www.safetysector.com.au/crowd-control-barrier/" style="height:48px;v-text-anchor:middle;width:225px;" arcsize="0%" fillcolor="#e11b22" strokecolor="#e11b22">
+        <w:anchorlock/>
+        <center style="color:#ffffff;font-family:sans-serif;font-size:16px;font-weight:bold;">Explore the Range</center>
+      </v:roundrect>
+      <![endif]-->
+<!--[if !mso]><!-- -->
+<a class="tap" href="https://www.safetysector.com.au/crowd-control-barrier/" style="background:#e11b22; border-radius:0px; color:#ffffff; display:inline-block; font-family:Arial,Helvetica,sans-serif; font-size:16px; font-weight:bold; line-height:48px; text-align:center; text-decoration:none; padding:0 32px; letter-spacing:0.6px;">Explore the Range</a>
+<!--<![endif]-->
+</td>
+</tr>
+</table>
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="background:#ffffff;" width="100%">
+<tr>
+<td class="mp" style="padding:24px 30px 2px 30px;">
+<table border="0" cellpadding="0" cellspacing="0" role="presentation"><tr><td style="width:44px; height:4px; background:#e11b22; font-size:0; line-height:0;"> </td></tr></table>
+<h2 class="dm-text" style="margin:14px 0 6px 0; font-family:Arial,Helvetica,sans-serif; font-size:22px; font-weight:800; line-height:1.1; letter-spacing:-0.3px; color:#000000;">Crowd Control Barriers</h2>
+<p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:1.55; color:#6f6f6f;">18 products, in stock now</p>
+</td>
+</tr>
+</table>
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="background:#ffffff;" width="100%"><tr><td style="padding:16px 18px 0 18px;">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tr>
+<td bgcolor="#ffffff" class="pc" style="padding:0 6px 16px 6px;" valign="top" width="50%">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="border:1px solid #e6e6e6; border-radius:12px; background:#ffffff; height:100%;" width="100%">
+<tr><td align="center" bgcolor="#ffffff" class="pimg" height="188" style="height:188px; padding:16px 14px 6px 14px;" valign="middle"><a href="https://www.safetysector.com.au/chrome-wall-hook-for-crowd-control-rope-barriers/" style="text-decoration:none;" target="_blank"><img alt="Chrome Wall Hook for Crowd Control Rope Barriers" height="158" src="https://cdn11.bigcommerce.com/s-498h0egvgn/products/830/images/2717/A__56446.1762397641.386.513.jpg?c=2" style="display:block; width:auto; height:auto; max-width:120px; max-height:158px; border:0; line-height:100%; border-radius:6px; margin:0 auto;" width="120"/></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pnc" height="40" style="height:40px; padding:2px 12px 0 12px;" valign="top"><a href="https://www.safetysector.com.au/chrome-wall-hook-for-crowd-control-rope-barriers/" style="text-decoration:none;" target="_blank"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#000000; text-align:center;">Chrome Wall Hook for Crowd Control Rope Barriers</p></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pdc" height="32" style="height:32px; padding:3px 12px 0 12px;" valign="top"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:1.4; color:#6f6f6f; text-align:center;">Secure Elegance with the Chrome Wall Hook for Rope Barriers .</p></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="ppc" height="30" style="height:30px; padding:8px 12px 16px 12px;" valign="bottom"><a href="https://www.safetysector.com.au/chrome-wall-hook-for-crowd-control-rope-barriers/" style="text-decoration:none;" target="_blank"><p style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:17px; font-weight:800; color:#e11b22; text-align:center;">AUD $8.46</p></a></td></tr>
+</table>
+</td>
+<td bgcolor="#ffffff" class="pc" style="padding:0 6px 16px 6px;" valign="top" width="50%">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="border:1px solid #e6e6e6; border-radius:12px; background:#ffffff; height:100%;" width="100%">
+<tr><td align="center" bgcolor="#ffffff" class="pimg" height="188" style="height:188px; padding:16px 14px 6px 14px;" valign="middle"><a href="https://www.safetysector.com.au/gold-wall-hook-for-crowd-control-rope-barriers/" style="text-decoration:none;" target="_blank"><img alt="Gold Wall Hook for Crowd Control Rope Barriers" height="158" src="https://cdn11.bigcommerce.com/s-498h0egvgn/products/831/images/2721/A_1__42305.1762398904.386.513.jpg?c=2" style="display:block; width:auto; height:auto; max-width:120px; max-height:158px; border:0; line-height:100%; border-radius:6px; margin:0 auto;" width="120"/></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pnc" height="40" style="height:40px; padding:2px 12px 0 12px;" valign="top"><a href="https://www.safetysector.com.au/gold-wall-hook-for-crowd-control-rope-barriers/" style="text-decoration:none;" target="_blank"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#000000; text-align:center;">Gold Wall Hook for Crowd Control Rope Barriers</p></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pdc" height="32" style="height:32px; padding:3px 12px 0 12px;" valign="top"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:1.4; color:#6f6f6f; text-align:center;">Add Luxe Definition with the Gold Wall Hook for Rope Barriers .</p></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="ppc" height="30" style="height:30px; padding:8px 12px 16px 12px;" valign="bottom"><a href="https://www.safetysector.com.au/gold-wall-hook-for-crowd-control-rope-barriers/" style="text-decoration:none;" target="_blank"><p style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:17px; font-weight:800; color:#e11b22; text-align:center;">AUD $8.46</p></a></td></tr>
+</table>
+</td>
+</tr></table>
+</td></tr></table>
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="background:#ffffff;" width="100%"><tr><td style="padding:16px 18px 0 18px;">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tr>
+<td bgcolor="#ffffff" class="pc" style="padding:0 6px 16px 6px;" valign="top" width="50%">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="border:1px solid #e6e6e6; border-radius:12px; background:#ffffff; height:100%;" width="100%">
+<tr><td align="center" bgcolor="#ffffff" class="pimg" height="188" style="height:188px; padding:16px 14px 6px 14px;" valign="middle"><a href="https://www.safetysector.com.au/wall-mounted-retractable-crowd-control-barrier-red/" style="text-decoration:none;" target="_blank"><img alt="Wall Mounted Retractable Crowd Control Barrier - RED" height="158" src="https://cdn11.bigcommerce.com/s-498h0egvgn/products/454/images/1409/main__43853__09614.1741843409.386.513.JPG?c=2" style="display:block; width:auto; height:auto; max-width:120px; max-height:158px; border:0; line-height:100%; border-radius:6px; margin:0 auto;" width="120"/></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pnc" height="40" style="height:40px; padding:2px 12px 0 12px;" valign="top"><a href="https://www.safetysector.com.au/wall-mounted-retractable-crowd-control-barrier-red/" style="text-decoration:none;" target="_blank"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#000000; text-align:center;">Wall Mounted Retractable Crowd Control Barrier - RED</p></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pdc" height="32" style="height:32px; padding:3px 12px 0 12px;" valign="top"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:1.4; color:#6f6f6f; text-align:center;">Extend in Red with Wall Mounted Retractable Crowd Control Barrier .</p></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="ppc" height="30" style="height:30px; padding:8px 12px 16px 12px;" valign="bottom"><a href="https://www.safetysector.com.au/wall-mounted-retractable-crowd-control-barrier-red/" style="text-decoration:none;" target="_blank"><p style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:17px; font-weight:800; color:#e11b22; text-align:center;">AUD $29.33</p></a></td></tr>
+</table>
+</td>
+<td bgcolor="#ffffff" class="pc" style="padding:0 6px 16px 6px;" valign="top" width="50%">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="border:1px solid #e6e6e6; border-radius:12px; background:#ffffff; height:100%;" width="100%">
+<tr><td align="center" bgcolor="#ffffff" class="pimg" height="188" style="height:188px; padding:16px 14px 6px 14px;" valign="middle"><a href="https://www.safetysector.com.au/wall-mounted-retractable-barrier-black/" style="text-decoration:none;" target="_blank"><img alt="Wall Mounted Retractable Barrier - BLACK" height="158" src="https://cdn11.bigcommerce.com/s-498h0egvgn/products/455/images/1410/additional_1050__29362.1458106924.1280.1280_clipped_rev_1__07425.1657261648.386.513.jpg?c=2" style="display:block; width:auto; height:auto; max-width:120px; max-height:158px; border:0; line-height:100%; border-radius:6px; margin:0 auto;" width="120"/></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pnc" height="40" style="height:40px; padding:2px 12px 0 12px;" valign="top"><a href="https://www.safetysector.com.au/wall-mounted-retractable-barrier-black/" style="text-decoration:none;" target="_blank"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#000000; text-align:center;">Wall Mounted Retractable Barrier - BLACK</p></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pdc" height="32" style="height:32px; padding:3px 12px 0 12px;" valign="top"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:1.4; color:#6f6f6f; text-align:center;">Stretch in Black with Wall Mounted Retractable Barrier .</p></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="ppc" height="30" style="height:30px; padding:8px 12px 16px 12px;" valign="bottom"><a href="https://www.safetysector.com.au/wall-mounted-retractable-barrier-black/" style="text-decoration:none;" target="_blank"><p style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:17px; font-weight:800; color:#e11b22; text-align:center;">AUD $20.27</p></a></td></tr>
+</table>
+</td>
+</tr></table>
+</td></tr></table>
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="background:#ffffff;" width="100%"><tr><td style="padding:16px 18px 0 18px;">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tr>
+<td bgcolor="#ffffff" class="pc" style="padding:0 6px 16px 6px;" valign="top" width="50%">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="border:1px solid #e6e6e6; border-radius:12px; background:#ffffff; height:100%;" width="100%">
+<tr><td align="center" bgcolor="#ffffff" class="pimg" height="188" style="height:188px; padding:16px 14px 6px 14px;" valign="middle"><a href="https://www.safetysector.com.au/Black-rope-queue-barriers/" style="text-decoration:none;" target="_blank"><img alt="Rope Queue Barriers Black" height="158" src="https://cdn11.bigcommerce.com/s-498h0egvgn/products/503/images/457/CROWNRBLA__84387.1535082735.386.513.jpg?c=2" style="display:block; width:auto; height:auto; max-width:120px; max-height:158px; border:0; line-height:100%; border-radius:6px; margin:0 auto;" width="120"/></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pnc" height="40" style="height:40px; padding:2px 12px 0 12px;" valign="top"><a href="https://www.safetysector.com.au/Black-rope-queue-barriers/" style="text-decoration:none;" target="_blank"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#000000; text-align:center;">Rope Queue Barriers Black</p></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pdc" height="32" style="height:32px; padding:3px 12px 0 12px;" valign="top"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:1.4; color:#6f6f6f; text-align:center;">. Enhance Crowd Control with Rope Queue Barriers Black .</p></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="ppc" height="30" style="height:30px; padding:8px 12px 16px 12px;" valign="bottom"><a href="https://www.safetysector.com.au/Black-rope-queue-barriers/" style="text-decoration:none;" target="_blank"><p style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:17px; font-weight:800; color:#e11b22; text-align:center;">AUD $38.09</p></a></td></tr>
+</table>
+</td>
+<td bgcolor="#ffffff" class="pc" style="padding:0 6px 16px 6px;" valign="top" width="50%">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="border:1px solid #e6e6e6; border-radius:12px; background:#ffffff; height:100%;" width="100%">
+<tr><td align="center" bgcolor="#ffffff" class="pimg" height="188" style="height:188px; padding:16px 14px 6px 14px;" valign="middle"><a href="https://www.safetysector.com.au/black-queue-barriers-sets-of-3-posts-2-black-ropes/" style="text-decoration:none;" target="_blank"><img alt="Rope Queue Barriers - Sets of 3 Posts + 2 Black  Ropes" height="158" src="https://cdn11.bigcommerce.com/s-498h0egvgn/products/505/images/585/DSC_0431_clipped_rev_2__21757.1535085801.386.513.jpg?c=2" style="display:block; width:auto; height:auto; max-width:120px; max-height:158px; border:0; line-height:100%; border-radius:6px; margin:0 auto;" width="120"/></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pnc" height="40" style="height:40px; padding:2px 12px 0 12px;" valign="top"><a href="https://www.safetysector.com.au/black-queue-barriers-sets-of-3-posts-2-black-ropes/" style="text-decoration:none;" target="_blank"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#000000; text-align:center;">Rope Queue Barriers - Sets of 3 Posts + 2 Black  Ropes</p></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pdc" height="32" style="height:32px; padding:3px 12px 0 12px;" valign="top"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:1.4; color:#6f6f6f; text-align:center;">Refined Barrier Set with Black Queue Barriers - Sets.</p></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="ppc" height="30" style="height:30px; padding:8px 12px 16px 12px;" valign="bottom"><a href="https://www.safetysector.com.au/black-queue-barriers-sets-of-3-posts-2-black-ropes/" style="text-decoration:none;" target="_blank"><p style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:17px; font-weight:800; color:#e11b22; text-align:center;">AUD $144.00</p></a></td></tr>
+</table>
+</td>
+</tr></table>
+</td></tr></table>
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="background:#ffffff;" width="100%"><tr><td style="padding:16px 18px 0 18px;">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tr>
+<td bgcolor="#ffffff" class="pc" style="padding:0 6px 16px 6px;" valign="top" width="50%">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="border:1px solid #e6e6e6; border-radius:12px; background:#ffffff; height:100%;" width="100%">
+<tr><td align="center" bgcolor="#ffffff" class="pimg" height="188" style="height:188px; padding:16px 14px 6px 14px;" valign="middle"><a href="https://www.safetysector.com.au/safety-retractable-barriers-black-and-yellow/" style="text-decoration:none;" target="_blank"><img alt="Safety Retractable Barriers- Black and Yellow" height="158" src="https://cdn11.bigcommerce.com/s-498h0egvgn/products/375/images/526/DSC00543_clipped_rev_1__20641.1535084571.386.513.jpg?c=2" style="display:block; width:auto; height:auto; max-width:120px; max-height:158px; border:0; line-height:100%; border-radius:6px; margin:0 auto;" width="120"/></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pnc" height="40" style="height:40px; padding:2px 12px 0 12px;" valign="top"><a href="https://www.safetysector.com.au/safety-retractable-barriers-black-and-yellow/" style="text-decoration:none;" target="_blank"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#000000; text-align:center;">Safety Retractable Barriers- Black and Yellow</p></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pdc" height="32" style="height:32px; padding:3px 12px 0 12px;" valign="top"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:1.4; color:#6f6f6f; text-align:center;">High-Visibility Safety Solution with Safety.</p></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="ppc" height="30" style="height:30px; padding:8px 12px 16px 12px;" valign="bottom"><a href="https://www.safetysector.com.au/safety-retractable-barriers-black-and-yellow/" style="text-decoration:none;" target="_blank"><p style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:17px; font-weight:800; color:#e11b22; text-align:center;">AUD $39.63</p></a></td></tr>
+</table>
+</td>
+<td bgcolor="#ffffff" class="pc" style="padding:0 6px 16px 6px;" valign="top" width="50%">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="border:1px solid #e6e6e6; border-radius:12px; background:#ffffff; height:100%;" width="100%">
+<tr><td align="center" bgcolor="#ffffff" class="pimg" height="188" style="height:188px; padding:16px 14px 6px 14px;" valign="middle"><a href="https://www.safetysector.com.au/safety-retractable-barrier-black-and-yellow/" style="text-decoration:none;" target="_blank"><img alt="Safety Retractable Barriers- Black and Yellow Sets of 4" height="158" src="https://cdn11.bigcommerce.com/s-498h0egvgn/products/376/images/519/4X_CROW_YB__19190.1535084426.386.513.jpg?c=2" style="display:block; width:auto; height:auto; max-width:120px; max-height:158px; border:0; line-height:100%; border-radius:6px; margin:0 auto;" width="120"/></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pnc" height="40" style="height:40px; padding:2px 12px 0 12px;" valign="top"><a href="https://www.safetysector.com.au/safety-retractable-barrier-black-and-yellow/" style="text-decoration:none;" target="_blank"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#000000; text-align:center;">Safety Retractable Barriers- Black and Yellow Sets of 4</p></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pdc" height="32" style="height:32px; padding:3px 12px 0 12px;" valign="top"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:1.4; color:#6f6f6f; text-align:center;">High-Visibility Crowd Control with Safety Retractable.</p></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="ppc" height="30" style="height:30px; padding:8px 12px 16px 12px;" valign="bottom"><a href="https://www.safetysector.com.au/safety-retractable-barrier-black-and-yellow/" style="text-decoration:none;" target="_blank"><p style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:17px; font-weight:800; color:#e11b22; text-align:center;">AUD $165.00</p></a></td></tr>
+</table>
+</td>
+</tr></table>
+</td></tr></table>
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="background:#ffffff;" width="100%"><tr><td style="padding:16px 18px 0 18px;">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tr>
+<td bgcolor="#ffffff" class="pc" style="padding:0 6px 16px 6px;" valign="top" width="50%">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="border:1px solid #e6e6e6; border-radius:12px; background:#ffffff; height:100%;" width="100%">
+<tr><td align="center" bgcolor="#ffffff" class="pimg" height="188" style="height:188px; padding:16px 14px 6px 14px;" valign="middle"><a href="https://www.safetysector.com.au/black-retractable-queue-barrier/" style="text-decoration:none;" target="_blank"><img alt="Black Retractable Barrier Posts in Red Belt- Sets of 4" height="158" src="https://cdn11.bigcommerce.com/s-498h0egvgn/products/370/images/549/CROW_BR_A__75980.1535084794.386.513.jpg?c=2" style="display:block; width:auto; height:auto; max-width:120px; max-height:158px; border:0; line-height:100%; border-radius:6px; margin:0 auto;" width="120"/></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pnc" height="40" style="height:40px; padding:2px 12px 0 12px;" valign="top"><a href="https://www.safetysector.com.au/black-retractable-queue-barrier/" style="text-decoration:none;" target="_blank"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#000000; text-align:center;">Black Retractable Barrier Posts in Red Belt- Sets of 4</p></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pdc" height="32" style="height:32px; padding:3px 12px 0 12px;" valign="top"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:1.4; color:#6f6f6f; text-align:center;">Organised Entry Control with Black Retractable Barrier.</p></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="ppc" height="30" style="height:30px; padding:8px 12px 16px 12px;" valign="bottom"><a href="https://www.safetysector.com.au/black-retractable-queue-barrier/" style="text-decoration:none;" target="_blank"><p style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:17px; font-weight:800; color:#e11b22; text-align:center;">AUD $180.00</p></a></td></tr>
+</table>
+</td>
+<td bgcolor="#ffffff" class="pc" style="padding:0 6px 16px 6px;" valign="top" width="50%">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="border:1px solid #e6e6e6; border-radius:12px; background:#ffffff; height:100%;" width="100%">
+<tr><td align="center" bgcolor="#ffffff" class="pimg" height="188" style="height:188px; padding:16px 14px 6px 14px;" valign="middle"><a href="https://www.safetysector.com.au/a4-head-frame-black-retractable-barrier/" style="text-decoration:none;" target="_blank"><img alt="A4 Portrait Sign Frame- Black Retractable Barrier" height="158" src="https://cdn11.bigcommerce.com/s-498h0egvgn/products/378/images/516/CSBBA4P_AA__92081.1535084296.386.513.jpg?c=2" style="display:block; width:auto; height:auto; max-width:120px; max-height:158px; border:0; line-height:100%; border-radius:6px; margin:0 auto;" width="120"/></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pnc" height="40" style="height:40px; padding:2px 12px 0 12px;" valign="top"><a href="https://www.safetysector.com.au/a4-head-frame-black-retractable-barrier/" style="text-decoration:none;" target="_blank"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#000000; text-align:center;">A4 Portrait Sign Frame- Black Retractable Barrier</p></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pdc" height="32" style="height:32px; padding:3px 12px 0 12px;" valign="top"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:1.4; color:#6f6f6f; text-align:center;">Refined Signage Solution with A4 Portrait Sign Frame -.</p></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="ppc" height="30" style="height:30px; padding:8px 12px 16px 12px;" valign="bottom"><a href="https://www.safetysector.com.au/a4-head-frame-black-retractable-barrier/" style="text-decoration:none;" target="_blank"><p style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:17px; font-weight:800; color:#e11b22; text-align:center;">AUD $38.81</p></a></td></tr>
+</table>
+</td>
+</tr></table>
+</td></tr></table>
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="background:#ffffff;" width="100%"><tr><td style="padding:16px 18px 0 18px;">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tr>
+<td bgcolor="#ffffff" class="pc" style="padding:0 6px 16px 6px;" valign="top" width="50%">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="border:1px solid #e6e6e6; border-radius:12px; background:#ffffff; height:100%;" width="100%">
+<tr><td align="center" bgcolor="#ffffff" class="pimg" height="188" style="height:188px; padding:16px 14px 6px 14px;" valign="middle"><a href="https://www.safetysector.com.au/retractable-barriers/" style="text-decoration:none;" target="_blank"><img alt="Retractable Barriers in Black Belt- Sets of 4" height="158" src="https://cdn11.bigcommerce.com/s-498h0egvgn/products/374/images/531/CROW_RB_A__05995.1535086498.386.513.jpg?c=2" style="display:block; width:auto; height:auto; max-width:120px; max-height:158px; border:0; line-height:100%; border-radius:6px; margin:0 auto;" width="120"/></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pnc" height="40" style="height:40px; padding:2px 12px 0 12px;" valign="top"><a href="https://www.safetysector.com.au/retractable-barriers/" style="text-decoration:none;" target="_blank"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#000000; text-align:center;">Retractable Barriers in Black Belt- Sets of 4</p></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pdc" height="32" style="height:32px; padding:3px 12px 0 12px;" valign="top"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:1.4; color:#6f6f6f; text-align:center;">Sleek Crowd Control with Retractable Barriers in Black.</p></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="ppc" height="30" style="height:30px; padding:8px 12px 16px 12px;" valign="bottom"><a href="https://www.safetysector.com.au/retractable-barriers/" style="text-decoration:none;" target="_blank"><p style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:17px; font-weight:800; color:#e11b22; text-align:center;">AUD $152.00</p></a></td></tr>
+</table>
+</td>
+<td bgcolor="#ffffff" class="pc" style="padding:0 6px 16px 6px;" valign="top" width="50%">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="border:1px solid #e6e6e6; border-radius:12px; background:#ffffff; height:100%;" width="100%">
+<tr><td align="center" bgcolor="#ffffff" class="pimg" height="188" style="height:188px; padding:16px 14px 6px 14px;" valign="middle"><a href="https://www.safetysector.com.au/retractable-crowd-barrier/" style="text-decoration:none;" target="_blank"><img alt="Retractable Barriers in Red Belt- Sets of 4" height="158" src="https://cdn11.bigcommerce.com/s-498h0egvgn/products/371/images/601/CROW_R_A__27387.1535086466.386.513.jpg?c=2" style="display:block; width:auto; height:auto; max-width:120px; max-height:158px; border:0; line-height:100%; border-radius:6px; margin:0 auto;" width="120"/></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pnc" height="40" style="height:40px; padding:2px 12px 0 12px;" valign="top"><a href="https://www.safetysector.com.au/retractable-crowd-barrier/" style="text-decoration:none;" target="_blank"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#000000; text-align:center;">Retractable Barriers in Red Belt- Sets of 4</p></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pdc" height="32" style="height:32px; padding:3px 12px 0 12px;" valign="top"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:1.4; color:#6f6f6f; text-align:center;">Efficient Crowd Control with Retractable Barriers in.</p></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="ppc" height="30" style="height:30px; padding:8px 12px 16px 12px;" valign="bottom"><a href="https://www.safetysector.com.au/retractable-crowd-barrier/" style="text-decoration:none;" target="_blank"><p style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:17px; font-weight:800; color:#e11b22; text-align:center;">AUD $150.00</p></a></td></tr>
+</table>
+</td>
+</tr></table>
+</td></tr></table>
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="background:#ffffff;" width="100%"><tr><td style="padding:16px 18px 0 18px;">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tr>
+<td bgcolor="#ffffff" class="pc" style="padding:0 6px 16px 6px;" valign="top" width="50%">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="border:1px solid #e6e6e6; border-radius:12px; background:#ffffff; height:100%;" width="100%">
+<tr><td align="center" bgcolor="#ffffff" class="pimg" height="188" style="height:188px; padding:16px 14px 6px 14px;" valign="middle"><a href="https://www.safetysector.com.au/gold-rope-bollard/" style="text-decoration:none;" target="_blank"><img alt="Gold Bollards and Rope Barriers" height="158" src="https://cdn11.bigcommerce.com/s-498h0egvgn/products/389/images/475/CROW_GR_RED_B__38287.1535083463.386.513.jpg?c=2" style="display:block; width:auto; height:auto; max-width:120px; max-height:158px; border:0; line-height:100%; border-radius:6px; margin:0 auto;" width="120"/></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pnc" height="40" style="height:40px; padding:2px 12px 0 12px;" valign="top"><a href="https://www.safetysector.com.au/gold-rope-bollard/" style="text-decoration:none;" target="_blank"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#000000; text-align:center;">Gold Bollards and Rope Barriers</p></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pdc" height="32" style="height:32px; padding:3px 12px 0 12px;" valign="top"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:1.4; color:#6f6f6f; text-align:center;">. Refined Crowd Control with Gold Bollards and Rope Barriers .</p></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="ppc" height="30" style="height:30px; padding:8px 12px 16px 12px;" valign="bottom"><a href="https://www.safetysector.com.au/gold-rope-bollard/" style="text-decoration:none;" target="_blank"><p style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:17px; font-weight:800; color:#e11b22; text-align:center;">AUD $47.22</p></a></td></tr>
+</table>
+</td>
+<td bgcolor="#ffffff" class="pc" style="padding:0 6px 16px 6px;" valign="top" width="50%">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="border:1px solid #e6e6e6; border-radius:12px; background:#ffffff; height:100%;" width="100%">
+<tr><td align="center" bgcolor="#ffffff" class="pimg" height="188" style="height:188px; padding:16px 14px 6px 14px;" valign="middle"><a href="https://www.safetysector.com.au/rope-barrier/" style="text-decoration:none;" target="_blank"><img alt="Rope Bollards and Rope Barriers" height="158" src="https://cdn11.bigcommerce.com/s-498h0egvgn/products/384/images/499/CROW_NR_RED_B__90432.1535083922.386.513.jpg?c=2" style="display:block; width:auto; height:auto; max-width:120px; max-height:158px; border:0; line-height:100%; border-radius:6px; margin:0 auto;" width="120"/></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pnc" height="40" style="height:40px; padding:2px 12px 0 12px;" valign="top"><a href="https://www.safetysector.com.au/rope-barrier/" style="text-decoration:none;" target="_blank"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#000000; text-align:center;">Rope Bollards and Rope Barriers</p></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pdc" height="32" style="height:32px; padding:3px 12px 0 12px;" valign="top"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:1.4; color:#6f6f6f; text-align:center;">. Enhance Crowd Control with Rope Bollards and Rope Barriers .</p></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="ppc" height="30" style="height:30px; padding:8px 12px 16px 12px;" valign="bottom"><a href="https://www.safetysector.com.au/rope-barrier/" style="text-decoration:none;" target="_blank"><p style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:17px; font-weight:800; color:#e11b22; text-align:center;">AUD $47.28</p></a></td></tr>
+</table>
+</td>
+</tr></table>
+</td></tr></table>
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="background:#ffffff;" width="100%"><tr><td style="padding:16px 18px 0 18px;">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tr>
+<td bgcolor="#ffffff" class="pc" style="padding:0 6px 16px 6px;" valign="top" width="50%">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="border:1px solid #e6e6e6; border-radius:12px; background:#ffffff; height:100%;" width="100%">
+<tr><td align="center" bgcolor="#ffffff" class="pimg" height="188" style="height:188px; padding:16px 14px 6px 14px;" valign="middle"><a href="https://www.safetysector.com.au/cheap-retractable-bollard-for-sale/" style="text-decoration:none;" target="_blank"><img alt="Retractable Barriers- Stainless Steel Black" height="158" src="https://cdn11.bigcommerce.com/s-498h0egvgn/products/373/images/535/CROW_RB_AA__19821.1535084661.386.513.jpg?c=2" style="display:block; width:auto; height:auto; max-width:120px; max-height:158px; border:0; line-height:100%; border-radius:6px; margin:0 auto;" width="120"/></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pnc" height="40" style="height:40px; padding:2px 12px 0 12px;" valign="top"><a href="https://www.safetysector.com.au/cheap-retractable-bollard-for-sale/" style="text-decoration:none;" target="_blank"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#000000; text-align:center;">Retractable Barriers- Stainless Steel Black</p></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pdc" height="32" style="height:32px; padding:3px 12px 0 12px;" valign="top"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:1.4; color:#6f6f6f; text-align:center;">Maintain a Modern Look with Retractable Barriers -.</p></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="ppc" height="30" style="height:30px; padding:8px 12px 16px 12px;" valign="bottom"><a href="https://www.safetysector.com.au/cheap-retractable-bollard-for-sale/" style="text-decoration:none;" target="_blank"><p style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:17px; font-weight:800; color:#e11b22; text-align:center;">AUD $40.31</p></a></td></tr>
+</table>
+</td>
+<td bgcolor="#ffffff" class="pc" style="padding:0 6px 16px 6px;" valign="top" width="50%">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="border:1px solid #e6e6e6; border-radius:12px; background:#ffffff; height:100%;" width="100%">
+<tr><td align="center" bgcolor="#ffffff" class="pimg" height="188" style="height:188px; padding:16px 14px 6px 14px;" valign="middle"><a href="https://www.safetysector.com.au/retractable-queue-barrier/" style="text-decoration:none;" target="_blank"><img alt="Retractable Barriers- Stainless Steel Red" height="158" src="https://cdn11.bigcommerce.com/s-498h0egvgn/products/372/images/600/CROW_R_AA__08282.1535086414.386.513.jpg?c=2" style="display:block; width:auto; height:auto; max-width:120px; max-height:158px; border:0; line-height:100%; border-radius:6px; margin:0 auto;" width="120"/></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pnc" height="40" style="height:40px; padding:2px 12px 0 12px;" valign="top"><a href="https://www.safetysector.com.au/retractable-queue-barrier/" style="text-decoration:none;" target="_blank"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#000000; text-align:center;">Retractable Barriers- Stainless Steel Red</p></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pdc" height="32" style="height:32px; padding:3px 12px 0 12px;" valign="top"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:1.4; color:#6f6f6f; text-align:center;">Enhance Crowd Control with Retractable Barriers - Stainless Steel Red .</p></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="ppc" height="30" style="height:30px; padding:8px 12px 16px 12px;" valign="bottom"><a href="https://www.safetysector.com.au/retractable-queue-barrier/" style="text-decoration:none;" target="_blank"><p style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:17px; font-weight:800; color:#e11b22; text-align:center;">AUD $44.03</p></a></td></tr>
+</table>
+</td>
+</tr></table>
+</td></tr></table>
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="background:#ffffff;" width="100%"><tr><td style="padding:16px 18px 0 18px;">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tr>
+<td bgcolor="#ffffff" class="pc" style="padding:0 6px 16px 6px;" valign="top" width="50%">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="border:1px solid #e6e6e6; border-radius:12px; background:#ffffff; height:100%;" width="100%">
+<tr><td align="center" bgcolor="#ffffff" class="pimg" height="188" style="height:188px; padding:16px 14px 6px 14px;" valign="middle"><a href="https://www.safetysector.com.au/rope-bollard/" style="text-decoration:none;" target="_blank"><img alt="Rope Barriers - Sets of 3 Posts + 2 Red Ropes" height="158" src="https://cdn11.bigcommerce.com/s-498h0egvgn/products/387/images/484/CROW_NR_RED_A__93671.1535083613.386.513.jpg?c=2" style="display:block; width:auto; height:auto; max-width:120px; max-height:158px; border:0; line-height:100%; border-radius:6px; margin:0 auto;" width="120"/></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pnc" height="40" style="height:40px; padding:2px 12px 0 12px;" valign="top"><a href="https://www.safetysector.com.au/rope-bollard/" style="text-decoration:none;" target="_blank"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#000000; text-align:center;">Rope Barriers - Sets of 3 Posts + 2 Red Ropes</p></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pdc" height="32" style="height:32px; padding:3px 12px 0 12px;" valign="top"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:1.4; color:#6f6f6f; text-align:center;">Complete Crowd Control Solution with Rope Barriers -.</p></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="ppc" height="30" style="height:30px; padding:8px 12px 16px 12px;" valign="bottom"><a href="https://www.safetysector.com.au/rope-bollard/" style="text-decoration:none;" target="_blank"><p style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:17px; font-weight:800; color:#e11b22; text-align:center;">AUD $150.00</p></a></td></tr>
+</table>
+</td>
+<td bgcolor="#ffffff" class="pc" style="padding:0 6px 16px 6px;" valign="top" width="50%">
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="border:1px solid #e6e6e6; border-radius:12px; background:#ffffff; height:100%;" width="100%">
+<tr><td align="center" bgcolor="#ffffff" class="pimg" height="188" style="height:188px; padding:16px 14px 6px 14px;" valign="middle"><a href="https://www.safetysector.com.au/queue-barrier-sydney/" style="text-decoration:none;" target="_blank"><img alt="Rope Barriers - Sets of 3 posts + 2 Blue Ropes" height="158" src="https://cdn11.bigcommerce.com/s-498h0egvgn/products/386/images/489/CROW_NR_BLUE_A__07061.1535083684.386.513.jpg?c=2" style="display:block; width:auto; height:auto; max-width:120px; max-height:158px; border:0; line-height:100%; border-radius:6px; margin:0 auto;" width="120"/></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pnc" height="40" style="height:40px; padding:2px 12px 0 12px;" valign="top"><a href="https://www.safetysector.com.au/queue-barrier-sydney/" style="text-decoration:none;" target="_blank"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#000000; text-align:center;">Rope Barriers - Sets of 3 posts + 2 Blue Ropes</p></a></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="pdc" height="32" style="height:32px; padding:3px 12px 0 12px;" valign="top"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:1.4; color:#6f6f6f; text-align:center;">Organised Queue Control with Rope Barriers - Sets of 3.</p></td></tr>
+<tr><td align="center" bgcolor="#ffffff" class="ppc" height="30" style="height:30px; padding:8px 12px 16px 12px;" valign="bottom"><a href="https://www.safetysector.com.au/queue-barrier-sydney/" style="text-decoration:none;" target="_blank"><p style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:17px; font-weight:800; color:#e11b22; text-align:center;">AUD $180.00</p></a></td></tr>
+</table>
+</td>
+</tr></table>
+</td></tr></table>
+<table bgcolor="#f7f7f7" border="0" cellpadding="0" cellspacing="0" class="cta-bridge dm-bg" role="presentation" style="width:100%; background:#f7f7f7;" width="100%">
+<tr>
+<td align="center" class="mp" style="padding:44px 28px 46px 28px;">
+<h2 class="dm-text" style="margin:0 0 8px 0; font-family:'Arial Black',Arial,Helvetica,sans-serif; font-size:22px; font-weight:800; line-height:1.15; letter-spacing:-0.2px; color:#111111;">Explore the Full Crowd Control Barriers Range</h2>
+<p class="dm-sub" style="margin:0 auto 22px auto; max-width:400px; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:1.55; color:#6f6f6f;">Browse our complete range of Crowd Control Barriers, in stock and ready to ship across Australia.</p>
+<!--[if mso]>
+      <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="https://www.safetysector.com.au/crowd-control-barrier/" style="height:54px;v-text-anchor:middle;width:290px;" arcsize="0%" fillcolor="#e11b22" strokecolor="#e11b22">
+        <w:anchorlock/>
+        <center style="color:#ffffff;font-family:Arial,sans-serif;font-size:15px;font-weight:bold;letter-spacing:1px;">Explore the Full Range</center>
+      </v:roundrect>
+      <![endif]-->
+<!--[if !mso]><!-- -->
+<a class="tap" href="https://www.safetysector.com.au/crowd-control-barrier/" style="background:#e11b22; color:#ffffff; display:inline-block; font-family:Arial,Helvetica,sans-serif; font-size:15px; font-weight:800; letter-spacing:1px; line-height:1; text-align:center; text-decoration:none; text-transform:uppercase; padding:18px 40px; border-radius:0;" target="_blank">Explore the Full Range</a>
+<!--<![endif]-->
+</td>
+</tr>
+</table>
+<table bgcolor="#f5f5f5" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="background:#f5f5f5;" width="100%">
+<tr>
+<td align="center" bgcolor="#f5f5f5" style="padding:0;">
+<table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tr><td bgcolor="#e11b22" style="height:3px; font-size:0; line-height:0; mso-line-height-rule:exactly; background:#e11b22;"> </td></tr></table>
+</td>
+</tr>
+<tr>
+<td align="center" bgcolor="#f5f5f5" style="padding:42px 24px 4px 24px;">
+<p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:22px; font-weight:800; line-height:1.15; color:#000000; text-align:center;">Why Australian businesses trust Safety Sector</p>
+</td>
+</tr>
+<tr>
+<td bgcolor="#f5f5f5" style="padding:26px 20px 44px 20px;">
+<table bgcolor="#f5f5f5" border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%">
+<tr>
+<td align="center" bgcolor="#f5f5f5" class="trust-card" style="padding:0 8px;" valign="top" width="25%">
+<div style="font-size:25px; line-height:1; color:#000000;">✉︎</div>
+<p class="dm-text" style="margin:8px 0 2px 0; font-family:Arial,Helvetica,sans-serif; font-size:14px; font-weight:700; line-height:1.3; color:#000000;">Australia-Wide Delivery</p>
+<p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.4; color:#6f6f6f;">Fast dispatch nationwide</p>
+</td>
+<td align="center" bgcolor="#f5f5f5" class="trust-card" style="padding:0 8px;" valign="top" width="25%">
+<div style="font-size:25px; line-height:1; color:#000000;">✓</div>
+<p class="dm-text" style="margin:8px 0 2px 0; font-family:Arial,Helvetica,sans-serif; font-size:14px; font-weight:700; line-height:1.3; color:#000000;">Up to 10-Year Warranty</p>
+<p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.4; color:#6f6f6f;">Built to Australian standards</p>
+</td>
+<td align="center" bgcolor="#f5f5f5" class="trust-card" style="padding:0 8px;" valign="top" width="25%">
+<div style="font-size:25px; line-height:1; color:#000000;">↻</div>
+<p class="dm-text" style="margin:8px 0 2px 0; font-family:Arial,Helvetica,sans-serif; font-size:14px; font-weight:700; line-height:1.3; color:#000000;">30-Day Returns</p>
+<p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.4; color:#6f6f6f;">Hassle-free process</p>
+</td>
+<td align="center" bgcolor="#f5f5f5" class="trust-card" style="padding:0 8px;" valign="top" width="25%">
+<div style="font-size:25px; line-height:1; color:#000000;">☎︎</div>
+<p class="dm-text" style="margin:8px 0 2px 0; font-family:Arial,Helvetica,sans-serif; font-size:14px; font-weight:700; line-height:1.3; color:#000000;">Trusted by 100,000+</p>
+<p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.4; color:#6f6f6f;">15+ years in market</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="dm-bg" role="presentation" style="background:#ffffff;" width="100%">
+<tr>
+<td align="center" class="mp" style="padding:10px 24px 28px 24px;">
+<p class="dm-text" style="margin:20px 0 8px 0; font-family:'Arial Black',Arial,Helvetica,sans-serif; font-size:16px; font-weight:800; color:#000000;">Got a question? We're here to help.</p>
+<p class="unstyle-auto-detected-links" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:1.6; color:#000000;">
+<a href="tel:+61297902182" style="color:#e11b22 !important; font-weight:700 !important; text-decoration:none;"><span style="color:#e11b22 !important; font-weight:700 !important;">02 9790 2182</span></a>
+          |  
+        <a href="mailto:sales@safetysector.com.au" style="color:#e11b22 !important; font-weight:700 !important; text-decoration:none;"><span style="color:#e11b22 !important; font-weight:700 !important;">sales@safetysector.com.au</span></a>
+</p>
+</td>
+</tr>
+</table>
+<table bgcolor="#f7f7f7" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background:#f7f7f7;" width="100%">
+<tr>
+<td align="center" bgcolor="#f7f7f7" style="padding:26px 30px 8px 30px;">
+<p style="margin:0 0 10px 0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.6;">
+<a href="{% unsubscribe_link %}" style="color:#777777; text-decoration:underline;">Unsubscribe</a>
+         · 
+        <a href="https://www.safetysector.com.au/privacy-policy/" style="color:#777777; text-decoration:underline;" target="_blank">Privacy Policy</a>
+</p>
+</td>
+</tr>
+<tr>
+<td align="center" bgcolor="#f7f7f7" style="padding:4px 30px 14px 30px;">
+<table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin:0 auto;">
+<tr>
+<td style="padding:0 8px;"><a href="https://www.facebook.com/safetysectorau/" style="text-decoration:none;" target="_blank"><img alt="Safety Sector on Facebook" border="0" height="28" src="https://d3k81ch9hvuctc.cloudfront.net/company/T7SuPP/images/729d0170-4d85-4e78-8191-5c95b43dcff8.png" style="display:block; width:28px; height:28px; border:0;" width="28"/></a></td>
+<td style="padding:0 8px;"><a href="https://www.instagram.com/safetysector.au/" style="text-decoration:none;" target="_blank"><img alt="Safety Sector on Instagram" border="0" height="28" src="https://d3k81ch9hvuctc.cloudfront.net/company/T7SuPP/images/3d16ee5f-c347-4841-ba03-2228f4d70bb4.png" style="display:block; width:28px; height:28px; border:0;" width="28"/></a></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td align="center" bgcolor="#f7f7f7" style="padding:0 30px 30px 30px;">
+<p class="unstyle-auto-detected-links" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:11px; line-height:1.6; color:#9a9a9a;">
+        Safety Sector Pty Ltd · 3 Wordie Place, Padstow, NSW 2211, Australia
+      </p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td>
+</tr>
+</table>
+</center>
+</body>
+</html>

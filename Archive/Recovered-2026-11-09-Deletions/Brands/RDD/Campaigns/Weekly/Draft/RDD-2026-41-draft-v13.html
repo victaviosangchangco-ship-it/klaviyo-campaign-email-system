@@ -1,0 +1,562 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <meta name="x-apple-disable-message-reformatting" />
+
+  <meta name="format-detection" content="telephone=no,address=no,email=no,date=no,url=no" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="supported-color-schemes" content="light dark" />
+  <title>Mount. Adjust. Focus. Upgrade Your Workspace with Flexible Monitor Arms</title>
+  <!--[if mso]>
+  <noscript>
+    <xml>
+      <o:OfficeDocumentSettings>
+        <o:PixelsPerInch>96</o:PixelsPerInch>
+      </o:OfficeDocumentSettings>
+    </xml>
+  </noscript>
+  <![endif]-->
+  <style>
+    /* [+CERBERUS] CSS duplicate of the color-scheme meta — some clients read one, not the other. */
+    :root { color-scheme: light dark; supported-color-schemes: light dark; }
+
+    /* --- client resets (structural, not brand) --- */
+    body { margin:0; padding:0; width:100% !important; -webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; }
+    /* [+CERBERUS] text-size-adjust on * as well as body — it does not reliably inherit into
+       nested tables in every client. */
+    * { -webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; }
+    table { border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt; }
+    img { border:0; height:auto; line-height:100%; outline:none; text-decoration:none; -ms-interpolation-mode:bicubic; }
+    a { text-decoration:none; }
+    /* [+CERBERUS] Outlook adds padding around anchors. Already inline in most built templates;
+       centralised here so every future build inherits it. */
+    #outlook a { padding:0; }
+    /* [+CERBERUS] Neutralise <th>'s default bold. Inert today (no component uses <th>); present so
+       the Cerberus <th> stacking-column pattern can be adopted without a second head change. */
+    th { font-weight:normal; }
+
+    /* --- [+CERBERUS] targeted client-bug fixes -------------------------------------------------
+       Each rule below fixes ONE named client defect. Every selector is either injected by the mail
+       client itself (.a6S, .im, .aBn, #MessageViewBody, a[x-apple-data-detectors]) or opt-in via a
+       class we add deliberately (.g-img, .unstyle-auto-detected-links). None of them can alter the
+       rendering of the current approved design. --------------------------------------------- */
+
+    /* Android 4.4 injects `margin: 16px 0` on a wrapper div. */
+    div[style*="margin: 16px 0"] { margin:0 !important; }
+
+    /* Samsung Mail otherwise renders the message narrower than the viewport. */
+    #MessageViewBody, #MessageWebViewDiv { width:100% !important; }
+
+    /* Gmail overlays a download button on large, unlinked images. */
+    .a6S { display:none !important; opacity:0.01 !important; }
+    /* Fallback for the above: tag the image class="g-img" and hide the injected sibling div. */
+    img.g-img + div { display:none !important; }
+
+    /* Gmail recolours text inside a conversation thread. */
+    .im { color:inherit !important; }
+
+    /* iOS and Gmail auto-detect dates, addresses and phone numbers and style them as blue links.
+       The link cannot be removed, but it can be made to look like the surrounding body text.
+       ⚠️ .unstyle-auto-detected-links must wrap ONLY an address/phone block — never a container
+       that also holds real styled links (e.g. Unsubscribe), or those lose their colour too. */
+    a[x-apple-data-detectors],
+    .unstyle-auto-detected-links a,
+    .aBn {
+      border-bottom:0 !important; cursor:default !important; color:inherit !important;
+      text-decoration:none !important; font-size:inherit !important; font-family:inherit !important;
+      font-weight:inherit !important; line-height:inherit !important;
+    }
+
+    /* Removes the right-hand gutter in the Gmail iOS app. `u ~ div` matches only there — Gmail iOS
+       injects a <u> element ahead of the message body; no other client does. One block per
+       viewport supported. */
+    @media only screen and (min-device-width:320px) and (max-device-width:374px) {
+      u ~ div .email-container { min-width:320px !important; }
+    }
+    @media only screen and (min-device-width:375px) and (max-device-width:413px) {
+      u ~ div .email-container { min-width:375px !important; }
+    }
+    @media only screen and (min-device-width:414px) {
+      u ~ div .email-container { min-width:414px !important; }
+    }
+    /* --- end [+CERBERUS] client-bug fixes ------------------------------------------------------ */
+
+    /* --- shared layout baseline (not brand) --- */
+    .email-container { width:600px; max-width:600px; margin:0 auto; }
+    /* [+CERBERUS — component 3 addendum] Defensive responsive backstop for the hero banner (§6.6).
+       Five approved outputs already rely on .hero-img but each redefined it inline because it was
+       missing here; centralising it removes that duplication. Identical to the shipping definition,
+       so no built email changes. Declared outside the media query so it also protects clients that
+       apply <head> CSS but not the @media block. */
+    .hero-img { width:100% !important; max-width:100% !important; height:auto !important; }
+    /* Equal-height product cards: the PRIMARY mechanism is fixed-height <td> cells (.pimg/.pnc/.pdc/.ppc)
+       on the card itself (Outlook-safe, CLAUDE §6.8). These min-heights are a progressive-enhancement
+       fallback only for clients that honour them; never the sole mechanism. */
+    .prod-name { min-height:34px; }
+    .prod-sub  { min-height:52px; }
+
+    /* --- responsive (CS-09) --- */
+    @media screen and (max-width:600px) {
+      .email-container { width:100% !important; }
+      .stack-col, .pc { display:block !important; width:100% !important; max-width:100% !important; box-sizing:border-box !important; }
+      .pc img { width:100% !important; height:auto !important; }
+      /* Never enlarge small brand marks / decorative icons with the mobile product-image rule (CLAUDE §6.17) */
+      .pc img.brandmark { width:15px !important; max-width:15px !important; height:auto !important; }
+      /* Fixed-height card regions reset to auto so stacked full-width cards size naturally (CLAUDE §6.8) */
+      .pimg, .pnc, .pdc { height:auto !important; }
+      /* Price badge stays a compact, content-width badge on mobile — NEVER stretches to card width
+         (CLAUDE §6.17). Width is content-driven by the shrink-to-fit table; this only tunes the tap size. */
+      .pricebtn { display:inline-block !important; width:auto !important; padding:12px 26px !important; }
+      .center-sm { text-align:center !important; }
+      .mp { padding-left:16px !important; padding-right:16px !important; }
+      .hh { font-size:28px !important; }
+      .tap { min-height:44px !important; line-height:44px !important; }
+      /* category pills: 3-across → 2-across, full-width tappable chips */
+      .cat-td { display:inline-block !important; width:50% !important; box-sizing:border-box !important; padding:4px !important; text-align:center !important; vertical-align:top !important; }
+      .pill { display:block !important; padding:14px 8px !important; }
+      /* trust badges: 4-across → 2x2 */
+      .trust-card { width:50% !important; padding:6px !important; }
+      /* coupon code never overflows a narrow screen */
+      .coupon-code { font-size:24px !important; letter-spacing:2px !important; word-break:break-all !important; }
+      /* cards stack full-width: drop the equal-height locks and keep copy readable */
+      .prod-name { min-height:0 !important; }
+      .prod-sub  { min-height:0 !important; font-size:14px !important; line-height:1.5 !important; }
+
+      /* [+CERBERUS] Hybrid / stacking utilities. INERT TODAY — no current component carries these
+         classes, so they change nothing until product-grid.html (component 5) opts in.
+         `direction:ltr` is the mandatory reset half of the dir="rtl" column-order swap: without it,
+         a right-thumbnail row stacks text-above-image on mobile and the reading order breaks. */
+      .stack-column,
+      .stack-column-center {
+        display:block !important; width:100% !important;
+        max-width:100% !important; direction:ltr !important;
+      }
+      .stack-column-center { text-align:center !important; }
+      /* Generic mobile centring for images, buttons and nested tables. */
+      .center-on-narrow {
+        text-align:center !important; display:block !important;
+        margin-left:auto !important; margin-right:auto !important; float:none !important;
+      }
+      table.center-on-narrow { display:inline-block !important; }
+      /* Centred odd last card goes full width on mobile (CLAUDE §6.9). */
+      .center-half { width:100% !important; }
+    }
+
+    /* --- dark mode (CS-12); colours inject via tokens from Design.md --- */
+    @media (prefers-color-scheme: dark) {
+      .dm-bg   { background:#111111 !important; }
+      .dm-text { color:#ffffff !important; }
+      .dm-logo-light { display:none !important; }
+      .dm-logo-dark  { display:block !important; }
+    }
+    [data-ogsc] .dm-bg   { background:#111111 !important; }
+    [data-ogsc] .dm-text { color:#ffffff !important; }
+    [data-ogsc] .dm-logo-light { display:none !important; }
+    [data-ogsc] .dm-logo-dark  { display:block !important; }
+  </style>
+</head>
+
+<body class="dm-bg" style="margin:0; padding:0; background:#ffffff;">
+
+<div style="display:none; max-height:0; overflow:hidden; mso-hide:all; font-size:1px; line-height:1px; opacity:0;">
+  Improve workspace comfort, organisation and screen positioning with adjustable monitor mounts designed for flexible single and dual-monitor setups…
+  &zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+</div>
+
+  <center style="width:100%; background:#ffffff;">
+    <table role="presentation" class="email-container" width="600" cellpadding="0" cellspacing="0" border="0" align="center" style="width:600px; max-width:600px; margin:0 auto;">
+      <tr>
+        <td>
+
+<table class="rdd-weekly-header dm-bg" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f47c20" style="width:100%; background:#f47c20;">
+  <tr>
+    <td align="center" bgcolor="#f47c20" style="padding:24px 40px; background:#f47c20; text-align:center;">
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;">
+        <tr>
+          <td align="center" style="text-align:center;"><a href="https://www.retaildisplaydirect.com.au/" target="_blank" style="text-decoration:none; display:inline-block;"><img src="https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/19434473-b495-4540-8a3c-ffe9c37a879f.png" alt="Retail Display Direct" width="132" height="33" border="0" class="dm-logo-light" style="display:block; width:132px; max-width:100%; height:auto; border:0; outline:none; text-decoration:none; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:18px; color:#2a2e34;" /></a><!--[if !mso]><!--><a href="https://www.retaildisplaydirect.com.au/" target="_blank" style="text-decoration:none; display:inline-block;"><img src="https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/19434473-b495-4540-8a3c-ffe9c37a879f.png" alt="Retail Display Direct" width="132" height="33" border="0" class="dm-logo-dark" style="display:none; width:132px; max-width:100%; height:auto; border:0; outline:none; text-decoration:none;" /></a><!--<![endif]--></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-bg" bgcolor="#ffffff" style="width:100%; background:#ffffff;">
+  <tr>
+    <td align="center" bgcolor="#ffffff" style="padding:0; margin:0; background:#ffffff; font-size:0; line-height:0; mso-line-height-rule:exactly;"><a href="https://www.retaildisplaydirect.com.au/" target="_blank" style="text-decoration:none;"><img src="https://ik.imagekit.io/5jjsemhse/rdd/hero-banners/rdd-2026-41-hero-banner.jpg" alt="MOUNT. ADJUST. FOCUS." width="600" height="300" border="0" class="hero-img g-img" style="display:block; width:100%; max-width:600px; height:auto; margin:0 auto; border:0; outline:none; text-decoration:none; font-family:Arial,Helvetica,sans-serif; font-size:15px; line-height:20px; color:#2a2e34;" /></a></td>
+  </tr>
+</table>
+
+<table class="rdd-weekly-intro dm-bg" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:100%; background:#ffffff;">
+  <tr>
+    <td class="mp" align="left" bgcolor="#ffffff" style="padding:30px 28px 8px 28px; background:#ffffff; text-align:left;">
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 16px 0;"><tr><td width="40" height="3" bgcolor="#f47c20" style="width:40px; height:3px; background:#f47c20; font-size:0; line-height:0; mso-line-height-rule:exactly;">&nbsp;</td></tr></table>
+      <h1 class="hh dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:32px; font-weight:700; line-height:1.15; letter-spacing:-0.3px; color:#2a2e34;">Create a Cleaner, More Flexible Workspace</h1>
+    </td>
+  </tr>
+  <tr>
+    <td class="mp" align="left" bgcolor="#ffffff" style="padding:12px 28px 24px 28px; background:#ffffff; text-align:left;">
+      <p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:15px; line-height:1.6; color:#2a2e34;">Adjustable monitor arms help improve screen positioning, desk space and everyday workspace comfort.</p>
+    </td>
+  </tr>
+</table>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-bg" style="background:#ffffff;">
+  <tr>
+    <td class="mp" style="padding:34px 28px 14px 28px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate;">
+        <tr>
+          <td style="background:#f2f1ee; border-radius:10px; padding:16px 18px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td valign="middle" style="padding-right:10px;">
+                  <h2 style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:22px; font-weight:700; line-height:1.2; color:#2a2e34;">Monitor Mount, Desk Accessories , Sit Stand Desk</h2>
+                  <p style="margin:5px 0 0 0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.4; color:#6f6f6f;">18 products, in stock now</p>
+                </td>
+                <td valign="middle" align="right" style="white-space:nowrap;">
+                  <span style="display:inline-block; background:#f47c20; color:#ffffff; border-radius:20px; padding:6px 13px; font-family:Arial,Helvetica,sans-serif; font-size:10px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase;">In Stock</span>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-panel" bgcolor="#f2f1ee" style="width:100%; background:#f2f1ee;">
+  <tr><td style="padding:14px 18px 6px 18px;" bgcolor="#f2f1ee">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f2f1ee"><tr>
+
+      <td class="pc" width="50%" valign="top" style="padding:0 6px 12px 6px;" bgcolor="#f2f1ee">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-bg" bgcolor="#ffffff" style="background:#ffffff; border:1px solid #e9e7e2; border-radius:6px; box-shadow:0 1px 4px rgba(0,0,0,0.06); height:100%;">
+          <tr><td align="right" bgcolor="#ffffff" style="padding:8px 10px 0 0; font-size:0; line-height:0;"><img src="https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/19434473-b495-4540-8a3c-ffe9c37a879f.png" width="15" height="15" alt="Retail Display Direct" class="brandmark" style="display:inline-block; width:15px; height:15px; opacity:0.8; border:0;" /></td></tr>
+          <tr><td class="pimg" align="center" valign="top" height="200" bgcolor="#ffffff" style="height:200px; padding:2px 14px 8px 14px;"><a href="https://www.retaildisplaydirect.com.au/monitor-mount-desktop-Black/" target="_blank" style="text-decoration:none;"><img src="https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1216/images/3847/a__73417.1776973083.500.750.jpg?c=2" alt="Monitor Mount Desktop 17''- 30'' Black" width="188" height="188" style="display:block; width:188px; max-width:100%; height:auto; border:0; line-height:100%; border-radius:8px; margin:0 auto;" /></a></td></tr>
+          <tr><td class="pnc" align="center" valign="top" height="40" bgcolor="#ffffff" style="height:40px; padding:0 12px;"><a href="https://www.retaildisplaydirect.com.au/monitor-mount-desktop-Black/" target="_blank" style="text-decoration:none;"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#2a2e34; text-align:center;">Monitor Mount Desktop 17''- 30'' Black</p></a></td></tr>
+          <tr><td class="pdc" align="center" valign="top" height="34" bgcolor="#ffffff" style="height:34px; padding:2px 12px 0 12px;"><a href="https://www.retaildisplaydirect.com.au/monitor-mount-desktop-Black/" target="_blank" style="text-decoration:none;"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.45; color:#6f6f6f; text-align:center;">Monitor Mount</p></a></td></tr>
+          <tr><td class="ppc" align="center" valign="top" bgcolor="#ffffff" style="padding:10px 12px 16px 12px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;"><tr><td align="center" bgcolor="#f47c20" style="background:#f47c20; border-radius:4px;"><a href="https://www.retaildisplaydirect.com.au/monitor-mount-desktop-Black/" target="_blank" class="pricebtn" style="display:inline-block; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:800; line-height:1; color:#ffffff; padding:11px 22px; text-decoration:none;">AUD $28.75</a></td></tr></table></td></tr>
+        </table>
+      </td>
+
+      <td class="pc" width="50%" valign="top" style="padding:0 6px 12px 6px;" bgcolor="#f2f1ee">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-bg" bgcolor="#ffffff" style="background:#ffffff; border:1px solid #e9e7e2; border-radius:6px; box-shadow:0 1px 4px rgba(0,0,0,0.06); height:100%;">
+          <tr><td align="right" bgcolor="#ffffff" style="padding:8px 10px 0 0; font-size:0; line-height:0;"><img src="https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/19434473-b495-4540-8a3c-ffe9c37a879f.png" width="15" height="15" alt="Retail Display Direct" class="brandmark" style="display:inline-block; width:15px; height:15px; opacity:0.8; border:0;" /></td></tr>
+          <tr><td class="pimg" align="center" valign="top" height="200" bgcolor="#ffffff" style="height:200px; padding:2px 14px 8px 14px;"><a href="https://www.retaildisplaydirect.com.au/monitor-mounts-desktop-17-27/" target="_blank" style="text-decoration:none;"><img src="https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1209/images/8461/LCDTTSA__407441__93510.1785050103.500.750.jpg?c=2" alt="Monitor Mount Desktop 17''- 27'' Twin USB" width="188" height="188" style="display:block; width:188px; max-width:100%; height:auto; border:0; line-height:100%; border-radius:8px; margin:0 auto;" /></a></td></tr>
+          <tr><td class="pnc" align="center" valign="top" height="40" bgcolor="#ffffff" style="height:40px; padding:0 12px;"><a href="https://www.retaildisplaydirect.com.au/monitor-mounts-desktop-17-27/" target="_blank" style="text-decoration:none;"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#2a2e34; text-align:center;">Monitor Mount Desktop 17''- 27'' Twin USB</p></a></td></tr>
+          <tr><td class="pdc" align="center" valign="top" height="34" bgcolor="#ffffff" style="height:34px; padding:2px 12px 0 12px;"><a href="https://www.retaildisplaydirect.com.au/monitor-mounts-desktop-17-27/" target="_blank" style="text-decoration:none;"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.45; color:#6f6f6f; text-align:center;">Monitor Mount</p></a></td></tr>
+          <tr><td class="ppc" align="center" valign="top" bgcolor="#ffffff" style="padding:10px 12px 16px 12px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;"><tr><td align="center" bgcolor="#f47c20" style="background:#f47c20; border-radius:4px;"><a href="https://www.retaildisplaydirect.com.au/monitor-mounts-desktop-17-27/" target="_blank" class="pricebtn" style="display:inline-block; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:800; line-height:1; color:#ffffff; padding:11px 22px; text-decoration:none;">AUD $71.92</a></td></tr></table></td></tr>
+        </table>
+      </td>
+    </tr></table>
+  </td></tr>
+</table>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-panel" bgcolor="#f2f1ee" style="width:100%; background:#f2f1ee;">
+  <tr><td style="padding:14px 18px 6px 18px;" bgcolor="#f2f1ee">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f2f1ee"><tr>
+
+      <td class="pc" width="50%" valign="top" style="padding:0 6px 12px 6px;" bgcolor="#f2f1ee">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-bg" bgcolor="#ffffff" style="background:#ffffff; border:1px solid #e9e7e2; border-radius:6px; box-shadow:0 1px 4px rgba(0,0,0,0.06); height:100%;">
+          <tr><td align="right" bgcolor="#ffffff" style="padding:8px 10px 0 0; font-size:0; line-height:0;"><img src="https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/19434473-b495-4540-8a3c-ffe9c37a879f.png" width="15" height="15" alt="Retail Display Direct" class="brandmark" style="display:inline-block; width:15px; height:15px; opacity:0.8; border:0;" /></td></tr>
+          <tr><td class="pimg" align="center" valign="top" height="200" bgcolor="#ffffff" style="height:200px; padding:2px 14px 8px 14px;"><a href="https://www.retaildisplaydirect.com.au/dual-monitor-arm-desktop/" target="_blank" style="text-decoration:none;"><img src="https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1217/images/3214/f160a__34582.1777175150.500.750.jpg?c=2" alt="Dual Monitor Arm Desktop 17'' - 27''" width="188" height="188" style="display:block; width:188px; max-width:100%; height:auto; border:0; line-height:100%; border-radius:8px; margin:0 auto;" /></a></td></tr>
+          <tr><td class="pnc" align="center" valign="top" height="40" bgcolor="#ffffff" style="height:40px; padding:0 12px;"><a href="https://www.retaildisplaydirect.com.au/dual-monitor-arm-desktop/" target="_blank" style="text-decoration:none;"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#2a2e34; text-align:center;">Dual Monitor Arm Desktop 17'' - 27''</p></a></td></tr>
+          <tr><td class="pdc" align="center" valign="top" height="34" bgcolor="#ffffff" style="height:34px; padding:2px 12px 0 12px;"><a href="https://www.retaildisplaydirect.com.au/dual-monitor-arm-desktop/" target="_blank" style="text-decoration:none;"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.45; color:#6f6f6f; text-align:center;">Monitor Mount</p></a></td></tr>
+          <tr><td class="ppc" align="center" valign="top" bgcolor="#ffffff" style="padding:10px 12px 16px 12px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;"><tr><td align="center" bgcolor="#f47c20" style="background:#f47c20; border-radius:4px;"><a href="https://www.retaildisplaydirect.com.au/dual-monitor-arm-desktop/" target="_blank" class="pricebtn" style="display:inline-block; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:800; line-height:1; color:#ffffff; padding:11px 22px; text-decoration:none;">AUD $84.77</a></td></tr></table></td></tr>
+        </table>
+      </td>
+
+      <td class="pc" width="50%" valign="top" style="padding:0 6px 12px 6px;" bgcolor="#f2f1ee">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-bg" bgcolor="#ffffff" style="background:#ffffff; border:1px solid #e9e7e2; border-radius:6px; box-shadow:0 1px 4px rgba(0,0,0,0.06); height:100%;">
+          <tr><td align="right" bgcolor="#ffffff" style="padding:8px 10px 0 0; font-size:0; line-height:0;"><img src="https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/19434473-b495-4540-8a3c-ffe9c37a879f.png" width="15" height="15" alt="Retail Display Direct" class="brandmark" style="display:inline-block; width:15px; height:15px; opacity:0.8; border:0;" /></td></tr>
+          <tr><td class="pimg" align="center" valign="top" height="200" bgcolor="#ffffff" style="height:200px; padding:2px 14px 8px 14px;"><a href="https://www.retaildisplaydirect.com.au/stand-up-desk/" target="_blank" style="text-decoration:none;"><img src="https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1242/images/5260/SSDW14B__52509.1741845433.500.750.jpg?c=2" alt="Stand Up Desk Black 1400mm" width="188" height="188" style="display:block; width:188px; max-width:100%; height:auto; border:0; line-height:100%; border-radius:8px; margin:0 auto;" /></a></td></tr>
+          <tr><td class="pnc" align="center" valign="top" height="40" bgcolor="#ffffff" style="height:40px; padding:0 12px;"><a href="https://www.retaildisplaydirect.com.au/stand-up-desk/" target="_blank" style="text-decoration:none;"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#2a2e34; text-align:center;">Stand Up Desk Black 1400mm</p></a></td></tr>
+          <tr><td class="pdc" align="center" valign="top" height="34" bgcolor="#ffffff" style="height:34px; padding:2px 12px 0 12px;"><a href="https://www.retaildisplaydirect.com.au/stand-up-desk/" target="_blank" style="text-decoration:none;"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.45; color:#6f6f6f; text-align:center;">Sit Stand Desk</p></a></td></tr>
+          <tr><td class="ppc" align="center" valign="top" bgcolor="#ffffff" style="padding:10px 12px 16px 12px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;"><tr><td align="center" bgcolor="#f47c20" style="background:#f47c20; border-radius:4px;"><a href="https://www.retaildisplaydirect.com.au/stand-up-desk/" target="_blank" class="pricebtn" style="display:inline-block; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:800; line-height:1; color:#ffffff; padding:11px 22px; text-decoration:none;">AUD $454.95</a></td></tr></table></td></tr>
+        </table>
+      </td>
+    </tr></table>
+  </td></tr>
+</table>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-panel" bgcolor="#f2f1ee" style="width:100%; background:#f2f1ee;">
+  <tr><td style="padding:14px 18px 6px 18px;" bgcolor="#f2f1ee">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f2f1ee"><tr>
+
+      <td class="pc" width="50%" valign="top" style="padding:0 6px 12px 6px;" bgcolor="#f2f1ee">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-bg" bgcolor="#ffffff" style="background:#ffffff; border:1px solid #e9e7e2; border-radius:6px; box-shadow:0 1px 4px rgba(0,0,0,0.06); height:100%;">
+          <tr><td align="right" bgcolor="#ffffff" style="padding:8px 10px 0 0; font-size:0; line-height:0;"><img src="https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/19434473-b495-4540-8a3c-ffe9c37a879f.png" width="15" height="15" alt="Retail Display Direct" class="brandmark" style="display:inline-block; width:15px; height:15px; opacity:0.8; border:0;" /></td></tr>
+          <tr><td class="pimg" align="center" valign="top" height="200" bgcolor="#ffffff" style="height:200px; padding:2px 14px 8px 14px;"><a href="https://www.retaildisplaydirect.com.au/ergodc-under-desk-cpu-mount/" target="_blank" style="text-decoration:none;"><img src="https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1398/images/3884/A__83896.1672120816.500.750.jpg?c=2" alt="ErgoDC Under Desk CPU Mount" width="188" height="188" style="display:block; width:188px; max-width:100%; height:auto; border:0; line-height:100%; border-radius:8px; margin:0 auto;" /></a></td></tr>
+          <tr><td class="pnc" align="center" valign="top" height="40" bgcolor="#ffffff" style="height:40px; padding:0 12px;"><a href="https://www.retaildisplaydirect.com.au/ergodc-under-desk-cpu-mount/" target="_blank" style="text-decoration:none;"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#2a2e34; text-align:center;">ErgoDC Under Desk CPU Mount</p></a></td></tr>
+          <tr><td class="pdc" align="center" valign="top" height="34" bgcolor="#ffffff" style="height:34px; padding:2px 12px 0 12px;"><a href="https://www.retaildisplaydirect.com.au/ergodc-under-desk-cpu-mount/" target="_blank" style="text-decoration:none;"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.45; color:#6f6f6f; text-align:center;">Desk Accessories </p></a></td></tr>
+          <tr><td class="ppc" align="center" valign="top" bgcolor="#ffffff" style="padding:10px 12px 16px 12px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;"><tr><td align="center" bgcolor="#f47c20" style="background:#f47c20; border-radius:4px;"><a href="https://www.retaildisplaydirect.com.au/ergodc-under-desk-cpu-mount/" target="_blank" class="pricebtn" style="display:inline-block; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:800; line-height:1; color:#ffffff; padding:11px 22px; text-decoration:none;">AUD $32.06</a></td></tr></table></td></tr>
+        </table>
+      </td>
+
+      <td class="pc" width="50%" valign="top" style="padding:0 6px 12px 6px;" bgcolor="#f2f1ee">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-bg" bgcolor="#ffffff" style="background:#ffffff; border:1px solid #e9e7e2; border-radius:6px; box-shadow:0 1px 4px rgba(0,0,0,0.06); height:100%;">
+          <tr><td align="right" bgcolor="#ffffff" style="padding:8px 10px 0 0; font-size:0; line-height:0;"><img src="https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/19434473-b495-4540-8a3c-ffe9c37a879f.png" width="15" height="15" alt="Retail Display Direct" class="brandmark" style="display:inline-block; width:15px; height:15px; opacity:0.8; border:0;" /></td></tr>
+          <tr><td class="pimg" align="center" valign="top" height="200" bgcolor="#ffffff" style="height:200px; padding:2px 14px 8px 14px;"><a href="https://www.retaildisplaydirect.com.au/ergodc-under-desk-adjustable-footrest/" target="_blank" style="text-decoration:none;"><img src="https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1397/images/3878/A__66092.1672119945.500.750.jpg?c=2" alt="ErgoDC Under Desk Adjustable Footrest" width="188" height="188" style="display:block; width:188px; max-width:100%; height:auto; border:0; line-height:100%; border-radius:8px; margin:0 auto;" /></a></td></tr>
+          <tr><td class="pnc" align="center" valign="top" height="40" bgcolor="#ffffff" style="height:40px; padding:0 12px;"><a href="https://www.retaildisplaydirect.com.au/ergodc-under-desk-adjustable-footrest/" target="_blank" style="text-decoration:none;"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#2a2e34; text-align:center;">ErgoDC Under Desk Adjustable Footrest</p></a></td></tr>
+          <tr><td class="pdc" align="center" valign="top" height="34" bgcolor="#ffffff" style="height:34px; padding:2px 12px 0 12px;"><a href="https://www.retaildisplaydirect.com.au/ergodc-under-desk-adjustable-footrest/" target="_blank" style="text-decoration:none;"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.45; color:#6f6f6f; text-align:center;">Desk Accessories </p></a></td></tr>
+          <tr><td class="ppc" align="center" valign="top" bgcolor="#ffffff" style="padding:10px 12px 16px 12px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;"><tr><td align="center" bgcolor="#f47c20" style="background:#f47c20; border-radius:4px;"><a href="https://www.retaildisplaydirect.com.au/ergodc-under-desk-adjustable-footrest/" target="_blank" class="pricebtn" style="display:inline-block; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:800; line-height:1; color:#ffffff; padding:11px 22px; text-decoration:none;">AUD $25.02</a></td></tr></table></td></tr>
+        </table>
+      </td>
+    </tr></table>
+  </td></tr>
+</table>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-panel" bgcolor="#f2f1ee" style="width:100%; background:#f2f1ee;">
+  <tr><td style="padding:14px 18px 6px 18px;" bgcolor="#f2f1ee">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f2f1ee"><tr>
+
+      <td class="pc" width="50%" valign="top" style="padding:0 6px 12px 6px;" bgcolor="#f2f1ee">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-bg" bgcolor="#ffffff" style="background:#ffffff; border:1px solid #e9e7e2; border-radius:6px; box-shadow:0 1px 4px rgba(0,0,0,0.06); height:100%;">
+          <tr><td align="right" bgcolor="#ffffff" style="padding:8px 10px 0 0; font-size:0; line-height:0;"><img src="https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/19434473-b495-4540-8a3c-ffe9c37a879f.png" width="15" height="15" alt="Retail Display Direct" class="brandmark" style="display:inline-block; width:15px; height:15px; opacity:0.8; border:0;" /></td></tr>
+          <tr><td class="pimg" align="center" valign="top" height="200" bgcolor="#ffffff" style="height:200px; padding:2px 14px 8px 14px;"><a href="https://www.retaildisplaydirect.com.au/Standing-Desk-Mats-For-Sale/" target="_blank" style="text-decoration:none;"><img src="https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1326/images/3131/A_clipped_rev_1__21918.1741845438.500.750.jpg?c=2" alt="Standing Desk Mat" width="188" height="188" style="display:block; width:188px; max-width:100%; height:auto; border:0; line-height:100%; border-radius:8px; margin:0 auto;" /></a></td></tr>
+          <tr><td class="pnc" align="center" valign="top" height="40" bgcolor="#ffffff" style="height:40px; padding:0 12px;"><a href="https://www.retaildisplaydirect.com.au/Standing-Desk-Mats-For-Sale/" target="_blank" style="text-decoration:none;"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#2a2e34; text-align:center;">Standing Desk Mat</p></a></td></tr>
+          <tr><td class="pdc" align="center" valign="top" height="34" bgcolor="#ffffff" style="height:34px; padding:2px 12px 0 12px;"><a href="https://www.retaildisplaydirect.com.au/Standing-Desk-Mats-For-Sale/" target="_blank" style="text-decoration:none;"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.45; color:#6f6f6f; text-align:center;">Desk Accessories </p></a></td></tr>
+          <tr><td class="ppc" align="center" valign="top" bgcolor="#ffffff" style="padding:10px 12px 16px 12px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;"><tr><td align="center" bgcolor="#f47c20" style="background:#f47c20; border-radius:4px;"><a href="https://www.retaildisplaydirect.com.au/Standing-Desk-Mats-For-Sale/" target="_blank" class="pricebtn" style="display:inline-block; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:800; line-height:1; color:#ffffff; padding:11px 22px; text-decoration:none;">AUD $42.52</a></td></tr></table></td></tr>
+        </table>
+      </td>
+
+      <td class="pc" width="50%" valign="top" style="padding:0 6px 12px 6px;" bgcolor="#f2f1ee">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-bg" bgcolor="#ffffff" style="background:#ffffff; border:1px solid #e9e7e2; border-radius:6px; box-shadow:0 1px 4px rgba(0,0,0,0.06); height:100%;">
+          <tr><td align="right" bgcolor="#ffffff" style="padding:8px 10px 0 0; font-size:0; line-height:0;"><img src="https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/19434473-b495-4540-8a3c-ffe9c37a879f.png" width="15" height="15" alt="Retail Display Direct" class="brandmark" style="display:inline-block; width:15px; height:15px; opacity:0.8; border:0;" /></td></tr>
+          <tr><td class="pimg" align="center" valign="top" height="200" bgcolor="#ffffff" style="height:200px; padding:2px 14px 8px 14px;"><a href="https://www.retaildisplaydirect.com.au/electric-standing-desk/" target="_blank" style="text-decoration:none;"><img src="https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1244/images/5264/SSDW18B__65042.1718865334.500.750.jpg?c=2" alt="Electric Standing Desk Black 1800mm" width="188" height="188" style="display:block; width:188px; max-width:100%; height:auto; border:0; line-height:100%; border-radius:8px; margin:0 auto;" /></a></td></tr>
+          <tr><td class="pnc" align="center" valign="top" height="40" bgcolor="#ffffff" style="height:40px; padding:0 12px;"><a href="https://www.retaildisplaydirect.com.au/electric-standing-desk/" target="_blank" style="text-decoration:none;"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#2a2e34; text-align:center;">Electric Standing Desk Black 1800mm</p></a></td></tr>
+          <tr><td class="pdc" align="center" valign="top" height="34" bgcolor="#ffffff" style="height:34px; padding:2px 12px 0 12px;"><a href="https://www.retaildisplaydirect.com.au/electric-standing-desk/" target="_blank" style="text-decoration:none;"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.45; color:#6f6f6f; text-align:center;">Sit Stand Desk</p></a></td></tr>
+          <tr><td class="ppc" align="center" valign="top" bgcolor="#ffffff" style="padding:10px 12px 16px 12px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;"><tr><td align="center" bgcolor="#f47c20" style="background:#f47c20; border-radius:4px;"><a href="https://www.retaildisplaydirect.com.au/electric-standing-desk/" target="_blank" class="pricebtn" style="display:inline-block; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:800; line-height:1; color:#ffffff; padding:11px 22px; text-decoration:none;">AUD $494.95</a></td></tr></table></td></tr>
+        </table>
+      </td>
+    </tr></table>
+  </td></tr>
+</table>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-panel" bgcolor="#f2f1ee" style="width:100%; background:#f2f1ee;">
+  <tr><td style="padding:14px 18px 6px 18px;" bgcolor="#f2f1ee">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f2f1ee"><tr>
+
+      <td class="pc" width="50%" valign="top" style="padding:0 6px 12px 6px;" bgcolor="#f2f1ee">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-bg" bgcolor="#ffffff" style="background:#ffffff; border:1px solid #e9e7e2; border-radius:6px; box-shadow:0 1px 4px rgba(0,0,0,0.06); height:100%;">
+          <tr><td align="right" bgcolor="#ffffff" style="padding:8px 10px 0 0; font-size:0; line-height:0;"><img src="https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/19434473-b495-4540-8a3c-ffe9c37a879f.png" width="15" height="15" alt="Retail Display Direct" class="brandmark" style="display:inline-block; width:15px; height:15px; opacity:0.8; border:0;" /></td></tr>
+          <tr><td class="pimg" align="center" valign="top" height="200" bgcolor="#ffffff" style="height:200px; padding:2px 14px 8px 14px;"><a href="https://www.retaildisplaydirect.com.au/Sit-Stand-Mat-For-Office-And-Home/" target="_blank" style="text-decoration:none;"><img src="https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1325/images/3136/A_clipped_rev_1__57917.1785474662.500.750.jpg?c=2" alt="Sit Stand Mat" width="188" height="188" style="display:block; width:188px; max-width:100%; height:auto; border:0; line-height:100%; border-radius:8px; margin:0 auto;" /></a></td></tr>
+          <tr><td class="pnc" align="center" valign="top" height="40" bgcolor="#ffffff" style="height:40px; padding:0 12px;"><a href="https://www.retaildisplaydirect.com.au/Sit-Stand-Mat-For-Office-And-Home/" target="_blank" style="text-decoration:none;"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#2a2e34; text-align:center;">Sit Stand Mat</p></a></td></tr>
+          <tr><td class="pdc" align="center" valign="top" height="34" bgcolor="#ffffff" style="height:34px; padding:2px 12px 0 12px;"><a href="https://www.retaildisplaydirect.com.au/Sit-Stand-Mat-For-Office-And-Home/" target="_blank" style="text-decoration:none;"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.45; color:#6f6f6f; text-align:center;">Desk Accessories </p></a></td></tr>
+          <tr><td class="ppc" align="center" valign="top" bgcolor="#ffffff" style="padding:10px 12px 16px 12px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;"><tr><td align="center" bgcolor="#f47c20" style="background:#f47c20; border-radius:4px;"><a href="https://www.retaildisplaydirect.com.au/Sit-Stand-Mat-For-Office-And-Home/" target="_blank" class="pricebtn" style="display:inline-block; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:800; line-height:1; color:#ffffff; padding:11px 22px; text-decoration:none;">AUD $29.44</a></td></tr></table></td></tr>
+        </table>
+      </td>
+
+      <td class="pc" width="50%" valign="top" style="padding:0 6px 12px 6px;" bgcolor="#f2f1ee">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-bg" bgcolor="#ffffff" style="background:#ffffff; border:1px solid #e9e7e2; border-radius:6px; box-shadow:0 1px 4px rgba(0,0,0,0.06); height:100%;">
+          <tr><td align="right" bgcolor="#ffffff" style="padding:8px 10px 0 0; font-size:0; line-height:0;"><img src="https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/19434473-b495-4540-8a3c-ffe9c37a879f.png" width="15" height="15" alt="Retail Display Direct" class="brandmark" style="display:inline-block; width:15px; height:15px; opacity:0.8; border:0;" /></td></tr>
+          <tr><td class="pimg" align="center" valign="top" height="200" bgcolor="#ffffff" style="height:200px; padding:2px 14px 8px 14px;"><a href="https://www.retaildisplaydirect.com.au/sit-stand-workstation/" target="_blank" style="text-decoration:none;"><img src="https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1245/images/5273/SSDB14W__38288.1718865837.500.750.jpg?c=2" alt="Sit Stand Workstation White 1400mm" width="188" height="188" style="display:block; width:188px; max-width:100%; height:auto; border:0; line-height:100%; border-radius:8px; margin:0 auto;" /></a></td></tr>
+          <tr><td class="pnc" align="center" valign="top" height="40" bgcolor="#ffffff" style="height:40px; padding:0 12px;"><a href="https://www.retaildisplaydirect.com.au/sit-stand-workstation/" target="_blank" style="text-decoration:none;"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#2a2e34; text-align:center;">Sit Stand Workstation White 1400mm</p></a></td></tr>
+          <tr><td class="pdc" align="center" valign="top" height="34" bgcolor="#ffffff" style="height:34px; padding:2px 12px 0 12px;"><a href="https://www.retaildisplaydirect.com.au/sit-stand-workstation/" target="_blank" style="text-decoration:none;"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.45; color:#6f6f6f; text-align:center;">Sit Stand Desk</p></a></td></tr>
+          <tr><td class="ppc" align="center" valign="top" bgcolor="#ffffff" style="padding:10px 12px 16px 12px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;"><tr><td align="center" bgcolor="#f47c20" style="background:#f47c20; border-radius:4px;"><a href="https://www.retaildisplaydirect.com.au/sit-stand-workstation/" target="_blank" class="pricebtn" style="display:inline-block; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:800; line-height:1; color:#ffffff; padding:11px 22px; text-decoration:none;">AUD $454.95</a></td></tr></table></td></tr>
+        </table>
+      </td>
+    </tr></table>
+  </td></tr>
+</table>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-panel" bgcolor="#f2f1ee" style="width:100%; background:#f2f1ee;">
+  <tr><td style="padding:14px 18px 6px 18px;" bgcolor="#f2f1ee">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f2f1ee"><tr>
+
+      <td class="pc" width="50%" valign="top" style="padding:0 6px 12px 6px;" bgcolor="#f2f1ee">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-bg" bgcolor="#ffffff" style="background:#ffffff; border:1px solid #e9e7e2; border-radius:6px; box-shadow:0 1px 4px rgba(0,0,0,0.06); height:100%;">
+          <tr><td align="right" bgcolor="#ffffff" style="padding:8px 10px 0 0; font-size:0; line-height:0;"><img src="https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/19434473-b495-4540-8a3c-ffe9c37a879f.png" width="15" height="15" alt="Retail Display Direct" class="brandmark" style="display:inline-block; width:15px; height:15px; opacity:0.8; border:0;" /></td></tr>
+          <tr><td class="pimg" align="center" valign="top" height="200" bgcolor="#ffffff" style="height:200px; padding:2px 14px 8px 14px;"><a href="https://www.retaildisplaydirect.com.au/ergodc-hand-warmer-mouse-pad-grey/" target="_blank" style="text-decoration:none;"><img src="https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1394/images/3869/AA__53230.1662694351.500.750.jpg?c=2" alt="ErgoDC Hand Warmer Mouse Pad- Grey" width="188" height="188" style="display:block; width:188px; max-width:100%; height:auto; border:0; line-height:100%; border-radius:8px; margin:0 auto;" /></a></td></tr>
+          <tr><td class="pnc" align="center" valign="top" height="40" bgcolor="#ffffff" style="height:40px; padding:0 12px;"><a href="https://www.retaildisplaydirect.com.au/ergodc-hand-warmer-mouse-pad-grey/" target="_blank" style="text-decoration:none;"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#2a2e34; text-align:center;">ErgoDC Hand Warmer Mouse Pad- Grey</p></a></td></tr>
+          <tr><td class="pdc" align="center" valign="top" height="34" bgcolor="#ffffff" style="height:34px; padding:2px 12px 0 12px;"><a href="https://www.retaildisplaydirect.com.au/ergodc-hand-warmer-mouse-pad-grey/" target="_blank" style="text-decoration:none;"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.45; color:#6f6f6f; text-align:center;">Desk Accessories </p></a></td></tr>
+          <tr><td class="ppc" align="center" valign="top" bgcolor="#ffffff" style="padding:10px 12px 16px 12px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;"><tr><td align="center" bgcolor="#f47c20" style="background:#f47c20; border-radius:4px;"><a href="https://www.retaildisplaydirect.com.au/ergodc-hand-warmer-mouse-pad-grey/" target="_blank" class="pricebtn" style="display:inline-block; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:800; line-height:1; color:#ffffff; padding:11px 22px; text-decoration:none;">AUD $42.19</a></td></tr></table></td></tr>
+        </table>
+      </td>
+
+      <td class="pc" width="50%" valign="top" style="padding:0 6px 12px 6px;" bgcolor="#f2f1ee">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-bg" bgcolor="#ffffff" style="background:#ffffff; border:1px solid #e9e7e2; border-radius:6px; box-shadow:0 1px 4px rgba(0,0,0,0.06); height:100%;">
+          <tr><td align="right" bgcolor="#ffffff" style="padding:8px 10px 0 0; font-size:0; line-height:0;"><img src="https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/19434473-b495-4540-8a3c-ffe9c37a879f.png" width="15" height="15" alt="Retail Display Direct" class="brandmark" style="display:inline-block; width:15px; height:15px; opacity:0.8; border:0;" /></td></tr>
+          <tr><td class="pimg" align="center" valign="top" height="200" bgcolor="#ffffff" style="height:200px; padding:2px 14px 8px 14px;"><a href="https://www.retaildisplaydirect.com.au/white-desktop-glassboard-with-black-wireless-charger-and-grey-marker-holder/" target="_blank" style="text-decoration:none;"><img src="https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1557/images/5683/A-Overview__37370.1745896487.500.750.jpg?c=2" alt="White Desktop Glassboard with Black Wireless Charger and Grey Marker Holder" width="188" height="188" style="display:block; width:188px; max-width:100%; height:auto; border:0; line-height:100%; border-radius:8px; margin:0 auto;" /></a></td></tr>
+          <tr><td class="pnc" align="center" valign="top" height="40" bgcolor="#ffffff" style="height:40px; padding:0 12px;"><a href="https://www.retaildisplaydirect.com.au/white-desktop-glassboard-with-black-wireless-charger-and-grey-marker-holder/" target="_blank" style="text-decoration:none;"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#2a2e34; text-align:center;">White Desktop Glassboard with Black Wireless Charger and Grey Marker Holder</p></a></td></tr>
+          <tr><td class="pdc" align="center" valign="top" height="34" bgcolor="#ffffff" style="height:34px; padding:2px 12px 0 12px;"><a href="https://www.retaildisplaydirect.com.au/white-desktop-glassboard-with-black-wireless-charger-and-grey-marker-holder/" target="_blank" style="text-decoration:none;"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.45; color:#6f6f6f; text-align:center;">Desk Accessories </p></a></td></tr>
+          <tr><td class="ppc" align="center" valign="top" bgcolor="#ffffff" style="padding:10px 12px 16px 12px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;"><tr><td align="center" bgcolor="#f47c20" style="background:#f47c20; border-radius:4px;"><a href="https://www.retaildisplaydirect.com.au/white-desktop-glassboard-with-black-wireless-charger-and-grey-marker-holder/" target="_blank" class="pricebtn" style="display:inline-block; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:800; line-height:1; color:#ffffff; padding:11px 22px; text-decoration:none;">AUD $36.98</a></td></tr></table></td></tr>
+        </table>
+      </td>
+    </tr></table>
+  </td></tr>
+</table>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-panel" bgcolor="#f2f1ee" style="width:100%; background:#f2f1ee;">
+  <tr><td style="padding:14px 18px 6px 18px;" bgcolor="#f2f1ee">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f2f1ee"><tr>
+
+      <td class="pc" width="50%" valign="top" style="padding:0 6px 12px 6px;" bgcolor="#f2f1ee">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-bg" bgcolor="#ffffff" style="background:#ffffff; border:1px solid #e9e7e2; border-radius:6px; box-shadow:0 1px 4px rgba(0,0,0,0.06); height:100%;">
+          <tr><td align="right" bgcolor="#ffffff" style="padding:8px 10px 0 0; font-size:0; line-height:0;"><img src="https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/19434473-b495-4540-8a3c-ffe9c37a879f.png" width="15" height="15" alt="Retail Display Direct" class="brandmark" style="display:inline-block; width:15px; height:15px; opacity:0.8; border:0;" /></td></tr>
+          <tr><td class="pimg" align="center" valign="top" height="200" bgcolor="#ffffff" style="height:200px; padding:2px 14px 8px 14px;"><a href="https://www.retaildisplaydirect.com.au/adjustable-standing-desk-frame-white/" target="_blank" style="text-decoration:none;"><img src="https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1332/images/5279/SSDW__01008.1721357287.500.750.jpg?c=2" alt="Adjustable Standing Desk Frame - White" width="188" height="188" style="display:block; width:188px; max-width:100%; height:auto; border:0; line-height:100%; border-radius:8px; margin:0 auto;" /></a></td></tr>
+          <tr><td class="pnc" align="center" valign="top" height="40" bgcolor="#ffffff" style="height:40px; padding:0 12px;"><a href="https://www.retaildisplaydirect.com.au/adjustable-standing-desk-frame-white/" target="_blank" style="text-decoration:none;"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#2a2e34; text-align:center;">Adjustable Standing Desk Frame - White</p></a></td></tr>
+          <tr><td class="pdc" align="center" valign="top" height="34" bgcolor="#ffffff" style="height:34px; padding:2px 12px 0 12px;"><a href="https://www.retaildisplaydirect.com.au/adjustable-standing-desk-frame-white/" target="_blank" style="text-decoration:none;"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.45; color:#6f6f6f; text-align:center;">Sit Stand Desk</p></a></td></tr>
+          <tr><td class="ppc" align="center" valign="top" bgcolor="#ffffff" style="padding:10px 12px 16px 12px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;"><tr><td align="center" bgcolor="#f47c20" style="background:#f47c20; border-radius:4px;"><a href="https://www.retaildisplaydirect.com.au/adjustable-standing-desk-frame-white/" target="_blank" class="pricebtn" style="display:inline-block; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:800; line-height:1; color:#ffffff; padding:11px 22px; text-decoration:none;">AUD $418.95</a></td></tr></table></td></tr>
+        </table>
+      </td>
+
+      <td class="pc" width="50%" valign="top" style="padding:0 6px 12px 6px;" bgcolor="#f2f1ee">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-bg" bgcolor="#ffffff" style="background:#ffffff; border:1px solid #e9e7e2; border-radius:6px; box-shadow:0 1px 4px rgba(0,0,0,0.06); height:100%;">
+          <tr><td align="right" bgcolor="#ffffff" style="padding:8px 10px 0 0; font-size:0; line-height:0;"><img src="https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/19434473-b495-4540-8a3c-ffe9c37a879f.png" width="15" height="15" alt="Retail Display Direct" class="brandmark" style="display:inline-block; width:15px; height:15px; opacity:0.8; border:0;" /></td></tr>
+          <tr><td class="pimg" align="center" valign="top" height="200" bgcolor="#ffffff" style="height:200px; padding:2px 14px 8px 14px;"><a href="https://www.retaildisplaydirect.com.au/Height-adjustable-standing-desk-frame-only-black/" target="_blank" style="text-decoration:none;"><img src="https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1333/images/5281/SSDB__06649.1718867197.500.750.jpg?c=2" alt="Adjustable Standing Desk Frame - Black" width="188" height="188" style="display:block; width:188px; max-width:100%; height:auto; border:0; line-height:100%; border-radius:8px; margin:0 auto;" /></a></td></tr>
+          <tr><td class="pnc" align="center" valign="top" height="40" bgcolor="#ffffff" style="height:40px; padding:0 12px;"><a href="https://www.retaildisplaydirect.com.au/Height-adjustable-standing-desk-frame-only-black/" target="_blank" style="text-decoration:none;"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#2a2e34; text-align:center;">Adjustable Standing Desk Frame - Black</p></a></td></tr>
+          <tr><td class="pdc" align="center" valign="top" height="34" bgcolor="#ffffff" style="height:34px; padding:2px 12px 0 12px;"><a href="https://www.retaildisplaydirect.com.au/Height-adjustable-standing-desk-frame-only-black/" target="_blank" style="text-decoration:none;"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.45; color:#6f6f6f; text-align:center;">Sit Stand Desk</p></a></td></tr>
+          <tr><td class="ppc" align="center" valign="top" bgcolor="#ffffff" style="padding:10px 12px 16px 12px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;"><tr><td align="center" bgcolor="#f47c20" style="background:#f47c20; border-radius:4px;"><a href="https://www.retaildisplaydirect.com.au/Height-adjustable-standing-desk-frame-only-black/" target="_blank" class="pricebtn" style="display:inline-block; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:800; line-height:1; color:#ffffff; padding:11px 22px; text-decoration:none;">AUD $359.10</a></td></tr></table></td></tr>
+        </table>
+      </td>
+    </tr></table>
+  </td></tr>
+</table>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-panel" bgcolor="#f2f1ee" style="width:100%; background:#f2f1ee;">
+  <tr><td style="padding:14px 18px 6px 18px;" bgcolor="#f2f1ee">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f2f1ee"><tr>
+
+      <td class="pc" width="50%" valign="top" style="padding:0 6px 12px 6px;" bgcolor="#f2f1ee">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-bg" bgcolor="#ffffff" style="background:#ffffff; border:1px solid #e9e7e2; border-radius:6px; box-shadow:0 1px 4px rgba(0,0,0,0.06); height:100%;">
+          <tr><td align="right" bgcolor="#ffffff" style="padding:8px 10px 0 0; font-size:0; line-height:0;"><img src="https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/19434473-b495-4540-8a3c-ffe9c37a879f.png" width="15" height="15" alt="Retail Display Direct" class="brandmark" style="display:inline-block; width:15px; height:15px; opacity:0.8; border:0;" /></td></tr>
+          <tr><td class="pimg" align="center" valign="top" height="200" bgcolor="#ffffff" style="height:200px; padding:2px 14px 8px 14px;"><a href="https://www.retaildisplaydirect.com.au/adjustable-standing-desk-bamboo-1800mm/" target="_blank" style="text-decoration:none;"><img src="https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1505/images/5116/SSDBAM18W__11326.1718861258.500.750.jpg?c=2" alt="Adjustable Standing Desk Bamboo 1800mm" width="188" height="188" style="display:block; width:188px; max-width:100%; height:auto; border:0; line-height:100%; border-radius:8px; margin:0 auto;" /></a></td></tr>
+          <tr><td class="pnc" align="center" valign="top" height="40" bgcolor="#ffffff" style="height:40px; padding:0 12px;"><a href="https://www.retaildisplaydirect.com.au/adjustable-standing-desk-bamboo-1800mm/" target="_blank" style="text-decoration:none;"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#2a2e34; text-align:center;">Adjustable Standing Desk Bamboo 1800mm</p></a></td></tr>
+          <tr><td class="pdc" align="center" valign="top" height="34" bgcolor="#ffffff" style="height:34px; padding:2px 12px 0 12px;"><a href="https://www.retaildisplaydirect.com.au/adjustable-standing-desk-bamboo-1800mm/" target="_blank" style="text-decoration:none;"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.45; color:#6f6f6f; text-align:center;">Sit Stand Desk</p></a></td></tr>
+          <tr><td class="ppc" align="center" valign="top" bgcolor="#ffffff" style="padding:10px 12px 16px 12px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;"><tr><td align="center" bgcolor="#f47c20" style="background:#f47c20; border-radius:4px;"><a href="https://www.retaildisplaydirect.com.au/adjustable-standing-desk-bamboo-1800mm/" target="_blank" class="pricebtn" style="display:inline-block; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:800; line-height:1; color:#ffffff; padding:11px 22px; text-decoration:none;">AUD $594.95</a></td></tr></table></td></tr>
+        </table>
+      </td>
+
+      <td class="pc" width="50%" valign="top" style="padding:0 6px 12px 6px;" bgcolor="#f2f1ee">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-bg" bgcolor="#ffffff" style="background:#ffffff; border:1px solid #e9e7e2; border-radius:6px; box-shadow:0 1px 4px rgba(0,0,0,0.06); height:100%;">
+          <tr><td align="right" bgcolor="#ffffff" style="padding:8px 10px 0 0; font-size:0; line-height:0;"><img src="https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/19434473-b495-4540-8a3c-ffe9c37a879f.png" width="15" height="15" alt="Retail Display Direct" class="brandmark" style="display:inline-block; width:15px; height:15px; opacity:0.8; border:0;" /></td></tr>
+          <tr><td class="pimg" align="center" valign="top" height="200" bgcolor="#ffffff" style="height:200px; padding:2px 14px 8px 14px;"><a href="https://www.retaildisplaydirect.com.au/electric-standing-desk-bamboo-1800mm/" target="_blank" style="text-decoration:none;"><img src="https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1508/images/5109/SSDBAM18B__59744.1718605113.500.750.jpg?c=2" alt="Electric Standing Desk Bamboo 1800mm" width="188" height="188" style="display:block; width:188px; max-width:100%; height:auto; border:0; line-height:100%; border-radius:8px; margin:0 auto;" /></a></td></tr>
+          <tr><td class="pnc" align="center" valign="top" height="40" bgcolor="#ffffff" style="height:40px; padding:0 12px;"><a href="https://www.retaildisplaydirect.com.au/electric-standing-desk-bamboo-1800mm/" target="_blank" style="text-decoration:none;"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#2a2e34; text-align:center;">Electric Standing Desk Bamboo 1800mm</p></a></td></tr>
+          <tr><td class="pdc" align="center" valign="top" height="34" bgcolor="#ffffff" style="height:34px; padding:2px 12px 0 12px;"><a href="https://www.retaildisplaydirect.com.au/electric-standing-desk-bamboo-1800mm/" target="_blank" style="text-decoration:none;"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.45; color:#6f6f6f; text-align:center;">Sit Stand Desk</p></a></td></tr>
+          <tr><td class="ppc" align="center" valign="top" bgcolor="#ffffff" style="padding:10px 12px 16px 12px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;"><tr><td align="center" bgcolor="#f47c20" style="background:#f47c20; border-radius:4px;"><a href="https://www.retaildisplaydirect.com.au/electric-standing-desk-bamboo-1800mm/" target="_blank" class="pricebtn" style="display:inline-block; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:800; line-height:1; color:#ffffff; padding:11px 22px; text-decoration:none;">AUD $594.95</a></td></tr></table></td></tr>
+        </table>
+      </td>
+    </tr></table>
+  </td></tr>
+</table>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-panel" bgcolor="#f2f1ee" style="width:100%; background:#f2f1ee;">
+  <tr><td style="padding:14px 18px 6px 18px;" bgcolor="#f2f1ee">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f2f1ee"><tr>
+
+      <td class="pc" width="50%" valign="top" style="padding:0 6px 12px 6px;" bgcolor="#f2f1ee">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-bg" bgcolor="#ffffff" style="background:#ffffff; border:1px solid #e9e7e2; border-radius:6px; box-shadow:0 1px 4px rgba(0,0,0,0.06); height:100%;">
+          <tr><td align="right" bgcolor="#ffffff" style="padding:8px 10px 0 0; font-size:0; line-height:0;"><img src="https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/19434473-b495-4540-8a3c-ffe9c37a879f.png" width="15" height="15" alt="Retail Display Direct" class="brandmark" style="display:inline-block; width:15px; height:15px; opacity:0.8; border:0;" /></td></tr>
+          <tr><td class="pimg" align="center" valign="top" height="200" bgcolor="#ffffff" style="height:200px; padding:2px 14px 8px 14px;"><a href="https://www.retaildisplaydirect.com.au/electric-sit-stand-desk/" target="_blank" style="text-decoration:none;"><img src="https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1240/images/5262/SSDW16B__69704.1718865231.500.750.jpg?c=2" alt="Electric Sit Stand Desk Black 1600mm" width="188" height="188" style="display:block; width:188px; max-width:100%; height:auto; border:0; line-height:100%; border-radius:8px; margin:0 auto;" /></a></td></tr>
+          <tr><td class="pnc" align="center" valign="top" height="40" bgcolor="#ffffff" style="height:40px; padding:0 12px;"><a href="https://www.retaildisplaydirect.com.au/electric-sit-stand-desk/" target="_blank" style="text-decoration:none;"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#2a2e34; text-align:center;">Electric Sit Stand Desk Black 1600mm</p></a></td></tr>
+          <tr><td class="pdc" align="center" valign="top" height="34" bgcolor="#ffffff" style="height:34px; padding:2px 12px 0 12px;"><a href="https://www.retaildisplaydirect.com.au/electric-sit-stand-desk/" target="_blank" style="text-decoration:none;"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.45; color:#6f6f6f; text-align:center;">Sit Stand Desk</p></a></td></tr>
+          <tr><td class="ppc" align="center" valign="top" bgcolor="#ffffff" style="padding:10px 12px 16px 12px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;"><tr><td align="center" bgcolor="#f47c20" style="background:#f47c20; border-radius:4px;"><a href="https://www.retaildisplaydirect.com.au/electric-sit-stand-desk/" target="_blank" class="pricebtn" style="display:inline-block; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:800; line-height:1; color:#ffffff; padding:11px 22px; text-decoration:none;">AUD $474.95</a></td></tr></table></td></tr>
+        </table>
+      </td>
+
+      <td class="pc" width="50%" valign="top" style="padding:0 6px 12px 6px;" bgcolor="#f2f1ee">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-bg" bgcolor="#ffffff" style="background:#ffffff; border:1px solid #e9e7e2; border-radius:6px; box-shadow:0 1px 4px rgba(0,0,0,0.06); height:100%;">
+          <tr><td align="right" bgcolor="#ffffff" style="padding:8px 10px 0 0; font-size:0; line-height:0;"><img src="https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/19434473-b495-4540-8a3c-ffe9c37a879f.png" width="15" height="15" alt="Retail Display Direct" class="brandmark" style="display:inline-block; width:15px; height:15px; opacity:0.8; border:0;" /></td></tr>
+          <tr><td class="pimg" align="center" valign="top" height="200" bgcolor="#ffffff" style="height:200px; padding:2px 14px 8px 14px;"><a href="https://www.retaildisplaydirect.com.au/sit-stand-desk-for-sale/" target="_blank" style="text-decoration:none;"><img src="https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1228/images/5255/SSDW14W__22198.1718864728.500.750.jpg?c=2" alt="Sit Stand Desk White 1400mm" width="188" height="188" style="display:block; width:188px; max-width:100%; height:auto; border:0; line-height:100%; border-radius:8px; margin:0 auto;" /></a></td></tr>
+          <tr><td class="pnc" align="center" valign="top" height="40" bgcolor="#ffffff" style="height:40px; padding:0 12px;"><a href="https://www.retaildisplaydirect.com.au/sit-stand-desk-for-sale/" target="_blank" style="text-decoration:none;"><p class="dm-text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.3; color:#2a2e34; text-align:center;">Sit Stand Desk White 1400mm</p></a></td></tr>
+          <tr><td class="pdc" align="center" valign="top" height="34" bgcolor="#ffffff" style="height:34px; padding:2px 12px 0 12px;"><a href="https://www.retaildisplaydirect.com.au/sit-stand-desk-for-sale/" target="_blank" style="text-decoration:none;"><p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.45; color:#6f6f6f; text-align:center;">Sit Stand Desk</p></a></td></tr>
+          <tr><td class="ppc" align="center" valign="top" bgcolor="#ffffff" style="padding:10px 12px 16px 12px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;"><tr><td align="center" bgcolor="#f47c20" style="background:#f47c20; border-radius:4px;"><a href="https://www.retaildisplaydirect.com.au/sit-stand-desk-for-sale/" target="_blank" class="pricebtn" style="display:inline-block; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:800; line-height:1; color:#ffffff; padding:11px 22px; text-decoration:none;">AUD $454.95</a></td></tr></table></td></tr>
+        </table>
+      </td>
+    </tr></table>
+  </td></tr>
+</table>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="cta-bridge dm-bg" bgcolor="#f8f8f8" style="width:100%; background:#f8f8f8;">
+  <tr>
+    <td class="mp" align="center" style="padding:44px 34px 46px 34px;">
+      <h2 class="hh dm-text" style="margin:0; font-family:'Trebuchet MS',Arial,Helvetica,sans-serif; font-size:26px; font-weight:800; line-height:1.25; color:#1f2937;">Build a More Flexible Workspace</h2>
+      <p class="dm-sub" style="margin:14px auto 26px auto; max-width:420px; font-family:Arial,Helvetica,sans-serif; font-size:15px; line-height:1.6; color:#6f6f6f;">Explore our full range of monitor arms, mounts and desk accessories, in stock and ready to ship.</p>
+      <!--[if mso]>
+      <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="https://www.retaildisplaydirect.com.au/products/" style="height:48px;v-text-anchor:middle;width:270px;" arcsize="50%" fillcolor="#f47c20" strokecolor="#f47c20">
+        <w:anchorlock/>
+        <center style="color:#ffffff;font-family:sans-serif;font-size:15px;font-weight:bold;">Explore the Full Range</center>
+      </v:roundrect>
+      <![endif]-->
+      <!--[if !mso]><!-- -->
+      <a href="https://www.retaildisplaydirect.com.au/products/" target="_blank" class="tap" style="background:#f47c20; border-radius:28px; color:#ffffff; display:inline-block; font-family:Arial,Helvetica,sans-serif; font-size:15px; font-weight:bold; line-height:48px; text-align:center; text-decoration:none; padding:0 32px; letter-spacing:0.6px;">Explore the Full Range</a>
+      <!--<![endif]-->
+    </td>
+  </tr>
+</table>
+
+<table class="rdd-weekly-trust dm-panel" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f2f1ee" style="width:100%; background:#f2f1ee;">
+  <tr><td align="center" style="padding:42px 24px 4px 24px;" bgcolor="#f2f1ee"><p class="dm-text" style="margin:0; font-family:'Trebuchet MS',Arial,Helvetica,sans-serif; font-size:22px; font-weight:800; color:#2a2e34;">We've got you covered</p></td></tr>
+  <tr><td style="padding:26px 20px 44px 20px;" bgcolor="#f2f1ee">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f2f1ee"><tr>
+      <td class="trust-card" width="25%" align="center" valign="top" style="padding:0 8px;" bgcolor="#f2f1ee">
+        <div style="font-size:25px; line-height:1; color:#374151;">&#9992;&#xFE0E;</div>
+        <p class="dm-text" style="margin:14px 0 4px 0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.35; color:#1f2937;">Australia-Wide Shipping</p>
+        <p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:11px; line-height:1.5; color:#7a7a7a;">Fast dispatch nationwide</p>
+      </td>
+      <td class="trust-card" width="25%" align="center" valign="top" style="padding:0 8px;" bgcolor="#f2f1ee">
+        <div style="font-size:25px; line-height:1; color:#374151;">&#9733;&#xFE0E;</div>
+        <p class="dm-text" style="margin:14px 0 4px 0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.35; color:#1f2937;">Quality Displays</p>
+        <p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:11px; line-height:1.5; color:#7a7a7a;">Built for business</p>
+      </td>
+      <td class="trust-card" width="25%" align="center" valign="top" style="padding:0 8px;" bgcolor="#f2f1ee">
+        <div style="font-size:25px; line-height:1; color:#374151;">&#8635;</div>
+        <p class="dm-text" style="margin:14px 0 4px 0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.35; color:#1f2937;">Easy Returns</p>
+        <p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:11px; line-height:1.5; color:#7a7a7a;">Hassle-free process</p>
+      </td>
+      <td class="trust-card" width="25%" align="center" valign="top" style="padding:0 8px;" bgcolor="#f2f1ee">
+        <div style="font-size:25px; line-height:1; color:#374151;">&#9742;&#xFE0E;</div>
+        <p class="dm-text" style="margin:14px 0 4px 0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; line-height:1.35; color:#1f2937;">Expert Support</p>
+        <p class="dm-sub" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:11px; line-height:1.5; color:#7a7a7a;">(02) 9708 5288</p>
+      </td>
+    </tr></table>
+  </td></tr>
+</table>
+
+<table class="rdd-weekly-footer dm-foot" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ece9e3" style="width:100%; background:#ece9e3;">
+  <tr>
+    <td align="center" bgcolor="#ece9e3" style="padding:32px 30px 16px 30px; text-align:center;">
+      <p style="margin:0 0 10px 0; font-family:'Trebuchet MS',Arial,Helvetica,sans-serif; font-size:16px; font-weight:800; color:#2a2e34;">Got questions? We're here to help.</p>
+      <p style="margin:0 0 16px 0; font-family:Arial,Helvetica,sans-serif; font-size:13px; line-height:1.7; color:#555555;">
+        <a href="mailto:sales@retaildisplaydirect.com.au" style="color:#F58220; font-weight:700; text-decoration:none;">sales@retaildisplaydirect.com.au</a><br />
+        <a href="https://www.retaildisplaydirect.com.au/" target="_blank" style="color:#F58220; font-weight:700; text-decoration:none;">www.retaildisplaydirect.com.au</a><br />
+        <span class="unstyle-auto-detected-links" style="color:#555555;">(02) 9708 5288</span>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" bgcolor="#ece9e3" style="padding:0 30px 14px 30px; text-align:center;">
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;">
+        <tr>
+          <td style="padding:0 8px;"><a href="https://www.facebook.com/retaildisplaydirect" target="_blank" style="text-decoration:none;"><img src="https://d3k81ch9hvuctc.cloudfront.net/company/T7SuPP/images/729d0170-4d85-4e78-8191-5c95b43dcff8.png" alt="Retail Display Direct on Facebook" width="28" height="28" border="0" style="display:block; width:28px; height:28px; border:0;" /></a></td>
+          <td style="padding:0 8px;"><a href="https://www.instagram.com/retaildisplaydirect/" target="_blank" style="text-decoration:none;"><img src="https://d3k81ch9hvuctc.cloudfront.net/company/T7SuPP/images/3d16ee5f-c347-4841-ba03-2228f4d70bb4.png" alt="Retail Display Direct on Instagram" width="28" height="28" border="0" style="display:block; width:28px; height:28px; border:0;" /></a></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" bgcolor="#ece9e3" style="padding:0 30px 10px 30px; text-align:center;">
+      <p class="unstyle-auto-detected-links" style="margin:0 0 14px 0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.6; color:#8a8a8a;">Retail Display Direct Pty Ltd<br />3 Wordie Place, Padstow, NSW 2211, Australia</p>
+      <p style="margin:0 0 12px 0; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:1.6;">
+        <a href="{% unsubscribe_link %}" style="color:#777777; text-decoration:underline;">Unsubscribe</a>
+        &nbsp;&middot;&nbsp;
+        <a href="https://www.retaildisplaydirect.com.au/privacy-policy/" target="_blank" style="color:#777777; text-decoration:underline;">Privacy Policy</a>
+      </p>
+      <p style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:11px; color:#a0a0a0;">&copy; 2026 Retail Display Direct. All rights reserved.</p>
+    </td>
+  </tr>
+</table>
+
+        </td>
+      </tr>
+    </table>
+  </center>
+
+</body>
+</html>

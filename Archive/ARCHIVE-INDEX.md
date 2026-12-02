@@ -41,16 +41,32 @@ campaign shipped in multiple waves, each with its own approved draft. No attempt
 pick one file per brand as "the" final version; the full Draft/ tree was preserved intact so
 that distinction stays in the file names themselves rather than being asserted here.
 
-**Flagged, NOT moved (left in place for manual review):**
-- Oct27/Warmup-named files inside the ordinary `Brands/{RDD,SS,SC}/Campaigns/Weekly/Draft/` and
-  `.../Weekly/Review/` folders (e.g. `RDD-2026-44-Oct27-Warmup-v*.html`,
-  `RDD-Oct27-Weekly-Teaser-v*.html`, `SS-Oct27-Warmup-v*.html`, `SS-Oct27-Weekly-Teaser-v*.html`,
-  `SC-Oct27-Weekly-Product-Education-v*.html`, and their Review/ screenshots+QA docs). These are
-  BF-warm-up campaigns but were filed under the **Weekly cadence**, not the BF2026 cadence, and
-  sit interleaved with genuinely ongoing, unrelated weekly numbered campaigns (W28–W46) in the
-  same folders. Moving them requires per-filename selection, which risks misclassifying active
-  weekly work. Left untouched pending an explicit decision on whether to reclassify them as BF
-  material.
+**RESOLVED 2026-12-02 (follow-up pass):** Oct27/Warmup-named files inside the ordinary
+`Brands/{RDD,SS,SC}/Campaigns/Weekly/Draft/` and `.../Weekly/Review/` folders (`RDD-2026-44-Oct27-Warmup-v*.html`,
+`RDD-Oct27-Weekly-Teaser-v*.html`, `SS-2026-W44-warmup-draft-v1.html`, `SS-Oct27-Warmup-v*.html`,
+`SS-Oct27-Weekly-Teaser-v*.html`, `SC-2026-W44-warmup-draft-v1.html`, `SC-Oct27-Product-Education-v1.html`,
+`SC-Oct27-Weekly-Product-Education-v3/v9.html`, and their Review/ screenshots+QA docs — 15 RDD files,
+18 SS files, SC files per below) were inspected by ACTUAL CONTENT, not filename, against the
+archived Playbook's own warm-up design (`Archive/Black-Friday-2026/Playbook/`, "27 Oct – 8 Nov:
+Weekly cadence with BF teasers" — RDD: one teaser line, no discount numbers; SS: footer teaser
+only; SC: product education, no BF mention). **Zero files contain any BF coupon code
+(RDDBF26/SSBF26/SCBF26/RDDEARLY26/SSEARLY26/SCEARLY26) or BF-tied discount number.** Every file is
+either an ordinary weekly send with no BF mention, or carries a non-promotional "Black Friday is
+coming" teaser exactly matching the Playbook's prescribed design — i.e. these files are **correctly
+filed under Weekly cadence already**, not misfiled BF material. **Conclusion: left in place, not
+moved — moving them would have been wrong.** SS's later teaser versions (v21–v30) grew a dedicated
+banner + heading, slightly richer than the original "footer only" spec but still code-free and
+still ordinary weekly content — noted, not reclassified.
+
+**One file flagged for a human decision (left in place, not archived):**
+`Brands/SC/Campaigns/Weekly/Draft/SC-Oct27-Weekly-Product-Education-v3-TEASER-PENDING-APPROVAL.html`
+(+ its Review/ screenshot counterparts) is the only file in this entire set containing an actual
+Black Friday mention ("Something bigger is on the way this Black Friday..."), which contradicts
+SC's own "no BF mention" warm-up rule. Its own filename ("PENDING-APPROVAL") and the existence of
+a sibling `SC-Oct27-Weekly-Product-Education-v3.html` (no suffix, zero BF mention, matching the
+approved design) strongly suggest this was a rejected/unapproved variant superseded by that
+sibling. Recommend a human confirm it was never sent before deciding whether to archive it as a
+rejected-draft artifact or simply leave it as ordinary draft history.
 - `Image kit hosting/{rdd,ss,sc}/bf-teaser*`, `black-friday-2026/` local staging subfolders —
   left in place; these are local pre-upload staging copies of CDN-hosted assets, not campaign
   HTML, and the task's scope excludes touching ImageKit-hosted asset references.
@@ -76,21 +92,42 @@ by this 2026-12-02 pass, and are retained (not deleted) per policy.
 | `CAMPAIGN_WAVE1_CLEANUP_REPORT.md` | `Archive/Repository-Maintenance-2026-11-09/CAMPAIGN_WAVE1_CLEANUP_REPORT.md` | Historical cleanup report | Superseded |
 | `CAMPAIGN_GITHUB_READINESS.md` | `Archive/Repository-Maintenance-2026-11-09/CAMPAIGN_GITHUB_READINESS.md` | Historical readiness report | Superseded; explicitly says repo was NOT ready for GitHub at that time |
 
-**Flagged, NOT resolved (requires explicit owner decision):** the working tree currently shows
-~112 HTML files + `Calendar Campaign/RDD Campaign Calendar.xlsx` + one `.gitkeep` as deleted
-(unstaged, never committed) — the result of the above 2026-11-09 pass. Verified copies of the
-HTML files exist only in `C:\Users\Win11\Documents\Klaviyo Campaign Backups\...` (outside this
-repository, outside git). This pass did **not** commit those deletions and did **not** restore
-the files, per CLAUDE.md "never delete historical records without explicit approval" and the
-housekeeping assignment's identical instruction. Two options for the owner: (1) copy the files
-from the Documents backup into this repo's `Archive/` tree, commit, then let the deletion land
-cleanly with full in-repo history; or (2) explicitly approve the deletion as-is, accepting the
-external folder as the only remaining copy. See CLAUDE.md §17 for the permanent rule this
-established. The xlsx deletion is very likely an already-intentional, already-superseded-by
-archive move (`Archive/Calendar/RDD Campaign Calendar.legacy-final-2026-10-29.xlsx` already
-exists, dated before the Nov 9 session) and the `.gitkeep` removal is self-explanatory (real
-files now populate that folder) — both lower-risk than the HTML batch, but left untouched
-alongside it for one consistent decision.
+**RESOLVED 2026-12-02 (follow-up pass, owner-approved):** the owner explicitly approved recovery
+and in-repo archiving of these files. Findings and actions:
+
+- The external backup actually holds **two separate, non-overlapping sets**: (1) a small 4-file
+  "Final" pass backup at `C:\Users\Win11\AppData\Local\Temp\Klaviyo-Campaign-Recovery\2026-11-09T02-40-42-708Z\`
+  (duplicate HTML snapshots that do not correspond to any currently-deleted repo path — left
+  untouched, out of scope, nothing to recover there); and (2) the real "Final Pass" backup at
+  `C:\Users\Win11\Documents\Klaviyo Campaign Backups\Final-Pass-2026-11-09T03-11-05-556Z\Archived-HTML\`,
+  verified **110/110 files present**, 6.9 MB, zero missing, zero corruption, zero hits in a
+  credential/secret pattern scan.
+- Of those 110, **12 correspond to paths git shows as tracked-and-deleted** (the HTML half of the
+  "~112" figure above); checked each against `git log --all --follow` + `git show <blob> | sha256`
+  — 4 matched the last git-tracked content exactly, 8 diverged (the backup reflects a later,
+  uncommitted working-tree edit made after the last commit but before deletion — the backup is
+  the more complete copy in those 8 cases, and was used).
+- The other **98 of the 110 were never git-tracked at all** (untracked working files the Nov 9
+  pass also moved out) — invisible to `git status`, but part of the same cleanup operation and
+  within the owner's approval scope.
+- `Calendar Campaign/RDD Campaign Calendar.xlsx` was **not** in either external backup (that
+  cleanup was HTML-only); recovered instead directly from git history, commit `a06019b`
+  (`git show a06019b:"Calendar Campaign/RDD Campaign Calendar.xlsx"`), sha256 verified
+  (`f516dedecdf09ccc6db40b84ab6b21d401f436473f7ba4d8f903962618e5110d`). This is a **distinct**
+  historical snapshot from `Archive/Calendar/RDD Campaign Calendar.legacy-final-2026-10-29.xlsx`
+  (different sha256) — both are kept, neither overwrites the other.
+- `Image kit hosting/sc/hero-banners/.gitkeep` — confirmed zero content value (0-byte directory
+  placeholder, superseded by the real files now in that folder). Not recovered; its pending
+  deletion is simply confirmed in git as routine cleanup, nothing to archive.
+
+| Original path | Recovered path | Count | Notes |
+|---|---|---|---|
+| All 110 original repo-relative paths under `Brands/`, `Calendar Campaign/`, `runtime/exports/` as they existed before 2026-11-09 | `Archive/Recovered-2026-11-09-Deletions/<same relative path>` | 110 HTML files | Structure mirrors the backup folder's own layout 1:1, which itself mirrors original repo paths — original location is always the recovered path minus the `Archive/Recovered-2026-11-09-Deletions/` prefix |
+| `Calendar Campaign/RDD Campaign Calendar.xlsx` (git commit `a06019b`) | `Archive/Recovered-2026-11-09-Deletions/Calendar Campaign/RDD Campaign Calendar.xlsx` | 1 xlsx | Recovered from git history, not the external backup; distinct from the existing legacy-final xlsx already in `Archive/Calendar/` |
+
+**Missing/unrecoverable:** none. All 110 HTML files + the xlsx were recovered and integrity-verified (sha256). The external Documents backup was **not deleted** and remains available as a secondary copy.
+
+**Active workspace impact:** none — nothing was restored into any active `Brands/<CODE>/Campaigns/.../Draft/` folder. These were superseded/obsolete draft versions by design (that's why the 2026-11-09 pass pruned them from the active tree); they now have a durable in-repo historical record without cluttering current work. The pre-existing working-tree deletions of the 12 HTML files + the xlsx + the `.gitkeep` (14 git-tracked paths) are committed alongside this recovery, now that each has a confirmed in-repo archive trail.
 
 ---
 
@@ -126,6 +163,54 @@ uncertain relevance:
   Klaviyo audit evidence, and numerous `platform/` code/test/config changes including a
   credential-routing feature) was **not staged, modified, or committed** by this housekeeping
   pass. It remains exactly as the user left it, uncommitted, in the working tree.
+
+---
+
+## 2026-12-02 — Follow-up resolution pass (owner-authorized)
+
+Three remaining items from the first pass, reviewed and resolved without any file move:
+
+- **Duplicate report review — not a duplicate, both retained.**
+  `FRG-UI-Upgrade-Completion-Report-2026-11-30.md` (root, 266 lines) is the first, comprehensive
+  completion report for the Trust Benefits / Popup UI initiative (Workstream A done, Workstream B
+  explicitly blocked, with full audit findings and affected-file detail). `Popup-UI-Upgrade-2026-11/FRG-UI-Upgrade-Final-Report-2026-12-01.md`
+  (27 lines, one day later) is a brief backup summary of a separate `.docx` deliverable
+  documenting that Workstream B was *subsequently completed* (three Klaviyo Draft B forms built:
+  RDD `SVwJwf`, SS `SdSrye`, SC `QXQkiY`) plus a later banner-polish pass. Neither repeats the
+  other's content — they are sequential milestone reports of the same active, recent (≤2 day old)
+  initiative, not duplicates. Both retained in place, untouched, per the instruction to preserve
+  active work.
+- **Lark `appToken` security review — non-secret resource identifiers, no remediation needed.**
+  `config/lark-calendar.json`'s two 27-character `calendars.{SS,RDD}.appToken` values are Lark
+  Base (Bitable) document identifiers — analogous to a Google Sheet ID — not authentication
+  credentials. The actual auth material (app ID / app secret) is correctly kept out of this
+  tracked file entirely, referenced only by environment-variable *name*
+  (`appIdEnvVar`/`appSecretEnvVar`, both plain strings holding a variable name, not a value),
+  with real values living in the git-ignored `.env`. A pattern scan of the file found no bearer
+  tokens or other credential-shaped values. No push-blocking issue; no action taken; no value
+  exposed in this review. Confirms the earlier first-pass finding of this as a pre-existing,
+  previously-accepted pattern.
+- **BF-regression test coverage restored (code change, not an archive move).**
+  `platform/monthly-deals/tests/bf-regression.test.js` was reading fixtures from the pre-archive
+  path (`Brands/<CODE>/Campaigns/Black-Friday-2026/Draft/`) and a build script from the
+  pre-archive `Black-Friday-2026/Build-Scripts/` — both now permanently archived. Updated the
+  path resolution to check `Archive/Black-Friday-2026/<CODE>/Draft/` (falling back to the old
+  path, in case a future event ever reuses it) and `Archive/Black-Friday-2026/Build-Scripts/`.
+  Zero assertions changed or weakened. All 7 previously-skipping tests now run for real again —
+  this restores live regression protection for the `offers/emailOffer.js` reserved-code gate and
+  the Monthly Deals pipeline's byte-for-byte isolation from Black Friday content, which would
+  otherwise have silently stopped being checked forever once the BF files left the working tree.
+
+---
+
+## 2026-12-02 — Recovered 2026-11-09 deletions (owner-approved)
+
+See the "RESOLVED 2026-12-02" entries above (Black Friday section note and the stale-reports
+section note) for full detail. Summary: 110 HTML files + 1 xlsx recovered from the external Nov 9
+backup / git history into `Archive/Recovered-2026-11-09-Deletions/`, integrity-verified by
+sha256, zero missing, external backup left untouched. The pre-existing working-tree deletions of
+12 of those HTML files + the xlsx + one `.gitkeep` (14 git-tracked paths) are committed alongside
+this recovery.
 
 ---
 

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>SC Welcome 10% Popup — Redesign Preview v1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+/* ============================================================
+   LOCAL PREVIEW ONLY — NOT A KLAVIYO FORM, NOT LIVE
+   Brand: SectorCare (SC)
+   Account: W2Ua5v | Form: XAd3Xq (draft)
+   Date: 2026-10-27
+   ============================================================ */
+:root {
+  --sc-navy: #465669;
+  --sc-navy-hover: #374557;
+  --sc-teal: #466464;
+  --sc-soft-teal: #8FA3A1;
+  --sc-dark: #232323;
+  --sc-warm-cream: #f5f3ef;
+  --sc-soft-cream: #faf9f7;
+  --sc-border: #e7e3db;
+  --sc-white: #ffffff;
+  --sc-consent: #999999;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  background: #f0f0f0;
+  color: #333;
+  padding: 40px 20px;
+}
+
+.preview-header {
+  max-width: 900px;
+  margin: 0 auto 32px;
+  text-align: center;
+}
+.preview-header h1 { font-size: 22px; color: #333; margin-bottom: 6px; }
+.preview-header p { font-size: 13px; color: #888; }
+.preview-header .badge {
+  display: inline-block;
+  background: #e8f0ee;
+  color: var(--sc-navy);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 4px;
+  margin-top: 8px;
+  letter-spacing: 0.5px;
+}
+
+.preview-row {
+  display: flex;
+  gap: 48px;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.device-frame { text-align: center; }
+.device-frame .label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #aaa;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.overlay {
+  position: relative;
+  background: rgba(20,20,20,0.50);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.overlay.desktop { width: 520px; height: 520px; }
+.overlay.mobile { width: 340px; height: 580px; }
+
+.popup {
+  position: relative;
+  background: var(--sc-soft-cream);
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+  overflow: hidden;
+  width: 430px;
+  max-width: 92%;
+}
+.overlay.mobile .popup { width: 305px; }
+
+.popup .close-btn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgba(70,86,105,0.1);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  transition: background 0.15s;
+}
+.popup .close-btn:hover { background: rgba(70,86,105,0.2); }
+.popup .close-btn svg { width: 12px; height: 12px; }
+
+.logo-bar {
+  background: var(--sc-white);
+  padding: 22px 36px 16px;
+  text-align: center;
+  border-bottom: 1px solid var(--sc-border);
+}
+.logo-bar img { height: 36px; width: auto; }
+
+.popup-content {
+  padding: 32px 36px 36px;
+  text-align: center;
+}
+.overlay.mobile .popup-content {
+  padding: 28px 22px 32px;
+}
+
+.eyebrow {
+  font-family: 'Poppins', Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--sc-teal);
+  margin-bottom: 14px;
+}
+
+.headline {
+  font-family: 'Poppins', Arial, Helvetica, sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--sc-navy);
+  line-height: 1.2;
+  margin-bottom: 14px;
+}
+.overlay.mobile .headline { font-size: 24px; }
+
+.intro {
+  font-family: 'Poppins', Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--sc-dark);
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+.overlay.mobile .intro { font-size: 14px; margin-bottom: 24px; }
+
+.email-input {
+  width: 100%;
+  height: 52px;
+  border: 1.5px solid var(--sc-border);
+  border-radius: 8px;
+  padding: 0 18px;
+  font-family: 'Poppins', Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  color: var(--sc-dark);
+  background: var(--sc-white);
+  outline: none;
+  transition: border-color 0.15s;
+  margin-bottom: 14px;
+}
+.email-input:focus { border-color: var(--sc-navy); }
+.email-input::placeholder { color: #b5b0a8; }
+
+.cta-btn {
+  display: block;
+  width: 100%;
+  height: 52px;
+  background: var(--sc-navy);
+  color: var(--sc-white);
+  border: none;
+  border-radius: 8px;
+  font-family: 'Poppins', Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.cta-btn:hover { background: var(--sc-navy-hover); }
+
+.consent {
+  font-family: 'Poppins', Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  color: var(--sc-consent);
+  line-height: 1.6;
+  margin-top: 18px;
+}
+.consent a { color: var(--sc-soft-teal); text-decoration: underline; }
+</style>
+</head>
+<body>
+
+<div class="preview-header">
+  <h1>SectorCare — Welcome 10% Popup Redesign</h1>
+  <p>Form ID: XAd3Xq · Account: W2Ua5v · Status: Draft</p>
+  <div class="badge">PHASE 1 — LOCAL PREVIEW ONLY</div>
+</div>
+
+<div class="preview-row">
+  <!-- DESKTOP -->
+  <div class="device-frame">
+    <div class="label">Desktop</div>
+    <div class="overlay desktop">
+      <div class="popup">
+        <button class="close-btn" aria-label="Close">
+          <svg viewBox="0 0 12 12" fill="none" stroke="#465669" stroke-width="2.2" stroke-linecap="round"><line x1="2" y1="2" x2="10" y2="10"/><line x1="10" y1="2" x2="2" y2="10"/></svg>
+        </button>
+        <div class="logo-bar">
+          <img src="https://d3k81ch9hvuctc.cloudfront.net/company/W2Ua5v/images/47898cac-310d-44a3-8d9a-29791b93b07d.png" alt="SectorCare" height="36"/>
+        </div>
+        <div class="popup-content">
+          <div class="eyebrow">Welcome to SectorCare</div>
+          <h2 class="headline">A Little Extra Care,<br/>10% Off</h2>
+          <p class="intro">Discover everyday support, helpful products and special offers.</p>
+          <input type="email" class="email-input" placeholder="Enter your email address" disabled/>
+          <button class="cta-btn">Get My Welcome 10%</button>
+          <p class="consent">By subscribing you agree to receive marketing emails from SectorCare. One welcome discount per customer; cannot be combined with other offers. <a href="https://sectorcare.com.au/privacy-policy/">Privacy Policy</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MOBILE -->
+  <div class="device-frame">
+    <div class="label">Mobile</div>
+    <div class="overlay mobile">
+      <div class="popup">
+        <button class="close-btn" aria-label="Close">
+          <svg viewBox="0 0 12 12" fill="none" stroke="#465669" stroke-width="2.2" stroke-linecap="round"><line x1="2" y1="2" x2="10" y2="10"/><line x1="10" y1="2" x2="2" y2="10"/></svg>
+        </button>
+        <div class="logo-bar">
+          <img src="https://d3k81ch9hvuctc.cloudfront.net/company/W2Ua5v/images/47898cac-310d-44a3-8d9a-29791b93b07d.png" alt="SectorCare" height="32"/>
+        </div>
+        <div class="popup-content">
+          <div class="eyebrow">Welcome to SectorCare</div>
+          <h2 class="headline">A Little Extra Care,<br/>10% Off</h2>
+          <p class="intro">Discover everyday support, helpful products and special offers.</p>
+          <input type="email" class="email-input" placeholder="Enter your email address" disabled/>
+          <button class="cta-btn">Get My Welcome 10%</button>
+          <p class="consent">By subscribing you agree to receive marketing emails from SectorCare. One welcome discount per customer; cannot be combined with other offers. <a href="https://sectorcare.com.au/privacy-policy/">Privacy Policy</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

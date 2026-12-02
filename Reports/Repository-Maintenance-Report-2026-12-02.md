@@ -150,3 +150,126 @@ clean, validated state to GitHub.
   dedicated pass to reconcile the Oct27/Warmup weekly-folder files once that decision is made;
   (3) going forward, archive completed seasonal/event hubs into `Archive/<Project>/` as soon as
   their shutdown is verified, rather than letting them accumulate untracked for weeks.
+
+---
+
+## Follow-up pass — 2026-12-02 (same day, owner-authorized targeted resolution)
+
+Addressed the outstanding items above, each individually authorized. No repeat of the full
+housekeeping operation; no autonomous loop re-armed.
+
+### 1. Recovered deletions
+- **Deleted files recovered: 111** (110 HTML files from the verified external
+  `Documents\Klaviyo Campaign Backups\Final-Pass-2026-11-09T03-11-05-556Z\Archived-HTML\` backup,
+  + 1 `Calendar Campaign/RDD Campaign Calendar.xlsx` recovered directly from git history commit
+  `a06019b` — not in either external backup, that cleanup was HTML-only). All 111 integrity-verified
+  via sha256. **Missing/unrecoverable: 0.**
+- Discovered the "~112" scope was actually two things: 12 of the 110 HTML files + the xlsx + the
+  `.gitkeep` correspond to paths git shows as tracked-and-deleted (14 total); the other 98 of the
+  110 were never git-tracked at all (invisible to `git status`, but part of the same 2026-11-09
+  operation and within the owner's approval). All 110 + the xlsx were recovered; the `.gitkeep`
+  was confirmed zero-value and not recovered (nothing to archive).
+- A second, separate, 4-file external backup (`AppData\Local\Temp\Klaviyo-Campaign-Recovery\...`)
+  was found during this check — it does not overlap with any currently-deleted repo path, so
+  nothing to recover from it; left untouched, out of scope.
+- Of the 12 HTML files matched to git-tracked history: 4 matched the last commit's content
+  exactly; 8 diverged (the backup held a later, uncommitted edit made before deletion — the more
+  complete version, used as recovered).
+- Recovered into `Archive/Recovered-2026-11-09-Deletions/`, mirroring original repo-relative
+  paths exactly (see `Archive/ARCHIVE-INDEX.md` for the full table). Nothing was restored into
+  any active workspace folder — these were superseded/obsolete drafts by design.
+- **Sensitive-content check of recovered files:** pattern scan (API keys, `sk_live`, Bearer
+  tokens, Klaviyo/client-secret headers) across all 110 recovered HTML files — **zero hits,
+  nothing excluded from the push.**
+- The 14 pre-existing working-tree deletions (12 HTML + xlsx + `.gitkeep`) are committed in this
+  pass, now that each has a confirmed in-repo archive trail — resolving the tension with "never
+  delete historical records without an archive trail" that the first pass had flagged.
+- External backup copies were **not deleted**.
+
+### 2. Black Friday warm-up file clean-up
+- Inspected actual HTML content (not filenames) of every Oct27/Warmup-named file in
+  `Brands/{RDD,SS,SC}/Campaigns/Weekly/{Draft,Review}/` against the archived Playbook's own
+  warm-up design rules.
+- **Result: zero files contain a BF coupon code or BF-tied discount number.** Every file is
+  either an ordinary weekly send or carries a non-promotional teaser exactly matching the
+  Playbook's prescribed warm-up design (RDD: one teaser line; SS: footer teaser, later versions
+  grew a richer banner but still code-free; SC: no BF mention).
+- **Archived by brand: 0 (RDD), 0 (SS), 0 (SC).** These files were correctly filed under Weekly
+  cadence already — moving them would have been the actual error. Full file-by-file detail in
+  `Archive/ARCHIVE-INDEX.md`.
+- **One file retained and flagged for human review:**
+  `Brands/SC/Campaigns/Weekly/Draft/SC-Oct27-Weekly-Product-Education-v3-TEASER-PENDING-APPROVAL.html`
+  — the only file with an actual BF mention, contradicting SC's "no BF mention" rule; its own
+  "PENDING-APPROVAL" filename and an approved sibling file (`...v3.html`, no suffix, zero BF
+  mention) suggest it's a rejected/unapproved variant. Not archived; flagged for a human to
+  confirm it was never sent.
+
+### 3. Duplicate report resolution
+**Not a duplicate — both retained.** `FRG-UI-Upgrade-Completion-Report-2026-11-30.md` (root) and
+`Popup-UI-Upgrade-2026-11/FRG-UI-Upgrade-Final-Report-2026-12-01.md` are sequential milestone
+reports of the same active, recent initiative (Workstream A/B status one day apart, with the
+later report recording that Workstream B — previously blocked — was subsequently completed).
+Neither repeats the other's content. Full comparison in `Archive/ARCHIVE-INDEX.md`.
+
+### 4. Lark configuration security findings
+`config/lark-calendar.json`'s two `appToken` values are **non-secret Lark Base (Bitable) document
+identifiers**, not authentication credentials — comparable to a Google Sheet ID. Real
+authentication material (app ID/secret) is correctly referenced only by environment-variable
+*name*, with actual values in the git-ignored `.env`. No bearer tokens or credential-shaped
+values found elsewhere in the file. **No remediation required; push was not blocked; no value
+was exposed during this review.**
+
+### 5. BF regression test coverage
+Updated `platform/monthly-deals/tests/bf-regression.test.js`'s fixture/script path resolution to
+check the new `Archive/Black-Friday-2026/` location (falling back to the pre-archive path).
+**Zero assertions changed, none weakened, no test removed or artificially passed.** This restores
+real, live regression protection for `offers/emailOffer.js`'s reserved-BF-code gate and the
+Monthly Deals pipeline's byte-identical isolation from Black Friday content — coverage that would
+otherwise have silently stopped running forever once the BF working-tree files were archived away.
+
+**Important: this fix was made but is NOT committed.** `git ls-files` confirms the entire
+`platform/monthly-deals/` directory (its `src/`, `config/`, other `tests/`, `helpers.js`, golden
+fixtures — everything except this one file) is untracked, in-progress work. Committing only
+`bf-regression.test.js` in isolation would (a) add a file to git history whose required sibling
+modules (`../src`, `../config/offers.json`, `./helpers`) don't exist in git — breaking it on a
+fresh clone/CI — and (b) fragment an unrelated, uncommitted feature into history one file at a
+time, which item 6 explicitly says not to do. The edit is correct and verified working locally
+(where the untracked siblings are still present on disk), but it's left as an uncommitted change
+in the working tree, exactly like the rest of the Monthly Deals feature, for the owner to commit
+whenever that feature itself is ready to be committed as a whole.
+
+### Full test results (after this follow-up pass)
+`npm test` → **865 tests, 865 pass, 0 fail, 0 skipped, 0 cancelled.** (Previously 858 pass / 7
+skipped — the 7 BF-regression tests now run for real, against the archived fixtures, and pass.)
+
+### Archive manifest updates
+`Archive/ARCHIVE-INDEX.md` updated: the two previously-open "flagged, not resolved" sections
+(external-backup deletions; Oct27/Warmup files) now carry "RESOLVED 2026-12-02" detail; two new
+sections added for the recovery operation and this follow-up pass.
+
+### Latest commit hash
+See GitHub Verification addendum below (filled in after push).
+
+### Remaining staged/unstaged changes, classified
+- **Committed by this pass:** `Archive/Recovered-2026-11-09-Deletions/` (111 new files),
+  `Archive/ARCHIVE-INDEX.md` (updated), this report (updated), and confirmation of the 14
+  pre-existing working-tree deletions (12 HTML + xlsx + `.gitkeep`).
+- **Edited but deliberately left uncommitted:** `platform/monthly-deals/tests/bf-regression.test.js`
+  — the fix is correct and verified (see item 5 above) but its parent `platform/monthly-deals/`
+  feature is entirely untracked; committing this one file alone would break on a fresh clone and
+  fragment unrelated work into history. Left as a working-tree edit for the owner to commit with
+  the rest of that feature.
+- **Left exactly as found, NOT committed (unrelated, in-progress, per explicit instruction):**
+  Weekly campaign drafts W28–W46 across all three brands, the Popup-UI-Upgrade-2026-11 project,
+  the Trust-Benefits-UI-Upgrade-2026-11 project, SectorCare Klaviyo audit evidence, the
+  in-progress `platform/` credential-routing feature plus its config/test changes, and the entire
+  untracked `platform/monthly-deals/` feature (now including the one edited test file above) —
+  all still present in the working tree, uncommitted, untouched by this pass.
+
+### Outstanding issues requiring owner approval
+1. The one flagged SC file (`SC-Oct27-Weekly-Product-Education-v3-TEASER-PENDING-APPROVAL.html`)
+   — confirm it was never sent, then decide archive-as-rejected-draft vs. leave as-is.
+2. The possible duplicate root report was resolved as NOT a duplicate (see above) — no further
+   action needed unless the owner disagrees with that read.
+3. No other items outstanding from this follow-up pass. A fully clean working tree was not
+   pursued, by design — legitimate in-progress work remains exactly as the owner left it.
