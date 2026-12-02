@@ -109,9 +109,21 @@ clean, validated state to GitHub.
   no force, no conflicts, no branch-protection issues.
 - **Remote commit verification:** `git fetch origin` + `git log origin/main -1` confirms
   `origin/main` is at `f5dbe9f`, matching local `main` exactly.
-- **Final local-to-remote synchronisation:** `git status -sb` reports `main...origin/main` with
-  no ahead/behind count — fully in sync. Working tree still carries the same unrelated,
-  unstaged/untracked work that existed before this pass (preserved, not committed).
+- **Self-correction (`d080b62` → `f50e03c`):** restoring the stashed, unrelated CLAUDE.md edit
+  (`git stash pop`, see System Improvements above) replayed the stash's full recorded snapshot,
+  which silently re-staged two files — `Black-Friday-2026/Master-Calendar/BF2026-Email-Calendar.md`
+  and `Black-Friday-2026/Playbook/Black Friday 2026 Playbook.md` — as new files at their
+  *original, pre-archive* path, in a stale, pre-edit state. A follow-up documentation commit
+  (`d080b62`) swept these in unnoticed alongside an intended report update, and was pushed.
+  Caught immediately afterward: diffed the resurrected files against their (complete, correct)
+  counterparts already under `Archive/Black-Friday-2026/`, confirmed the resurrected copies were
+  stale duplicates, and removed them in commit `f50e03c` ("fix: remove stale duplicate BF files
+  resurrected by stash pop"), pushed cleanly as a normal follow-up commit (no force-push, no
+  history rewrite). Net effect on the repository is identical to if the duplication had never
+  happened; flagged here for a complete, honest record. Lesson for future passes: after any
+  `git stash pop` involving a file whose sibling paths were recently moved, re-check
+  `git status`/`git diff --cached` before the next commit rather than assuming only the
+  intended file changed.
 
 ## Final Status
 
