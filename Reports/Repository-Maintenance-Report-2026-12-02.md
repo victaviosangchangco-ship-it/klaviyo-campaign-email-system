@@ -97,12 +97,21 @@ clean, validated state to GitHub.
 
 ## GitHub Verification
 
-*(Filled in after the commit/push step below completes — see final status.)*
-
 - **Repository URL:** `https://github.com/victaviosangchangco-ship-it/klaviyo-campaign-email-system`
 - **Branch:** `main`
 - **Previous local commit (pre-pass):** `3c38beba56e51c970d7ab0fffac8cc05781b0fde`
-- **Previous origin/main commit:** `f8d22bb` (SectorCare-flow-banner-v2-assets)
+- **Previous origin/main commit:** `f8d22bb` (SectorCare-flow-banner-v2-assets) — 4 commits
+  behind local `main` at the start of this pass (pre-existing, unrelated to this housekeeping
+  work; pushed as part of the same `git push` since they were already committed).
+- **New commit (this pass):** `f5dbe9f539e3c5858d6620cd92c98bf0dbe4bac0` — "chore: archive
+  completed BF2026 campaigns and improve repository housekeeping"
+- **Push status:** succeeded — `git push origin main` reported `f8d22bb..f5dbe9f main -> main`,
+  no force, no conflicts, no branch-protection issues.
+- **Remote commit verification:** `git fetch origin` + `git log origin/main -1` confirms
+  `origin/main` is at `f5dbe9f`, matching local `main` exactly.
+- **Final local-to-remote synchronisation:** `git status -sb` reports `main...origin/main` with
+  no ahead/behind count — fully in sync. Working tree still carries the same unrelated,
+  unstaged/untracked work that existed before this pass (preserved, not committed).
 
 ## Final Status
 
