@@ -1,0 +1,193 @@
+{
+  "checkedAt": "2026-11-08T09:37:03.700Z",
+  "brands": {
+    "RDD": [
+      {
+        "id": 1889,
+        "modifiers": []
+      },
+      {
+        "id": 1890,
+        "modifiers": []
+      },
+      {
+        "id": 1109,
+        "modifiers": []
+      },
+      {
+        "id": 1229,
+        "modifiers": []
+      },
+      {
+        "id": 1093,
+        "modifiers": []
+      },
+      {
+        "id": 1317,
+        "modifiers": []
+      },
+      {
+        "id": 1104,
+        "modifiers": []
+      },
+      {
+        "id": 1089,
+        "modifiers": []
+      },
+      {
+        "id": 1098,
+        "modifiers": []
+      },
+      {
+        "id": 1114,
+        "modifiers": []
+      },
+      {
+        "id": 1095,
+        "modifiers": []
+      },
+      {
+        "id": 1102,
+        "modifiers": []
+      },
+      {
+        "id": 1393,
+        "modifiers": []
+      },
+      {
+        "id": 1353,
+        "modifiers": []
+      },
+      {
+        "id": 1557,
+        "modifiers": []
+      },
+      {
+        "id": 902,
+        "modifiers": []
+      },
+      {
+        "id": 919,
+        "modifiers": []
+      },
+      {
+        "id": 884,
+        "modifiers": []
+      },
+      {
+        "id": 839,
+        "modifiers": []
+      },
+      {
+        "id": 1313,
+        "modifiers": []
+      },
+      {
+        "id": 1535,
+        "modifiers": []
+      },
+      {
+        "id": 1342,
+        "modifiers": []
+      }
+    ],
+    "SS": [
+      {
+        "id": 620,
+        "modifiers": []
+      },
+      {
+        "id": 619,
+        "modifiers": []
+      },
+      {
+        "id": 621,
+        "modifiers": []
+      },
+      {
+        "id": 628,
+        "modifiers": []
+      },
+      {
+        "id": 693,
+        "modifiers": []
+      },
+      {
+        "id": 640,
+        "modifiers": []
+      },
+      {
+        "id": 113,
+        "modifiers": []
+      },
+      {
+        "id": 558,
+        "modifiers": []
+      },
+      {
+        "id": 711,
+        "modifiers": []
+      },
+      {
+        "id": 548,
+        "modifiers": []
+      },
+      {
+        "id": 718,
+        "modifiers": []
+      },
+      {
+        "id": 519,
+        "modifiers": []
+      },
+      {
+        "id": 637,
+        "modifiers": []
+      },
+      {
+        "id": 121,
+        "modifiers": []
+      },
+      {
+        "id": 549,
+        "modifiers": []
+      },
+      {
+        "id": 514,
+        "modifiers": []
+      },
+      {
+        "id": 630,
+        "modifiers": []
+      },
+      {
+        "id": 613,
+        "modifiers": []
+      },
+      {
+        "id": 948,
+        "modifiers": []
+      },
+      {
+        "id": 129,
+        "modifiers": [
+          {
+            "id": 139,
+            "display_name": "Custom Cut Length",
+            "type": "multi_line_text",
+            "required": true,
+            "config": {
+              "default_value": "Price Display are Per Metre\r\n\r\nPlease let us know the length you want to cut.\r\nExample: 8x 900mm, 2x 1200mm\r\nPrice are calculate on round up/down rule. \r\nEg 10x 840mm = 8400mm =8m (Order Qty of 8)\r\n10x 870mm =8700mm =9m (Order Qty of 9)",
+              "text_characters_limited": true,
+              "text_min_length": 0,
+              "text_max_length": 500,
+              "text_lines_limited": true,
+              "text_max_lines": 10
+            },
+            "option_values": []
+          }
+        ]
+      }
+    ]
+  }
+}

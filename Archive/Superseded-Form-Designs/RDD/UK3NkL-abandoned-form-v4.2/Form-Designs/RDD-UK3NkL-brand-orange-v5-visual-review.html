@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RDD UK3NkL — v5 Brand Orange Visual Review</title>
+  <style>
+    :root {
+      --page: #eef1f4;
+      --ink: #24272a;
+      --body: #65686a;
+      --muted: #767676;
+      --current: #b55409;
+      --current-hover: #a64c08;
+      --brand: #f47c20;
+      --brand-hover: #e26f0d;
+      --brand-dark: #181818;
+      --eyebrow: #bd5600;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .review {
+      width: min(1380px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 28px 0 52px;
+    }
+
+    .review-header {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      align-items: flex-end;
+      margin-bottom: 22px;
+    }
+
+    .kicker {
+      color: var(--eyebrow);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin: 0 0 6px;
+    }
+
+    h1 {
+      font-size: 26px;
+      line-height: 1.1;
+      margin: 0;
+    }
+
+    .read-only {
+      background: #ffffff;
+      border: 1px solid #d6d9dd;
+      border-radius: 999px;
+      color: #595959;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 8px 12px;
+      white-space: nowrap;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 26px 0 12px;
+      font-size: 14px;
+      letter-spacing: .5px;
+      text-transform: uppercase;
+    }
+
+    .section-title::after {
+      content: "";
+      height: 1px;
+      background: #d6d9dd;
+      flex: 1;
+    }
+
+    .comparison {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .review-card {
+      background: #f8f9fa;
+      border: 1px solid #dfe2e6;
+      border-radius: 14px;
+      padding: 18px;
+    }
+
+    .review-label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      color: #595959;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .badge {
+      border-radius: 999px;
+      padding: 5px 9px;
+      font-size: 10px;
+      letter-spacing: .7px;
+      text-transform: uppercase;
+    }
+
+    .badge.current { background: #f7e7dc; color: #8f3e06; }
+    .badge.proposed { background: #fff0e3; color: #9d4300; }
+
+    .stage {
+      min-height: 610px;
+      display: grid;
+      place-items: center;
+      border-radius: 10px;
+      padding: 30px;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(255,255,255,.12), transparent 30%),
+        rgba(20,20,20,.55);
+    }
+
+    .mobile .stage {
+      min-height: 650px;
+      padding: 24px 16px;
+    }
+
+    .popup {
+      position: relative;
+      width: 540px;
+      overflow: hidden;
+      border-radius: 10px;
+      background: #ffffff;
+      box-shadow: 0 12px 30px rgba(0,0,0,.25);
+      padding: 0 36px 36px;
+    }
+
+    .mobile .popup { width: 320px; }
+
+    .accent {
+      height: 4px;
+      margin: 0 -36px;
+      background: linear-gradient(90deg, #f47c20, #f9a825);
+    }
+
+    .close {
+      position: absolute;
+      right: 8px;
+      top: 8px;
+      display: grid;
+      width: 20px;
+      height: 20px;
+      place-items: center;
+      border-radius: 50%;
+      background: rgba(180,187,195,.50);
+      color: #ffffff;
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .logo {
+      display: block;
+      width: 180px;
+      height: auto;
+      margin: 20px auto 14px;
+    }
+
+    .intro { padding-top: 10px; }
+
+    .eyebrow {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-align: center;
+      text-transform: uppercase;
+      margin: 0 0 14px;
+    }
+
+    .current .eyebrow { color: var(--current); }
+    .proposed .eyebrow { color: var(--eyebrow); }
+
+    .headline {
+      color: var(--ink);
+      font-size: 30px;
+      font-weight: 800;
+      line-height: 1.15;
+      margin: 0 0 12px;
+      text-align: center;
+    }
+
+    .description {
+      color: var(--body);
+      font-size: 15px;
+      line-height: 1.55;
+      margin: 0;
+      text-align: center;
+    }
+
+    .email {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      height: 50px;
+      margin-top: 16px;
+      padding: 0 14px;
+      border: 1px solid #e5e5e5;
+      border-radius: 6px;
+      background: #ffffff;
+      color: #999999;
+      font-size: 15px;
+    }
+
+    .cta {
+      display: grid;
+      width: 100%;
+      height: 50px;
+      margin-top: 12px;
+      place-items: center;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .current .cta {
+      border: 0;
+      background: var(--current);
+      color: #ffffff;
+    }
+
+    .proposed .cta {
+      border: 1px solid var(--brand-dark);
+      background: var(--brand);
+      color: var(--brand-dark);
+    }
+
+    .privacy {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.55;
+      margin: 16px 0 0;
+      text-align: center;
+    }
+
+    .privacy span {
+      color: #595959;
+      text-decoration: underline;
+    }
+
+    .state-strip {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .state {
+      padding: 12px;
+      border: 1px solid #dfe2e6;
+      border-radius: 10px;
+      background: #ffffff;
+    }
+
+    .state-name {
+      display: block;
+      margin-bottom: 8px;
+      color: #65686a;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .state-button {
+      display: grid;
+      height: 42px;
+      place-items: center;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .current .state-button.base {
+      border: 0;
+      background: var(--current);
+      color: #ffffff;
+    }
+
+    .current .state-button.hover {
+      border: 0;
+      background: var(--current-hover);
+      color: #ffffff;
+    }
+
+    .proposed .state-button.base {
+      border: 1px solid var(--brand-dark);
+      background: var(--brand);
+      color: var(--brand-dark);
+    }
+
+    .proposed .state-button.hover {
+      border: 1px solid var(--brand-dark);
+      background: var(--brand-hover);
+      color: var(--brand-dark);
+    }
+
+    .token-note {
+      margin: 12px 0 0;
+      color: #65686a;
+      font-size: 11px;
+      line-height: 1.45;
+    }
+
+    .mobile-comparison {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .mobile .review-card { padding: 14px; }
+
+    @media (max-width: 1050px) {
+      .comparison, .mobile-comparison { grid-template-columns: 1fr; }
+      .stage { overflow: auto; }
+    }
+  </style>
+</head>
+<body>
+  <main class="review">
+    <header class="review-header">
+      <div>
+        <p class="kicker">Retail Display Direct</p>
+        <h1>Welcome Popup v5 — Brand Orange Visual Review</h1>
+      </div>
+      <div class="read-only">Visual mockup only · no Klaviyo write</div>
+    </header>
+
+    <h2 class="section-title">Desktop · 540px form</h2>
+    <section class="comparison desktop">
+      <article class="review-card current">
+        <div class="review-label">
+          <span>Current Draft v4</span><span class="badge current">Burnt orange</span>
+        </div>
+        <div class="stage">
+          <div class="popup">
+            <div class="accent"></div><span class="close">×</span>
+            <img class="logo" src="https://cdn.klaviyomail.com/company/XAUdQX/images/588d1f23-0303-4385-b5d2-189b3cda1f70.png" alt="Retail Display Direct">
+            <div class="intro">
+              <p class="eyebrow">Exclusive Welcome Offer</p>
+              <h3 class="headline">Enjoy 10% Off<br>Your First Order</h3>
+              <p class="description">Sign up for exclusive offers, product updates and display solutions.</p>
+            </div>
+            <div class="email">Enter your email address</div>
+            <div class="cta">Claim My 10% Off</div>
+            <p class="privacy">By subscribing you agree to receive marketing emails from Retail Display Direct. <span>Privacy Policy</span></p>
+          </div>
+        </div>
+        <div class="state-strip">
+          <div class="state"><span class="state-name">Base</span><div class="state-button base">Claim My 10% Off</div></div>
+          <div class="state"><span class="state-name">Hover</span><div class="state-button hover">Claim My 10% Off</div></div>
+        </div>
+      </article>
+
+      <article class="review-card proposed">
+        <div class="review-label">
+          <span>Proposed Draft v5</span><span class="badge proposed">Brand orange</span>
+        </div>
+        <div class="stage">
+          <div class="popup">
+            <div class="accent"></div><span class="close">×</span>
+            <img class="logo" src="https://cdn.klaviyomail.com/company/XAUdQX/images/588d1f23-0303-4385-b5d2-189b3cda1f70.png" alt="Retail Display Direct">
+            <div class="intro">
+              <p class="eyebrow">Exclusive Welcome Offer</p>
+              <h3 class="headline">Enjoy 10% Off<br>Your First Order</h3>
+              <p class="description">Sign up for exclusive offers, product updates and display solutions.</p>
+            </div>
+            <div class="email">Enter your email address</div>
+            <div class="cta">Claim My 10% Off</div>
+            <p class="privacy">By subscribing you agree to receive marketing emails from Retail Display Direct. <span>Privacy Policy</span></p>
+          </div>
+        </div>
+        <div class="state-strip">
+          <div class="state"><span class="state-name">Base · 1px border</span><div class="state-button base">Claim My 10% Off</div></div>
+          <div class="state"><span class="state-name">Hover · 1px border</span><div class="state-button hover">Claim My 10% Off</div></div>
+        </div>
+        <p class="token-note">CTA: #f47c20 / #181818 · Hover: #e26f0d / #181818 · Border: 1px solid #181818 · Eyebrow: #bd5600</p>
+      </article>
+    </section>
+
+    <h2 class="section-title">Mobile · 320px form</h2>
+    <section class="comparison mobile-comparison mobile">
+      <article class="review-card current">
+        <div class="review-label">
+          <span>Current Draft v4</span><span class="badge current">320px</span>
+        </div>
+        <div class="stage">
+          <div class="popup">
+            <div class="accent"></div><span class="close">×</span>
+            <img class="logo" src="https://cdn.klaviyomail.com/company/XAUdQX/images/588d1f23-0303-4385-b5d2-189b3cda1f70.png" alt="Retail Display Direct">
+            <div class="intro">
+              <p class="eyebrow">Exclusive Welcome Offer</p>
+              <h3 class="headline">Enjoy 10% Off<br>Your First Order</h3>
+              <p class="description">Sign up for exclusive offers, product updates and display solutions.</p>
+            </div>
+            <div class="email">Enter your email address</div>
+            <div class="cta">Claim My 10% Off</div>
+            <p class="privacy">By subscribing you agree to receive marketing emails from Retail Display Direct. <span>Privacy Policy</span></p>
+          </div>
+        </div>
+      </article>
+
+      <article class="review-card proposed">
+        <div class="review-label">
+          <span>Proposed Draft v5</span><span class="badge proposed">320px</span>
+        </div>
+        <div class="stage">
+          <div class="popup">
+            <div class="accent"></div><span class="close">×</span>
+            <img class="logo" src="https://cdn.klaviyomail.com/company/XAUdQX/images/588d1f23-0303-4385-b5d2-189b3cda1f70.png" alt="Retail Display Direct">
+            <div class="intro">
+              <p class="eyebrow">Exclusive Welcome Offer</p>
+              <h3 class="headline">Enjoy 10% Off<br>Your First Order</h3>
+              <p class="description">Sign up for exclusive offers, product updates and display solutions.</p>
+            </div>
+            <div class="email">Enter your email address</div>
+            <div class="cta">Claim My 10% Off</div>
+            <p class="privacy">By subscribing you agree to receive marketing emails from Retail Display Direct. <span>Privacy Policy</span></p>
+          </div>
+        </div>
+        <div class="state-strip">
+          <div class="state"><span class="state-name">Base · 1px</span><div class="state-button base">Claim My 10% Off</div></div>
+          <div class="state"><span class="state-name">Hover · 1px</span><div class="state-button hover">Claim My 10% Off</div></div>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

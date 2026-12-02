@@ -1,0 +1,597 @@
+{
+  "checkedAt": "2026-11-08T05:27:15.707Z",
+  "scope": "LOCAL_DRAFT_ONLY",
+  "campaigns": [
+    {
+      "brand": "RDD",
+      "file": "Brands/RDD/Campaigns/Weekly/Draft/RDD-2026-46-draft-v4.html",
+      "bytes": 90134,
+      "sha256": "0aec2a1b6b013be3098572a15cd81b23b56134e52c4af46e1d273956794185f0",
+      "baselineSha256": "38268d60b484ef49533b6b7eb2b13079436bc796229c401562cc7c5d8a4e7ae0",
+      "preservation": {
+        "productOrderUnchanged": true,
+        "productCount": 22,
+        "comingSoon": 0,
+        "onlyRequestedCopyAndSpacingChanged": true,
+        "newArrivalsFirst": true
+      },
+      "findings": [
+        {
+          "severity": "pass",
+          "rule": "unresolved-tokens",
+          "message": "No unresolved tokens.",
+          "ref": "render/§5"
+        },
+        {
+          "severity": "pass",
+          "rule": "anchor-balance",
+          "message": "Anchors balanced (98).",
+          "ref": "§6.23"
+        },
+        {
+          "severity": "pass",
+          "rule": "table-in-anchor",
+          "message": "No <table> inside an <a>.",
+          "ref": "§6.6"
+        },
+        {
+          "severity": "pass",
+          "rule": "nested-anchors",
+          "message": "No nested anchors.",
+          "ref": "§8.2"
+        },
+        {
+          "severity": "pass",
+          "rule": "empty-anchors",
+          "message": "No empty anchors.",
+          "ref": "§8.2"
+        },
+        {
+          "severity": "pass",
+          "rule": "image-anchor-display-block",
+          "message": "No display:block on image-wrapping anchors.",
+          "ref": "§6.6"
+        },
+        {
+          "severity": "pass",
+          "rule": "bad-hrefs",
+          "message": "All hrefs are real destinations.",
+          "ref": "§6.7"
+        },
+        {
+          "severity": "pass",
+          "rule": "merge-tag-in-attribute",
+          "message": "Footer merge tags use the URL form; no tag leaks in attributes.",
+          "ref": "§6.23"
+        },
+        {
+          "severity": "pass",
+          "rule": "image-src",
+          "message": "All 49 image src(s) are absolute HTTPS.",
+          "ref": "§8"
+        },
+        {
+          "severity": "pass",
+          "rule": "image-dims",
+          "message": "All images carry width & height attributes.",
+          "ref": "§6.6"
+        },
+        {
+          "severity": "pass",
+          "rule": "gmail-clip",
+          "message": "HTML is 87.4KB (well under 102KB clip).",
+          "ref": "§8.3",
+          "bytes": 89502
+        },
+        {
+          "severity": "pass",
+          "rule": "structure",
+          "message": "Doctype, closing html, and preheader present.",
+          "ref": "CS-08/CS-14"
+        },
+        {
+          "severity": "pass",
+          "rule": "footer-link-contrast",
+          "message": "Footer link colour differs from its background.",
+          "ref": "CLAUDE.md/footer"
+        },
+        {
+          "severity": "pass",
+          "rule": "stray-comment-artifact",
+          "message": "No leaked component doc-comment prose in the body.",
+          "ref": "render/§8.3"
+        }
+      ],
+      "renders": [
+        {
+          "name": "desktop",
+          "file": "Brands/RDD/Campaigns/Weekly/Review/RDD-2026-46-draft-v4-desktop.png",
+          "topFile": "Brands/RDD/Campaigns/Weekly/Review/RDD-2026-46-draft-v4-desktop-top.png",
+          "viewport": 800,
+          "scrollWidth": 800,
+          "height": 6032,
+          "brokenImages": [],
+          "headings": [
+            {
+              "text": "Make Every Space Count",
+              "top": 480,
+              "width": 544
+            },
+            {
+              "text": "NEW ARRIVALS",
+              "top": 653,
+              "width": 408
+            },
+            {
+              "text": "Black Friday Product Picks",
+              "top": 1194,
+              "width": 498
+            },
+            {
+              "text": "WEEKLY RECOMMENDATIONS",
+              "top": 3334,
+              "width": 395
+            }
+          ],
+          "paragraphs": [
+            {
+              "text": "From premium queue barriers to practical display essentials, discover smart solutions to keep your business organised and ready for the busy season ahead.",
+              "height": 48,
+              "lineHeight": "24px",
+              "width": 544
+            }
+          ],
+          "social": [
+            {
+              "alt": "Retail Display Direct on Facebook",
+              "url": "https://www.facebook.com/retaildisplaydirect",
+              "width": 28,
+              "height": 28
+            },
+            {
+              "alt": "Retail Display Direct on Instagram",
+              "url": "https://www.instagram.com/retaildisplaydirect/",
+              "width": 28,
+              "height": 28
+            }
+          ]
+        },
+        {
+          "name": "mobile",
+          "file": "Brands/RDD/Campaigns/Weekly/Review/RDD-2026-46-draft-v4-mobile.png",
+          "topFile": "Brands/RDD/Campaigns/Weekly/Review/RDD-2026-46-draft-v4-mobile-top.png",
+          "viewport": 375,
+          "scrollWidth": 375,
+          "height": 11488,
+          "brokenImages": [],
+          "headings": [
+            {
+              "text": "Make Every Space Count",
+              "top": 354,
+              "width": 343
+            },
+            {
+              "text": "NEW ARRIVALS",
+              "top": 570,
+              "width": 243
+            },
+            {
+              "text": "Black Friday Product Picks",
+              "top": 1605,
+              "width": 297
+            },
+            {
+              "text": "WEEKLY RECOMMENDATIONS",
+              "top": 6234,
+              "width": 297
+            }
+          ],
+          "paragraphs": [
+            {
+              "text": "From premium queue barriers to practical display essentials, discover smart solutions to keep your business organised and ready for the busy season ahead.",
+              "height": 96,
+              "lineHeight": "24px",
+              "width": 343
+            }
+          ],
+          "social": [
+            {
+              "alt": "Retail Display Direct on Facebook",
+              "url": "https://www.facebook.com/retaildisplaydirect",
+              "width": 28,
+              "height": 28
+            },
+            {
+              "alt": "Retail Display Direct on Instagram",
+              "url": "https://www.instagram.com/retaildisplaydirect/",
+              "width": 28,
+              "height": 28
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "brand": "SS",
+      "file": "Brands/SS/Campaigns/Weekly/Draft/SS-2026-W46-draft-v4.html",
+      "bytes": 67532,
+      "sha256": "6c3868101be510f1afafd32c099b182de5cfc8e240345c5c26b8d0873c227abb",
+      "baselineSha256": "c364adfd4ea37c5488f309495257a866c5a1b65ec6f86ec390ddb18231db84c8",
+      "preservation": {
+        "productOrderUnchanged": true,
+        "productCount": 20,
+        "comingSoon": 0,
+        "heroAndIntroUnchanged": true,
+        "productGridsAndFinalCtaUnchanged": true,
+        "referenceFooterReusedVerbatim": true,
+        "managePreferencesRemoved": true
+      },
+      "findings": [
+        {
+          "severity": "pass",
+          "rule": "unresolved-tokens",
+          "message": "No unresolved tokens.",
+          "ref": "render/§5"
+        },
+        {
+          "severity": "pass",
+          "rule": "anchor-balance",
+          "message": "Anchors balanced (69).",
+          "ref": "§6.23"
+        },
+        {
+          "severity": "pass",
+          "rule": "table-in-anchor",
+          "message": "No <table> inside an <a>.",
+          "ref": "§6.6"
+        },
+        {
+          "severity": "pass",
+          "rule": "nested-anchors",
+          "message": "No nested anchors.",
+          "ref": "§8.2"
+        },
+        {
+          "severity": "pass",
+          "rule": "empty-anchors",
+          "message": "No empty anchors.",
+          "ref": "§8.2"
+        },
+        {
+          "severity": "pass",
+          "rule": "image-anchor-display-block",
+          "message": "No display:block on image-wrapping anchors.",
+          "ref": "§6.6"
+        },
+        {
+          "severity": "pass",
+          "rule": "bad-hrefs",
+          "message": "All hrefs are real destinations.",
+          "ref": "§6.7"
+        },
+        {
+          "severity": "pass",
+          "rule": "merge-tag-in-attribute",
+          "message": "Footer merge tags use the URL form; no tag leaks in attributes.",
+          "ref": "§6.23"
+        },
+        {
+          "severity": "pass",
+          "rule": "image-src",
+          "message": "All 24 image src(s) are absolute HTTPS.",
+          "ref": "§8"
+        },
+        {
+          "severity": "pass",
+          "rule": "image-dims",
+          "message": "All images carry width & height attributes.",
+          "ref": "§6.6"
+        },
+        {
+          "severity": "pass",
+          "rule": "gmail-clip",
+          "message": "HTML is 65.5KB (well under 102KB clip).",
+          "ref": "§8.3",
+          "bytes": 67053
+        },
+        {
+          "severity": "pass",
+          "rule": "structure",
+          "message": "Doctype, closing html, and preheader present.",
+          "ref": "CS-08/CS-14"
+        },
+        {
+          "severity": "pass",
+          "rule": "footer-link-contrast",
+          "message": "Footer link colour differs from its background.",
+          "ref": "CLAUDE.md/footer"
+        },
+        {
+          "severity": "pass",
+          "rule": "stray-comment-artifact",
+          "message": "No leaked component doc-comment prose in the body.",
+          "ref": "render/§8.3"
+        }
+      ],
+      "renders": [
+        {
+          "name": "desktop",
+          "file": "Brands/SS/Campaigns/Weekly/Review/SS-2026-W46-draft-v4-desktop.png",
+          "topFile": "Brands/SS/Campaigns/Weekly/Review/SS-2026-W46-draft-v4-desktop-top.png",
+          "viewport": 800,
+          "scrollWidth": 800,
+          "height": 5197,
+          "brokenImages": [],
+          "headings": [
+            {
+              "text": "Built for Safer Spaces",
+              "top": 610,
+              "width": 540
+            },
+            {
+              "text": "Black Friday Featured Products",
+              "top": 711,
+              "width": 506
+            },
+            {
+              "text": "Weekly Recommended Essentials",
+              "top": 2637,
+              "width": 411
+            }
+          ],
+          "paragraphs": [],
+          "social": [
+            {
+              "alt": "Safety Sector on Facebook",
+              "url": "https://www.facebook.com/safetysectorau/",
+              "width": 28,
+              "height": 28
+            },
+            {
+              "alt": "Safety Sector on Instagram",
+              "url": "https://www.instagram.com/safetysector.au/",
+              "width": 28,
+              "height": 28
+            }
+          ]
+        },
+        {
+          "name": "mobile",
+          "file": "Brands/SS/Campaigns/Weekly/Review/SS-2026-W46-draft-v4-mobile.png",
+          "topFile": "Brands/SS/Campaigns/Weekly/Review/SS-2026-W46-draft-v4-mobile-top.png",
+          "viewport": 375,
+          "scrollWidth": 375,
+          "height": 7321,
+          "brokenImages": [],
+          "headings": [
+            {
+              "text": "Built for Safer Spaces",
+              "top": 419,
+              "width": 311
+            },
+            {
+              "text": "Black Friday Featured Products",
+              "top": 559,
+              "width": 265
+            },
+            {
+              "text": "Weekly Recommended Essentials",
+              "top": 3572,
+              "width": 179
+            }
+          ],
+          "paragraphs": [],
+          "social": [
+            {
+              "alt": "Safety Sector on Facebook",
+              "url": "https://www.facebook.com/safetysectorau/",
+              "width": 28,
+              "height": 28
+            },
+            {
+              "alt": "Safety Sector on Instagram",
+              "url": "https://www.instagram.com/safetysector.au/",
+              "width": 28,
+              "height": 28
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "brand": "SC",
+      "file": "Brands/SC/Campaigns/Product Launch/Draft/SC-Nov10-New-Arrivals-draft-v3.html",
+      "bytes": 99386,
+      "sha256": "686304b81974f61b846d608a019b4b0bd55e801eea0a33b267544a7e381f442f",
+      "baselineSha256": "47336193e7b541a6fda4135a1fafe90e824c9dd0371790749028711300c08109",
+      "preservation": {
+        "productOrderUnchanged": true,
+        "productCount": 29,
+        "comingSoon": 0,
+        "onlyHeroUrlAndIntroChanged": true,
+        "removedRedundantIntro": true,
+        "finalRepeatOrder": true
+      },
+      "findings": [
+        {
+          "severity": "pass",
+          "rule": "unresolved-tokens",
+          "message": "No unresolved tokens.",
+          "ref": "render/§5"
+        },
+        {
+          "severity": "pass",
+          "rule": "anchor-balance",
+          "message": "Anchors balanced (97).",
+          "ref": "§6.23"
+        },
+        {
+          "severity": "pass",
+          "rule": "table-in-anchor",
+          "message": "No <table> inside an <a>.",
+          "ref": "§6.6"
+        },
+        {
+          "severity": "pass",
+          "rule": "nested-anchors",
+          "message": "No nested anchors.",
+          "ref": "§8.2"
+        },
+        {
+          "severity": "pass",
+          "rule": "empty-anchors",
+          "message": "No empty anchors.",
+          "ref": "§8.2"
+        },
+        {
+          "severity": "pass",
+          "rule": "image-anchor-display-block",
+          "message": "No display:block on image-wrapping anchors.",
+          "ref": "§6.6"
+        },
+        {
+          "severity": "pass",
+          "rule": "bad-hrefs",
+          "message": "All hrefs are real destinations.",
+          "ref": "§6.7"
+        },
+        {
+          "severity": "pass",
+          "rule": "merge-tag-in-attribute",
+          "message": "Footer merge tags use the URL form; no tag leaks in attributes.",
+          "ref": "§6.23"
+        },
+        {
+          "severity": "pass",
+          "rule": "image-src",
+          "message": "All 33 image src(s) are absolute HTTPS.",
+          "ref": "§8"
+        },
+        {
+          "severity": "pass",
+          "rule": "image-dims",
+          "message": "All images carry width & height attributes.",
+          "ref": "§6.6"
+        },
+        {
+          "severity": "warn",
+          "rule": "gmail-clip",
+          "message": "HTML is 97.0KB (approaching 102KB Gmail clip).",
+          "ref": "§8.3",
+          "bytes": 99373
+        },
+        {
+          "severity": "pass",
+          "rule": "structure",
+          "message": "Doctype, closing html, and preheader present.",
+          "ref": "CS-08/CS-14"
+        },
+        {
+          "severity": "pass",
+          "rule": "footer-link-contrast",
+          "message": "Footer link colour differs from its background.",
+          "ref": "CLAUDE.md/footer"
+        },
+        {
+          "severity": "pass",
+          "rule": "stray-comment-artifact",
+          "message": "No leaked component doc-comment prose in the body.",
+          "ref": "render/§8.3"
+        }
+      ],
+      "renders": [
+        {
+          "name": "desktop",
+          "file": "Brands/SC/Campaigns/Product Launch/Review/SC-Nov10-New-Arrivals-draft-v3-desktop.png",
+          "topFile": "Brands/SC/Campaigns/Product Launch/Review/SC-Nov10-New-Arrivals-draft-v3-desktop-top.png",
+          "viewport": 800,
+          "scrollWidth": 800,
+          "height": 7784,
+          "brokenImages": [],
+          "headings": [
+            {
+              "text": "Explore what's new",
+              "top": 484,
+              "width": 540
+            },
+            {
+              "text": "More everyday support",
+              "top": 6097,
+              "width": 540
+            }
+          ],
+          "paragraphs": [],
+          "social": [
+            {
+              "alt": "SectorCare on Facebook",
+              "url": "https://www.facebook.com/sectorcare",
+              "width": 28,
+              "height": 28
+            },
+            {
+              "alt": "SectorCare on Instagram",
+              "url": "https://www.instagram.com/sectorcare.au",
+              "width": 28,
+              "height": 28
+            }
+          ]
+        },
+        {
+          "name": "mobile",
+          "file": "Brands/SC/Campaigns/Product Launch/Review/SC-Nov10-New-Arrivals-draft-v3-mobile.png",
+          "topFile": "Brands/SC/Campaigns/Product Launch/Review/SC-Nov10-New-Arrivals-draft-v3-mobile-top.png",
+          "viewport": 375,
+          "scrollWidth": 375,
+          "height": 13435,
+          "brokenImages": [],
+          "headings": [
+            {
+              "text": "Explore what's new",
+              "top": 357,
+              "width": 339
+            },
+            {
+              "text": "More everyday support",
+              "top": 10545,
+              "width": 339
+            }
+          ],
+          "paragraphs": [],
+          "social": [
+            {
+              "alt": "SectorCare on Facebook",
+              "url": "https://www.facebook.com/sectorcare",
+              "width": 28,
+              "height": 28
+            },
+            {
+              "alt": "SectorCare on Instagram",
+              "url": "https://www.instagram.com/sectorcare.au",
+              "width": 28,
+              "height": 28
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": {
+    "total": 166,
+    "passed": 166,
+    "failures": [],
+    "imageCount": 80
+  },
+  "hero": {
+    "source": "Image kit hosting/sc/hero-banners/SC-Nov10-New-Arrivals-Comfort-Support-v3.png",
+    "sourceSha256": "881ecc5b8443a66a69f83dcd4f91eac5ca1905d0fc5220327fd0642205ee8c10",
+    "manifestHash": "sha256:881ecc5b8443a66a69f83dcd4f91eac5ca1905d0fc5220327fd0642205ee8c10",
+    "url": "https://ik.imagekit.io/5jjsemhse/sc/hero-banners/SC-Nov10-New-Arrivals-Comfort-Support-v3.png",
+    "status": 200,
+    "type": "image/jpeg",
+    "dimensions": {
+      "height": 941,
+      "width": 1670
+    },
+    "deliveredSha256": "f4a9118aaf984360c3d1632a1115122512b1be383c76f36d8704328d14932ddc"
+  }
+}

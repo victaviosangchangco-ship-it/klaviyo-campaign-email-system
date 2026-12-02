@@ -387,6 +387,98 @@ Added 2026-12-02 after the first full post-Black-Friday repository maintenance p
 - **A blocked or ambiguous destructive action during housekeeping is a hard stop**, same as §6
   rule 12 — flag it in the maintenance report rather than guessing or silently proceeding.
 
+### 17A. HTML Version Retention (added 2026-12-02, repository-wide sweep)
+
+- **Keep only the latest valid authoritative version** per distinct campaign, form, email action,
+  or experiment variant in active directories wherever safe. Do not accumulate unnecessary V1,
+  V2, V3+ revisions indefinitely in `Draft/` folders once a campaign has shipped or a design has
+  been superseded.
+- **The highest version number is never automatically authoritative.** A newer rejected,
+  experimental, incomplete, or pending-approval version must never replace or be preferred over
+  an approved or already-sent version. Determine authoritative status from evidence, in priority
+  order: (1) the campaign calendar's `sent`/`pending` status, (2) a Klaviyo deployment-report or
+  review doc stating the live campaign ID and which draft's content matches it, (3) live Klaviyo
+  API verification where a connector for that brand is available, (4) `.draft-versions.json`'s
+  canonical pointer, (5) byte-for-byte match against an approved `Output/` file, (6) explicit
+  naming markers (`-FINAL`, `-APPROVED`, `-KLAVIYO-DRAFT-FINAL` vs. `-broken`, `-failed-backup`,
+  `.backup`, `-TEASER-PENDING-APPROVAL`, `-PENDING-APPROVAL`).
+- **A campaign still `pending` (not yet sent) is active work-in-progress.** Do not archive any of
+  its intermediate draft versions while it remains pending — the whole group stays in place,
+  unless a specific file is unambiguously broken/failed/rejected by its own naming or content.
+- **Preserve distinct Control / Variation A / Variation B / other legitimate A/B testing variants
+  separately, always.** Never consolidate or archive one variant just because a sibling exists —
+  verify by content hash that they are genuinely distinct before treating any as redundant.
+- **Do not consolidate distinct campaigns just because filenames or designs look similar.** Two
+  provisional/working names may refer to two different sends; confirm before merging/archiving.
+- **Flag ambiguous version groups as REVIEW REQUIRED rather than guessing.** Never move a file
+  whose authoritative status cannot be established with the evidence above.
+- **Archive superseded revisions once a replacement has been validated** — into
+  `Archive/Superseded-Campaign-Versions/<BRAND>/<Type>/<campaign>/` (or an equivalent, clearly
+  traceable destination), never delete. Update `.draft-versions.json`/package metadata only when
+  doing so is necessary to keep it accurate, never to silently change which version is canonical.
+
+### 17B. Popup Form and Automation Design Retention
+
+- Apply the same version-management policy (17A) to all four brands' popup/signup forms and
+  automation flow emails.
+- **Preserve current live-design references** (the form/flow ID actually serving traffic) and
+  **preserve every legitimate A/B testing variant** distinctly — check the live Klaviyo form/flow
+  status via the account's own connector where available before concluding a design is abandoned;
+  do not infer abandonment from memory or filename alone when a live check is possible.
+- When superseding a popup/automation design, **archive its HTML, screenshots, and review assets
+  together** (as one unit, e.g. `Archive/Superseded-Form-Designs/<BRAND>/<design-name>/`) so the
+  full decision trail stays intact and traceable.
+
+### 17C. Documentation Management
+
+- Maintain current authoritative documentation; update an existing doc instead of creating a new,
+  overlapping one where practical.
+- **Sequential milestone reports may both remain necessary even when a newer one exists** — do
+  not archive an older report just because a newer one covers related ground; compare actual
+  content/references first (see the FRG-UI-Upgrade precedent in `Archive/ARCHIVE-INDEX.md`).
+- Archive a report only once its historical value is preserved and either (a) it is explicitly
+  superseded by a named replacement, or (b) it documents a concluded, dated, one-time activity
+  with no open/unresolved findings. A recent (within days/weeks) audit that states open or
+  unresolved findings is not yet archive-eligible — flag REVIEW REQUIRED instead.
+
+### 17D. Runtime and Temporary File Management
+
+- **Prevent unnecessary accumulation of generated outputs** under `runtime/exports/` and similar
+  generated-artifact directories. Before archiving a historical generated output, confirm (a) the
+  generator script and its inputs still exist (so it is genuinely reproducible), and (b) nothing
+  currently reads the old version by path.
+- Preserve required current exports and test fixtures without exception.
+- Maintain appropriate `.gitignore` rules for generated/reproducible output; do not blanket-ignore
+  an entire runtime directory, and do not change generator behavior or untrack already-tracked
+  files as a side effect of a housekeeping pass without separately confirming it is safe and in
+  scope.
+- Avoid unnecessary backup/temp files accumulating in active directories (`.backup`, `.backup2`,
+  `-failed-backup`, stray screenshot/recovery folders) — archive or flag them, don't let them
+  linger silently.
+
+### 17E. Mandatory End-of-Task Housekeeping
+
+At the end of every future campaign, form design, automation design, or repository task:
+
+1. Identify the authoritative current deliverable(s).
+2. Validate the latest approved or working version(s) using 17A's evidence priority order.
+3. Check for superseded revisions left behind by the task.
+4. Archive confirmed-obsolete versions safely (never delete; never guess when ambiguous).
+5. Update relevant metadata and the archive manifest (`Archive/ARCHIVE-INDEX.md`).
+6. Verify dependencies before moving anything (scripts, configs, tests, manifests).
+7. Check for sensitive information in anything being archived.
+8. Review `git status` before staging — confirm scope is exactly what was authorized.
+9. Preserve all unrelated in-progress work exactly as found; never bundle it into a housekeeping
+   commit.
+10. Report unresolved housekeeping candidates (REVIEW REQUIRED / DELETE CANDIDATE) rather than
+    acting on them unilaterally.
+
+Housekeeping is a standard part of every session's closing steps from here on, not an occasional
+or Black-Friday-specific operation. **Never introduce an automatic destructive cleanup script or
+unattended deletion mechanism** — every archive/delete decision above a trivial empty-directory
+listing requires the evidence trail in 17A and, for DELETE CANDIDATE items, separate explicit
+owner approval before anything is removed.
+
 ---
 
 _Refactored 2026-09-17 from 2,170-line monolith to lean router. Full legacy preserved in
@@ -396,3 +488,9 @@ canonical standard homes. 332/332 tests pass before and after._
 _§17 (Repository Housekeeping) added 2026-12-02 after the first full post-Black-Friday
 maintenance pass. See `Archive/ARCHIVE-INDEX.md` for the archive manifest and
 `Repository-Maintenance-Report-2026-12-02.md` for the full report._
+
+_§17A–17E added 2026-12-02 (same day) after a repository-wide version-retention sweep across all
+four brands and campaign types. See `Archive/ARCHIVE-INDEX.md` and
+`Reports/Repository-Wide-Housekeeping-and-Version-Retention-2026-12-02.md` for the full report
+and the complete machine-readable inventory
+(`Reports/Repository-Wide-Housekeeping-Inventory-2026-12-02.csv`)._

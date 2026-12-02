@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1540" viewBox="0 0 1400 1540">
+  <defs>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#f47c20"/>
+      <stop offset="1" stop-color="#f9a825"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000000" flood-opacity=".25"/>
+    </filter>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; }
+      .label { fill:#595959; font-size:14px; font-weight:700; }
+      .section { fill:#24272a; font-size:15px; font-weight:800; letter-spacing:1px; }
+      .headline { fill:#24272a; font-size:30px; font-weight:800; text-anchor:middle; }
+      .body { fill:#65686a; font-size:15px; text-anchor:middle; }
+      .privacy { fill:#767676; font-size:12px; text-anchor:middle; }
+      .button-text { font-size:16px; font-weight:700; text-anchor:middle; dominant-baseline:middle; }
+      .eyebrow { font-size:10px; font-weight:700; letter-spacing:2.5px; text-anchor:middle; }
+      .state-label { fill:#65686a; font-size:10px; font-weight:700; letter-spacing:1px; }
+    </style>
+  </defs>
+
+  <rect width="1400" height="1540" fill="#eef1f4"/>
+  <text x="40" y="46" fill="#bd5600" font-size="11" font-weight="800" letter-spacing="2">RETAIL DISPLAY DIRECT</text>
+  <text x="40" y="78" fill="#24272a" font-size="27" font-weight="800">Welcome Popup v5 — Brand Orange Visual Review</text>
+  <rect x="1115" y="35" width="245" height="32" rx="16" fill="#ffffff" stroke="#d6d9dd"/>
+  <text x="1237" y="56" fill="#595959" font-size="12" font-weight="700" text-anchor="middle">Visual mockup · no Klaviyo write</text>
+
+  <text class="section" x="40" y="118">DESKTOP · 540PX FORM</text>
+  <line x1="240" y1="113" x2="1360" y2="113" stroke="#d6d9dd"/>
+
+  <!-- Desktop current -->
+  <rect x="40" y="140" width="650" height="640" rx="14" fill="#f8f9fa" stroke="#dfe2e6"/>
+  <text class="label" x="60" y="170">Current Draft v4</text>
+  <rect x="534" y="151" width="132" height="25" rx="13" fill="#f7e7dc"/>
+  <text x="600" y="168" fill="#8f3e06" font-size="10" font-weight="700" text-anchor="middle">BURNT ORANGE</text>
+  <rect x="60" y="190" width="610" height="500" rx="10" fill="#141414" opacity=".55"/>
+  <g filter="url(#shadow)">
+    <rect x="95" y="215" width="540" height="450" rx="10" fill="#ffffff"/>
+    <path d="M105 215h520a10 10 0 0 1 10 10v-6H95v6a10 10 0 0 1 10-10z" fill="url(#accent)"/>
+  </g>
+  <circle cx="611" cy="239" r="10" fill="#dadde1"/><text x="611" y="244" fill="#ffffff" font-size="17" font-weight="700" text-anchor="middle">×</text>
+  <g transform="translate(246 246)">
+    <rect width="34" height="34" rx="4" fill="#e26f0d"/>
+    <text x="47" y="17" fill="#181818" font-size="18" font-weight="800">RETAIL DISPLAY</text>
+    <text x="47" y="32" fill="#e26f0d" font-size="12" font-weight="800" letter-spacing="2">DIRECT</text>
+  </g>
+  <text class="eyebrow" x="365" y="321" fill="#b55409">EXCLUSIVE WELCOME OFFER</text>
+  <text class="headline" x="365" y="358">Enjoy 10% Off</text>
+  <text class="headline" x="365" y="392">Your First Order</text>
+  <text class="body" x="365" y="426">Sign up for exclusive offers, product updates and display solutions.</text>
+  <rect x="131" y="452" width="468" height="50" rx="6" fill="#ffffff" stroke="#e5e5e5"/>
+  <text x="145" y="483" fill="#999999" font-size="15">Enter your email address</text>
+  <rect x="131" y="514" width="468" height="50" rx="6" fill="#b55409"/>
+  <text class="button-text" x="365" y="539" fill="#ffffff">Claim My 10% Off</text>
+  <text class="privacy" x="365" y="593">By subscribing you agree to receive marketing emails from</text>
+  <text class="privacy" x="365" y="611">Retail Display Direct. Privacy Policy</text>
+  <text class="state-label" x="78" y="718">BASE</text>
+  <rect x="78" y="730" width="270" height="42" rx="6" fill="#b55409"/>
+  <text class="button-text" x="213" y="751" fill="#ffffff" font-size="14">Claim My 10% Off</text>
+  <text class="state-label" x="382" y="718">HOVER</text>
+  <rect x="382" y="730" width="270" height="42" rx="6" fill="#a64c08"/>
+  <text class="button-text" x="517" y="751" fill="#ffffff" font-size="14">Claim My 10% Off</text>
+
+  <!-- Desktop proposed -->
+  <rect x="710" y="140" width="650" height="640" rx="14" fill="#f8f9fa" stroke="#dfe2e6"/>
+  <text class="label" x="730" y="170">Proposed Draft v5</text>
+  <rect x="1207" y="151" width="129" height="25" rx="13" fill="#fff0e3"/>
+  <text x="1271" y="168" fill="#9d4300" font-size="10" font-weight="700" text-anchor="middle">BRAND ORANGE</text>
+  <rect x="730" y="190" width="610" height="500" rx="10" fill="#141414" opacity=".55"/>
+  <g filter="url(#shadow)">
+    <rect x="765" y="215" width="540" height="450" rx="10" fill="#ffffff"/>
+    <path d="M775 215h520a10 10 0 0 1 10 10v-6H765v6a10 10 0 0 1 10-10z" fill="url(#accent)"/>
+  </g>
+  <circle cx="1281" cy="239" r="10" fill="#dadde1"/><text x="1281" y="244" fill="#ffffff" font-size="17" font-weight="700" text-anchor="middle">×</text>
+  <g transform="translate(916 246)">
+    <rect width="34" height="34" rx="4" fill="#e26f0d"/>
+    <text x="47" y="17" fill="#181818" font-size="18" font-weight="800">RETAIL DISPLAY</text>
+    <text x="47" y="32" fill="#e26f0d" font-size="12" font-weight="800" letter-spacing="2">DIRECT</text>
+  </g>
+  <text class="eyebrow" x="1035" y="321" fill="#bd5600">EXCLUSIVE WELCOME OFFER</text>
+  <text class="headline" x="1035" y="358">Enjoy 10% Off</text>
+  <text class="headline" x="1035" y="392">Your First Order</text>
+  <text class="body" x="1035" y="426">Sign up for exclusive offers, product updates and display solutions.</text>
+  <rect x="801" y="452" width="468" height="50" rx="6" fill="#ffffff" stroke="#e5e5e5"/>
+  <text x="815" y="483" fill="#999999" font-size="15">Enter your email address</text>
+  <rect x="801" y="514" width="468" height="50" rx="6" fill="#f47c20" stroke="#181818" stroke-width="1"/>
+  <text class="button-text" x="1035" y="539" fill="#181818">Claim My 10% Off</text>
+  <text class="privacy" x="1035" y="593">By subscribing you agree to receive marketing emails from</text>
+  <text class="privacy" x="1035" y="611">Retail Display Direct. Privacy Policy</text>
+  <text class="state-label" x="748" y="718">BASE · 1PX BORDER</text>
+  <rect x="748" y="730" width="270" height="42" rx="6" fill="#f47c20" stroke="#181818" stroke-width="1"/>
+  <text class="button-text" x="883" y="751" fill="#181818" font-size="14">Claim My 10% Off</text>
+  <text class="state-label" x="1052" y="718">HOVER · 1PX BORDER</text>
+  <rect x="1052" y="730" width="270" height="42" rx="6" fill="#e26f0d" stroke="#181818" stroke-width="1"/>
+  <text class="button-text" x="1187" y="751" fill="#181818" font-size="14">Claim My 10% Off</text>
+
+  <text class="section" x="40" y="835">MOBILE · 320PX FORM</text>
+  <line x1="230" y1="830" x2="1360" y2="830" stroke="#d6d9dd"/>
+
+  <!-- Mobile current -->
+  <rect x="235" y="860" width="430" height="625" rx="14" fill="#f8f9fa" stroke="#dfe2e6"/>
+  <text class="label" x="255" y="890">Current Draft v4</text>
+  <rect x="558" y="871" width="82" height="25" rx="13" fill="#f7e7dc"/>
+  <text x="599" y="888" fill="#8f3e06" font-size="10" font-weight="700" text-anchor="middle">320PX</text>
+  <rect x="255" y="910" width="390" height="535" rx="10" fill="#141414" opacity=".55"/>
+  <g filter="url(#shadow)">
+    <rect x="290" y="930" width="320" height="490" rx="10" fill="#ffffff"/>
+    <path d="M300 930h300a10 10 0 0 1 10 10v-6H290v6a10 10 0 0 1 10-10z" fill="url(#accent)"/>
+  </g>
+  <circle cx="586" cy="954" r="10" fill="#dadde1"/><text x="586" y="959" fill="#ffffff" font-size="17" font-weight="700" text-anchor="middle">×</text>
+  <g transform="translate(351 962)">
+    <rect width="28" height="28" rx="4" fill="#e26f0d"/>
+    <text x="39" y="14" fill="#181818" font-size="14" font-weight="800">RETAIL DISPLAY</text>
+    <text x="39" y="27" fill="#e26f0d" font-size="9" font-weight="800" letter-spacing="2">DIRECT</text>
+  </g>
+  <text class="eyebrow" x="450" y="1035" fill="#b55409">EXCLUSIVE WELCOME OFFER</text>
+  <text x="450" y="1072" fill="#24272a" font-size="28" font-weight="800" text-anchor="middle">Enjoy 10% Off</text>
+  <text x="450" y="1104" fill="#24272a" font-size="28" font-weight="800" text-anchor="middle">Your First Order</text>
+  <text x="450" y="1136" fill="#65686a" font-size="13" text-anchor="middle">Sign up for exclusive offers, product</text>
+  <text x="450" y="1155" fill="#65686a" font-size="13" text-anchor="middle">updates and display solutions.</text>
+  <rect x="326" y="1178" width="248" height="50" rx="6" fill="#ffffff" stroke="#e5e5e5"/>
+  <text x="340" y="1209" fill="#999999" font-size="14">Enter your email address</text>
+  <rect x="326" y="1240" width="248" height="50" rx="6" fill="#b55409"/>
+  <text class="button-text" x="450" y="1265" fill="#ffffff" font-size="15">Claim My 10% Off</text>
+  <text x="450" y="1322" fill="#767676" font-size="11" text-anchor="middle">By subscribing you agree to receive marketing</text>
+  <text x="450" y="1339" fill="#767676" font-size="11" text-anchor="middle">emails from Retail Display Direct.</text>
+  <text x="450" y="1356" fill="#595959" font-size="11" text-decoration="underline" text-anchor="middle">Privacy Policy</text>
+
+  <!-- Mobile proposed -->
+  <rect x="735" y="860" width="430" height="625" rx="14" fill="#f8f9fa" stroke="#dfe2e6"/>
+  <text class="label" x="755" y="890">Proposed Draft v5</text>
+  <rect x="1058" y="871" width="82" height="25" rx="13" fill="#fff0e3"/>
+  <text x="1099" y="888" fill="#9d4300" font-size="10" font-weight="700" text-anchor="middle">320PX</text>
+  <rect x="755" y="910" width="390" height="535" rx="10" fill="#141414" opacity=".55"/>
+  <g filter="url(#shadow)">
+    <rect x="790" y="930" width="320" height="490" rx="10" fill="#ffffff"/>
+    <path d="M800 930h300a10 10 0 0 1 10 10v-6H790v6a10 10 0 0 1 10-10z" fill="url(#accent)"/>
+  </g>
+  <circle cx="1086" cy="954" r="10" fill="#dadde1"/><text x="1086" y="959" fill="#ffffff" font-size="17" font-weight="700" text-anchor="middle">×</text>
+  <g transform="translate(851 962)">
+    <rect width="28" height="28" rx="4" fill="#e26f0d"/>
+    <text x="39" y="14" fill="#181818" font-size="14" font-weight="800">RETAIL DISPLAY</text>
+    <text x="39" y="27" fill="#e26f0d" font-size="9" font-weight="800" letter-spacing="2">DIRECT</text>
+  </g>
+  <text class="eyebrow" x="950" y="1035" fill="#bd5600">EXCLUSIVE WELCOME OFFER</text>
+  <text x="950" y="1072" fill="#24272a" font-size="28" font-weight="800" text-anchor="middle">Enjoy 10% Off</text>
+  <text x="950" y="1104" fill="#24272a" font-size="28" font-weight="800" text-anchor="middle">Your First Order</text>
+  <text x="950" y="1136" fill="#65686a" font-size="13" text-anchor="middle">Sign up for exclusive offers, product</text>
+  <text x="950" y="1155" fill="#65686a" font-size="13" text-anchor="middle">updates and display solutions.</text>
+  <rect x="826" y="1178" width="248" height="50" rx="6" fill="#ffffff" stroke="#e5e5e5"/>
+  <text x="840" y="1209" fill="#999999" font-size="14">Enter your email address</text>
+  <rect x="826" y="1240" width="248" height="50" rx="6" fill="#f47c20" stroke="#181818" stroke-width="1"/>
+  <text class="button-text" x="950" y="1265" fill="#181818" font-size="15">Claim My 10% Off</text>
+  <text x="950" y="1322" fill="#767676" font-size="11" text-anchor="middle">By subscribing you agree to receive marketing</text>
+  <text x="950" y="1339" fill="#767676" font-size="11" text-anchor="middle">emails from Retail Display Direct.</text>
+  <text x="950" y="1356" fill="#595959" font-size="11" text-decoration="underline" text-anchor="middle">Privacy Policy</text>
+
+  <rect x="803" y="1450" width="294" height="58" rx="8" fill="#ffffff" stroke="#dfe2e6"/>
+  <rect x="815" y="1462" width="126" height="34" rx="6" fill="#f47c20" stroke="#181818" stroke-width="1"/>
+  <text x="878" y="1483" fill="#181818" font-size="11" font-weight="700" text-anchor="middle">BASE · 1PX</text>
+  <rect x="953" y="1462" width="132" height="34" rx="6" fill="#e26f0d" stroke="#181818" stroke-width="1"/>
+  <text x="1019" y="1483" fill="#181818" font-size="11" font-weight="700" text-anchor="middle">HOVER · 1PX</text>
+</svg>

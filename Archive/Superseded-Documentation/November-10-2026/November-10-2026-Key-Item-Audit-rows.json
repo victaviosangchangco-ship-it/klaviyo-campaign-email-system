@@ -1,0 +1,1434 @@
+{
+  "checkedAt": "2026-11-08T09:34:57.542Z",
+  "records": [
+    {
+      "brand": "RDD",
+      "id": 1889,
+      "sku": "SSFABDGAY",
+      "storefrontDefaultSku": "SSFABDGAY",
+      "variants": [
+        {
+          "sku": "SSFABDGAY",
+          "price": 199,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "ErgoDC Ergonomic Saddle Chair Dark Grey",
+      "campaignText": "ErgoDC Saddle Chair- Dark Grey Height adjustable saddle chair, dark grey AUD $199.00",
+      "price": 199,
+      "priceBasisVerified": true,
+      "stock": 5,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.retaildisplaydirect.com.au/ergonomic-saddle-chair-backrest-height-adjustable/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified. Low stock: commercial send-time decision required."
+    },
+    {
+      "brand": "RDD",
+      "id": 1890,
+      "sku": "SSLORBLA",
+      "storefrontDefaultSku": "SSLORBLA",
+      "variants": [
+        {
+          "sku": "SSLORBLA",
+          "price": 249,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "ErgoDC Ergonomic Saddle Chair Black Leather",
+      "campaignText": "ErgoDC Saddle Chair- Black Leather Height adjustable saddle chair, black leather AUD $249.00",
+      "price": 249,
+      "priceBasisVerified": true,
+      "stock": 5,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.retaildisplaydirect.com.au/drafting-saddle-chair-backrest-height-adjustable/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified. Low stock: commercial send-time decision required."
+    },
+    {
+      "brand": "RDD",
+      "id": 1229,
+      "sku": "",
+      "storefrontDefaultSku": "CROWNRBLARED",
+      "variants": [
+        {
+          "sku": "CROWNRBLARED",
+          "price": 60,
+          "options": [
+            {
+              "id": 379,
+              "label": "Red",
+              "option_id": 333,
+              "option_display_name": "Color"
+            }
+          ]
+        },
+        {
+          "sku": "CROWNRBLABLACK",
+          "price": 60,
+          "options": [
+            {
+              "id": 380,
+              "label": "Black",
+              "option_id": 333,
+              "option_display_name": "Color"
+            }
+          ]
+        },
+        {
+          "sku": "CROWNRBLABLUE",
+          "price": 60,
+          "options": [
+            {
+              "id": 381,
+              "label": "Blue",
+              "option_id": 333,
+              "option_display_name": "Color"
+            }
+          ]
+        },
+        {
+          "sku": "CROWNRBLAWHITE",
+          "price": 60,
+          "options": [
+            {
+              "id": 382,
+              "label": "White",
+              "option_id": 333,
+              "option_display_name": "Color"
+            }
+          ]
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Rope-post listing; MOQ 3 + 2 promotional ropes",
+      "title": "Rope Queue Barriers Black",
+      "campaignText": "Rope Queue Barriers Black Premium black rope barrier with chrome post AUD $60.00",
+      "price": 60,
+      "priceBasisVerified": false,
+      "stock": 887,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.retaildisplaydirect.com.au/Black-rope-queue-barriers/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "BLOCK: “chrome post” conflicts with black post image/catalog; disclose per-post price/MOQ and confirm BF family-to-variant authorization."
+    },
+    {
+      "brand": "RDD",
+      "id": 1109,
+      "sku": "",
+      "storefrontDefaultSku": "CROWNRGRED",
+      "variants": [
+        {
+          "sku": "CROWNRGRED",
+          "price": 47.22,
+          "options": [
+            {
+              "id": 329,
+              "label": "Red",
+              "option_id": 314,
+              "option_display_name": "Rope colour"
+            }
+          ]
+        },
+        {
+          "sku": "CROWNRGBLUE",
+          "price": 47.22,
+          "options": [
+            {
+              "id": 330,
+              "label": "Blue",
+              "option_id": 314,
+              "option_display_name": "Rope colour"
+            }
+          ]
+        },
+        {
+          "sku": "CROWNRGWHITE",
+          "price": 47.22,
+          "options": [
+            {
+              "id": 331,
+              "label": "White",
+              "option_id": 314,
+              "option_display_name": "Rope colour"
+            }
+          ]
+        },
+        {
+          "sku": "CROWNRGBLACK",
+          "price": 47.22,
+          "options": [
+            {
+              "id": 332,
+              "label": "Black",
+              "option_id": 314,
+              "option_display_name": "Rope colour"
+            }
+          ]
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Gold rope-post listing; MOQ 3 + 2 promotional ropes",
+      "title": "Gold Queue Stand",
+      "campaignText": "Gold Queue Stand Elegant gold rope bollard for VIP areas AUD $47.22",
+      "price": 47.22,
+      "priceBasisVerified": false,
+      "stock": 12,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.retaildisplaydirect.com.au/gold-rope-bollard/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "BLOCK: disclose per-post price/MOQ; confirm BF family-to-variant authorization."
+    },
+    {
+      "brand": "RDD",
+      "id": 1093,
+      "sku": "CROWRB",
+      "storefrontDefaultSku": "CROWRB",
+      "variants": [
+        {
+          "sku": "CROWRB",
+          "price": 40.31,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retractable-post assembly; MOQ 4",
+      "title": "Retractable Barriers- Stainless Steel Black",
+      "campaignText": "Retractable Barriers- Stainless Steel Black Stainless steel retractable barrier, 2m belt AUD $40.31",
+      "price": 40.31,
+      "priceBasisVerified": false,
+      "stock": 11,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.retaildisplaydirect.com.au/cheap-retractable-bollard-for-sale/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "BLOCK: AUD 40.31 is per post, not a four-post set; disclose MOQ 4."
+    },
+    {
+      "brand": "RDD",
+      "id": 1089,
+      "sku": "CROWBR",
+      "storefrontDefaultSku": "CROWBR",
+      "variants": [
+        {
+          "sku": "CROWBR",
+          "price": 32.9,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retractable-post assembly; MOQ 4",
+      "title": "Retractable Posts- Black Post Red Belt",
+      "campaignText": "Retractable Posts- Black Post Red Belt Black post with red retractable belt AUD $32.90",
+      "price": 32.9,
+      "priceBasisVerified": false,
+      "stock": 115,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.retaildisplaydirect.com.au/black-retractable-barrier/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "BLOCK: AUD 32.90 is per post, not a four-post set; disclose MOQ 4."
+    },
+    {
+      "brand": "RDD",
+      "id": 1104,
+      "sku": "",
+      "storefrontDefaultSku": "CROWNRARED",
+      "variants": [
+        {
+          "sku": "CROWNRARED",
+          "price": 47.28,
+          "options": [
+            {
+              "id": 325,
+              "label": "Red",
+              "option_id": 313,
+              "option_display_name": "Color"
+            }
+          ]
+        },
+        {
+          "sku": "CROWNRABLACK",
+          "price": 47.28,
+          "options": [
+            {
+              "id": 326,
+              "label": "Black",
+              "option_id": 313,
+              "option_display_name": "Color"
+            }
+          ]
+        },
+        {
+          "sku": "CROWNRABLUE",
+          "price": 47.28,
+          "options": [
+            {
+              "id": 327,
+              "label": "Blue",
+              "option_id": 313,
+              "option_display_name": "Color"
+            }
+          ]
+        },
+        {
+          "sku": "CROWNRAWHITE",
+          "price": 47.28,
+          "options": [
+            {
+              "id": 328,
+              "label": "White",
+              "option_id": 313,
+              "option_display_name": "Color"
+            }
+          ]
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Chrome rope-post listing; MOQ 3 + 2 promotional ropes",
+      "title": "Rope Barriers",
+      "campaignText": "Rope Barriers Classic rope barrier for crowd management AUD $47.28",
+      "price": 47.28,
+      "priceBasisVerified": false,
+      "stock": 32,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.retaildisplaydirect.com.au/rope-barrier/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "BLOCK: disclose per-post price/MOQ; confirm BF family-to-variant authorization."
+    },
+    {
+      "brand": "RDD",
+      "id": 1317,
+      "sku": "",
+      "storefrontDefaultSku": "CROWNRPREMRED",
+      "variants": [
+        {
+          "sku": "CROWNRPREMRED",
+          "price": 36.1,
+          "options": [
+            {
+              "id": 402,
+              "label": "Red",
+              "option_id": 342,
+              "option_display_name": "Color"
+            }
+          ]
+        },
+        {
+          "sku": "CROWNRPREMBLACK",
+          "price": 36.1,
+          "options": [
+            {
+              "id": 403,
+              "label": "Black",
+              "option_id": 342,
+              "option_display_name": "Color"
+            }
+          ]
+        },
+        {
+          "sku": "CROWNRPREMBLUE",
+          "price": 36.1,
+          "options": [
+            {
+              "id": 404,
+              "label": "Blue",
+              "option_id": 342,
+              "option_display_name": "Color"
+            }
+          ]
+        },
+        {
+          "sku": "CROWNRPREMWHITE",
+          "price": 36.1,
+          "options": [
+            {
+              "id": 405,
+              "label": "White",
+              "option_id": 342,
+              "option_display_name": "Color"
+            }
+          ]
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Brushed rope-post listing; MOQ 3 + 2 promotional ropes",
+      "title": "Rope Bollard- Brushed Finish",
+      "campaignText": "Rope Bollard- Brushed Finish Brushed finish rope bollard, premium look AUD $36.10",
+      "price": 36.1,
+      "priceBasisVerified": false,
+      "stock": 300,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.retaildisplaydirect.com.au/vip-rope-bollards/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "BLOCK: disclose per-post price/MOQ; confirm BF family-to-variant authorization."
+    },
+    {
+      "brand": "RDD",
+      "id": 1098,
+      "sku": "CSBBA4P",
+      "storefrontDefaultSku": "CSBBA4P",
+      "variants": [
+        {
+          "sku": "CSBBA4P",
+          "price": 35.95,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Sign-frame accessory; barrier sold separately",
+      "title": "A4 Portrait Sign Frame- Black Retractable Barrier",
+      "campaignText": "A4 Sign Frame- Black Retractable A4 sign frame for retractable barriers AUD $35.95",
+      "price": 35.95,
+      "priceBasisVerified": true,
+      "stock": 128,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.retaildisplaydirect.com.au/a4-head-frame-black-retractable-barrier/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "BLOCK for clarity: retain exact accessory SKU/price; add barrier-sold-separately disclosure before approval. Do not treat as complete barrier."
+    },
+    {
+      "brand": "RDD",
+      "id": 1114,
+      "sku": "CSGRA4P",
+      "storefrontDefaultSku": "CSGRA4P",
+      "variants": [
+        {
+          "sku": "CSGRA4P",
+          "price": 42.95,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Sign-frame accessory; barrier sold separately",
+      "title": "A4 Portrait Sign Frame- Gold Rope Barrier",
+      "campaignText": "A4 Sign Frame- Gold Rope Barrier A4 sign frame for gold rope barriers AUD $42.95",
+      "price": 42.95,
+      "priceBasisVerified": true,
+      "stock": 26,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.retaildisplaydirect.com.au/a4-portrait-sign-frame-gold-rope-barrier/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "BLOCK for clarity: retain exact accessory SKU/price; add barrier-sold-separately disclosure before approval. Do not treat as complete barrier."
+    },
+    {
+      "brand": "RDD",
+      "id": 1095,
+      "sku": "CROWYB",
+      "storefrontDefaultSku": "CROWYB",
+      "variants": [
+        {
+          "sku": "CROWYB",
+          "price": 39.63,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retractable-post assembly; MOQ 4",
+      "title": "Safety Retractable Barriers- Black and Yellow",
+      "campaignText": "Safety Retractable Barriers- Black & Yellow High-vis safety barrier, black and yellow AUD $39.63",
+      "price": 39.63,
+      "priceBasisVerified": false,
+      "stock": 32,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.retaildisplaydirect.com.au/safety-retractable-barriers-black-and-yellow/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "BLOCK: disclose per-post price/MOQ 4; primary image shows yellow post/striped belt while catalog prose says black post/yellow belt. Confirm actual SKU appearance."
+    },
+    {
+      "brand": "RDD",
+      "id": 1102,
+      "sku": "CSRA3P",
+      "storefrontDefaultSku": "CSRA3P",
+      "variants": [
+        {
+          "sku": "CSRA3P",
+          "price": 43.95,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Sign-frame accessory; barrier sold separately",
+      "title": "A3 Portrait Sign Frame- Retractable Barrier",
+      "campaignText": "A3 Portrait Sign Frame A3 sign frame for retractable barriers AUD $43.95",
+      "price": 43.95,
+      "priceBasisVerified": true,
+      "stock": 37,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.retaildisplaydirect.com.au/a3-portrait-sign-frame-retractable-barrier/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "BLOCK for clarity: retain exact accessory SKU/price; add barrier-sold-separately disclosure before approval. Do not treat as complete barrier."
+    },
+    {
+      "brand": "RDD",
+      "id": 1393,
+      "sku": "SSDHPBLA",
+      "storefrontDefaultSku": "SSDHPBLA",
+      "variants": [
+        {
+          "sku": "SSDHPBLA",
+          "price": 36.08,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "ErgoDC Heated Mouse Pad- Black",
+      "campaignText": "ErgoDC Heated Mouse Pad- Black 800x330mm heated desk pad, 220V powered AUD $36.08",
+      "price": 36.08,
+      "priceBasisVerified": true,
+      "stock": 416,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.retaildisplaydirect.com.au/ergodc-heated-mouse-pad-black/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified."
+    },
+    {
+      "brand": "RDD",
+      "id": 1557,
+      "sku": "SSDDWBCHAW",
+      "storefrontDefaultSku": "SSDDWBCHAW",
+      "variants": [
+        {
+          "sku": "SSDDWBCHAW",
+          "price": 29.86,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Integrated glassboard/charger/holder retail product",
+      "title": "White Desktop Glassboard",
+      "campaignText": "White Desktop Glassboard Glassboard with wireless charger AUD $29.86",
+      "price": 29.86,
+      "priceBasisVerified": true,
+      "stock": 237,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.retaildisplaydirect.com.au/white-desktop-glassboard-with-black-wireless-charger-and-grey-marker-holder/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; catalog explicitly describes integrated charger and marker holder. This is not proof of a Key Item or a SKU BOM."
+    },
+    {
+      "brand": "RDD",
+      "id": 1353,
+      "sku": "CHA601BLA",
+      "storefrontDefaultSku": "CHA601BLA",
+      "variants": [
+        {
+          "sku": "CHA601BLA",
+          "price": 205.2,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "ErgoDC Ergonomic Office Chair High Back",
+      "campaignText": "Ergonomic Office Chair High Back Full mesh high-back, supports 120kg AUD $205.20",
+      "price": 205.2,
+      "priceBasisVerified": true,
+      "stock": 19,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.retaildisplaydirect.com.au/ergodc-ergonomic-office-chair-high-back-full-mesh-black/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified."
+    },
+    {
+      "brand": "RDD",
+      "id": 902,
+      "sku": "77441",
+      "storefrontDefaultSku": "77441",
+      "variants": [
+        {
+          "sku": "77441",
+          "price": 22.86,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "A4 Acrylic Brochure Holder Four Tier",
+      "campaignText": "A4 Brochure Holder Four Tier Four tier acrylic brochure display AUD $22.86",
+      "price": 22.86,
+      "priceBasisVerified": true,
+      "stock": 33,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.retaildisplaydirect.com.au/a4-acrylic-brochure-holder-four-tier/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified."
+    },
+    {
+      "brand": "RDD",
+      "id": 919,
+      "sku": "66601A",
+      "storefrontDefaultSku": "66601A",
+      "variants": [
+        {
+          "sku": "66601A",
+          "price": 37.18,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "A5 Donation Box",
+      "campaignText": "A5 Donation Box Lockable donation box with A5 sign holder AUD $37.18",
+      "price": 37.18,
+      "priceBasisVerified": true,
+      "stock": 19,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.retaildisplaydirect.com.au/a5-donation-box-or-suggestion-box/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified."
+    },
+    {
+      "brand": "RDD",
+      "id": 884,
+      "sku": "70101",
+      "storefrontDefaultSku": "70101",
+      "variants": [
+        {
+          "sku": "70101",
+          "price": 1.32,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "Business Card Holder",
+      "campaignText": "Business Card Holder Holds 30-40 cards, injection molded AUD $1.32",
+      "price": 1.32,
+      "priceBasisVerified": true,
+      "stock": 1212,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.retaildisplaydirect.com.au/business-card-holder-counter/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified."
+    },
+    {
+      "brand": "RDD",
+      "id": 839,
+      "sku": "45101",
+      "storefrontDefaultSku": "45101",
+      "variants": [
+        {
+          "sku": "45101",
+          "price": 3.65,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "DL Acrylic Sign Holder",
+      "campaignText": "DL Acrylic Sign Holder Clear acrylic DL sign display AUD $3.65",
+      "price": 3.65,
+      "priceBasisVerified": true,
+      "stock": 471,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.retaildisplaydirect.com.au/dl-acrylic-sign-holder/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified."
+    },
+    {
+      "brand": "RDD",
+      "id": 1342,
+      "sku": "CABIN01BLA",
+      "storefrontDefaultSku": "CABIN01BLA",
+      "variants": [
+        {
+          "sku": "CABIN01BLA",
+          "price": 200.15,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "Mobile Pedestal Cabinet 3 Drawer",
+      "campaignText": "Mobile Pedestal Cabinet 3 Drawer Powder-coated steel, lockable wheels AUD $200.15",
+      "price": 200.15,
+      "priceBasisVerified": true,
+      "stock": 6,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.retaildisplaydirect.com.au/mobile-pedestal-cabinet-3-drawer/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified. Low stock: commercial send-time decision required."
+    },
+    {
+      "brand": "RDD",
+      "id": 1313,
+      "sku": "TVSKL5080A",
+      "storefrontDefaultSku": "TVSKL5080A",
+      "variants": [
+        {
+          "sku": "TVSKL5080A",
+          "price": 164.89,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "TV Floor Stand",
+      "campaignText": "TV Floor Stand Floor standing TV mount for displays AUD $164.89",
+      "price": 164.89,
+      "priceBasisVerified": true,
+      "stock": 80,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.retaildisplaydirect.com.au/tv-floor-stand/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified."
+    },
+    {
+      "brand": "RDD",
+      "id": 1535,
+      "sku": "PSF72WF169",
+      "storefrontDefaultSku": "PSF72WF169",
+      "variants": [
+        {
+          "sku": "PSF72WF169",
+          "price": 244.8,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "ErgoDC Pullup Projector Screen 72 inch 16:9",
+      "campaignText": "Pullup Projector Screen 72\" 16:9 Pull up 72 inch screen, 16:9 AUD $244.80",
+      "price": 244.8,
+      "priceBasisVerified": true,
+      "stock": 14,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.retaildisplaydirect.com.au/ergodc-pullup-projector-screen-72-16-9/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified."
+    },
+    {
+      "brand": "SS",
+      "id": 630,
+      "sku": "RKRBYELBS",
+      "storefrontDefaultSku": null,
+      "variants": [
+        {
+          "sku": "RKRBYELBS",
+          "price": 23.83,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "One-piece curve ramp section; not a whole driveway assembly",
+      "title": "Rubber Driveway Curb Ramp- Curve Section",
+      "campaignText": "Driveway Curb Ramp Curve Section Curved section for driveway curb ramps AUD $23.83",
+      "price": 23.83,
+      "priceBasisVerified": true,
+      "stock": 106,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.safetysector.com.au/rubber-driveway-curb-ramp-curve-section/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain as first BF card; exact BF-listed SKU, single section accurately named."
+    },
+    {
+      "brand": "SS",
+      "id": 628,
+      "sku": "RKRBLA12SI",
+      "storefrontDefaultSku": null,
+      "variants": [
+        {
+          "sku": "RKRBLA12SI",
+          "price": 132.18,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "One-piece 1.2m side section; connector bolts documented",
+      "title": "Rubber Driveway Kerb Ramp 1.2m Side Section",
+      "campaignText": "Rubber Kerb Ramp 1.2m Side Modular driveway kerb ramp section AUD $132.18",
+      "price": 132.18,
+      "priceBasisVerified": true,
+      "stock": 23,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.safetysector.com.au/rubber-driveway-kerb-ramp-1-2m-side-section/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain as second BF card; exact BF-listed SKU. Complementary category, NOT a verified mating/interchangeable kit with RKRBYELBS."
+    },
+    {
+      "brand": "SS",
+      "id": 620,
+      "sku": "RTRRUB125",
+      "storefrontDefaultSku": null,
+      "variants": [
+        {
+          "sku": "RTRRUB125",
+          "price": 226,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "Door Threshold Ramp 125mm High",
+      "campaignText": "Door Threshold Ramp 125mm 125mm rubber doorway ramp, heavy duty AUD $226.00",
+      "price": 226,
+      "priceBasisVerified": true,
+      "stock": 19,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.safetysector.com.au/door-threshold-ramp-125mm-high/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified."
+    },
+    {
+      "brand": "SS",
+      "id": 621,
+      "sku": "RTRRUB150",
+      "storefrontDefaultSku": null,
+      "variants": [
+        {
+          "sku": "RTRRUB150",
+          "price": 286.2,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "Wheelchair Ramp 150mm High",
+      "campaignText": "Wheelchair Ramp 150mm High 150mm rubber wheelchair access ramp AUD $286.20",
+      "price": 286.2,
+      "priceBasisVerified": true,
+      "stock": 23,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.safetysector.com.au/wheelchair-ramp-150mm-high/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified."
+    },
+    {
+      "brand": "SS",
+      "id": 693,
+      "sku": "EXPBAR04BLA",
+      "storefrontDefaultSku": null,
+      "variants": [
+        {
+          "sku": "EXPBAR04BLA",
+          "price": 546,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "Expandable Barrier 7.5 Metre Black",
+      "campaignText": "Expandable Barrier 7.5m Black Heavy-duty expandable safety barrier AUD $546.00",
+      "price": 546,
+      "priceBasisVerified": true,
+      "stock": 13,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.safetysector.com.au/expandable-barrier-7-5-metre-black/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified."
+    },
+    {
+      "brand": "SS",
+      "id": 640,
+      "sku": "TRARAM215105",
+      "storefrontDefaultSku": null,
+      "variants": [
+        {
+          "sku": "TRARAM215105",
+          "price": 779,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single foldable loading-ramp listing",
+      "title": "Removalist Loading Ramp 2.15m Foldable Heavy Duty",
+      "campaignText": "Loading Ramp 2.15m Foldable Foldable heavy-duty removalist ramp AUD $779.00",
+      "price": 779,
+      "priceBasisVerified": true,
+      "stock": 2,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.safetysector.com.au/removalist-loading-ramp-2-15m-x-1-05m-foldable-heavy-duty/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain draft only; stock 2 blocks send approval pending inventory decision."
+    },
+    {
+      "brand": "SS",
+      "id": 113,
+      "sku": "BSMYEL140",
+      "storefrontDefaultSku": null,
+      "variants": [
+        {
+          "sku": "BSMYEL140",
+          "price": 138.04,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "Surface Mounted Parking Bollard 1200mm",
+      "campaignText": "Parking Bollard 1200mm Surface mounted, high-vis yellow AUD $138.04",
+      "price": 138.04,
+      "priceBasisVerified": true,
+      "stock": 211,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.safetysector.com.au/Parking-bollard-for-sale-Sydney/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified."
+    },
+    {
+      "brand": "SS",
+      "id": 558,
+      "sku": "EXPBAR03BY",
+      "storefrontDefaultSku": null,
+      "variants": [
+        {
+          "sku": "EXPBAR03BY",
+          "price": 319,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "Expanding Barrier 5 Metre",
+      "campaignText": "Expanding Barrier 5 Metre Portable expanding safety barrier AUD $319.00",
+      "price": 319,
+      "priceBasisVerified": true,
+      "stock": 50,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.safetysector.com.au/Expanding-safety-barriers/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified."
+    },
+    {
+      "brand": "SS",
+      "id": 711,
+      "sku": "RKR5820",
+      "storefrontDefaultSku": null,
+      "variants": [
+        {
+          "sku": "RKR5820",
+          "price": 162.45,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "Rubber Threshold Ramp 500x800x200mm",
+      "campaignText": "Threshold Ramp 200mm 500x800mm rubber threshold ramp AUD $162.45",
+      "price": 162.45,
+      "priceBasisVerified": true,
+      "stock": 12,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.safetysector.com.au/rubber-threshold-ramp-500x800x200mm/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified."
+    },
+    {
+      "brand": "SS",
+      "id": 718,
+      "sku": "RTRN70700",
+      "storefrontDefaultSku": null,
+      "variants": [
+        {
+          "sku": "RTRN70700",
+          "price": 94.77,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "Rubber Loading and Access Platform Ramp",
+      "campaignText": "Loading Platform Ramp 70mm 1000x700mm rubber loading platform AUD $94.77",
+      "price": 94.77,
+      "priceBasisVerified": true,
+      "stock": 17,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.safetysector.com.au/rubber-loading-and-access-platform-ramp-1000x700x70mm/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified."
+    },
+    {
+      "brand": "SS",
+      "id": 519,
+      "sku": "CABL01",
+      "storefrontDefaultSku": null,
+      "variants": [
+        {
+          "sku": "CABL01",
+          "price": 17.58,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "Cable Protector Drop-Over",
+      "campaignText": "Cable Protector Drop-Over Drop-over cable protection for busy areas AUD $17.58",
+      "price": 17.58,
+      "priceBasisVerified": true,
+      "stock": 83,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.safetysector.com.au/cable-protector-drop-over/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified."
+    },
+    {
+      "brand": "SS",
+      "id": 548,
+      "sku": "CABL03",
+      "storefrontDefaultSku": null,
+      "variants": [
+        {
+          "sku": "CABL03",
+          "price": 42.55,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "Cable Protector 5 channel",
+      "campaignText": "Cable Protector 5 Channel 5-channel rubber cable protector AUD $42.55",
+      "price": 42.55,
+      "priceBasisVerified": true,
+      "stock": 78,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.safetysector.com.au/cable-protector-5-channel/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified."
+    },
+    {
+      "brand": "SS",
+      "id": 637,
+      "sku": "CABL06",
+      "storefrontDefaultSku": null,
+      "variants": [
+        {
+          "sku": "CABL06",
+          "price": 50.88,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "Cable Protector 6 channel",
+      "campaignText": "Cable Protector 6 Channel 6-channel rubber cable protector AUD $50.88",
+      "price": 50.88,
+      "priceBasisVerified": true,
+      "stock": 13,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.safetysector.com.au/cable-protector-6-channel/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified."
+    },
+    {
+      "brand": "SS",
+      "id": 514,
+      "sku": "MIR450AC",
+      "storefrontDefaultSku": null,
+      "variants": [
+        {
+          "sku": "MIR450AC",
+          "price": 52.49,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "Safety Convex Mirror Outdoor/Indoor 450mm",
+      "campaignText": "Safety Convex Mirror 450mm Outdoor and indoor convex safety mirror AUD $52.49",
+      "price": 52.49,
+      "priceBasisVerified": true,
+      "stock": 43,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.safetysector.com.au/safety-convex-mirror-outdoor-indoor-450mm/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified."
+    },
+    {
+      "brand": "SS",
+      "id": 549,
+      "sku": "MIRWH50",
+      "storefrontDefaultSku": null,
+      "variants": [
+        {
+          "sku": "MIRWH50",
+          "price": 10.97,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Mirror wall-mount accessory, not a complete mirror",
+      "title": "Convex Mirror Wall Attachment Small",
+      "campaignText": "Convex Mirror Wall Attachment Small wall attachment for convex mirrors AUD $10.97",
+      "price": 10.97,
+      "priceBasisVerified": true,
+      "stock": 55,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.safetysector.com.au/convex-mirror-wall-attachment-small/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain as accessory; image and copy show attachment only. No mirror set claimed."
+    },
+    {
+      "brand": "SS",
+      "id": 121,
+      "sku": "BFGSS90",
+      "storefrontDefaultSku": null,
+      "variants": [
+        {
+          "sku": "BFGSS90",
+          "price": 174.25,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "316 Stainless Steel Inground Bollard 900mm",
+      "campaignText": "Stainless Steel Inground Bollard 316 stainless steel inground bollard AUD $174.25",
+      "price": 174.25,
+      "priceBasisVerified": true,
+      "stock": 22,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.safetysector.com.au/stainless-steel-inground-bollard/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified."
+    },
+    {
+      "brand": "SS",
+      "id": 948,
+      "sku": "MDRUB1",
+      "storefrontDefaultSku": null,
+      "variants": [
+        {
+          "sku": "MDRRUB25C",
+          "price": 65,
+          "options": [
+            {
+              "id": 165,
+              "label": "25mm High",
+              "option_id": 176,
+              "option_display_name": "Size"
+            }
+          ]
+        },
+        {
+          "sku": "MDRRUB38C",
+          "price": 134,
+          "options": [
+            {
+              "id": 166,
+              "label": "38mm High",
+              "option_id": 176,
+              "option_display_name": "Size"
+            }
+          ]
+        },
+        {
+          "sku": "MDRRUB50C",
+          "price": 219,
+          "options": [
+            {
+              "id": 167,
+              "label": "50mm High",
+              "option_id": 176,
+              "option_display_name": "Size"
+            }
+          ]
+        },
+        {
+          "sku": "MDRRUB64C",
+          "price": 315,
+          "options": [
+            {
+              "id": 168,
+              "label": "64mm High",
+              "option_id": 176,
+              "option_display_name": "Size"
+            }
+          ]
+        },
+        {
+          "sku": "MDRRUB75C",
+          "price": 425,
+          "options": [
+            {
+              "id": 169,
+              "label": "75mm High",
+              "option_id": 176,
+              "option_display_name": "Size"
+            }
+          ]
+        },
+        {
+          "sku": "MDRRUB88C",
+          "price": 539,
+          "options": [
+            {
+              "id": 170,
+              "label": "88mm High",
+              "option_id": 176,
+              "option_display_name": "Size"
+            }
+          ]
+        },
+        {
+          "sku": "MDRRUB100C",
+          "price": 662,
+          "options": [
+            {
+              "id": 171,
+              "label": "100mm High",
+              "option_id": 176,
+              "option_display_name": "Size"
+            }
+          ]
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Modular ramp family; seven size-specific purchasable variants",
+      "title": "Modular Rubber Ramp",
+      "campaignText": "Modular Rubber Ramp Configurable modular rubber ramp AUD $65.00",
+      "price": 65,
+      "priceBasisVerified": false,
+      "stock": 10,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.safetysector.com.au/modular-rubber-ramp/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "BLOCK: AUD 65 applies only to 25mm MDRRUB25C; image shows a modular ramp, not an explicitly verified 25mm package. Qualify size/from-price and verify contents."
+    },
+    {
+      "brand": "SS",
+      "id": 619,
+      "sku": "RTRRUB100",
+      "storefrontDefaultSku": null,
+      "variants": [
+        {
+          "sku": "RTRRUB100",
+          "price": 146.07,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "Door Entrance Ramp 100mm High",
+      "campaignText": "Door Entrance Ramp 100mm Rubber threshold ramp, wheelchair accessible AUD $146.07",
+      "price": 146.07,
+      "priceBasisVerified": true,
+      "stock": 32,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.safetysector.com.au/door-entrance-ramp-100mm-high/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified."
+    },
+    {
+      "brand": "SS",
+      "id": 613,
+      "sku": "PLB65H",
+      "storefrontDefaultSku": null,
+      "variants": [
+        {
+          "sku": "PLB65H",
+          "price": 36.74,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Single retail product listing; SKU-level composition not disclosed",
+      "title": "Portable Key Safe Extra Large",
+      "campaignText": "Portable Key Safe Extra Large Extra-large portable combination key safe AUD $36.74",
+      "price": 36.74,
+      "priceBasisVerified": true,
+      "stock": 136,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.safetysector.com.au/portable-key-safe-extra-large/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "Retain; no catalog/campaign mismatch found. Key Item status still unverified."
+    },
+    {
+      "brand": "SS",
+      "id": 129,
+      "sku": "STARUB10",
+      "storefrontDefaultSku": null,
+      "variants": [
+        {
+          "sku": "STARUB10",
+          "price": 27.16,
+          "options": []
+        }
+      ],
+      "keyItem": "UNKNOWN — no exposed authoritative flag",
+      "componentSkus": "NOT VERIFIED — no SKU BOM supplied",
+      "classification": "Stair nosing with rubber insert; custom-cut length",
+      "title": "Anti Slip Stair Nosing Rubber Insert 10mm",
+      "campaignText": "Anti Slip Stair Nosing 10mm Rubber insert for safer stair edges AUD $27.16",
+      "price": 27.16,
+      "priceBasisVerified": false,
+      "stock": 105,
+      "inventoryTracking": "product",
+      "visible": true,
+      "availability": "available",
+      "url": "https://www.safetysector.com.au/anti-slip-stair-nosing-rubber-insert-10mm/",
+      "http": 200,
+      "catalogImageMatch": true,
+      "recommendation": "BLOCK: AUD 27.16 is per metre, not an unspecified full length. Required Custom Cut Length modifier documents metre/quantity rounding. Disclose unit and cut basis."
+    }
+  ],
+  "ssWeeklyPriorOverlap": 0,
+  "ssBFExactEligibleCount": 10
+}

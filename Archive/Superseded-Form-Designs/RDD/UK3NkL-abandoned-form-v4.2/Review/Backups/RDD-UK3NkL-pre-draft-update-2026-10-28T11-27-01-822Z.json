@@ -1,0 +1,1081 @@
+{
+  "data": {
+    "type": "form",
+    "id": "UK3NkL",
+    "attributes": {
+      "name": "RDD Welcome 10% Popup v4.2",
+      "status": "live",
+      "ab_test": false,
+      "definition": {
+        "versions": [
+          {
+            "id": 29272589,
+            "steps": [
+              {
+                "id": "01M60Y7A8BZEMDPZSXVVMC3CE4",
+                "columns": [
+                  {
+                    "id": "01M60Y7A921E1AECWRSA7EPP4P",
+                    "rows": [
+                      {
+                        "id": "01M60Y7A94A7FAGX3WEQXM2STA",
+                        "blocks": [
+                          {
+                            "id": "01M60Y7A97WMYNCBW6ZR0M0RX8",
+                            "type": "custom_html",
+                            "styles": {},
+                            "properties": {
+                              "display_device": [
+                                "desktop",
+                                "mobile"
+                              ],
+                              "classname": null,
+                              "block_animation": null,
+                              "content": "<div style='height:4px;background:linear-gradient(90deg,#f47c20,#f9a825);margin:0 -36px;'></div>"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "01M60Y7A9ADWZ04HF683M2ZW3X",
+                        "blocks": [
+                          {
+                            "id": "01M60Y7A9C0N1PND31S6ZJYM6Y",
+                            "type": "image",
+                            "styles": {
+                              "horizontal_alignment": "center",
+                              "width": 180,
+                              "padding": {
+                                "left": 0,
+                                "right": 0,
+                                "top": 20,
+                                "bottom": 14
+                              },
+                              "background_color": null,
+                              "drop_shadow": {
+                                "enabled": false,
+                                "color": "#000000",
+                                "blur": 15,
+                                "x_offset": 0,
+                                "y_offset": 0
+                              }
+                            },
+                            "properties": {
+                              "display_device": [
+                                "desktop",
+                                "mobile"
+                              ],
+                              "classname": null,
+                              "block_animation": null,
+                              "image": {
+                                "src": "https://cdn.klaviyomail.com/company/XAUdQX/images/588d1f23-0303-4385-b5d2-189b3cda1f70.png",
+                                "alt_text": "Retail Display Direct",
+                                "original_image_url": null,
+                                "id": 268848323,
+                                "asset_id": 268848323
+                              },
+                              "additional_fields": null
+                            },
+                            "action": null
+                          }
+                        ]
+                      },
+                      {
+                        "id": "01M60Y7A9FHEFKTFSH5JV3JVMG",
+                        "blocks": [
+                          {
+                            "id": "01M60Y7A9JPDRH6PZEZ3S8A7JJ",
+                            "type": "html_text",
+                            "styles": {
+                              "padding": {
+                                "left": 0,
+                                "right": 0,
+                                "top": 10,
+                                "bottom": 0
+                              },
+                              "background_color": null
+                            },
+                            "properties": {
+                              "display_device": [
+                                "desktop",
+                                "mobile"
+                              ],
+                              "classname": null,
+                              "block_animation": null,
+                              "content": "<p style='font-family:Arial,Helvetica,sans-serif;font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:#f47c20;text-align:center;margin:0 0 14px;'>Exclusive Welcome Offer</p><h2 style='font-family:Arial,Helvetica,sans-serif;font-size:30px;font-weight:800;color:#24272a;text-align:center;line-height:1.15;margin:0 0 12px;'>Enjoy 10% Off<br>Your First Order</h2><p style='font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#65686a;text-align:center;line-height:1.55;margin:0;'>Sign up for exclusive offers, product updates and display solutions.</p>"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "01M60Y7A9M8XB6957C3XEWKEXQ",
+                        "blocks": [
+                          {
+                            "id": "01M60Y7A9Q4NR2XBYNXA85NQ5R",
+                            "type": "email",
+                            "styles": {
+                              "padding": {
+                                "left": 0,
+                                "right": 0,
+                                "top": 16,
+                                "bottom": 0
+                              },
+                              "background_color": null,
+                              "input_styles": {
+                                "enabled": true,
+                                "input_text_styles": {
+                                  "font_family": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+                                  "font_size": 15,
+                                  "font_weight": null,
+                                  "character_spacing": null,
+                                  "text_color": "#24272a"
+                                },
+                                "label_text_styles": null,
+                                "placeholder_text_styles": {
+                                  "font_family": null,
+                                  "font_size": null,
+                                  "font_weight": null,
+                                  "character_spacing": null,
+                                  "text_color": "#999999"
+                                },
+                                "background_color": "#ffffff",
+                                "border_color": "#e5e5e5",
+                                "border_focus_color": "#f47c20",
+                                "focus_outline_color": "#f47c20",
+                                "corner_radius": 6,
+                                "field_height": 50
+                              }
+                            },
+                            "properties": {
+                              "display_device": [
+                                "desktop",
+                                "mobile"
+                              ],
+                              "classname": null,
+                              "block_animation": null,
+                              "label": null,
+                              "show_label": false,
+                              "placeholder": "Enter your email address",
+                              "required": true,
+                              "error_messages": null,
+                              "property_name": "$email"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "01M60Y7A9SRYJTFC1D6RFH5ZD8",
+                        "blocks": [
+                          {
+                            "id": "01M60Y7A9WB3560G8RH9PD1GK1",
+                            "type": "button",
+                            "styles": {
+                              "padding": {
+                                "left": 0,
+                                "right": 0,
+                                "top": 12,
+                                "bottom": 0
+                              },
+                              "background_color": null,
+                              "width": "fill",
+                              "inner_padding": null,
+                              "height": 50,
+                              "alignment": "center",
+                              "hover_background_color": null,
+                              "hover_text_color": null,
+                              "border_styles": {
+                                "radius": 6,
+                                "color": "#f47c20",
+                                "style": null,
+                                "thickness": 0
+                              },
+                              "text_styles": {
+                                "font_family": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+                                "font_size": 16,
+                                "font_weight": 700,
+                                "text_color": "#ffffff",
+                                "character_spacing": 0,
+                                "font_style": null,
+                                "text_decoration": null
+                              },
+                              "color": "#f47c20",
+                              "drop_shadow": {
+                                "enabled": false,
+                                "color": "#000000",
+                                "blur": 15,
+                                "x_offset": 0,
+                                "y_offset": 0
+                              }
+                            },
+                            "properties": {
+                              "display_device": [
+                                "desktop",
+                                "mobile"
+                              ],
+                              "classname": null,
+                              "block_animation": null,
+                              "label": "Claim My 10% Off",
+                              "additional_fields": []
+                            },
+                            "action": {
+                              "id": "01M60Y7A8PZSJZ952QJSWWCH9Q",
+                              "submit": true,
+                              "type": "next_step",
+                              "properties": {
+                                "list_id": "SgePwp"
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "01M60Y7A9Z9ECQ00TD1765HCVE",
+                        "blocks": [
+                          {
+                            "id": "01M60Y7AA158AFMNBVE2JV6RDE",
+                            "type": "html_text",
+                            "styles": {
+                              "padding": {
+                                "left": 0,
+                                "right": 0,
+                                "top": 16,
+                                "bottom": 0
+                              },
+                              "background_color": null
+                            },
+                            "properties": {
+                              "display_device": [
+                                "desktop",
+                                "mobile"
+                              ],
+                              "classname": null,
+                              "block_animation": null,
+                              "content": "<p style='font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#999999;text-align:center;line-height:1.55;margin:0;'>By subscribing you agree to receive marketing emails from Retail Display Direct. <a href='https://www.retaildisplaydirect.com.au/privacy-policy/' style='color:#777777;text-decoration:underline;'>Privacy Policy</a></p>"
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "styles": null
+                  }
+                ],
+                "name": "Main",
+                "steps": null
+              },
+              {
+                "id": "01M60Y7A8HPAQYNV98D246WTTA",
+                "columns": [
+                  {
+                    "id": "01M60Y7AA4TDKQPZQG6Q2T30ZA",
+                    "rows": [
+                      {
+                        "id": "01M60Y7AA6K18QRP9XKMMDFT0Y",
+                        "blocks": [
+                          {
+                            "id": "01M60Y7AA9M9YQR37ESJ74NCQ7",
+                            "type": "html_text",
+                            "styles": {
+                              "padding": {
+                                "left": 6,
+                                "right": 6,
+                                "top": 10,
+                                "bottom": 10
+                              },
+                              "background_color": null
+                            },
+                            "properties": {
+                              "display_device": [
+                                "desktop",
+                                "mobile"
+                              ],
+                              "classname": null,
+                              "block_animation": null,
+                              "content": "<h2 style='font-family:Arial,Helvetica,sans-serif;font-size:24px;font-weight:800;color:#24272a;text-align:center;margin:0 0 10px;'>Welcome! Here's Your 10% Off</h2><p style='font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#65686a;text-align:center;line-height:1.55;margin:0 0 18px;'>Use the code below at checkout to enjoy 10% off your first order.</p><div style='border:2px dashed #f47c20;border-radius:6px;padding:14px 20px;text-align:center;margin:0 auto 14px;max-width:260px;background:#fff8f0;'><span style='font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#65686a;display:block;margin-bottom:6px;'>Your Discount Code</span><span style='font-family:Arial,Helvetica,sans-serif;font-size:26px;font-weight:800;letter-spacing:3px;color:#f47c20;'>RDDWELCOME10</span></div><p style='font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#999999;text-align:center;line-height:1.5;margin:0;'>Check your inbox — your welcome email also contains this code.</p>"
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "styles": null
+                  }
+                ],
+                "name": "Thank You",
+                "steps": null
+              }
+            ],
+            "triggers": [
+              {
+                "id": "01M60Y7AAH0T202ER5THSNC040",
+                "properties": {},
+                "type": "unidentified_profiles"
+              },
+              {
+                "id": "01M60Y7AAKEQMZJHNDGMVK9WCJ",
+                "type": "delay",
+                "properties": {
+                  "seconds": 5
+                }
+              }
+            ],
+            "teasers": [],
+            "dynamic_button": null,
+            "name": "RDD Welcome 10% Popup v4.2",
+            "styles": {
+              "wrap_content": false,
+              "border_styles": {
+                "radius": 10,
+                "color": "#000000",
+                "style": null,
+                "thickness": 0
+              },
+              "close_button": {
+                "background_color": "rgba(180, 187, 195, 0.50)",
+                "outline_color": "#FFFFFF",
+                "color": "#FFFFFF",
+                "stroke": 2,
+                "size": 20,
+                "margin": {
+                  "left": 8,
+                  "right": 8,
+                  "top": 8,
+                  "bottom": 8
+                }
+              },
+              "margin": {
+                "left": 0,
+                "right": 0,
+                "top": 0,
+                "bottom": 0
+              },
+              "padding": {
+                "left": 36,
+                "right": 36,
+                "top": 0,
+                "bottom": 36
+              },
+              "minimum_height": 250,
+              "width": "medium",
+              "custom_width": null,
+              "background_image": null,
+              "background_color": "#ffffff",
+              "input_styles": {
+                "text_styles": {
+                  "font_family": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+                  "font_size": 15,
+                  "font_weight": 400,
+                  "text_color": "#000000",
+                  "character_spacing": 0,
+                  "font_style": null,
+                  "text_decoration": null
+                },
+                "label_color": "#24272a",
+                "text_color": "#24272a",
+                "placeholder_color": "#999999",
+                "background_color": "#FFFFFF",
+                "border_color": "#e5e5e5",
+                "border_focus_color": "#f47c20",
+                "focus_outline_color": "#f47c20",
+                "corner_radius": 6,
+                "field_height": 50
+              },
+              "drop_shadow": {
+                "enabled": true,
+                "blur": 30,
+                "color": "rgba(0,0,0,0.25)"
+              },
+              "overlay_color": "rgba(20,20,20,0.55)",
+              "rich_text_styles": {
+                "body": {
+                  "font_family": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+                  "font_size": 15,
+                  "font_weight": 400,
+                  "text_color": "#65686a",
+                  "font_style": null,
+                  "text_decoration": null,
+                  "line_spacing": 1.55,
+                  "character_spacing": 0,
+                  "alignment": "center",
+                  "margin": {
+                    "left": 0,
+                    "right": 0,
+                    "top": 0,
+                    "bottom": 0
+                  }
+                },
+                "link": {
+                  "color": "#777777",
+                  "decoration": "underline"
+                },
+                "h1": {
+                  "font_family": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+                  "font_size": 30,
+                  "font_weight": 800,
+                  "text_color": "#24272a",
+                  "font_style": null,
+                  "text_decoration": null,
+                  "line_spacing": 1.15,
+                  "character_spacing": 0,
+                  "alignment": "center",
+                  "margin": {
+                    "left": 0,
+                    "right": 0,
+                    "top": 0,
+                    "bottom": 0
+                  }
+                },
+                "h2": {
+                  "font_family": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+                  "font_size": 30,
+                  "font_weight": 800,
+                  "text_color": "#24272a",
+                  "font_style": null,
+                  "text_decoration": null,
+                  "line_spacing": 1.15,
+                  "character_spacing": 0,
+                  "alignment": "center",
+                  "margin": {
+                    "left": 0,
+                    "right": 0,
+                    "top": 0,
+                    "bottom": 0
+                  }
+                },
+                "h3": {
+                  "font_family": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+                  "font_size": 28,
+                  "font_weight": 700,
+                  "text_color": "#000000",
+                  "font_style": null,
+                  "text_decoration": null,
+                  "line_spacing": 1,
+                  "character_spacing": 0,
+                  "alignment": "left",
+                  "margin": {
+                    "left": 0,
+                    "right": 0,
+                    "top": 0,
+                    "bottom": 0
+                  }
+                },
+                "h4": {
+                  "font_family": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+                  "font_size": 20,
+                  "font_weight": 700,
+                  "text_color": "#000000",
+                  "font_style": null,
+                  "text_decoration": null,
+                  "line_spacing": 1,
+                  "character_spacing": 0,
+                  "alignment": "left",
+                  "margin": {
+                    "left": 0,
+                    "right": 0,
+                    "top": 0,
+                    "bottom": 0
+                  }
+                },
+                "h5": {
+                  "font_family": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+                  "font_size": 13,
+                  "font_weight": 700,
+                  "text_color": "#000000",
+                  "font_style": null,
+                  "text_decoration": null,
+                  "line_spacing": 1,
+                  "character_spacing": 0,
+                  "alignment": "left",
+                  "margin": {
+                    "left": 0,
+                    "right": 0,
+                    "top": 0,
+                    "bottom": 0
+                  }
+                },
+                "h6": {
+                  "font_family": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+                  "font_size": 11,
+                  "font_weight": 700,
+                  "text_color": "#000000",
+                  "font_style": null,
+                  "text_decoration": null,
+                  "line_spacing": 1,
+                  "character_spacing": 0,
+                  "alignment": "left",
+                  "margin": {
+                    "left": 0,
+                    "right": 0,
+                    "top": 0,
+                    "bottom": 0
+                  }
+                }
+              },
+              "mobile_overlay": {
+                "color": "rgba(20,20,20,0.5)",
+                "enabled": false
+              },
+              "banner_styles": null,
+              "custom_css": {
+                "enabled": false,
+                "css": ""
+              }
+            },
+            "properties": {
+              "side_image_settings": null,
+              "click_outside_to_close": [
+                "mobile",
+                "desktop"
+              ],
+              "rule_based_trigger_evaluation": "any",
+              "record_utm_params_on_submit": false,
+              "show_close_button": true,
+              "accessible_name": null
+            },
+            "type": "popup",
+            "location": null,
+            "status": "live",
+            "ab_test": false,
+            "specialties": [],
+            "channel": "WEB",
+            "message_priority": 50
+          },
+          {
+            "id": 29241340,
+            "steps": [
+              {
+                "id": "01M5Y8JM129B1G9ZY1P3AMCY74",
+                "columns": [
+                  {
+                    "id": "01M5Y8JM17YNK9SZ4JG2MBPF56",
+                    "rows": [
+                      {
+                        "id": "01M5Y8JM1C5G2HFN9514RATJZ6",
+                        "blocks": [
+                          {
+                            "id": "01M5Y8JM1ESCYF8QWVJB2HXGQJ",
+                            "type": "custom_html",
+                            "styles": {},
+                            "properties": {
+                              "display_device": [
+                                "desktop",
+                                "mobile"
+                              ],
+                              "classname": null,
+                              "block_animation": null,
+                              "content": "<div style='height:4px;background:linear-gradient(90deg,#f47c20,#f9a825);margin:0 -36px;'></div>"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "01M5Y8JM1N404FVWT1255FTM5H",
+                        "blocks": [
+                          {
+                            "id": "01M5Y8JM31BQ73NHT7758M4Y4H",
+                            "type": "image",
+                            "styles": {
+                              "horizontal_alignment": "center",
+                              "width": 180,
+                              "padding": {
+                                "left": 0,
+                                "right": 0,
+                                "top": 20,
+                                "bottom": 14
+                              },
+                              "background_color": null,
+                              "drop_shadow": {
+                                "enabled": false,
+                                "color": "#000000",
+                                "blur": 15,
+                                "x_offset": 0,
+                                "y_offset": 0
+                              }
+                            },
+                            "properties": {
+                              "display_device": [
+                                "desktop",
+                                "mobile"
+                              ],
+                              "classname": null,
+                              "block_animation": null,
+                              "image": {
+                                "src": "https://cdn.klaviyomail.com/company/XAUdQX/images/588d1f23-0303-4385-b5d2-189b3cda1f70.png",
+                                "alt_text": "Retail Display Direct",
+                                "original_image_url": null,
+                                "id": 268848323,
+                                "asset_id": 268848323
+                              },
+                              "additional_fields": null
+                            },
+                            "action": null
+                          }
+                        ]
+                      },
+                      {
+                        "id": "01M5Y8JM380G1W5TMG4ZV8T42T",
+                        "blocks": [
+                          {
+                            "id": "01M5Y8JM3BHRZM32V9RBTBAVKK",
+                            "type": "html_text",
+                            "styles": {
+                              "padding": {
+                                "left": 0,
+                                "right": 0,
+                                "top": 10,
+                                "bottom": 0
+                              },
+                              "background_color": null
+                            },
+                            "properties": {
+                              "display_device": [
+                                "desktop",
+                                "mobile"
+                              ],
+                              "classname": null,
+                              "block_animation": null,
+                              "content": "<p style='font-family:Arial,Helvetica,sans-serif;font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:#f47c20;text-align:center;margin:0 0 14px;'>Exclusive Welcome Offer</p><h2 style='font-family:Arial,Helvetica,sans-serif;font-size:30px;font-weight:800;color:#24272a;text-align:center;line-height:1.15;margin:0 0 12px;'>Enjoy 10% Off<br>Your First Order</h2><p style='font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#65686a;text-align:center;line-height:1.55;margin:0;'>Sign up for exclusive offers, product updates and display solutions.</p>"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "01M5Y8JM3HB645ZNKPQ3M0Z7KC",
+                        "blocks": [
+                          {
+                            "id": "01M5Y8JM3MQV6SKA1868YDM3DY",
+                            "type": "email",
+                            "styles": {
+                              "padding": {
+                                "left": 0,
+                                "right": 0,
+                                "top": 16,
+                                "bottom": 0
+                              },
+                              "background_color": null,
+                              "input_styles": {
+                                "enabled": true,
+                                "input_text_styles": {
+                                  "font_family": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+                                  "font_size": 15,
+                                  "font_weight": null,
+                                  "character_spacing": null,
+                                  "text_color": "#24272a"
+                                },
+                                "label_text_styles": null,
+                                "placeholder_text_styles": {
+                                  "font_family": null,
+                                  "font_size": null,
+                                  "font_weight": null,
+                                  "character_spacing": null,
+                                  "text_color": "#999999"
+                                },
+                                "background_color": "#ffffff",
+                                "border_color": "#e5e5e5",
+                                "border_focus_color": "#f47c20",
+                                "focus_outline_color": "#f47c20",
+                                "corner_radius": 6,
+                                "field_height": 50
+                              }
+                            },
+                            "properties": {
+                              "display_device": [
+                                "desktop",
+                                "mobile"
+                              ],
+                              "classname": null,
+                              "block_animation": null,
+                              "label": null,
+                              "show_label": false,
+                              "placeholder": "Enter your email address",
+                              "required": true,
+                              "error_messages": null,
+                              "property_name": "$email"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "01M5Y8JM3VJDCD8QWWTQ3WFEWX",
+                        "blocks": [
+                          {
+                            "id": "01M5Y8JM3Y2FFWMG5H025CCVCT",
+                            "type": "button",
+                            "styles": {
+                              "padding": {
+                                "left": 0,
+                                "right": 0,
+                                "top": 12,
+                                "bottom": 0
+                              },
+                              "background_color": null,
+                              "width": "fill",
+                              "inner_padding": null,
+                              "height": 50,
+                              "alignment": "center",
+                              "hover_background_color": null,
+                              "hover_text_color": null,
+                              "border_styles": {
+                                "radius": 6,
+                                "color": "#f47c20",
+                                "style": null,
+                                "thickness": 0
+                              },
+                              "text_styles": {
+                                "font_family": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+                                "font_size": 16,
+                                "font_weight": 700,
+                                "text_color": "#ffffff",
+                                "character_spacing": 0,
+                                "font_style": null,
+                                "text_decoration": null
+                              },
+                              "color": "#f47c20",
+                              "drop_shadow": {
+                                "enabled": false,
+                                "color": "#000000",
+                                "blur": 15,
+                                "x_offset": 0,
+                                "y_offset": 0
+                              }
+                            },
+                            "properties": {
+                              "display_device": [
+                                "desktop",
+                                "mobile"
+                              ],
+                              "classname": null,
+                              "block_animation": null,
+                              "label": "Claim My 10% Off",
+                              "additional_fields": []
+                            },
+                            "action": {
+                              "id": "01M5Y8JM441PHRA1KSD2ZJSGQ9",
+                              "submit": true,
+                              "type": "next_step",
+                              "properties": {
+                                "list_id": "SgePwp"
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "01M5Y8JM4GN78JMZK3JSX39VK2",
+                        "blocks": [
+                          {
+                            "id": "01M5Y8JM4J04G2QQYXA9KZYHFJ",
+                            "type": "html_text",
+                            "styles": {
+                              "padding": {
+                                "left": 0,
+                                "right": 0,
+                                "top": 16,
+                                "bottom": 0
+                              },
+                              "background_color": null
+                            },
+                            "properties": {
+                              "display_device": [
+                                "desktop",
+                                "mobile"
+                              ],
+                              "classname": null,
+                              "block_animation": null,
+                              "content": "<p style='font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#999999;text-align:center;line-height:1.55;margin:0;'>By subscribing you agree to receive marketing emails from Retail Display Direct. <a href='https://www.retaildisplaydirect.com.au/privacy-policy/' style='color:#777777;text-decoration:underline;'>Privacy Policy</a></p>"
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "styles": null
+                  }
+                ],
+                "name": "Main",
+                "steps": null
+              },
+              {
+                "id": "01M5Y8JM0BKWX2V82VJH1RB35Z",
+                "columns": [
+                  {
+                    "id": "01M5Y8JM0GHJYMFFN0P79174MD",
+                    "rows": [
+                      {
+                        "id": "01M5Y8JM0N4SR7D2XXGATN51DS",
+                        "blocks": [
+                          {
+                            "id": "01M5Y8JM0R49BFE8W8Z9D3JQGP",
+                            "type": "html_text",
+                            "styles": {
+                              "padding": {
+                                "left": 6,
+                                "right": 6,
+                                "top": 10,
+                                "bottom": 10
+                              },
+                              "background_color": null
+                            },
+                            "properties": {
+                              "display_device": [
+                                "desktop",
+                                "mobile"
+                              ],
+                              "classname": null,
+                              "block_animation": null,
+                              "content": "<h2 style='font-family:Arial,Helvetica,sans-serif;font-size:24px;font-weight:800;color:#24272a;text-align:center;margin:0 0 10px;'>Welcome! Here's Your 10% Off</h2><p style='font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#65686a;text-align:center;line-height:1.55;margin:0 0 18px;'>Use the code below at checkout to enjoy 10% off your first order.</p><div style='border:2px dashed #f47c20;border-radius:6px;padding:14px 20px;text-align:center;margin:0 auto 14px;max-width:260px;background:#fff8f0;'><span style='font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#65686a;display:block;margin-bottom:6px;'>Your Discount Code</span><span style='font-family:Arial,Helvetica,sans-serif;font-size:26px;font-weight:800;letter-spacing:3px;color:#f47c20;'>RDDWELCOME10</span></div><p style='font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#999999;text-align:center;line-height:1.5;margin:0;'>Check your inbox — your welcome email also contains this code.</p>"
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "styles": null
+                  }
+                ],
+                "name": "Thank You",
+                "steps": null
+              }
+            ],
+            "triggers": [
+              {
+                "id": "01M5Y8JM56YY72G6JZEX0PHGT5",
+                "properties": {},
+                "type": "unidentified_profiles"
+              },
+              {
+                "id": "01M5Y8JM5EHPW4VZ8HW5GYMFVP",
+                "type": "delay",
+                "properties": {
+                  "seconds": 5
+                }
+              }
+            ],
+            "teasers": [],
+            "dynamic_button": null,
+            "name": "RDD Welcome 10% Popup v4.2",
+            "styles": {
+              "wrap_content": false,
+              "border_styles": {
+                "radius": 10,
+                "color": "#000000",
+                "style": null,
+                "thickness": 0
+              },
+              "close_button": {
+                "background_color": "rgba(180, 187, 195, 0.50)",
+                "outline_color": "#FFFFFF",
+                "color": "#FFFFFF",
+                "stroke": 2,
+                "size": 20,
+                "margin": {
+                  "left": 8,
+                  "right": 8,
+                  "top": 8,
+                  "bottom": 8
+                }
+              },
+              "margin": {
+                "left": 0,
+                "right": 0,
+                "top": 0,
+                "bottom": 0
+              },
+              "padding": {
+                "left": 36,
+                "right": 36,
+                "top": 0,
+                "bottom": 36
+              },
+              "minimum_height": 250,
+              "width": "medium",
+              "custom_width": null,
+              "background_image": null,
+              "background_color": "#ffffff",
+              "input_styles": {
+                "text_styles": {
+                  "font_family": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+                  "font_size": 15,
+                  "font_weight": 400,
+                  "text_color": "#000000",
+                  "character_spacing": 0,
+                  "font_style": null,
+                  "text_decoration": null
+                },
+                "label_color": "#24272a",
+                "text_color": "#24272a",
+                "placeholder_color": "#999999",
+                "background_color": "#FFFFFF",
+                "border_color": "#e5e5e5",
+                "border_focus_color": "#f47c20",
+                "focus_outline_color": "#f47c20",
+                "corner_radius": 6,
+                "field_height": 50
+              },
+              "drop_shadow": {
+                "enabled": true,
+                "blur": 30,
+                "color": "rgba(0,0,0,0.25)"
+              },
+              "overlay_color": "rgba(20,20,20,0.55)",
+              "rich_text_styles": {
+                "body": {
+                  "font_family": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+                  "font_size": 15,
+                  "font_weight": 400,
+                  "text_color": "#65686a",
+                  "font_style": null,
+                  "text_decoration": null,
+                  "line_spacing": 1.55,
+                  "character_spacing": 0,
+                  "alignment": "center",
+                  "margin": {
+                    "left": 0,
+                    "right": 0,
+                    "top": 0,
+                    "bottom": 0
+                  }
+                },
+                "link": {
+                  "color": "#777777",
+                  "decoration": "underline"
+                },
+                "h1": {
+                  "font_family": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+                  "font_size": 30,
+                  "font_weight": 800,
+                  "text_color": "#24272a",
+                  "font_style": null,
+                  "text_decoration": null,
+                  "line_spacing": 1.15,
+                  "character_spacing": 0,
+                  "alignment": "center",
+                  "margin": {
+                    "left": 0,
+                    "right": 0,
+                    "top": 0,
+                    "bottom": 0
+                  }
+                },
+                "h2": {
+                  "font_family": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+                  "font_size": 30,
+                  "font_weight": 800,
+                  "text_color": "#24272a",
+                  "font_style": null,
+                  "text_decoration": null,
+                  "line_spacing": 1.15,
+                  "character_spacing": 0,
+                  "alignment": "center",
+                  "margin": {
+                    "left": 0,
+                    "right": 0,
+                    "top": 0,
+                    "bottom": 0
+                  }
+                },
+                "h3": {
+                  "font_family": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+                  "font_size": 28,
+                  "font_weight": 700,
+                  "text_color": "#000000",
+                  "font_style": null,
+                  "text_decoration": null,
+                  "line_spacing": 1,
+                  "character_spacing": 0,
+                  "alignment": "left",
+                  "margin": {
+                    "left": 0,
+                    "right": 0,
+                    "top": 0,
+                    "bottom": 0
+                  }
+                },
+                "h4": {
+                  "font_family": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+                  "font_size": 20,
+                  "font_weight": 700,
+                  "text_color": "#000000",
+                  "font_style": null,
+                  "text_decoration": null,
+                  "line_spacing": 1,
+                  "character_spacing": 0,
+                  "alignment": "left",
+                  "margin": {
+                    "left": 0,
+                    "right": 0,
+                    "top": 0,
+                    "bottom": 0
+                  }
+                },
+                "h5": {
+                  "font_family": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+                  "font_size": 13,
+                  "font_weight": 700,
+                  "text_color": "#000000",
+                  "font_style": null,
+                  "text_decoration": null,
+                  "line_spacing": 1,
+                  "character_spacing": 0,
+                  "alignment": "left",
+                  "margin": {
+                    "left": 0,
+                    "right": 0,
+                    "top": 0,
+                    "bottom": 0
+                  }
+                },
+                "h6": {
+                  "font_family": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+                  "font_size": 11,
+                  "font_weight": 700,
+                  "text_color": "#000000",
+                  "font_style": null,
+                  "text_decoration": null,
+                  "line_spacing": 1,
+                  "character_spacing": 0,
+                  "alignment": "left",
+                  "margin": {
+                    "left": 0,
+                    "right": 0,
+                    "top": 0,
+                    "bottom": 0
+                  }
+                }
+              },
+              "mobile_overlay": {
+                "color": "rgba(20,20,20,0.5)",
+                "enabled": false
+              },
+              "banner_styles": null,
+              "custom_css": {
+                "enabled": false,
+                "css": ""
+              }
+            },
+            "properties": {
+              "side_image_settings": null,
+              "click_outside_to_close": [
+                "mobile",
+                "desktop"
+              ],
+              "rule_based_trigger_evaluation": "any",
+              "record_utm_params_on_submit": false,
+              "show_close_button": true,
+              "accessible_name": null
+            },
+            "type": "popup",
+            "location": null,
+            "status": "draft",
+            "ab_test": false,
+            "specialties": [],
+            "channel": "WEB",
+            "message_priority": 50
+          }
+        ]
+      }
+    },
+    "links": {
+      "self": "https://a.klaviyo.com/api/forms/UK3NkL/"
+    }
+  },
+  "links": {
+    "self": "https://a.klaviyo.com/api/forms/UK3NkL?fields[form]=id,name,status,ab_test,definition"
+  }
+}

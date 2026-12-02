@@ -1,0 +1,168 @@
+script sha256 verified: ed13bb5e29d1787937f6614df2ebe452fc9703957bb5563410835501302981d7
+
+
+--- A. integrity & isolation
+PASS  A1 script SHA-256 equals the approved value  [ed13bb5e29d17879…]
+PASS  A2 loading the script makes no http or fs call
+PASS  A3 main() did not auto-run in the sandbox (entrypoint guard)
+
+--- B. nine-leaf exact diff + before/after values
+PASS  B1 source definition not mutated by the builder
+PASS  B2 allowlist == the 9 pinned literal paths
+PASS  B3 actual changed leaves == allowlist exactly (9, no extra, none missing)
+PASS  B4 CTA fill #be5800
+PASS  B5 CTA text #ffffff
+PASS  B6 CTA hover bg #a64c08 / hover text #ffffff
+PASS  B7 CTA border: color #f47c20, style null, thickness 0
+PASS  B8 CTA unrelated props unchanged (radius, height, width, font, shadow, padding)
+PASS  B9 CTA action/label/list unchanged
+PASS  B10 eyebrow colour #ba5100 (and #bd5600 gone)
+PASS  B11 eyebrow == pinned after-string
+PASS  B12 coupon == pinned after-string
+PASS  B13 Live version byte-identical in payload
+PASS  B14 privacy block byte-identical
+PASS  B15 triggers / list / ids / name / version order preserved
+PASS  B16 coupon block padding 8/8/10/10 preserved
+PASS  B17 other Draft styles (close_button, padding, link colour) preserved
+PASS  B18 unrelated extra property preserved and diff stays 9 leaves
+PASS  B19 applying again to the already-changed Draft is refused (pre-image gate)  [STOP: Eyebrow content is not exactly the pinned pre-image (Draft changed since review)]
+
+--- C. coupon CSS: weight 700, #ba5100, responsive CSS preserved
+PASS  C1 same number of styled elements  [6]
+PASS  C2 declaration-level diff is exactly weight 800->700 and colour #b55409->#ba5100  [color:#b55409 -> color:#ba5100 | font-weight:800 -> font-weight:700]
+PASS  C3 declaration counts unchanged per element
+PASS  C4 code span: font-weight 700, colour #ba5100
+PASS  C5 22px cap + fallback order preserved
+PASS  C6 letter-spacing clamp + fallback preserved
+PASS  C7 inline-block / max-width:100% / nowrap preserved
+PASS  C8 dashed #f47c20 border, cream #fff8f0, 12px padding, border-box, max-width 260, auto margin, centred
+PASS  C9 exactly one RDDWELCOME10
+
+--- D. WCAG contrast calculations and gates
+PASS  D1 sanity: black on white = 21
+PASS  D2 sanity: identical colours = 1
+PASS  D3 sanity: #777777 on white = 4.48 (known sub-AA)
+PASS  D4 verifyContrast returns 9 gates, all >= their minimum
+PASS  D5 CTA white on #be5800 = 4.58 (>=4.5)  [raw 4.58]
+PASS  D6 hover white on #a64c08 = 5.74  [raw 5.74]
+PASS  D7 eyebrow #ba5100 on white = 4.92  [raw 4.924]
+PASS  D8 coupon #ba5100 on #fff8f0 = 4.67  [raw 4.675]
+PASS  D9 gate refuses the original white on #f47c20 (2.71)  [STOP: orig CTA is 2.709:1, below 4.5:1]
+PASS  D10 gate refuses #bd5600 on #fff8f0 (the v5 eyebrow colour on the coupon box, 4.44)  [STOP: v5 eyebrow on coupon is 4.436:1, below 4.5:1]
+
+--- E. negative: ids, triggers, coupon, structure, form identity
+PASS  E1 Draft version id mismatch  [STOP: Expected Draft 29241340, found 1111]
+PASS  E2 Live version id mismatch  [STOP: Expected Live 29272589, found 2222]
+PASS  E3 two Draft versions  [STOP: Expected exactly one Live and one Draft; found 1/2]
+PASS  E4 no Draft version  [STOP: Expected exactly one Live and one Draft; found 1/0]
+PASS  E5 extra top-level definition key  [STOP: Definition has unexpected top-level keys: ["versions","extra"]]
+PASS  E6 trigger delay changed 5 -> 6  [STOP: Draft triggers mismatch: [{"id":"01M5Y8JM56YY72G6JZEX0PHGT5","properties":{},"type":]
+PASS  E7 trigger removed  [STOP: Draft triggers mismatch: [{"id":"01M5Y8JM56YY72G6JZEX0PHGT5","properties":{},"type":]
+PASS  E8 trigger added  [STOP: Draft triggers mismatch: [{"id":"01M5Y8JM56YY72G6JZEX0PHGT5","properties":{},"type":]
+PASS  E9 trigger type changed  [STOP: Draft triggers mismatch: [{"id":"01M5Y8JM56YY72G6JZEX0PHGT5","properties":{},"type":]
+PASS  E10 list routing changed (SgePwp -> other)  [STOP: Draft list routing is not exactly SgePwp]
+PASS  E11 coupon code text altered (RDDWELCOME10 -> RDDWELCOME11)  [STOP: Expected exactly one RDDWELCOME10]
+PASS  E12 coupon CSS altered (nowrap removed)  [STOP: Coupon content is not exactly the pinned pre-image (Draft changed since review)]
+PASS  E13 coupon weight already 700 (partially applied by someone)  [STOP: Coupon content is not exactly the pinned pre-image (Draft changed since review)]
+PASS  E14 coupon fine-print colour altered  [STOP: Coupon content is not exactly the pinned pre-image (Draft changed since review)]
+PASS  E15 coupon block padding changed  [STOP: Coupon block padding is not 8/8/10/10]
+PASS  E16 eyebrow already changed  [STOP: Eyebrow content is not exactly the pinned pre-image (Draft changed since review)]
+PASS  E17 CTA colour not the pinned pre-image  [STOP: CTA styles are not the pinned pre-image: {"color":"#be5800","textColor":"#181818","h]
+PASS  E18 CTA border thickness unexpected (2)  [STOP: CTA styles are not the pinned pre-image: {"color":"#f47c20","textColor":"#181818","h]
+PASS  E19 CTA label changed  [STOP: CTA identity/label mismatch]
+PASS  E20 CTA no longer submits  [STOP: CTA submit/action/list configuration mismatch]
+PASS  E21 extra block added to Main step  [STOP: Draft block inventory mismatch: [{"step":"Main","stepId":"01M5Y8JM129B1G9ZY1P3AMCY74]
+PASS  E22 extra step added  [STOP: Draft step inventory mismatch: [{"id":"01M5Y8JM129B1G9ZY1P3AMCY74","name":"Main"},{"]
+PASS  E23 step renamed  [STOP: Draft step inventory mismatch: [{"id":"01M5Y8JM129B1G9ZY1P3AMCY74","name":"Main"},{"]
+PASS  E24 Draft name changed  [STOP: Draft name is not exactly RDD Welcome 10% Popup v4.2]
+PASS  E25 Draft A/B flag true  [STOP: Draft A/B test flag is not false]
+PASS  E26 rich-text link colour changed  [STOP: Protected rich-text link colour #595959 was not found]
+PASS  E27 privacy block missing "Privacy Policy"  [STOP: Privacy block content is missing or unexpected]
+PASS  E28 privacy block type changed  [STOP: Draft block inventory mismatch: [{"step":"Main","stepId":"01M5Y8JM129B1G9ZY1P3AMCY74]
+
+--- F. Live-version protection
+PASS  F1 real hard pin rejects any Live whose SHA differs  [STOP: Live version SHA-256 differs from the hard-pinned recorded value; Live has changed]
+PASS  F2 pin rejects a one-field Live edit  [STOP: Live version SHA-256 differs from the hard-pinned recorded value; Live has changed]
+PASS  F3 pin rejects a Live trigger edit  [STOP: Live version SHA-256 differs from the hard-pinned recorded value; Live has changed]
+PASS  F4 real Live pin literal in the script equals the recorded 28 Oct value
+PASS  F5 builder returns Live untouched in the outgoing payload
+
+--- G. approval gate, argument validation, request allowlist
+PASS  G1 no flags (default dry-run) accepted
+PASS  G2 explicit --dry-run accepted
+PASS  G3 full apply argument set accepted by the validator
+PASS  G4 --apply-draft alone refused  [STOP: Apply mode requires --approval=UK3NkL:29241340:cta-be5800-v6]
+PASS  G5 --apply-draft with wrong approval refused  [STOP: Apply mode requires --approval=UK3NkL:29241340:cta-be5800-v6]
+PASS  G6 v5 token cannot be reused  [STOP: Apply mode requires --approval=UK3NkL:29241340:cta-be5800-v6]
+PASS  G7 approval token in dry-run mode refused  [STOP: An approval token is not accepted in dry-run mode]
+PASS  G8 --apply-draft + --dry-run mutually exclusive  [STOP: --apply-draft and --dry-run are mutually exclusive]
+PASS  G9 apply without --expect-draft-sha256 refused  [STOP: Apply mode requires --expect-draft-sha256=<value printed by the reviewed dry-run>]
+PASS  G9 apply without --expect-privacy-sha256 refused  [STOP: Apply mode requires --expect-privacy-sha256=<value printed by the reviewed dry-run>]
+PASS  G9 apply without --expect-live-sha256 refused  [STOP: Apply mode requires --expect-live-sha256=<value printed by the reviewed dry-run>]
+PASS  G9 apply without --expect-draft-updated-at refused  [STOP: Apply mode requires --expect-draft-updated-at=<value printed by the reviewed dry-run]
+PASS  G10 malformed SHA-256 refused  [STOP: --expect-draft-sha256 must be a 64-character lowercase hex SHA-256]
+PASS  G11 unknown argument refused  [STOP: Unknown command-line arguments: ["--force"]]
+PASS  G12 --publish refused as unknown  [STOP: Unknown command-line arguments: ["--publish"]]
+PASS  G13 PATCH in dry-run mode refused before any request  [STOP: PATCH requested in dry-run mode]
+PASS  G14 non-allowlisted GET refused  [STOP: GET forms/OTHER?fields[form]=id is not allowlisted]
+PASS  G15 GET form with broader fields refused  [STOP: GET forms/UK3NkL?fields[form]=id,definition,extra is not allowlisted]
+PASS  G16 POST refused  [STOP: POST forms/UK3NkL is not allowlisted]
+PASS  G16 PUT refused  [STOP: PUT forms/UK3NkL is not allowlisted]
+PASS  G16 DELETE refused  [STOP: DELETE forms/UK3NkL is not allowlisted]
+PASS  G17 form-actions/publish path refused  [STOP: POST form-actions/publish is not allowlisted]
+PASS  G18 PATCH to a different form refused  [STOP: PATCH forms/OTHER is not allowlisted]
+PASS  G19 PATCH with --apply-draft but no approval refused at the transport layer  [STOP: PATCH requested without the exact scoped approval token]
+PASS  G20 zero requests reached the fake network for all refused calls
+
+--- H. end-to-end flows against a synthetic in-memory Klaviyo
+PASS  H1 dry-run: 0 PATCH, 2 GETs, server state unchanged  [GET /api/forms/UK3NkL?fields[form]=id,name,status,ab_test,created_at,updated_at,definition ; GET /api/form-ver]
+PASS  H2 dry-run: prints fingerprints, 9-leaf list, "no Klaviyo write"
+PASS  H3 dry-run: in-memory backup created via exclusive create, none on real disk
+PASS  H4 dry-run prints contrast results
+PASS  H5 dry-run request audit  [2 request(s), all allowlisted]
+PASS  H6 dry-run: key only in Authorization header, never printed
+PASS  H7 request timeout configured (30s)
+PASS  H8 apply: exactly 1 PATCH, 5 GETs (2 reads, recheck, post-write)  [GET,GET:ver,GET,GET:ver,PATCH,GET]
+PASS  H9 apply: PATCH body targets form UK3NkL with both versions, Live unchanged
+PASS  H10 apply: stored Draft differs from original in exactly 9 leaves
+PASS  H11 apply: success banner, nothing published
+PASS  H12 apply: pre-PATCH backup written (exclusive) before the PATCH
+PASS  H13 apply: server Live untouched, privacy block untouched
+PASS  H14 apply request audit (only 2 GET shapes + 1 PATCH, host a.klaviyo.com)  [6 request(s), all allowlisted]
+PASS  H15 apply: key not printed
+PASS  H16 no publish/unpublish/duplicate/delete call possible: methods used
+PASS  H17 drift: Draft sha differs from reviewed (unrelated colour edited in editor)  [STOP: --expect-draft-sha256 mismatch: reviewed cc8c8b53879fc049d155219bf1b6a04ea309b95b9b8]
+PASS  H17 drift: Draft sha differs from reviewed (unrelated colour edited in editor) -> zero PATCH sent  [2 request(s)]
+PASS  H18 drift: privacy block edited since review  [STOP: --expect-draft-sha256 mismatch: reviewed cc8c8b53879fc049d155219bf1b6a04ea309b95b9b8]
+PASS  H18 drift: privacy block edited since review -> zero PATCH sent  [2 request(s)]
+PASS  H19 drift: privacy hash flag wrong  [STOP: --expect-privacy-sha256 mismatch: reviewed 00000000000000000000000000000000000000000]
+PASS  H19 drift: privacy hash flag wrong -> zero PATCH sent  [2 request(s)]
+PASS  H20 drift: Draft updated_at differs from reviewed  [STOP: --expect-draft-updated-at mismatch: reviewed 2026-10-29T00:00:00+00:00, found 2026-1]
+PASS  H20 drift: Draft updated_at differs from reviewed -> zero PATCH sent  [2 request(s)]
+PASS  H21 Live fingerprint flag wrong  [STOP: --expect-live-sha256 mismatch: reviewed 11111111111111111111111111111111111111111111]
+PASS  H21 Live fingerprint flag wrong -> zero PATCH sent  [2 request(s)]
+PASS  H22 concurrent edit between initial read and pre-PATCH re-read (Draft changed)  [STOP: Draft/Live changed between the initial read and the pre-PATCH re-read; nothing was w]
+PASS  H22 concurrent edit between initial read and pre-PATCH re-read (Draft changed) -> zero PATCH sent  [4 request(s)]
+PASS  H23 concurrent save between reads (only version updated_at moved)  [STOP: Draft/Live changed between the initial read and the pre-PATCH re-read; nothing was w]
+PASS  H23 concurrent save between reads (only version updated_at moved) -> zero PATCH sent  [4 request(s)]
+PASS  H24 Live changed between reads  [STOP: Live version SHA-256 differs from the hard-pinned recorded value; Live has changed]
+PASS  H24 Live changed between reads -> zero PATCH sent  [4 request(s)]
+PASS  H25 triggers changed server-side before apply  [STOP: Draft triggers mismatch: [{"id":"01M5Y8JM56YY72G6JZEX0PHGT5","properties":{},"type":]
+PASS  H25 triggers changed server-side before apply -> zero PATCH sent  [2 request(s)]
+PASS  H26 PATCH HTTP 500 stops  [STOP: Draft PATCH failed with HTTP 500: {"errors":["synthetic failure"]}]
+PASS  H27 PATCH 500: exactly one attempt, no retry, no fallback endpoint, no post-GET
+PASS  H28 server re-normalises Draft after write -> verification fails loudly  [STOP: PATCH WAS SENT but stored Draft differs from the reviewed Draft; inspect Klaviyo man]
+PASS  H29 Live changed by the write -> verification fails loudly  [STOP: PATCH WAS SENT and Live now differs; inspect Klaviyo manually]
+PASS  H30 dry-run with an approval token stops before any request  [STOP: An approval token is not accepted in dry-run mode]
+PASS  H31 ...and zero requests were made
+PASS  H32 dry-run against synthetic Live with the REAL pin stops (Live protection in the main flow)  [STOP: Live version SHA-256 differs from the hard-pinned recorded value; Live has changed]
+PASS  H33 ...with zero PATCH
+PASS  H34 form overall status not live -> stop  [STOP: Expected overall status live, got draft]
+PASS  H35 form A/B test enabled -> stop  [STOP: A/B-tested forms are outside this script]
+PASS  H36 form name mismatch -> stop  [STOP: Expected form name RDD Welcome 10% Popup v4.2]
+PASS  H37 form-version is not a draft -> stop  [STOP: Form version is not a draft]
+PASS  H38 form-version GET HTTP 403 -> stop (no write path reached)  [STOP: Form-version GET failed with HTTP 403]
+PASS  H39 ...with zero PATCH
+
+TOTAL 147  PASS 147  FAIL 0
+script sha256 after tests: ed13bb5e29d1787937f6614df2ebe452fc9703957bb5563410835501302981d7 (unchanged)

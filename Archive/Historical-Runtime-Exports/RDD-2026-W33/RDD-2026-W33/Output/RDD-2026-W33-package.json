@@ -1,0 +1,31 @@
+{
+  "campaignId": "RDD-2026-W33",
+  "brand": "RDD",
+  "type": "weekly",
+  "generatedAt": "2026-08-10T01:44:51.036Z",
+  "runId": "RDD-weekly-20260810-014451",
+  "subject": "This week at Retail Display Direct: Snap Frames & more",
+  "previewText": "16 featured products, in stock now and ready to ship Australia-wide.",
+  "productCount": 16,
+  "render": {
+    "productsRendered": 16,
+    "rows": 8,
+    "groups": 1,
+    "trimmedFrom": 16
+  },
+  "qa": {
+    "pass": 12,
+    "blocker": 0,
+    "warn": 0
+  },
+  "writeMode": "sandbox",
+  "sendStatus": "NOT_APPROVED_TO_SEND",
+  "_note": "Presence in Output/ is preview only. Approval-to-send is tracked in Brief/ + Review/ and gated by CLAUDE.md §8.1. Klaviyo/send are out of MVP scope.",
+  "files": {
+    "html": "runtime\\exports\\RDD-2026-W33\\Output\\RDD-2026-W33.html",
+    "draft": "runtime\\exports\\RDD-2026-W33\\Draft\\RDD-2026-W33-draft-v2.html",
+    "products_json": "runtime\\exports\\RDD-2026-W33\\Output\\RDD-2026-W33-products.json",
+    "products_csv": "runtime\\exports\\RDD-2026-W33\\Output\\RDD-2026-W33-products.csv",
+    "qa_report": "runtime\\exports\\RDD-2026-W33\\Output\\RDD-2026-W33-qa-report.md"
+  }
+}

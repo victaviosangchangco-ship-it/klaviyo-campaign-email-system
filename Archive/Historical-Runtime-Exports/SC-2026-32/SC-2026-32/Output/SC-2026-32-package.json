@@ -1,0 +1,31 @@
+{
+  "campaignId": "SC-2026-32",
+  "brand": "SC",
+  "type": "weekly",
+  "generatedAt": "2026-08-10T01:41:10.011Z",
+  "runId": "diag",
+  "subject": "Safer, Easier Bathing at Home",
+  "previewText": "Bath Aids. Explore 16 Bath Aids picks, in stock now and ready to ship Australia-wide.",
+  "productCount": 16,
+  "render": {
+    "productsRendered": 16,
+    "rows": 8,
+    "groups": 1,
+    "trimmedFrom": 16
+  },
+  "qa": {
+    "pass": 12,
+    "blocker": 0,
+    "warn": 0
+  },
+  "writeMode": "sandbox",
+  "sendStatus": "NOT_APPROVED_TO_SEND",
+  "_note": "Presence in Output/ is preview only. Approval-to-send is tracked in Brief/ + Review/ and gated by CLAUDE.md §8.1. Klaviyo/send are out of MVP scope.",
+  "files": {
+    "html": "runtime\\exports\\SC-2026-32\\Output\\SC-2026-32.html",
+    "draft": "runtime\\exports\\SC-2026-32\\Draft\\SC-2026-32-draft-v1.html",
+    "products_json": "runtime\\exports\\SC-2026-32\\Output\\SC-2026-32-products.json",
+    "products_csv": "runtime\\exports\\SC-2026-32\\Output\\SC-2026-32-products.csv",
+    "qa_report": "runtime\\exports\\SC-2026-32\\Output\\SC-2026-32-qa-report.md"
+  }
+}

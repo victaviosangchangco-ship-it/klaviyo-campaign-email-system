@@ -1,0 +1,2846 @@
+{
+  "checkedAt": "2026-11-08T10:58:42.691Z",
+  "campaigns": [
+    {
+      "brand": "RDD",
+      "file": "Brands/RDD/Campaigns/Weekly/Draft/RDD-2026-46-draft-v6.html",
+      "bytes": 90221,
+      "findings": [
+        {
+          "severity": "pass",
+          "rule": "unresolved-tokens",
+          "message": "No unresolved tokens.",
+          "ref": "render/§5"
+        },
+        {
+          "severity": "pass",
+          "rule": "anchor-balance",
+          "message": "Anchors balanced (98).",
+          "ref": "§6.23"
+        },
+        {
+          "severity": "pass",
+          "rule": "table-in-anchor",
+          "message": "No <table> inside an <a>.",
+          "ref": "§6.6"
+        },
+        {
+          "severity": "pass",
+          "rule": "nested-anchors",
+          "message": "No nested anchors.",
+          "ref": "§8.2"
+        },
+        {
+          "severity": "pass",
+          "rule": "empty-anchors",
+          "message": "No empty anchors.",
+          "ref": "§8.2"
+        },
+        {
+          "severity": "pass",
+          "rule": "image-anchor-display-block",
+          "message": "No display:block on image-wrapping anchors.",
+          "ref": "§6.6"
+        },
+        {
+          "severity": "pass",
+          "rule": "bad-hrefs",
+          "message": "All hrefs are real destinations.",
+          "ref": "§6.7"
+        },
+        {
+          "severity": "pass",
+          "rule": "merge-tag-in-attribute",
+          "message": "Footer merge tags use the URL form; no tag leaks in attributes.",
+          "ref": "§6.23"
+        },
+        {
+          "severity": "pass",
+          "rule": "image-src",
+          "message": "All 49 image src(s) are absolute HTTPS.",
+          "ref": "§8"
+        },
+        {
+          "severity": "pass",
+          "rule": "image-dims",
+          "message": "All images carry width & height attributes.",
+          "ref": "§6.6"
+        },
+        {
+          "severity": "pass",
+          "rule": "gmail-clip",
+          "message": "HTML is 88.1KB (well under 102KB clip).",
+          "ref": "§8.3",
+          "bytes": 90221
+        },
+        {
+          "severity": "pass",
+          "rule": "structure",
+          "message": "Doctype, closing html, and preheader present.",
+          "ref": "CS-08/CS-14"
+        },
+        {
+          "severity": "pass",
+          "rule": "footer-link-contrast",
+          "message": "Footer link colour differs from its background.",
+          "ref": "CLAUDE.md/footer"
+        },
+        {
+          "severity": "pass",
+          "rule": "stray-comment-artifact",
+          "message": "No leaked component doc-comment prose in the body.",
+          "ref": "render/§8.3"
+        }
+      ],
+      "renders": [
+        {
+          "width": 800,
+          "scrollWidth": 800,
+          "broken": [],
+          "cards": [
+            {
+              "id": 1889,
+              "card": {
+                "x": 118,
+                "y": 758.234375,
+                "width": 282,
+                "height": 384
+              },
+              "description": {
+                "x": 124.5,
+                "y": 1032.234375,
+                "width": 269,
+                "height": 36
+              },
+              "descriptionText": "Height adjustable saddle chair, dark grey",
+              "price": {
+                "x": 124.5,
+                "y": 1068.234375,
+                "width": 269,
+                "height": 61.5
+              },
+              "priceText": "AUD $199.00",
+              "text": "\n\n\n\n\nErgoDC Saddle Chair- Dark Grey\n\n\n\n\nHeight adjustable saddle chair, dark grey\n\n\n\nAUD $199.00",
+              "overlap": false
+            },
+            {
+              "id": 1890,
+              "card": {
+                "x": 400,
+                "y": 758.234375,
+                "width": 282,
+                "height": 384
+              },
+              "description": {
+                "x": 406.5,
+                "y": 1032.234375,
+                "width": 269,
+                "height": 36
+              },
+              "descriptionText": "Height adjustable saddle chair, black leather",
+              "price": {
+                "x": 406.5,
+                "y": 1068.234375,
+                "width": 269,
+                "height": 61.5
+              },
+              "priceText": "AUD $249.00",
+              "text": "\n\n\n\n\nErgoDC Saddle Chair- Black Leather\n\n\n\n\nHeight adjustable saddle chair, black leather\n\n\n\nAUD $249.00",
+              "overlap": false
+            },
+            {
+              "id": 1229,
+              "card": {
+                "x": 118,
+                "y": 1282.421875,
+                "width": 282,
+                "height": 384
+              },
+              "description": {
+                "x": 124.5,
+                "y": 1556.421875,
+                "width": 269,
+                "height": 36
+              },
+              "descriptionText": "Black post. Min. 3; 2 ropes with 3 posts.",
+              "price": {
+                "x": 124.5,
+                "y": 1592.421875,
+                "width": 269,
+                "height": 61.5
+              },
+              "priceText": "AUD $60.00 / post",
+              "text": "\n\n\n\n\nRope Queue Barriers Black\n\n\n\n\nBlack post. Min. 3; 2 ropes with 3 posts.\n\n\n\nAUD $60.00 / post",
+              "overlap": false
+            },
+            {
+              "id": 1109,
+              "card": {
+                "x": 400,
+                "y": 1282.421875,
+                "width": 282,
+                "height": 384
+              },
+              "description": {
+                "x": 406.5,
+                "y": 1556.421875,
+                "width": 269,
+                "height": 36
+              },
+              "descriptionText": "Gold post. Min. 3; 2 ropes with 3 posts.",
+              "price": {
+                "x": 406.5,
+                "y": 1592.421875,
+                "width": 269,
+                "height": 61.5
+              },
+              "priceText": "AUD $47.22 / post",
+              "text": "\n\n\n\n\nGold Queue Stand\n\n\n\n\nGold post. Min. 3; 2 ropes with 3 posts.\n\n\n\nAUD $47.22 / post",
+              "overlap": false
+            },
+            {
+              "id": 1093,
+              "card": {
+                "x": 118,
+                "y": 1686.421875,
+                "width": 282,
+                "height": 384
+              },
+              "description": {
+                "x": 124.5,
+                "y": 1960.421875,
+                "width": 269,
+                "height": 36
+              },
+              "descriptionText": "2m belt. Minimum order: 4 posts.",
+              "price": {
+                "x": 124.5,
+                "y": 1996.421875,
+                "width": 269,
+                "height": 61.5
+              },
+              "priceText": "AUD $40.31 / post",
+              "text": "\n\n\n\n\nRetractable Barriers- Stainless Steel Black\n\n\n\n\n2m belt. Minimum order: 4 posts.\n\n\n\nAUD $40.31 / post",
+              "overlap": false
+            },
+            {
+              "id": 1089,
+              "card": {
+                "x": 400,
+                "y": 1686.421875,
+                "width": 282,
+                "height": 384
+              },
+              "description": {
+                "x": 406.5,
+                "y": 1960.421875,
+                "width": 269,
+                "height": 36
+              },
+              "descriptionText": "Black post with red retractable belt",
+              "price": {
+                "x": 406.5,
+                "y": 1996.421875,
+                "width": 269,
+                "height": 61.5
+              },
+              "priceText": "AUD $32.90",
+              "text": "\n\n\n\n\nRetractable Posts- Black Post Red Belt\n\n\n\n\nBlack post with red retractable belt\n\n\n\nAUD $32.90",
+              "overlap": false
+            },
+            {
+              "id": 1104,
+              "card": {
+                "x": 118,
+                "y": 2090.421875,
+                "width": 282,
+                "height": 384
+              },
+              "description": {
+                "x": 124.5,
+                "y": 2364.421875,
+                "width": 269,
+                "height": 36
+              },
+              "descriptionText": "Min. 3 posts; 2 ropes with 3 posts.",
+              "price": {
+                "x": 124.5,
+                "y": 2400.421875,
+                "width": 269,
+                "height": 61.5
+              },
+              "priceText": "AUD $47.28 / post",
+              "text": "\n\n\n\n\nRope Barriers\n\n\n\n\nMin. 3 posts; 2 ropes with 3 posts.\n\n\n\nAUD $47.28 / post",
+              "overlap": false
+            },
+            {
+              "id": 1317,
+              "card": {
+                "x": 400,
+                "y": 2090.421875,
+                "width": 282,
+                "height": 384
+              },
+              "description": {
+                "x": 406.5,
+                "y": 2364.421875,
+                "width": 269,
+                "height": 36
+              },
+              "descriptionText": "Min. 3 posts; 2 ropes with 3 posts.",
+              "price": {
+                "x": 406.5,
+                "y": 2400.421875,
+                "width": 269,
+                "height": 61.5
+              },
+              "priceText": "AUD $36.10 / post",
+              "text": "\n\n\n\n\nRope Bollard- Brushed Finish\n\n\n\n\nMin. 3 posts; 2 ropes with 3 posts.\n\n\n\nAUD $36.10 / post",
+              "overlap": false
+            },
+            {
+              "id": 1098,
+              "card": {
+                "x": 118,
+                "y": 2494.421875,
+                "width": 282,
+                "height": 384
+              },
+              "description": {
+                "x": 124.5,
+                "y": 2768.421875,
+                "width": 269,
+                "height": 36
+              },
+              "descriptionText": "A4 sign frame only; barrier sold separately.",
+              "price": {
+                "x": 124.5,
+                "y": 2804.421875,
+                "width": 269,
+                "height": 61.5
+              },
+              "priceText": "AUD $35.95",
+              "text": "\n\n\n\n\nA4 Sign Frame- Black Retractable\n\n\n\n\nA4 sign frame only; barrier sold separately.\n\n\n\nAUD $35.95",
+              "overlap": false
+            },
+            {
+              "id": 1114,
+              "card": {
+                "x": 400,
+                "y": 2494.421875,
+                "width": 282,
+                "height": 384
+              },
+              "description": {
+                "x": 406.5,
+                "y": 2768.421875,
+                "width": 269,
+                "height": 36
+              },
+              "descriptionText": "A4 sign frame only; barrier sold separately.",
+              "price": {
+                "x": 406.5,
+                "y": 2804.421875,
+                "width": 269,
+                "height": 61.5
+              },
+              "priceText": "AUD $42.95",
+              "text": "\n\n\n\n\nA4 Sign Frame- Gold Rope Barrier\n\n\n\n\nA4 sign frame only; barrier sold separately.\n\n\n\nAUD $42.95",
+              "overlap": false
+            },
+            {
+              "id": 1095,
+              "card": {
+                "x": 118,
+                "y": 2898.421875,
+                "width": 282,
+                "height": 384
+              },
+              "description": {
+                "x": 124.5,
+                "y": 3172.421875,
+                "width": 269,
+                "height": 36
+              },
+              "descriptionText": "Minimum order: 4 barrier posts.",
+              "price": {
+                "x": 124.5,
+                "y": 3208.421875,
+                "width": 269,
+                "height": 61.5
+              },
+              "priceText": "AUD $39.63 / post",
+              "text": "\n\n\n\n\nSafety Retractable Barriers- Black & Yellow\n\n\n\n\nMinimum order: 4 barrier posts.\n\n\n\nAUD $39.63 / post",
+              "overlap": false
+            },
+            {
+              "id": 1102,
+              "card": {
+                "x": 400,
+                "y": 2898.421875,
+                "width": 282,
+                "height": 384
+              },
+              "description": {
+                "x": 406.5,
+                "y": 3172.421875,
+                "width": 269,
+                "height": 36
+              },
+              "descriptionText": "A3 sign frame only; barrier sold separately.",
+              "price": {
+                "x": 406.5,
+                "y": 3208.421875,
+                "width": 269,
+                "height": 61.5
+              },
+              "priceText": "AUD $43.95",
+              "text": "\n\n\n\n\nA3 Portrait Sign Frame\n\n\n\n\nA3 sign frame only; barrier sold separately.\n\n\n\nAUD $43.95",
+              "overlap": false
+            },
+            {
+              "id": 1393,
+              "card": {
+                "x": 118,
+                "y": 3422.609375,
+                "width": 282,
+                "height": 384
+              },
+              "description": {
+                "x": 124.5,
+                "y": 3696.609375,
+                "width": 269,
+                "height": 36
+              },
+              "descriptionText": "800x330mm heated desk pad, 220V powered",
+              "price": {
+                "x": 124.5,
+                "y": 3732.609375,
+                "width": 269,
+                "height": 61.5
+              },
+              "priceText": "AUD $36.08",
+              "text": "\n\n\n\n\nErgoDC Heated Mouse Pad- Black\n\n\n\n\n800x330mm heated desk pad, 220V powered\n\n\n\nAUD $36.08",
+              "overlap": false
+            },
+            {
+              "id": 1557,
+              "card": {
+                "x": 400,
+                "y": 3422.609375,
+                "width": 282,
+                "height": 384
+              },
+              "description": {
+                "x": 406.5,
+                "y": 3696.609375,
+                "width": 269,
+                "height": 36
+              },
+              "descriptionText": "Glassboard with wireless charger",
+              "price": {
+                "x": 406.5,
+                "y": 3732.609375,
+                "width": 269,
+                "height": 61.5
+              },
+              "priceText": "AUD $29.86",
+              "text": "\n\n\n\n\nWhite Desktop Glassboard\n\n\n\n\nGlassboard with wireless charger\n\n\n\nAUD $29.86",
+              "overlap": false
+            },
+            {
+              "id": 1353,
+              "card": {
+                "x": 118,
+                "y": 3826.609375,
+                "width": 282,
+                "height": 384
+              },
+              "description": {
+                "x": 124.5,
+                "y": 4100.609375,
+                "width": 269,
+                "height": 36
+              },
+              "descriptionText": "Full mesh high-back, supports 120kg",
+              "price": {
+                "x": 124.5,
+                "y": 4136.609375,
+                "width": 269,
+                "height": 61.5
+              },
+              "priceText": "AUD $205.20",
+              "text": "\n\n\n\n\nErgonomic Office Chair High Back\n\n\n\n\nFull mesh high-back, supports 120kg\n\n\n\nAUD $205.20",
+              "overlap": false
+            },
+            {
+              "id": 902,
+              "card": {
+                "x": 400,
+                "y": 3826.609375,
+                "width": 282,
+                "height": 384
+              },
+              "description": {
+                "x": 406.5,
+                "y": 4100.609375,
+                "width": 269,
+                "height": 36
+              },
+              "descriptionText": "Four tier acrylic brochure display",
+              "price": {
+                "x": 406.5,
+                "y": 4136.609375,
+                "width": 269,
+                "height": 61.5
+              },
+              "priceText": "AUD $22.86",
+              "text": "\n\n\n\n\nA4 Brochure Holder Four Tier\n\n\n\n\nFour tier acrylic brochure display\n\n\n\nAUD $22.86",
+              "overlap": false
+            },
+            {
+              "id": 919,
+              "card": {
+                "x": 118,
+                "y": 4230.609375,
+                "width": 282,
+                "height": 384
+              },
+              "description": {
+                "x": 124.5,
+                "y": 4504.609375,
+                "width": 269,
+                "height": 36
+              },
+              "descriptionText": "Lockable donation box with A5 sign holder",
+              "price": {
+                "x": 124.5,
+                "y": 4540.609375,
+                "width": 269,
+                "height": 61.5
+              },
+              "priceText": "AUD $37.18",
+              "text": "\n\n\n\n\nA5 Donation Box\n\n\n\n\nLockable donation box with A5 sign holder\n\n\n\nAUD $37.18",
+              "overlap": false
+            },
+            {
+              "id": 884,
+              "card": {
+                "x": 400,
+                "y": 4230.609375,
+                "width": 282,
+                "height": 384
+              },
+              "description": {
+                "x": 406.5,
+                "y": 4504.609375,
+                "width": 269,
+                "height": 36
+              },
+              "descriptionText": "Holds 30-40 cards, injection molded",
+              "price": {
+                "x": 406.5,
+                "y": 4540.609375,
+                "width": 269,
+                "height": 61.5
+              },
+              "priceText": "AUD $1.32",
+              "text": "\n\n\n\n\nBusiness Card Holder\n\n\n\n\nHolds 30-40 cards, injection molded\n\n\n\nAUD $1.32",
+              "overlap": false
+            },
+            {
+              "id": 839,
+              "card": {
+                "x": 118,
+                "y": 4634.609375,
+                "width": 282,
+                "height": 384
+              },
+              "description": {
+                "x": 124.5,
+                "y": 4908.609375,
+                "width": 269,
+                "height": 36
+              },
+              "descriptionText": "Clear acrylic DL sign display",
+              "price": {
+                "x": 124.5,
+                "y": 4944.609375,
+                "width": 269,
+                "height": 61.5
+              },
+              "priceText": "AUD $3.65",
+              "text": "\n\n\n\n\nDL Acrylic Sign Holder\n\n\n\n\nClear acrylic DL sign display\n\n\n\nAUD $3.65",
+              "overlap": false
+            },
+            {
+              "id": 1342,
+              "card": {
+                "x": 400,
+                "y": 4634.609375,
+                "width": 282,
+                "height": 384
+              },
+              "description": {
+                "x": 406.5,
+                "y": 4908.609375,
+                "width": 269,
+                "height": 36
+              },
+              "descriptionText": "Powder-coated steel, lockable wheels",
+              "price": {
+                "x": 406.5,
+                "y": 4944.609375,
+                "width": 269,
+                "height": 61.5
+              },
+              "priceText": "AUD $200.15",
+              "text": "\n\n\n\n\nMobile Pedestal Cabinet 3 Drawer\n\n\n\n\nPowder-coated steel, lockable wheels\n\n\n\nAUD $200.15",
+              "overlap": false
+            },
+            {
+              "id": 1313,
+              "card": {
+                "x": 118,
+                "y": 5038.609375,
+                "width": 282,
+                "height": 384
+              },
+              "description": {
+                "x": 124.5,
+                "y": 5312.609375,
+                "width": 269,
+                "height": 36
+              },
+              "descriptionText": "Floor standing TV mount for displays",
+              "price": {
+                "x": 124.5,
+                "y": 5348.609375,
+                "width": 269,
+                "height": 61.5
+              },
+              "priceText": "AUD $164.89",
+              "text": "\n\n\n\n\nTV Floor Stand\n\n\n\n\nFloor standing TV mount for displays\n\n\n\nAUD $164.89",
+              "overlap": false
+            },
+            {
+              "id": 1535,
+              "card": {
+                "x": 400,
+                "y": 5038.609375,
+                "width": 282,
+                "height": 384
+              },
+              "description": {
+                "x": 406.5,
+                "y": 5312.609375,
+                "width": 269,
+                "height": 36
+              },
+              "descriptionText": "Pull up 72 inch screen, 16:9",
+              "price": {
+                "x": 406.5,
+                "y": 5348.609375,
+                "width": 269,
+                "height": 61.5
+              },
+              "priceText": "AUD $244.80",
+              "text": "\n\n\n\n\nPullup Projector Screen 72\" 16:9\n\n\n\n\nPull up 72 inch screen, 16:9\n\n\n\nAUD $244.80",
+              "overlap": false
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "broken": [],
+          "cards": [
+            {
+              "id": 1889,
+              "card": {
+                "x": 18,
+                "y": 680.25,
+                "width": 339,
+                "height": 439.203125
+              },
+              "description": {
+                "x": 24.5,
+                "y": 1024.0625,
+                "width": 326,
+                "height": 19.390625
+              },
+              "descriptionText": "Height adjustable saddle chair, dark grey",
+              "price": {
+                "x": 24.5,
+                "y": 1043.453125,
+                "width": 326,
+                "height": 63.5
+              },
+              "priceText": "AUD $199.00",
+              "text": "\n\n\n\n\nErgoDC Saddle Chair- Dark Grey\n\n\n\n\nHeight adjustable saddle chair, dark grey\n\n\n\nAUD $199.00",
+              "overlap": false
+            },
+            {
+              "id": 1890,
+              "card": {
+                "x": 18,
+                "y": 1119.453125,
+                "width": 339,
+                "height": 439.203125
+              },
+              "description": {
+                "x": 24.5,
+                "y": 1463.265625,
+                "width": 326,
+                "height": 19.390625
+              },
+              "descriptionText": "Height adjustable saddle chair, black leather",
+              "price": {
+                "x": 24.5,
+                "y": 1482.65625,
+                "width": 326,
+                "height": 63.5
+              },
+              "priceText": "AUD $249.00",
+              "text": "\n\n\n\n\nErgoDC Saddle Chair- Black Leather\n\n\n\n\nHeight adjustable saddle chair, black leather\n\n\n\nAUD $249.00",
+              "overlap": false
+            },
+            {
+              "id": 1229,
+              "card": {
+                "x": 18,
+                "y": 1715.640625,
+                "width": 339,
+                "height": 439.203125
+              },
+              "description": {
+                "x": 24.5,
+                "y": 2059.453125,
+                "width": 326,
+                "height": 19.390625
+              },
+              "descriptionText": "Black post. Min. 3; 2 ropes with 3 posts.",
+              "price": {
+                "x": 24.5,
+                "y": 2078.84375,
+                "width": 326,
+                "height": 63.5
+              },
+              "priceText": "AUD $60.00 / post",
+              "text": "\n\n\n\n\nRope Queue Barriers Black\n\n\n\n\nBlack post. Min. 3; 2 ropes with 3 posts.\n\n\n\nAUD $60.00 / post",
+              "overlap": false
+            },
+            {
+              "id": 1109,
+              "card": {
+                "x": 18,
+                "y": 2154.84375,
+                "width": 339,
+                "height": 439.203125
+              },
+              "description": {
+                "x": 24.5,
+                "y": 2498.65625,
+                "width": 326,
+                "height": 19.390625
+              },
+              "descriptionText": "Gold post. Min. 3; 2 ropes with 3 posts.",
+              "price": {
+                "x": 24.5,
+                "y": 2518.046875,
+                "width": 326,
+                "height": 63.5
+              },
+              "priceText": "AUD $47.22 / post",
+              "text": "\n\n\n\n\nGold Queue Stand\n\n\n\n\nGold post. Min. 3; 2 ropes with 3 posts.\n\n\n\nAUD $47.22 / post",
+              "overlap": false
+            },
+            {
+              "id": 1093,
+              "card": {
+                "x": 18,
+                "y": 2614.046875,
+                "width": 339,
+                "height": 439.203125
+              },
+              "description": {
+                "x": 24.5,
+                "y": 2957.859375,
+                "width": 326,
+                "height": 19.390625
+              },
+              "descriptionText": "2m belt. Minimum order: 4 posts.",
+              "price": {
+                "x": 24.5,
+                "y": 2977.25,
+                "width": 326,
+                "height": 63.5
+              },
+              "priceText": "AUD $40.31 / post",
+              "text": "\n\n\n\n\nRetractable Barriers- Stainless Steel Black\n\n\n\n\n2m belt. Minimum order: 4 posts.\n\n\n\nAUD $40.31 / post",
+              "overlap": false
+            },
+            {
+              "id": 1089,
+              "card": {
+                "x": 18,
+                "y": 3053.25,
+                "width": 339,
+                "height": 439.203125
+              },
+              "description": {
+                "x": 24.5,
+                "y": 3397.0625,
+                "width": 326,
+                "height": 19.390625
+              },
+              "descriptionText": "Black post with red retractable belt",
+              "price": {
+                "x": 24.5,
+                "y": 3416.453125,
+                "width": 326,
+                "height": 63.5
+              },
+              "priceText": "AUD $32.90",
+              "text": "\n\n\n\n\nRetractable Posts- Black Post Red Belt\n\n\n\n\nBlack post with red retractable belt\n\n\n\nAUD $32.90",
+              "overlap": false
+            },
+            {
+              "id": 1104,
+              "card": {
+                "x": 18,
+                "y": 3512.453125,
+                "width": 339,
+                "height": 439.203125
+              },
+              "description": {
+                "x": 24.5,
+                "y": 3856.265625,
+                "width": 326,
+                "height": 19.390625
+              },
+              "descriptionText": "Min. 3 posts; 2 ropes with 3 posts.",
+              "price": {
+                "x": 24.5,
+                "y": 3875.65625,
+                "width": 326,
+                "height": 63.5
+              },
+              "priceText": "AUD $47.28 / post",
+              "text": "\n\n\n\n\nRope Barriers\n\n\n\n\nMin. 3 posts; 2 ropes with 3 posts.\n\n\n\nAUD $47.28 / post",
+              "overlap": false
+            },
+            {
+              "id": 1317,
+              "card": {
+                "x": 18,
+                "y": 3951.65625,
+                "width": 339,
+                "height": 439.203125
+              },
+              "description": {
+                "x": 24.5,
+                "y": 4295.46875,
+                "width": 326,
+                "height": 19.390625
+              },
+              "descriptionText": "Min. 3 posts; 2 ropes with 3 posts.",
+              "price": {
+                "x": 24.5,
+                "y": 4314.859375,
+                "width": 326,
+                "height": 63.5
+              },
+              "priceText": "AUD $36.10 / post",
+              "text": "\n\n\n\n\nRope Bollard- Brushed Finish\n\n\n\n\nMin. 3 posts; 2 ropes with 3 posts.\n\n\n\nAUD $36.10 / post",
+              "overlap": false
+            },
+            {
+              "id": 1098,
+              "card": {
+                "x": 18,
+                "y": 4410.859375,
+                "width": 339,
+                "height": 439.203125
+              },
+              "description": {
+                "x": 24.5,
+                "y": 4754.671875,
+                "width": 326,
+                "height": 19.390625
+              },
+              "descriptionText": "A4 sign frame only; barrier sold separately.",
+              "price": {
+                "x": 24.5,
+                "y": 4774.0625,
+                "width": 326,
+                "height": 63.5
+              },
+              "priceText": "AUD $35.95",
+              "text": "\n\n\n\n\nA4 Sign Frame- Black Retractable\n\n\n\n\nA4 sign frame only; barrier sold separately.\n\n\n\nAUD $35.95",
+              "overlap": false
+            },
+            {
+              "id": 1114,
+              "card": {
+                "x": 18,
+                "y": 4850.0625,
+                "width": 339,
+                "height": 439.203125
+              },
+              "description": {
+                "x": 24.5,
+                "y": 5193.875,
+                "width": 326,
+                "height": 19.390625
+              },
+              "descriptionText": "A4 sign frame only; barrier sold separately.",
+              "price": {
+                "x": 24.5,
+                "y": 5213.265625,
+                "width": 326,
+                "height": 63.5
+              },
+              "priceText": "AUD $42.95",
+              "text": "\n\n\n\n\nA4 Sign Frame- Gold Rope Barrier\n\n\n\n\nA4 sign frame only; barrier sold separately.\n\n\n\nAUD $42.95",
+              "overlap": false
+            },
+            {
+              "id": 1095,
+              "card": {
+                "x": 18,
+                "y": 5309.265625,
+                "width": 339,
+                "height": 439.203125
+              },
+              "description": {
+                "x": 24.5,
+                "y": 5653.078125,
+                "width": 326,
+                "height": 19.390625
+              },
+              "descriptionText": "Minimum order: 4 barrier posts.",
+              "price": {
+                "x": 24.5,
+                "y": 5672.46875,
+                "width": 326,
+                "height": 63.5
+              },
+              "priceText": "AUD $39.63 / post",
+              "text": "\n\n\n\n\nSafety Retractable Barriers- Black & Yellow\n\n\n\n\nMinimum order: 4 barrier posts.\n\n\n\nAUD $39.63 / post",
+              "overlap": false
+            },
+            {
+              "id": 1102,
+              "card": {
+                "x": 18,
+                "y": 5748.46875,
+                "width": 339,
+                "height": 439.203125
+              },
+              "description": {
+                "x": 24.5,
+                "y": 6092.28125,
+                "width": 326,
+                "height": 19.390625
+              },
+              "descriptionText": "A3 sign frame only; barrier sold separately.",
+              "price": {
+                "x": 24.5,
+                "y": 6111.671875,
+                "width": 326,
+                "height": 63.5
+              },
+              "priceText": "AUD $43.95",
+              "text": "\n\n\n\n\nA3 Portrait Sign Frame\n\n\n\n\nA3 sign frame only; barrier sold separately.\n\n\n\nAUD $43.95",
+              "overlap": false
+            },
+            {
+              "id": 1393,
+              "card": {
+                "x": 18,
+                "y": 6387.25,
+                "width": 339,
+                "height": 439.203125
+              },
+              "description": {
+                "x": 24.5,
+                "y": 6731.0625,
+                "width": 326,
+                "height": 19.390625
+              },
+              "descriptionText": "800x330mm heated desk pad, 220V powered",
+              "price": {
+                "x": 24.5,
+                "y": 6750.453125,
+                "width": 326,
+                "height": 63.5
+              },
+              "priceText": "AUD $36.08",
+              "text": "\n\n\n\n\nErgoDC Heated Mouse Pad- Black\n\n\n\n\n800x330mm heated desk pad, 220V powered\n\n\n\nAUD $36.08",
+              "overlap": false
+            },
+            {
+              "id": 1557,
+              "card": {
+                "x": 18,
+                "y": 6826.453125,
+                "width": 339,
+                "height": 439.203125
+              },
+              "description": {
+                "x": 24.5,
+                "y": 7170.265625,
+                "width": 326,
+                "height": 19.390625
+              },
+              "descriptionText": "Glassboard with wireless charger",
+              "price": {
+                "x": 24.5,
+                "y": 7189.65625,
+                "width": 326,
+                "height": 63.5
+              },
+              "priceText": "AUD $29.86",
+              "text": "\n\n\n\n\nWhite Desktop Glassboard\n\n\n\n\nGlassboard with wireless charger\n\n\n\nAUD $29.86",
+              "overlap": false
+            },
+            {
+              "id": 1353,
+              "card": {
+                "x": 18,
+                "y": 7285.65625,
+                "width": 339,
+                "height": 439.203125
+              },
+              "description": {
+                "x": 24.5,
+                "y": 7629.46875,
+                "width": 326,
+                "height": 19.390625
+              },
+              "descriptionText": "Full mesh high-back, supports 120kg",
+              "price": {
+                "x": 24.5,
+                "y": 7648.859375,
+                "width": 326,
+                "height": 63.5
+              },
+              "priceText": "AUD $205.20",
+              "text": "\n\n\n\n\nErgonomic Office Chair High Back\n\n\n\n\nFull mesh high-back, supports 120kg\n\n\n\nAUD $205.20",
+              "overlap": false
+            },
+            {
+              "id": 902,
+              "card": {
+                "x": 18,
+                "y": 7724.859375,
+                "width": 339,
+                "height": 439.203125
+              },
+              "description": {
+                "x": 24.5,
+                "y": 8068.671875,
+                "width": 326,
+                "height": 19.390625
+              },
+              "descriptionText": "Four tier acrylic brochure display",
+              "price": {
+                "x": 24.5,
+                "y": 8088.0625,
+                "width": 326,
+                "height": 63.5
+              },
+              "priceText": "AUD $22.86",
+              "text": "\n\n\n\n\nA4 Brochure Holder Four Tier\n\n\n\n\nFour tier acrylic brochure display\n\n\n\nAUD $22.86",
+              "overlap": false
+            },
+            {
+              "id": 919,
+              "card": {
+                "x": 18,
+                "y": 8184.0625,
+                "width": 339,
+                "height": 439.203125
+              },
+              "description": {
+                "x": 24.5,
+                "y": 8527.875,
+                "width": 326,
+                "height": 19.390625
+              },
+              "descriptionText": "Lockable donation box with A5 sign holder",
+              "price": {
+                "x": 24.5,
+                "y": 8547.265625,
+                "width": 326,
+                "height": 63.5
+              },
+              "priceText": "AUD $37.18",
+              "text": "\n\n\n\n\nA5 Donation Box\n\n\n\n\nLockable donation box with A5 sign holder\n\n\n\nAUD $37.18",
+              "overlap": false
+            },
+            {
+              "id": 884,
+              "card": {
+                "x": 18,
+                "y": 8623.265625,
+                "width": 339,
+                "height": 439.203125
+              },
+              "description": {
+                "x": 24.5,
+                "y": 8967.078125,
+                "width": 326,
+                "height": 19.390625
+              },
+              "descriptionText": "Holds 30-40 cards, injection molded",
+              "price": {
+                "x": 24.5,
+                "y": 8986.46875,
+                "width": 326,
+                "height": 63.5
+              },
+              "priceText": "AUD $1.32",
+              "text": "\n\n\n\n\nBusiness Card Holder\n\n\n\n\nHolds 30-40 cards, injection molded\n\n\n\nAUD $1.32",
+              "overlap": false
+            },
+            {
+              "id": 839,
+              "card": {
+                "x": 18,
+                "y": 9082.46875,
+                "width": 339,
+                "height": 439.203125
+              },
+              "description": {
+                "x": 24.5,
+                "y": 9426.28125,
+                "width": 326,
+                "height": 19.390625
+              },
+              "descriptionText": "Clear acrylic DL sign display",
+              "price": {
+                "x": 24.5,
+                "y": 9445.671875,
+                "width": 326,
+                "height": 63.5
+              },
+              "priceText": "AUD $3.65",
+              "text": "\n\n\n\n\nDL Acrylic Sign Holder\n\n\n\n\nClear acrylic DL sign display\n\n\n\nAUD $3.65",
+              "overlap": false
+            },
+            {
+              "id": 1342,
+              "card": {
+                "x": 18,
+                "y": 9521.671875,
+                "width": 339,
+                "height": 439.203125
+              },
+              "description": {
+                "x": 24.5,
+                "y": 9865.484375,
+                "width": 326,
+                "height": 19.390625
+              },
+              "descriptionText": "Powder-coated steel, lockable wheels",
+              "price": {
+                "x": 24.5,
+                "y": 9884.875,
+                "width": 326,
+                "height": 63.5
+              },
+              "priceText": "AUD $200.15",
+              "text": "\n\n\n\n\nMobile Pedestal Cabinet 3 Drawer\n\n\n\n\nPowder-coated steel, lockable wheels\n\n\n\nAUD $200.15",
+              "overlap": false
+            },
+            {
+              "id": 1313,
+              "card": {
+                "x": 18,
+                "y": 9980.875,
+                "width": 339,
+                "height": 439.203125
+              },
+              "description": {
+                "x": 24.5,
+                "y": 10324.6875,
+                "width": 326,
+                "height": 19.390625
+              },
+              "descriptionText": "Floor standing TV mount for displays",
+              "price": {
+                "x": 24.5,
+                "y": 10344.078125,
+                "width": 326,
+                "height": 63.5
+              },
+              "priceText": "AUD $164.89",
+              "text": "\n\n\n\n\nTV Floor Stand\n\n\n\n\nFloor standing TV mount for displays\n\n\n\nAUD $164.89",
+              "overlap": false
+            },
+            {
+              "id": 1535,
+              "card": {
+                "x": 18,
+                "y": 10420.078125,
+                "width": 339,
+                "height": 439.203125
+              },
+              "description": {
+                "x": 24.5,
+                "y": 10763.890625,
+                "width": 326,
+                "height": 19.390625
+              },
+              "descriptionText": "Pull up 72 inch screen, 16:9",
+              "price": {
+                "x": 24.5,
+                "y": 10783.28125,
+                "width": 326,
+                "height": 63.5
+              },
+              "priceText": "AUD $244.80",
+              "text": "\n\n\n\n\nPullup Projector Screen 72\" 16:9\n\n\n\n\nPull up 72 inch screen, 16:9\n\n\n\nAUD $244.80",
+              "overlap": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "brand": "SS",
+      "file": "Brands/SS/Campaigns/Weekly/Draft/SS-2026-W46-draft-v6.html",
+      "bytes": 67658,
+      "findings": [
+        {
+          "severity": "pass",
+          "rule": "unresolved-tokens",
+          "message": "No unresolved tokens.",
+          "ref": "render/§5"
+        },
+        {
+          "severity": "pass",
+          "rule": "anchor-balance",
+          "message": "Anchors balanced (69).",
+          "ref": "§6.23"
+        },
+        {
+          "severity": "pass",
+          "rule": "table-in-anchor",
+          "message": "No <table> inside an <a>.",
+          "ref": "§6.6"
+        },
+        {
+          "severity": "pass",
+          "rule": "nested-anchors",
+          "message": "No nested anchors.",
+          "ref": "§8.2"
+        },
+        {
+          "severity": "pass",
+          "rule": "empty-anchors",
+          "message": "No empty anchors.",
+          "ref": "§8.2"
+        },
+        {
+          "severity": "pass",
+          "rule": "image-anchor-display-block",
+          "message": "No display:block on image-wrapping anchors.",
+          "ref": "§6.6"
+        },
+        {
+          "severity": "pass",
+          "rule": "bad-hrefs",
+          "message": "All hrefs are real destinations.",
+          "ref": "§6.7"
+        },
+        {
+          "severity": "pass",
+          "rule": "merge-tag-in-attribute",
+          "message": "Footer merge tags use the URL form; no tag leaks in attributes.",
+          "ref": "§6.23"
+        },
+        {
+          "severity": "pass",
+          "rule": "image-src",
+          "message": "All 24 image src(s) are absolute HTTPS.",
+          "ref": "§8"
+        },
+        {
+          "severity": "pass",
+          "rule": "image-dims",
+          "message": "All images carry width & height attributes.",
+          "ref": "§6.6"
+        },
+        {
+          "severity": "pass",
+          "rule": "gmail-clip",
+          "message": "HTML is 66.1KB (well under 102KB clip).",
+          "ref": "§8.3",
+          "bytes": 67658
+        },
+        {
+          "severity": "pass",
+          "rule": "structure",
+          "message": "Doctype, closing html, and preheader present.",
+          "ref": "CS-08/CS-14"
+        },
+        {
+          "severity": "pass",
+          "rule": "footer-link-contrast",
+          "message": "Footer link colour differs from its background.",
+          "ref": "CLAUDE.md/footer"
+        },
+        {
+          "severity": "pass",
+          "rule": "stray-comment-artifact",
+          "message": "No leaked component doc-comment prose in the body.",
+          "ref": "render/§8.3"
+        }
+      ],
+      "renders": [
+        {
+          "width": 800,
+          "scrollWidth": 800,
+          "broken": [],
+          "cards": [
+            {
+              "id": 630,
+              "card": {
+                "x": 120,
+                "y": 798.359375,
+                "width": 280,
+                "height": 359
+              },
+              "description": {
+                "x": 126.5,
+                "y": 1051.359375,
+                "width": 267,
+                "height": 35
+              },
+              "descriptionText": "Curved section for driveway curb ramps",
+              "price": {
+                "x": 126.5,
+                "y": 1086.359375,
+                "width": 267,
+                "height": 54.5
+              },
+              "priceText": "AUD $23.83",
+              "text": "\n\n\nDriveway Curb Ramp Curve Section\n\n\n\n\nCurved section for driveway curb ramps\n\n\n\n\nAUD $23.83",
+              "overlap": false
+            },
+            {
+              "id": 628,
+              "card": {
+                "x": 400,
+                "y": 798.359375,
+                "width": 280,
+                "height": 359
+              },
+              "description": {
+                "x": 406.5,
+                "y": 1051.359375,
+                "width": 267,
+                "height": 35
+              },
+              "descriptionText": "Modular driveway kerb ramp section",
+              "price": {
+                "x": 406.5,
+                "y": 1086.359375,
+                "width": 267,
+                "height": 54.5
+              },
+              "priceText": "AUD $132.18",
+              "text": "\n\n\nRubber Kerb Ramp 1.2m Side\n\n\n\n\nModular driveway kerb ramp section\n\n\n\n\nAUD $132.18",
+              "overlap": false
+            },
+            {
+              "id": 620,
+              "card": {
+                "x": 120,
+                "y": 1157.359375,
+                "width": 280,
+                "height": 359
+              },
+              "description": {
+                "x": 126.5,
+                "y": 1410.359375,
+                "width": 267,
+                "height": 35
+              },
+              "descriptionText": "125mm rubber doorway ramp, heavy duty",
+              "price": {
+                "x": 126.5,
+                "y": 1445.359375,
+                "width": 267,
+                "height": 54.5
+              },
+              "priceText": "AUD $226.00",
+              "text": "\n\n\nDoor Threshold Ramp 125mm\n\n\n\n\n125mm rubber doorway ramp, heavy duty\n\n\n\n\nAUD $226.00",
+              "overlap": false
+            },
+            {
+              "id": 621,
+              "card": {
+                "x": 400,
+                "y": 1157.359375,
+                "width": 280,
+                "height": 359
+              },
+              "description": {
+                "x": 406.5,
+                "y": 1410.359375,
+                "width": 267,
+                "height": 35
+              },
+              "descriptionText": "150mm rubber wheelchair access ramp",
+              "price": {
+                "x": 406.5,
+                "y": 1445.359375,
+                "width": 267,
+                "height": 54.5
+              },
+              "priceText": "AUD $286.20",
+              "text": "\n\n\nWheelchair Ramp 150mm High\n\n\n\n\n150mm rubber wheelchair access ramp\n\n\n\n\nAUD $286.20",
+              "overlap": false
+            },
+            {
+              "id": 693,
+              "card": {
+                "x": 120,
+                "y": 1516.359375,
+                "width": 280,
+                "height": 359
+              },
+              "description": {
+                "x": 126.5,
+                "y": 1769.359375,
+                "width": 267,
+                "height": 35
+              },
+              "descriptionText": "Heavy-duty expandable safety barrier",
+              "price": {
+                "x": 126.5,
+                "y": 1804.359375,
+                "width": 267,
+                "height": 54.5
+              },
+              "priceText": "AUD $546.00",
+              "text": "\n\n\nExpandable Barrier 7.5m Black\n\n\n\n\nHeavy-duty expandable safety barrier\n\n\n\n\nAUD $546.00",
+              "overlap": false
+            },
+            {
+              "id": 640,
+              "card": {
+                "x": 400,
+                "y": 1516.359375,
+                "width": 280,
+                "height": 359
+              },
+              "description": {
+                "x": 406.5,
+                "y": 1769.359375,
+                "width": 267,
+                "height": 35
+              },
+              "descriptionText": "Foldable heavy-duty removalist ramp",
+              "price": {
+                "x": 406.5,
+                "y": 1804.359375,
+                "width": 267,
+                "height": 54.5
+              },
+              "priceText": "AUD $779.00",
+              "text": "\n\n\nLoading Ramp 2.15m Foldable\n\n\n\n\nFoldable heavy-duty removalist ramp\n\n\n\n\nAUD $779.00",
+              "overlap": false
+            },
+            {
+              "id": 113,
+              "card": {
+                "x": 120,
+                "y": 1875.359375,
+                "width": 280,
+                "height": 359
+              },
+              "description": {
+                "x": 126.5,
+                "y": 2128.359375,
+                "width": 267,
+                "height": 35
+              },
+              "descriptionText": "Surface mounted, high-vis yellow",
+              "price": {
+                "x": 126.5,
+                "y": 2163.359375,
+                "width": 267,
+                "height": 54.5
+              },
+              "priceText": "AUD $138.04",
+              "text": "\n\n\nParking Bollard 1200mm\n\n\n\n\nSurface mounted, high-vis yellow\n\n\n\n\nAUD $138.04",
+              "overlap": false
+            },
+            {
+              "id": 558,
+              "card": {
+                "x": 400,
+                "y": 1875.359375,
+                "width": 280,
+                "height": 359
+              },
+              "description": {
+                "x": 406.5,
+                "y": 2128.359375,
+                "width": 267,
+                "height": 35
+              },
+              "descriptionText": "Portable expanding safety barrier",
+              "price": {
+                "x": 406.5,
+                "y": 2163.359375,
+                "width": 267,
+                "height": 54.5
+              },
+              "priceText": "AUD $319.00",
+              "text": "\n\n\nExpanding Barrier 5 Metre\n\n\n\n\nPortable expanding safety barrier\n\n\n\n\nAUD $319.00",
+              "overlap": false
+            },
+            {
+              "id": 711,
+              "card": {
+                "x": 120,
+                "y": 2234.359375,
+                "width": 280,
+                "height": 359
+              },
+              "description": {
+                "x": 126.5,
+                "y": 2487.359375,
+                "width": 267,
+                "height": 35
+              },
+              "descriptionText": "500x800mm rubber threshold ramp",
+              "price": {
+                "x": 126.5,
+                "y": 2522.359375,
+                "width": 267,
+                "height": 54.5
+              },
+              "priceText": "AUD $162.45",
+              "text": "\n\n\nThreshold Ramp 200mm\n\n\n\n\n500x800mm rubber threshold ramp\n\n\n\n\nAUD $162.45",
+              "overlap": false
+            },
+            {
+              "id": 718,
+              "card": {
+                "x": 400,
+                "y": 2234.359375,
+                "width": 280,
+                "height": 359
+              },
+              "description": {
+                "x": 406.5,
+                "y": 2487.359375,
+                "width": 267,
+                "height": 35
+              },
+              "descriptionText": "1000x700mm rubber loading platform",
+              "price": {
+                "x": 406.5,
+                "y": 2522.359375,
+                "width": 267,
+                "height": 54.5
+              },
+              "priceText": "AUD $94.77",
+              "text": "\n\n\nLoading Platform Ramp 70mm\n\n\n\n\n1000x700mm rubber loading platform\n\n\n\n\nAUD $94.77",
+              "overlap": false
+            },
+            {
+              "id": 519,
+              "card": {
+                "x": 120,
+                "y": 2725.15625,
+                "width": 280,
+                "height": 359
+              },
+              "description": {
+                "x": 126.5,
+                "y": 2978.15625,
+                "width": 267,
+                "height": 35
+              },
+              "descriptionText": "Drop-over cable protection for busy areas",
+              "price": {
+                "x": 126.5,
+                "y": 3013.15625,
+                "width": 267,
+                "height": 54.5
+              },
+              "priceText": "AUD $17.58",
+              "text": "\n\n\nCable Protector Drop-Over\n\n\n\n\nDrop-over cable protection for busy areas\n\n\n\n\nAUD $17.58",
+              "overlap": false
+            },
+            {
+              "id": 548,
+              "card": {
+                "x": 400,
+                "y": 2725.15625,
+                "width": 280,
+                "height": 359
+              },
+              "description": {
+                "x": 406.5,
+                "y": 2978.15625,
+                "width": 267,
+                "height": 35
+              },
+              "descriptionText": "5-channel rubber cable protector",
+              "price": {
+                "x": 406.5,
+                "y": 3013.15625,
+                "width": 267,
+                "height": 54.5
+              },
+              "priceText": "AUD $42.55",
+              "text": "\n\n\nCable Protector 5 Channel\n\n\n\n\n5-channel rubber cable protector\n\n\n\n\nAUD $42.55",
+              "overlap": false
+            },
+            {
+              "id": 637,
+              "card": {
+                "x": 120,
+                "y": 3084.15625,
+                "width": 280,
+                "height": 359
+              },
+              "description": {
+                "x": 126.5,
+                "y": 3337.15625,
+                "width": 267,
+                "height": 35
+              },
+              "descriptionText": "6-channel rubber cable protector",
+              "price": {
+                "x": 126.5,
+                "y": 3372.15625,
+                "width": 267,
+                "height": 54.5
+              },
+              "priceText": "AUD $50.88",
+              "text": "\n\n\nCable Protector 6 Channel\n\n\n\n\n6-channel rubber cable protector\n\n\n\n\nAUD $50.88",
+              "overlap": false
+            },
+            {
+              "id": 514,
+              "card": {
+                "x": 400,
+                "y": 3084.15625,
+                "width": 280,
+                "height": 359
+              },
+              "description": {
+                "x": 406.5,
+                "y": 3337.15625,
+                "width": 267,
+                "height": 35
+              },
+              "descriptionText": "Outdoor and indoor convex safety mirror",
+              "price": {
+                "x": 406.5,
+                "y": 3372.15625,
+                "width": 267,
+                "height": 54.5
+              },
+              "priceText": "AUD $52.49",
+              "text": "\n\n\nSafety Convex Mirror 450mm\n\n\n\n\nOutdoor and indoor convex safety mirror\n\n\n\n\nAUD $52.49",
+              "overlap": false
+            },
+            {
+              "id": 549,
+              "card": {
+                "x": 120,
+                "y": 3443.15625,
+                "width": 280,
+                "height": 359
+              },
+              "description": {
+                "x": 126.5,
+                "y": 3696.15625,
+                "width": 267,
+                "height": 35
+              },
+              "descriptionText": "Small wall attachment for convex mirrors",
+              "price": {
+                "x": 126.5,
+                "y": 3731.15625,
+                "width": 267,
+                "height": 54.5
+              },
+              "priceText": "AUD $10.97",
+              "text": "\n\n\nConvex Mirror Wall Attachment\n\n\n\n\nSmall wall attachment for convex mirrors\n\n\n\n\nAUD $10.97",
+              "overlap": false
+            },
+            {
+              "id": 121,
+              "card": {
+                "x": 400,
+                "y": 3443.15625,
+                "width": 280,
+                "height": 359
+              },
+              "description": {
+                "x": 406.5,
+                "y": 3696.15625,
+                "width": 267,
+                "height": 35
+              },
+              "descriptionText": "316 stainless steel inground bollard",
+              "price": {
+                "x": 406.5,
+                "y": 3731.15625,
+                "width": 267,
+                "height": 54.5
+              },
+              "priceText": "AUD $174.25",
+              "text": "\n\n\nStainless Steel Inground Bollard\n\n\n\n\n316 stainless steel inground bollard\n\n\n\n\nAUD $174.25",
+              "overlap": false
+            },
+            {
+              "id": 948,
+              "card": {
+                "x": 120,
+                "y": 3802.15625,
+                "width": 280,
+                "height": 359
+              },
+              "description": {
+                "x": 126.5,
+                "y": 4055.15625,
+                "width": 267,
+                "height": 35
+              },
+              "descriptionText": "25-100mm options; price varies by size.",
+              "price": {
+                "x": 126.5,
+                "y": 4090.15625,
+                "width": 267,
+                "height": 54.5
+              },
+              "priceText": "From AUD $65.00",
+              "text": "\n\n\nModular Rubber Ramp\n\n\n\n\n25-100mm options; price varies by size.\n\n\n\n\nFrom AUD $65.00",
+              "overlap": false
+            },
+            {
+              "id": 619,
+              "card": {
+                "x": 400,
+                "y": 3802.15625,
+                "width": 280,
+                "height": 359
+              },
+              "description": {
+                "x": 406.5,
+                "y": 4055.15625,
+                "width": 267,
+                "height": 35
+              },
+              "descriptionText": "Rubber threshold ramp, wheelchair accessible",
+              "price": {
+                "x": 406.5,
+                "y": 4090.15625,
+                "width": 267,
+                "height": 54.5
+              },
+              "priceText": "AUD $146.07",
+              "text": "\n\n\nDoor Entrance Ramp 100mm\n\n\n\n\nRubber threshold ramp, wheelchair accessible\n\n\n\n\nAUD $146.07",
+              "overlap": false
+            },
+            {
+              "id": 613,
+              "card": {
+                "x": 120,
+                "y": 4161.15625,
+                "width": 280,
+                "height": 359
+              },
+              "description": {
+                "x": 126.5,
+                "y": 4414.15625,
+                "width": 267,
+                "height": 35
+              },
+              "descriptionText": "Extra-large portable combination key safe",
+              "price": {
+                "x": 126.5,
+                "y": 4449.15625,
+                "width": 267,
+                "height": 54.5
+              },
+              "priceText": "AUD $36.74",
+              "text": "\n\n\nPortable Key Safe Extra Large\n\n\n\n\nExtra-large portable combination key safe\n\n\n\n\nAUD $36.74",
+              "overlap": false
+            },
+            {
+              "id": 129,
+              "card": {
+                "x": 400,
+                "y": 4161.15625,
+                "width": 280,
+                "height": 359
+              },
+              "description": {
+                "x": 406.5,
+                "y": 4414.15625,
+                "width": 267,
+                "height": 35
+              },
+              "descriptionText": "Custom-cut stair nosing; priced per metre.",
+              "price": {
+                "x": 406.5,
+                "y": 4449.15625,
+                "width": 267,
+                "height": 54.5
+              },
+              "priceText": "AUD $27.16 / metre",
+              "text": "\n\n\nAnti Slip Stair Nosing 10mm\n\n\n\n\nCustom-cut stair nosing; priced per metre.\n\n\n\n\nAUD $27.16 / metre",
+              "overlap": false
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "broken": [],
+          "cards": [
+            {
+              "id": 630,
+              "card": {
+                "x": 30,
+                "y": 670.828125,
+                "width": 315,
+                "height": 286.578125
+              },
+              "description": {
+                "x": 36.5,
+                "y": 874.015625,
+                "width": 302,
+                "height": 18.390625
+              },
+              "descriptionText": "Curved section for driveway curb ramps",
+              "price": {
+                "x": 36.5,
+                "y": 892.40625,
+                "width": 302,
+                "height": 48.5
+              },
+              "priceText": "AUD $23.83",
+              "text": "\n\n\nDriveway Curb Ramp Curve Section\n\n\n\n\nCurved section for driveway curb ramps\n\n\n\n\nAUD $23.83",
+              "overlap": false
+            },
+            {
+              "id": 628,
+              "card": {
+                "x": 30,
+                "y": 957.40625,
+                "width": 315,
+                "height": 286.578125
+              },
+              "description": {
+                "x": 36.5,
+                "y": 1160.59375,
+                "width": 302,
+                "height": 18.390625
+              },
+              "descriptionText": "Modular driveway kerb ramp section",
+              "price": {
+                "x": 36.5,
+                "y": 1178.984375,
+                "width": 302,
+                "height": 48.5
+              },
+              "priceText": "AUD $132.18",
+              "text": "\n\n\nRubber Kerb Ramp 1.2m Side\n\n\n\n\nModular driveway kerb ramp section\n\n\n\n\nAUD $132.18",
+              "overlap": false
+            },
+            {
+              "id": 620,
+              "card": {
+                "x": 30,
+                "y": 1243.984375,
+                "width": 315,
+                "height": 286.578125
+              },
+              "description": {
+                "x": 36.5,
+                "y": 1447.171875,
+                "width": 302,
+                "height": 18.390625
+              },
+              "descriptionText": "125mm rubber doorway ramp, heavy duty",
+              "price": {
+                "x": 36.5,
+                "y": 1465.5625,
+                "width": 302,
+                "height": 48.5
+              },
+              "priceText": "AUD $226.00",
+              "text": "\n\n\nDoor Threshold Ramp 125mm\n\n\n\n\n125mm rubber doorway ramp, heavy duty\n\n\n\n\nAUD $226.00",
+              "overlap": false
+            },
+            {
+              "id": 621,
+              "card": {
+                "x": 30,
+                "y": 1530.5625,
+                "width": 315,
+                "height": 277.859375
+              },
+              "description": {
+                "x": 36.5,
+                "y": 1725.03125,
+                "width": 302,
+                "height": 18.390625
+              },
+              "descriptionText": "150mm rubber wheelchair access ramp",
+              "price": {
+                "x": 36.5,
+                "y": 1743.421875,
+                "width": 302,
+                "height": 48.5
+              },
+              "priceText": "AUD $286.20",
+              "text": "\n\n\nWheelchair Ramp 150mm High\n\n\n\n\n150mm rubber wheelchair access ramp\n\n\n\n\nAUD $286.20",
+              "overlap": false
+            },
+            {
+              "id": 693,
+              "card": {
+                "x": 30,
+                "y": 1808.421875,
+                "width": 315,
+                "height": 286.578125
+              },
+              "description": {
+                "x": 36.5,
+                "y": 2011.609375,
+                "width": 302,
+                "height": 18.390625
+              },
+              "descriptionText": "Heavy-duty expandable safety barrier",
+              "price": {
+                "x": 36.5,
+                "y": 2030,
+                "width": 302,
+                "height": 48.5
+              },
+              "priceText": "AUD $546.00",
+              "text": "\n\n\nExpandable Barrier 7.5m Black\n\n\n\n\nHeavy-duty expandable safety barrier\n\n\n\n\nAUD $546.00",
+              "overlap": false
+            },
+            {
+              "id": 640,
+              "card": {
+                "x": 30,
+                "y": 2095,
+                "width": 315,
+                "height": 286.578125
+              },
+              "description": {
+                "x": 36.5,
+                "y": 2298.1875,
+                "width": 302,
+                "height": 18.390625
+              },
+              "descriptionText": "Foldable heavy-duty removalist ramp",
+              "price": {
+                "x": 36.5,
+                "y": 2316.578125,
+                "width": 302,
+                "height": 48.5
+              },
+              "priceText": "AUD $779.00",
+              "text": "\n\n\nLoading Ramp 2.15m Foldable\n\n\n\n\nFoldable heavy-duty removalist ramp\n\n\n\n\nAUD $779.00",
+              "overlap": false
+            },
+            {
+              "id": 113,
+              "card": {
+                "x": 30,
+                "y": 2381.578125,
+                "width": 315,
+                "height": 286.578125
+              },
+              "description": {
+                "x": 36.5,
+                "y": 2584.765625,
+                "width": 302,
+                "height": 18.390625
+              },
+              "descriptionText": "Surface mounted, high-vis yellow",
+              "price": {
+                "x": 36.5,
+                "y": 2603.15625,
+                "width": 302,
+                "height": 48.5
+              },
+              "priceText": "AUD $138.04",
+              "text": "\n\n\nParking Bollard 1200mm\n\n\n\n\nSurface mounted, high-vis yellow\n\n\n\n\nAUD $138.04",
+              "overlap": false
+            },
+            {
+              "id": 558,
+              "card": {
+                "x": 30,
+                "y": 2668.15625,
+                "width": 315,
+                "height": 286.578125
+              },
+              "description": {
+                "x": 36.5,
+                "y": 2871.34375,
+                "width": 302,
+                "height": 18.390625
+              },
+              "descriptionText": "Portable expanding safety barrier",
+              "price": {
+                "x": 36.5,
+                "y": 2889.734375,
+                "width": 302,
+                "height": 48.5
+              },
+              "priceText": "AUD $319.00",
+              "text": "\n\n\nExpanding Barrier 5 Metre\n\n\n\n\nPortable expanding safety barrier\n\n\n\n\nAUD $319.00",
+              "overlap": false
+            },
+            {
+              "id": 711,
+              "card": {
+                "x": 30,
+                "y": 2954.734375,
+                "width": 315,
+                "height": 286.578125
+              },
+              "description": {
+                "x": 36.5,
+                "y": 3157.921875,
+                "width": 302,
+                "height": 18.390625
+              },
+              "descriptionText": "500x800mm rubber threshold ramp",
+              "price": {
+                "x": 36.5,
+                "y": 3176.3125,
+                "width": 302,
+                "height": 48.5
+              },
+              "priceText": "AUD $162.45",
+              "text": "\n\n\nThreshold Ramp 200mm\n\n\n\n\n500x800mm rubber threshold ramp\n\n\n\n\nAUD $162.45",
+              "overlap": false
+            },
+            {
+              "id": 718,
+              "card": {
+                "x": 30,
+                "y": 3241.3125,
+                "width": 315,
+                "height": 286.578125
+              },
+              "description": {
+                "x": 36.5,
+                "y": 3444.5,
+                "width": 302,
+                "height": 18.390625
+              },
+              "descriptionText": "1000x700mm rubber loading platform",
+              "price": {
+                "x": 36.5,
+                "y": 3462.890625,
+                "width": 302,
+                "height": 48.5
+              },
+              "priceText": "AUD $94.77",
+              "text": "\n\n\nLoading Platform Ramp 70mm\n\n\n\n\n1000x700mm rubber loading platform\n\n\n\n\nAUD $94.77",
+              "overlap": false
+            },
+            {
+              "id": 519,
+              "card": {
+                "x": 30,
+                "y": 3724.484375,
+                "width": 315,
+                "height": 286.578125
+              },
+              "description": {
+                "x": 36.5,
+                "y": 3927.671875,
+                "width": 302,
+                "height": 18.390625
+              },
+              "descriptionText": "Drop-over cable protection for busy areas",
+              "price": {
+                "x": 36.5,
+                "y": 3946.0625,
+                "width": 302,
+                "height": 48.5
+              },
+              "priceText": "AUD $17.58",
+              "text": "\n\n\nCable Protector Drop-Over\n\n\n\n\nDrop-over cable protection for busy areas\n\n\n\n\nAUD $17.58",
+              "overlap": false
+            },
+            {
+              "id": 548,
+              "card": {
+                "x": 30,
+                "y": 4011.0625,
+                "width": 315,
+                "height": 286.578125
+              },
+              "description": {
+                "x": 36.5,
+                "y": 4214.25,
+                "width": 302,
+                "height": 18.390625
+              },
+              "descriptionText": "5-channel rubber cable protector",
+              "price": {
+                "x": 36.5,
+                "y": 4232.640625,
+                "width": 302,
+                "height": 48.5
+              },
+              "priceText": "AUD $42.55",
+              "text": "\n\n\nCable Protector 5 Channel\n\n\n\n\n5-channel rubber cable protector\n\n\n\n\nAUD $42.55",
+              "overlap": false
+            },
+            {
+              "id": 637,
+              "card": {
+                "x": 30,
+                "y": 4297.640625,
+                "width": 315,
+                "height": 286.578125
+              },
+              "description": {
+                "x": 36.5,
+                "y": 4500.828125,
+                "width": 302,
+                "height": 18.390625
+              },
+              "descriptionText": "6-channel rubber cable protector",
+              "price": {
+                "x": 36.5,
+                "y": 4519.21875,
+                "width": 302,
+                "height": 48.5
+              },
+              "priceText": "AUD $50.88",
+              "text": "\n\n\nCable Protector 6 Channel\n\n\n\n\n6-channel rubber cable protector\n\n\n\n\nAUD $50.88",
+              "overlap": false
+            },
+            {
+              "id": 514,
+              "card": {
+                "x": 30,
+                "y": 4584.21875,
+                "width": 315,
+                "height": 270.8125
+              },
+              "description": {
+                "x": 36.5,
+                "y": 4771.640625,
+                "width": 302,
+                "height": 18.390625
+              },
+              "descriptionText": "Outdoor and indoor convex safety mirror",
+              "price": {
+                "x": 36.5,
+                "y": 4790.03125,
+                "width": 302,
+                "height": 48.5
+              },
+              "priceText": "AUD $52.49",
+              "text": "\n\n\nSafety Convex Mirror 450mm\n\n\n\n\nOutdoor and indoor convex safety mirror\n\n\n\n\nAUD $52.49",
+              "overlap": false
+            },
+            {
+              "id": 549,
+              "card": {
+                "x": 30,
+                "y": 4855.03125,
+                "width": 315,
+                "height": 286.578125
+              },
+              "description": {
+                "x": 36.5,
+                "y": 5058.21875,
+                "width": 302,
+                "height": 18.390625
+              },
+              "descriptionText": "Small wall attachment for convex mirrors",
+              "price": {
+                "x": 36.5,
+                "y": 5076.609375,
+                "width": 302,
+                "height": 48.5
+              },
+              "priceText": "AUD $10.97",
+              "text": "\n\n\nConvex Mirror Wall Attachment\n\n\n\n\nSmall wall attachment for convex mirrors\n\n\n\n\nAUD $10.97",
+              "overlap": false
+            },
+            {
+              "id": 121,
+              "card": {
+                "x": 30,
+                "y": 5141.609375,
+                "width": 315,
+                "height": 286.578125
+              },
+              "description": {
+                "x": 36.5,
+                "y": 5344.796875,
+                "width": 302,
+                "height": 18.390625
+              },
+              "descriptionText": "316 stainless steel inground bollard",
+              "price": {
+                "x": 36.5,
+                "y": 5363.1875,
+                "width": 302,
+                "height": 48.5
+              },
+              "priceText": "AUD $174.25",
+              "text": "\n\n\nStainless Steel Inground Bollard\n\n\n\n\n316 stainless steel inground bollard\n\n\n\n\nAUD $174.25",
+              "overlap": false
+            },
+            {
+              "id": 948,
+              "card": {
+                "x": 30,
+                "y": 5428.1875,
+                "width": 315,
+                "height": 286.578125
+              },
+              "description": {
+                "x": 36.5,
+                "y": 5631.375,
+                "width": 302,
+                "height": 18.390625
+              },
+              "descriptionText": "25-100mm options; price varies by size.",
+              "price": {
+                "x": 36.5,
+                "y": 5649.765625,
+                "width": 302,
+                "height": 48.5
+              },
+              "priceText": "From AUD $65.00",
+              "text": "\n\n\nModular Rubber Ramp\n\n\n\n\n25-100mm options; price varies by size.\n\n\n\n\nFrom AUD $65.00",
+              "overlap": false
+            },
+            {
+              "id": 619,
+              "card": {
+                "x": 30,
+                "y": 5714.765625,
+                "width": 315,
+                "height": 286.578125
+              },
+              "description": {
+                "x": 36.5,
+                "y": 5917.953125,
+                "width": 302,
+                "height": 18.390625
+              },
+              "descriptionText": "Rubber threshold ramp, wheelchair accessible",
+              "price": {
+                "x": 36.5,
+                "y": 5936.34375,
+                "width": 302,
+                "height": 48.5
+              },
+              "priceText": "AUD $146.07",
+              "text": "\n\n\nDoor Entrance Ramp 100mm\n\n\n\n\nRubber threshold ramp, wheelchair accessible\n\n\n\n\nAUD $146.07",
+              "overlap": false
+            },
+            {
+              "id": 613,
+              "card": {
+                "x": 30,
+                "y": 6001.34375,
+                "width": 315,
+                "height": 286.578125
+              },
+              "description": {
+                "x": 36.5,
+                "y": 6204.53125,
+                "width": 302,
+                "height": 18.390625
+              },
+              "descriptionText": "Extra-large portable combination key safe",
+              "price": {
+                "x": 36.5,
+                "y": 6222.921875,
+                "width": 302,
+                "height": 48.5
+              },
+              "priceText": "AUD $36.74",
+              "text": "\n\n\nPortable Key Safe Extra Large\n\n\n\n\nExtra-large portable combination key safe\n\n\n\n\nAUD $36.74",
+              "overlap": false
+            },
+            {
+              "id": 129,
+              "card": {
+                "x": 30,
+                "y": 6287.921875,
+                "width": 315,
+                "height": 252.578125
+              },
+              "description": {
+                "x": 36.5,
+                "y": 6457.109375,
+                "width": 302,
+                "height": 18.390625
+              },
+              "descriptionText": "Custom-cut stair nosing; priced per metre.",
+              "price": {
+                "x": 36.5,
+                "y": 6475.5,
+                "width": 302,
+                "height": 48.5
+              },
+              "priceText": "AUD $27.16 / metre",
+              "text": "\n\n\nAnti Slip Stair Nosing 10mm\n\n\n\n\nCustom-cut stair nosing; priced per metre.\n\n\n\n\nAUD $27.16 / metre",
+              "overlap": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": {
+    "finding": {
+      "severity": "pass",
+      "rule": "link-http-200",
+      "message": "All 102 URL(s) returned HTTP 200.",
+      "ref": "§8/§8.1"
+    },
+    "results": [
+      {
+        "url": "https://ik.imagekit.io/5jjsemhse/rdd/hero-banners/RDD-BF2026-W46-Queue-Management-Hero.png",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1889/images/9665/2__34380.1793836431.500.750.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/19434473-b495-4540-8a3c-ffe9c37a879f.png",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1890/images/10043/2_15__97909.1793947623.500.750.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1229/images/5651/CROWNRBLA__02831__90835.1774602244.500.750.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1109/images/5634/CROW_GR_RED_B__15081__73927.1775644889.500.750.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/drafting-saddle-chair-backrest-height-adjustable/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/ergonomic-saddle-chair-backrest-height-adjustable/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/retractable-barriers/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1093/images/2723/CROW_RB_AA__87053.1709861269.500.750.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/6bd02fd5-d5cc-4fc2-8c60-219830e7175e.png",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1089/images/2741/CROW_BR_AA__78763.1711203347.500.750.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1104/images/5633/CROW_NR_RED_B__24565__35258.1777858124.500.750.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/Black-rope-queue-barriers/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1317/images/5670/CROW-NR_PREMIUM1__99987__42782.1742065839.500.750.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/gold-rope-bollard/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1098/images/2774/CSBBA4P_AA__18145.1777071015.500.750.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/cheap-retractable-bollard-for-sale/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1114/images/2761/CSGRA4P__25018.1777172422.500.750.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1095/images/8460/DSC00543_clipped_rev_1__405471__11069.1785049575.500.750.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/black-retractable-barrier/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/rope-barrier/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1102/images/2765/CSRA3P_AA__43234.1777060025.500.750.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/a4-head-frame-black-retractable-barrier/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/vip-rope-bollards/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1393/images/3868/A__78235.1662694226.500.750.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1557/images/5683/A-Overview__37370.1745896487.500.750.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/a4-portrait-sign-frame-gold-rope-barrier/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1353/images/2430/AA__39918.1668132050.500.750.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/safety-retractable-barriers-black-and-yellow/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/a3-portrait-sign-frame-retractable-barrier/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/919/images/2629/66601A__18054.1710075867.500.750.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/884/images/2646/70101__62770.1710470352.500.750.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/902/images/2498/77441A__67349.1777727236.500.750.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/ergodc-heated-mouse-pad-black/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/white-desktop-glassboard-with-black-wireless-charger-and-grey-marker-holder/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/ergodc-ergonomic-office-chair-high-back-full-mesh-black/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/839/images/2551/45101A__64567.1710950845.500.750.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1342/images/3098/A__30444.1670987521.500.750.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1313/images/9749/1_18__06864.1792126971.500.750.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/a4-acrylic-brochure-holder-four-tier/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/a5-donation-box-or-suggestion-box/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1535/images/5401/A__16915.1723090352.500.750.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/business-card-holder-counter/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/dl-acrylic-sign-holder/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/mobile-pedestal-cabinet-3-drawer/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/tv-floor-stand/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.instagram.com/retaildisplaydirect/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/products/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/ergodc-pullup-projector-screen-72-16-9/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.facebook.com/retaildisplaydirect",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://ik.imagekit.io/5jjsemhse/ss/hero-banners/SS-BF2026-W46-Kerb-Ramp-Hero.png",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/630/images/1687/A-cover_page__69506.1741843416.386.513.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://d3k81ch9hvuctc.cloudfront.net/company/T7SuPP/images/729d0170-4d85-4e78-8191-5c95b43dcff8.png",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.retaildisplaydirect.com.au/privacy-policy/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/628/images/1666/A-COVER_PAGE___99894.1741843416.386.513.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://d3k81ch9hvuctc.cloudfront.net/company/T7SuPP/images/3d16ee5f-c347-4841-ba03-2228f4d70bb4.png",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/620/images/1587/IMG_3813_clipped_rev_1__48580.1741843415.386.513.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.safetysector.com.au/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.safetysector.com.au/products/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/621/images/1591/IMG_3813_clipped_rev_2__28183.1741843415.386.513.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.safetysector.com.au/rubber-driveway-curb-ramp-curve-section/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://d3k81ch9hvuctc.cloudfront.net/company/T7SuPP/images/f4045d61-0ee2-41a3-8fbf-6281da7b3891.gif",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/693/images/2275/A__94106.1741843421.386.513.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/640/images/1845/A__67875.1741843417.386.513.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.safetysector.com.au/rubber-driveway-kerb-ramp-1-2m-side-section/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/113/images/781/BSMYEL140__15199.1542078497.386.513.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.safetysector.com.au/door-threshold-ramp-125mm-high/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/558/images/3759/1_51__26037.1773820417.386.513.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.safetysector.com.au/wheelchair-ramp-150mm-high/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/711/images/2387/A-Overview__41699.1746073854.386.513.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.safetysector.com.au/expandable-barrier-7-5-metre-black/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/718/images/2434/A-Overview__09160.1746077534.386.513.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/519/images/5160/CABL01__30417.1785486082.386.513.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.safetysector.com.au/removalist-loading-ramp-2-15m-x-1-05m-foldable-heavy-duty/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.safetysector.com.au/Parking-bollard-for-sale-Sydney/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/548/images/5161/CABL03__33037.1785486202.386.513.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/637/images/1795/A-_cover_page___09766.1741843416.386.513.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.safetysector.com.au/Expanding-safety-barriers/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.safetysector.com.au/rubber-threshold-ramp-500x800x200mm/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/514/images/983/MIRR450ACN__49370.1673238765.386.513.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/549/images/1051/se01900-04-thumbnail-1080x1080-70__36829.1563273648.386.513.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.safetysector.com.au/rubber-loading-and-access-platform-ramp-1000x700x70mm/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/121/images/803/BFGSS90__47286.1741843403.386.513.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.safetysector.com.au/cable-protector-drop-over/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.safetysector.com.au/cable-protector-5-channel/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/948/images/5059/3__99147__66419.1784617605.386.513.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.safetysector.com.au/cable-protector-6-channel/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/619/images/1585/IMG_3807_clipped_rev_1__87089.1741843415.386.513.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.safetysector.com.au/safety-convex-mirror-outdoor-indoor-450mm/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.safetysector.com.au/convex-mirror-wall-attachment-small/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/613/images/1547/A__27072.1741843415.386.513.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/129/images/867/STARUB10__57395.1542685527.386.513.jpg?c=2",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.safetysector.com.au/stainless-steel-inground-bollard/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.safetysector.com.au/modular-rubber-ramp/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.safetysector.com.au/door-entrance-ramp-100mm-high/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.safetysector.com.au/portable-key-safe-extra-large/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.safetysector.com.au/anti-slip-stair-nosing-rubber-insert-10mm/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.instagram.com/safetysector.au/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.safetysector.com.au/privacy-policy/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://www.facebook.com/safetysectorau/",
+        "status": 200,
+        "ok": true
+      }
+    ]
+  },
+  "preservation": {
+    "RDD": true,
+    "SS": true
+  },
+  "scUntouched": true
+}

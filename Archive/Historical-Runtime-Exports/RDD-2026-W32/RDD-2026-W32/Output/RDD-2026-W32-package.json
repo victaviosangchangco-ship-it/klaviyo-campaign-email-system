@@ -1,0 +1,30 @@
+{
+  "campaignId": "RDD-2026-W32",
+  "brand": "RDD",
+  "type": "weekly",
+  "generatedAt": "2026-08-07T12:57:56.673Z",
+  "runId": "RDD-weekly-20260807-125756",
+  "subject": "This week at Retail Display Direct: Ergonomic Office Chair & more",
+  "previewText": "8 featured products, in stock now and ready to ship Australia-wide.",
+  "productCount": 8,
+  "render": {
+    "productsRendered": 8,
+    "rows": 4,
+    "trimmedFrom": 8
+  },
+  "qa": {
+    "pass": 12,
+    "blocker": 0,
+    "warn": 0
+  },
+  "writeMode": "sandbox",
+  "sendStatus": "NOT_APPROVED_TO_SEND",
+  "_note": "Presence in Output/ is preview only. Approval-to-send is tracked in Brief/ + Review/ and gated by CLAUDE.md §8.1. Klaviyo/send are out of MVP scope.",
+  "files": {
+    "html": "runtime\\exports\\RDD-2026-W32\\Output\\RDD-2026-W32.html",
+    "draft": "runtime\\exports\\RDD-2026-W32\\Draft\\RDD-2026-W32-draft-v13.html",
+    "products_json": "runtime\\exports\\RDD-2026-W32\\Output\\RDD-2026-W32-products.json",
+    "products_csv": "runtime\\exports\\RDD-2026-W32\\Output\\RDD-2026-W32-products.csv",
+    "qa_report": "runtime\\exports\\RDD-2026-W32\\Output\\RDD-2026-W32-qa-report.md"
+  }
+}

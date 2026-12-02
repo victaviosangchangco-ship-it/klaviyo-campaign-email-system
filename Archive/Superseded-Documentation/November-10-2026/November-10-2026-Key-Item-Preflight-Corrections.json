@@ -1,0 +1,186 @@
+{
+  "checkedAt": "2026-11-08T10:56:29.235Z",
+  "changes": [
+    {
+      "brand": "RDD",
+      "id": 1102,
+      "sku": "CSRA3P",
+      "descriptionBefore": "A3 sign frame for retractable barriers",
+      "descriptionAfter": "A3 sign frame only; barrier sold separately.",
+      "priceBefore": "AUD $43.95",
+      "priceAfter": "AUD $43.95",
+      "authority": "fresh catalog description / FAQ; linked datasheet where present"
+    },
+    {
+      "brand": "RDD",
+      "id": 1095,
+      "sku": "CROWYB",
+      "descriptionBefore": "High-vis safety barrier, black and yellow",
+      "descriptionAfter": "Minimum order: 4 barrier posts.",
+      "priceBefore": "AUD $39.63",
+      "priceAfter": "AUD $39.63 / post",
+      "authority": "fresh catalog description / FAQ; linked datasheet where present"
+    },
+    {
+      "brand": "RDD",
+      "id": 1114,
+      "sku": "CSGRA4P",
+      "descriptionBefore": "A4 sign frame for gold rope barriers",
+      "descriptionAfter": "A4 sign frame only; barrier sold separately.",
+      "priceBefore": "AUD $42.95",
+      "priceAfter": "AUD $42.95",
+      "authority": "fresh catalog description / FAQ; linked datasheet where present"
+    },
+    {
+      "brand": "RDD",
+      "id": 1098,
+      "sku": "CSBBA4P",
+      "descriptionBefore": "A4 sign frame for retractable barriers",
+      "descriptionAfter": "A4 sign frame only; barrier sold separately.",
+      "priceBefore": "AUD $35.95",
+      "priceAfter": "AUD $35.95",
+      "authority": "fresh catalog description / FAQ; linked datasheet where present"
+    },
+    {
+      "brand": "RDD",
+      "id": 1317,
+      "sku": "blank parent; family allocation unchanged",
+      "descriptionBefore": "Brushed finish rope bollard, premium look",
+      "descriptionAfter": "Min. 3 posts; 2 ropes with 3 posts.",
+      "priceBefore": "AUD $36.10",
+      "priceAfter": "AUD $36.10 / post",
+      "authority": "fresh catalog description / FAQ; linked datasheet where present"
+    },
+    {
+      "brand": "RDD",
+      "id": 1104,
+      "sku": "blank parent; family allocation unchanged",
+      "descriptionBefore": "Classic rope barrier for crowd management",
+      "descriptionAfter": "Min. 3 posts; 2 ropes with 3 posts.",
+      "priceBefore": "AUD $47.28",
+      "priceAfter": "AUD $47.28 / post",
+      "authority": "fresh catalog description / FAQ; linked datasheet where present"
+    },
+    {
+      "brand": "RDD",
+      "id": 1093,
+      "sku": "CROWRB",
+      "descriptionBefore": "Stainless steel retractable barrier, 2m belt",
+      "descriptionAfter": "2m belt. Minimum order: 4 posts.",
+      "priceBefore": "AUD $40.31",
+      "priceAfter": "AUD $40.31 / post",
+      "authority": "fresh catalog description / FAQ; linked datasheet where present"
+    },
+    {
+      "brand": "RDD",
+      "id": 1109,
+      "sku": "blank parent; family allocation unchanged",
+      "descriptionBefore": "Elegant gold rope bollard for VIP areas",
+      "descriptionAfter": "Gold post. Min. 3; 2 ropes with 3 posts.",
+      "priceBefore": "AUD $47.22",
+      "priceAfter": "AUD $47.22 / post",
+      "authority": "fresh catalog description / FAQ; linked datasheet where present"
+    },
+    {
+      "brand": "RDD",
+      "id": 1229,
+      "sku": "blank parent; family allocation unchanged",
+      "descriptionBefore": "Premium black rope barrier with chrome post",
+      "descriptionAfter": "Black post. Min. 3; 2 ropes with 3 posts.",
+      "priceBefore": "AUD $60.00",
+      "priceAfter": "AUD $60.00 / post",
+      "authority": "fresh catalog description / FAQ; linked datasheet where present"
+    },
+    {
+      "brand": "SS",
+      "id": 129,
+      "sku": "STARUB10",
+      "descriptionBefore": "Rubber insert for safer stair edges",
+      "descriptionAfter": "Custom-cut stair nosing; priced per metre.",
+      "priceBefore": "AUD $27.16",
+      "priceAfter": "AUD $27.16 / metre",
+      "authority": "required Custom Cut Length modifier"
+    },
+    {
+      "brand": "SS",
+      "id": 948,
+      "sku": "MDRUB1",
+      "descriptionBefore": "Configurable modular rubber ramp",
+      "descriptionAfter": "25-100mm options; price varies by size.",
+      "priceBefore": "AUD $65.00",
+      "priceAfter": "From AUD $65.00",
+      "authority": "catalog variant calculated prices"
+    }
+  ],
+  "drafts": {
+    "RDD": {
+      "source": "Brands/RDD/Campaigns/Weekly/Draft/RDD-2026-46-draft-v5.html",
+      "output": "Brands/RDD/Campaigns/Weekly/Draft/RDD-2026-46-draft-v6.html",
+      "sourceHash": "ea28c8c1115a60162390d1e4d48733fb8197f3731eae6ee07a9f298ad03e89e4",
+      "outputHash": "7f2231e462cfebfe2a93a8f94adb55655fd5f4ae0ebeecb442d39e26044e1de8",
+      "bytes": 90221,
+      "count": 22,
+      "order": [
+        1889,
+        1890,
+        1229,
+        1109,
+        1093,
+        1089,
+        1104,
+        1317,
+        1098,
+        1114,
+        1095,
+        1102,
+        1393,
+        1557,
+        1353,
+        902,
+        919,
+        884,
+        839,
+        1342,
+        1313,
+        1535
+      ],
+      "onlyDocumentedCardTextChanged": true
+    },
+    "SS": {
+      "source": "Brands/SS/Campaigns/Weekly/Draft/SS-2026-W46-draft-v5.html",
+      "output": "Brands/SS/Campaigns/Weekly/Draft/SS-2026-W46-draft-v6.html",
+      "sourceHash": "16348864e74f064402106b1c757b5f5aed09eece31be35c00ccb9c8462c59ccc",
+      "outputHash": "ce8de233a7dbdfca2f1b5d23ec7dc4d3892ecaba3bda1d5e092697f5a8ee0b70",
+      "bytes": 67658,
+      "count": 20,
+      "order": [
+        630,
+        628,
+        620,
+        621,
+        693,
+        640,
+        113,
+        558,
+        711,
+        718,
+        519,
+        548,
+        637,
+        514,
+        549,
+        121,
+        948,
+        619,
+        613,
+        129
+      ],
+      "onlyDocumentedCardTextChanged": true
+    }
+  },
+  "scUntouched": {
+    "file": "Brands/SC/Campaigns/Product Launch/Draft/SC-Nov10-New-Arrivals-draft-v4.html",
+    "sha256": "30a508e26d47d8b136651819aacb45fc82e60e7a050badbf6ef4bd2a0a8d3555",
+    "bytes": 99627
+  }
+}

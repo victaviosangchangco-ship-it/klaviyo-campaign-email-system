@@ -1,0 +1,425 @@
+{
+  "checkedAt": "2026-11-08T11:00:10.740Z",
+  "records": [
+    {
+      "brand": "RDD",
+      "productId": 884,
+      "variantId": 67,
+      "sku": "70101",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1089,
+      "variantId": 236,
+      "sku": "CROWBR",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 919,
+      "variantId": 98,
+      "sku": "66601A",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 839,
+      "variantId": 26,
+      "sku": "45101",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 902,
+      "variantId": 85,
+      "sku": "77441",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1093,
+      "variantId": 240,
+      "sku": "CROWRB",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1095,
+      "variantId": 242,
+      "sku": "CROWYB",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1098,
+      "variantId": 245,
+      "sku": "CSBBA4P",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1102,
+      "variantId": 249,
+      "sku": "CSRA3P",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1104,
+      "variantId": 978,
+      "sku": "CROWNRARED",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1104,
+      "variantId": 979,
+      "sku": "CROWNRABLACK",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1104,
+      "variantId": 980,
+      "sku": "CROWNRABLUE",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1104,
+      "variantId": 981,
+      "sku": "CROWNRAWHITE",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1109,
+      "variantId": 983,
+      "sku": "CROWNRGBLUE",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1109,
+      "variantId": 982,
+      "sku": "CROWNRGRED",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1109,
+      "variantId": 985,
+      "sku": "CROWNRGBLACK",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1109,
+      "variantId": 984,
+      "sku": "CROWNRGWHITE",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1114,
+      "variantId": 261,
+      "sku": "CSGRA4P",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1229,
+      "variantId": 1042,
+      "sku": "CROWNRBLARED",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1229,
+      "variantId": 1043,
+      "sku": "CROWNRBLABLACK",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1229,
+      "variantId": 1045,
+      "sku": "CROWNRBLAWHITE",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1317,
+      "variantId": 1065,
+      "sku": "CROWNRPREMRED",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1313,
+      "variantId": 629,
+      "sku": "TVSKL5080A",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1229,
+      "variantId": 1044,
+      "sku": "CROWNRBLABLUE",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1317,
+      "variantId": 1066,
+      "sku": "CROWNRPREMBLACK",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1317,
+      "variantId": 1068,
+      "sku": "CROWNRPREMWHITE",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1317,
+      "variantId": 1067,
+      "sku": "CROWNRPREMBLUE",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1342,
+      "variantId": 665,
+      "sku": "CABIN01BLA",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1353,
+      "variantId": 676,
+      "sku": "CHA601BLA",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1393,
+      "variantId": 737,
+      "sku": "SSDHPBLA",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1557,
+      "variantId": 1082,
+      "sku": "SSDDWBCHAW",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1535,
+      "variantId": 893,
+      "sku": "PSF72WF169",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1889,
+      "variantId": 1421,
+      "sku": "SSFABDGAY",
+      "fields": []
+    },
+    {
+      "brand": "RDD",
+      "productId": 1890,
+      "variantId": 1422,
+      "sku": "SSLORBLA",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 519,
+      "variantId": 484,
+      "sku": "CABL01",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 514,
+      "variantId": 479,
+      "sku": "MIR450AC",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 113,
+      "variantId": 78,
+      "sku": "BSMYEL140",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 129,
+      "variantId": 94,
+      "sku": "STARUB10",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 121,
+      "variantId": 86,
+      "sku": "BFGSS90",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 549,
+      "variantId": 514,
+      "sku": "MIRWH50",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 613,
+      "variantId": 578,
+      "sku": "PLB65H",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 548,
+      "variantId": 513,
+      "sku": "CABL03",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 558,
+      "variantId": 523,
+      "sku": "EXPBAR03BY",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 619,
+      "variantId": 584,
+      "sku": "RTRRUB100",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 620,
+      "variantId": 585,
+      "sku": "RTRRUB125",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 628,
+      "variantId": 593,
+      "sku": "RKRBLA12SI",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 621,
+      "variantId": 586,
+      "sku": "RTRRUB150",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 630,
+      "variantId": 595,
+      "sku": "RKRBYELBS",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 637,
+      "variantId": 602,
+      "sku": "CABL06",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 640,
+      "variantId": 605,
+      "sku": "TRARAM215105",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 711,
+      "variantId": 723,
+      "sku": "RKR5820",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 693,
+      "variantId": 674,
+      "sku": "EXPBAR04BLA",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 718,
+      "variantId": 730,
+      "sku": "RTRN70700",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 948,
+      "variantId": 988,
+      "sku": "MDRRUB25C",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 948,
+      "variantId": 989,
+      "sku": "MDRRUB38C",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 948,
+      "variantId": 990,
+      "sku": "MDRRUB50C",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 948,
+      "variantId": 992,
+      "sku": "MDRRUB75C",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 948,
+      "variantId": 993,
+      "sku": "MDRRUB88C",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 948,
+      "variantId": 991,
+      "sku": "MDRRUB64C",
+      "fields": []
+    },
+    {
+      "brand": "SS",
+      "productId": 948,
+      "variantId": 994,
+      "sku": "MDRRUB100C",
+      "fields": []
+    }
+  ]
+}

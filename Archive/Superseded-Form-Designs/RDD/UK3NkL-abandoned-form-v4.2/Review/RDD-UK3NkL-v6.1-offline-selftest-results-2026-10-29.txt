@@ -1,0 +1,303 @@
+v6   sha256 verified unchanged: ed13bb5e29d1787937f6614df2ebe452fc9703957bb5563410835501302981d7
+v6.1 sha256 (file under test) : d07e28795541d82f1129877f346046129e619f7d76aac3981f91cfc034e07d98  (matches harness pin)
+
+
+--- A. integrity & isolation
+PASS  A1 original v6 is unchanged (sha256 = approved value)  [ed13bb5e29d17879…]
+PASS  A2 v6.1 sha256 equals the value pinned in this harness  [d07e28795541d82f…]
+PASS  A3 v6.1 is a different file from v6
+PASS  A4 loading v6.1 makes no http or fs call
+PASS  A5 main() did not auto-run in the sandbox (entrypoint guard)
+PASS  A6 v6.1 pins are identical to v6: leaf paths, before/after strings, CTA before/after, Live pin
+PASS  A7 approval token is new (v6.1-specific), so the v6 token cannot be reused
+
+--- B. nine-leaf exact diff + before/after values
+PASS  B1 source definition not mutated by the builder
+PASS  B2 allowlist == the 9 pinned literal paths
+PASS  B3 actual changed leaves == allowlist exactly (9, no extra, none missing)
+PASS  B4 CTA fill #be5800, text #ffffff
+PASS  B5 CTA hover #a64c08 / #ffffff
+PASS  B6 CTA border: color #f47c20, style null, thickness 0
+PASS  B7 CTA unrelated props unchanged
+PASS  B8 CTA action/label/list unchanged
+PASS  B9 eyebrow == pinned after-string (#ba5100, #bd5600 gone)
+PASS  B10 coupon == pinned after-string
+PASS  B11 Live byte-identical in payload
+PASS  B12 privacy block (incl. multi-byte text) byte-identical
+PASS  B13 triggers / list / ids / name / version order preserved
+PASS  B14 coupon block padding 8/8/10/10 and Draft styles preserved
+PASS  B15 unrelated extra property preserved and diff stays 9 leaves
+PASS  B16 applying again to the already-changed Draft is refused (pre-image gate)  [STOP: Eyebrow content is not exactly the pinned pre-image (Draft changed since review)]
+
+--- C. coupon CSS: weight 700, #ba5100, responsive CSS preserved
+PASS  C1 declaration-level diff is exactly weight 800->700 and colour #b55409->#ba5100  [color:#b55409 -> color:#ba5100 | font-weight:800 -> font-weight:700]
+PASS  C2 same element and declaration counts
+PASS  C3 code span: 700, #ba5100, 22px clamp + fallback, ls clamp + fallback, inline-block, max-width:100%, nowrap
+PASS  C4 dashed #f47c20 border, #fff8f0, 12px padding, border-box, max-width 260, auto margin, centred
+PASS  C5 exactly one RDDWELCOME10
+
+--- D. contrast gates read from the Draft (F6) and are finite-safe (F7)
+PASS  D1 sanity ratios: black/white 21, same colour 1, #777777/white 4.48
+PASS  D2 every gate passes its minimum  [16 gates]
+PASS  D3 CTA text 4.58, hover text 5.74 (raw >= 4.5)
+PASS  D4 eyebrow #ba5100 on white 4.92
+PASS  D5 coupon code #ba5100 on its #fff8f0 box 4.67
+PASS  D6 privacy colours READ from the Draft: rgb(118,118,118)=#767676 4.54 and rgb(89,89,89)=#595959 7.00
+PASS  D7 rich-text link colour read from Draft styles (7.00)
+PASS  D8 gate refuses the original white on #f47c20 (2.71)  [STOP: orig CTA is 2.709:1, below 4.5:1]
+PASS  D9 gate refuses #bd5600 on #fff8f0 (4.44)  [STOP: v5 eyebrow is 4.436:1, below 4.5:1]
+PASS  D10 F7: malformed hex stops (not NaN-passes)  [STOP: Invalid hex colour for a contrast check: "#zzzzzz"]
+PASS  D11 F7: undefined colour stops  [STOP: Invalid hex colour for a contrast check: undefined]
+PASS  D12 F7: 3-digit hex handed to contrast() stops (must be normalised first)  [STOP: Invalid hex colour for a contrast check: "#fff"]
+PASS  D13 F7: NaN minimum stops  [STOP: x: the minimum ratio is not a finite number]
+PASS  D14 F7: Infinity minimum stops  [STOP: x: the minimum ratio is not a finite number]
+PASS  D15 F7: non-number minimum stops  [STOP: x: the minimum ratio is not a finite number]
+PASS  D16 F7: luminance() rejects malformed input directly  [STOP: Invalid hex colour for a contrast check: "rgb(1,2,3)"]
+PASS  D17 toHexColour: #abc, RGB(1, 2, 3), #FFF8F0, rgb(118,118,118)
+PASS  D18 toHexColour refuses unsupported/invalid "red"  [STOP: Cannot verify colour "red": only #rgb, #rrggbb and rgb(r, g, b) are supported]
+PASS  D18 toHexColour refuses unsupported/invalid "rgba(0,0,0,.5)"  [STOP: Cannot verify colour "rgba(0,0,0,.5)": only #rgb, #rrggbb and rgb(r, g, b) are supported]
+PASS  D18 toHexColour refuses unsupported/invalid "hsl(0,0%,0%)"  [STOP: Cannot verify colour "hsl(0,0%,0%)": only #rgb, #rrggbb and rgb(r, g, b) are supported]
+PASS  D18 toHexColour refuses unsupported/invalid "var(--x)"  [STOP: Cannot verify colour "var(--x)": only #rgb, #rrggbb and rgb(r, g, b) are supported]
+PASS  D18 toHexColour refuses unsupported/invalid "#12345"  [STOP: Cannot verify colour "#12345": only #rgb, #rrggbb and rgb(r, g, b) are supported]
+PASS  D18 toHexColour refuses unsupported/invalid ""  [STOP: Cannot verify colour "": only #rgb, #rrggbb and rgb(r, g, b) are supported]
+PASS  D18 toHexColour refuses unsupported/invalid "inherit"  [STOP: Cannot verify colour "inherit": only #rgb, #rrggbb and rgb(r, g, b) are supported]
+PASS  D18 toHexColour refuses unsupported/invalid "rgb(256,0,0)"  [STOP: Colour channel out of range: rgb(256,0,0)]
+PASS  D19 textColoursIn ignores background-color and border-color, keeps color (any case)
+PASS  D20 F6: low-contrast privacy text (rgb(200,200,200)) is caught  [STOP: Privacy block text colour #c8c8c8 on white popup is 1.673:1, below 4.5:1]
+PASS  D21 F6: low-contrast privacy link (#aaaaaa) is caught  [STOP: Privacy block text colour #aaaaaa on white popup is 2.323:1, below 4.5:1]
+PASS  D22 F6: rgba() privacy colour cannot be verified -> STOP  [STOP: Cannot verify colour "rgba(118, 118, 118, 0.9)": only #rgb, #rrggbb and rgb(r, g, b) are suppo]
+PASS  D23 F6: named privacy colour -> STOP  [STOP: Cannot verify colour "gray": only #rgb, #rrggbb and rgb(r, g, b) are supported]
+PASS  D24 F6: privacy block with no colour -> STOP (cannot verify)  [STOP: No text colour found in the privacy block; its contrast cannot be verified]
+PASS  D25 F6: rich-text link colour low contrast (#999999) is caught  [STOP: Rich-text link colour on white popup is 2.849:1, below 4.5:1]
+PASS  D26 F6: popup background missing -> STOP  [STOP: Popup background is not #ffffff (found undefined); the contrast gates assume a white popup]
+PASS  D27 F6: popup background not white (#fafafa) -> STOP  [STOP: Popup background is not #ffffff (found "#fafafa"); the contrast gates assume a white popup]
+PASS  D28 F6: popup background rgb(255,255,255) is accepted
+PASS  D29 F6: CTA hover colour null -> STOP (cannot verify)  [STOP: Cannot verify colour "null": only #rgb, #rrggbb and rgb(r, g, b) are supported]
+PASS  D30 F6: eyebrow block colour made low-contrast (#ffff00) is caught  [STOP: Eyebrow text on white popup is 1.074:1, below 4.5:1]
+PASS  D31 F6: coupon code colour made low-contrast on the cream box is caught  [STOP: Coupon code on its #fff8f0 box is 2.006:1, below 4.5:1]
+PASS  D32 F6: coupon element missing -> STOP  [STOP: Coupon block element not found while reading colours: fine print]
+PASS  D33 F6: low-contrast privacy colour stops the plan at build time (dry-run and apply)  [STOP: Privacy block text colour #d2d2d2 on white popup is 1.512:1, below 4.5:1]
+
+--- E. negative: ids, triggers, coupon, structure
+PASS  E1 Draft version id mismatch  [STOP: Expected Draft 29241340, found 1111]
+PASS  E2 Live version id mismatch  [STOP: Expected Live 29272589, found 2222]
+PASS  E3 two Draft versions  [STOP: Expected exactly one Live and one Draft; found 1/2]
+PASS  E4 no Draft version  [STOP: Expected exactly one Live and one Draft; found 1/0]
+PASS  E5 extra top-level definition key  [STOP: Definition has unexpected top-level keys: ["versions","extra"]]
+PASS  E6 trigger delay changed 5 -> 6  [STOP: Draft triggers mismatch: [{"id":"01M5Y8JM56YY72G6JZEX0PHGT5","properties":{},"type":"unidentif]
+PASS  E7 trigger removed  [STOP: Draft triggers mismatch: [{"id":"01M5Y8JM56YY72G6JZEX0PHGT5","properties":{},"type":"unidentif]
+PASS  E8 trigger added  [STOP: Draft triggers mismatch: [{"id":"01M5Y8JM56YY72G6JZEX0PHGT5","properties":{},"type":"unidentif]
+PASS  E9 trigger type changed  [STOP: Draft triggers mismatch: [{"id":"01M5Y8JM56YY72G6JZEX0PHGT5","properties":{},"type":"exit_inte]
+PASS  E10 list routing changed  [STOP: Draft list routing is not exactly SgePwp]
+PASS  E11 coupon code text altered  [STOP: Expected exactly one RDDWELCOME10]
+PASS  E12 coupon CSS altered (nowrap removed)  [STOP: Coupon content is not exactly the pinned pre-image (Draft changed since review)]
+PASS  E13 coupon weight already 700  [STOP: Coupon content is not exactly the pinned pre-image (Draft changed since review)]
+PASS  E14 coupon fine-print colour altered  [STOP: Coupon content is not exactly the pinned pre-image (Draft changed since review)]
+PASS  E15 coupon block padding changed  [STOP: Coupon block padding is not 8/8/10/10]
+PASS  E16 eyebrow already changed  [STOP: Eyebrow content is not exactly the pinned pre-image (Draft changed since review)]
+PASS  E17 CTA colour not the pinned pre-image  [STOP: CTA styles are not the pinned pre-image: {"color":"#be5800","textColor":"#181818","hoverBackgr]
+PASS  E18 CTA border thickness unexpected (2)  [STOP: CTA styles are not the pinned pre-image: {"color":"#f47c20","textColor":"#181818","hoverBackgr]
+PASS  E19 CTA label changed  [STOP: CTA identity/label mismatch]
+PASS  E20 CTA no longer submits  [STOP: CTA submit/action/list configuration mismatch]
+PASS  E21 extra block added to Main step  [STOP: Draft block inventory mismatch: [{"step":"Main","stepId":"01M5Y8JM129B1G9ZY1P3AMCY74","rowId":]
+PASS  E22 extra step added  [STOP: Draft step inventory mismatch: [{"id":"01M5Y8JM129B1G9ZY1P3AMCY74","name":"Main"},{"id":"01M5Y]
+PASS  E23 step renamed  [STOP: Draft step inventory mismatch: [{"id":"01M5Y8JM129B1G9ZY1P3AMCY74","name":"Main"},{"id":"01M5Y]
+PASS  E24 Draft name changed  [STOP: Draft name is not exactly RDD Welcome 10% Popup v4.2]
+PASS  E25 Draft A/B flag true  [STOP: Draft A/B test flag is not false]
+PASS  E26 rich-text link colour changed  [STOP: Protected rich-text link colour #595959 was not found]
+PASS  E27 privacy block missing "Privacy Policy"  [STOP: Privacy block content is missing or unexpected]
+PASS  E28 privacy block type changed  [STOP: Draft block inventory mismatch: [{"step":"Main","stepId":"01M5Y8JM129B1G9ZY1P3AMCY74","rowId":]
+
+--- F. Live-version protection
+PASS  F1 real hard pin rejects any Live whose SHA differs  [STOP: Live version SHA-256 differs from the hard-pinned recorded value; Live has changed]
+PASS  F2 pin rejects a one-field Live edit  [STOP: Live version SHA-256 differs from the hard-pinned recorded value; Live has changed]
+PASS  F3 pin rejects a Live trigger edit  [STOP: Live version SHA-256 differs from the hard-pinned recorded value; Live has changed]
+PASS  F4 real Live pin literal equals the recorded 28 Oct value
+PASS  F5 builder returns Live untouched in the outgoing payload
+
+--- G. arguments, approval gate (F3), duplicate flags (F8), request allowlist
+PASS  G1 no flags (default dry-run) accepted
+PASS  G2 explicit --dry-run accepted
+PASS  G3 full apply argument set (6 expect flags + token) accepted by the validator
+PASS  G4 --apply-draft alone refused  [STOP: Apply mode requires the exact scoped --approval token from the written authorisation record]
+PASS  G5 wrong approval refused  [STOP: Apply mode requires the exact scoped --approval token from the written authorisation record]
+PASS  G6 the v6 token cannot be reused  [STOP: Apply mode requires the exact scoped --approval token from the written authorisation record]
+PASS  G7 F3: the stop message does NOT echo the token  [STOP: Apply mode requires the exact scoped --approval token from the written authorisation record]
+PASS  G8 F3: ...and the token text is absent from the message
+PASS  G9 approval token in dry-run mode refused  [STOP: An approval token is not accepted in dry-run mode]
+PASS  G10 --apply-draft + --dry-run mutually exclusive  [STOP: --apply-draft and --dry-run are mutually exclusive]
+PASS  G11 apply without --expect-draft-sha256 refused  [STOP: Apply mode requires --expect-draft-sha256=<value printed by the reviewed dry-run>]
+PASS  G11 apply without --expect-privacy-sha256 refused  [STOP: Apply mode requires --expect-privacy-sha256=<value printed by the reviewed dry-run>]
+PASS  G11 apply without --expect-live-sha256 refused  [STOP: Apply mode requires --expect-live-sha256=<value printed by the reviewed dry-run>]
+PASS  G11 apply without --expect-draft-updated-at refused  [STOP: Apply mode requires --expect-draft-updated-at=<value printed by the reviewed dry-run>]
+PASS  G11 apply without --expect-planned-draft-sha256 refused  [STOP: Apply mode requires --expect-planned-draft-sha256=<value printed by the reviewed dry-run>]
+PASS  G11 apply without --expect-script-sha256 refused  [STOP: Apply mode requires --expect-script-sha256=<value printed by the reviewed dry-run>]
+PASS  G12 malformed (non-hex) --expect-draft-sha256 refused  [STOP: --expect-draft-sha256 must be a 64-character lowercase hex SHA-256]
+PASS  G12b uppercase-hex --expect-draft-sha256 refused  [STOP: --expect-draft-sha256 must be a 64-character lowercase hex SHA-256]
+PASS  G12 malformed (non-hex) --expect-privacy-sha256 refused  [STOP: --expect-privacy-sha256 must be a 64-character lowercase hex SHA-256]
+PASS  G12b uppercase-hex --expect-privacy-sha256 refused  [STOP: --expect-privacy-sha256 must be a 64-character lowercase hex SHA-256]
+PASS  G12 malformed (non-hex) --expect-live-sha256 refused  [STOP: --expect-live-sha256 must be a 64-character lowercase hex SHA-256]
+PASS  G12b uppercase-hex --expect-live-sha256 refused  [STOP: --expect-live-sha256 must be a 64-character lowercase hex SHA-256]
+PASS  G12 malformed (non-hex) --expect-planned-draft-sha256 refused  [STOP: --expect-planned-draft-sha256 must be a 64-character lowercase hex SHA-256]
+PASS  G12b uppercase-hex --expect-planned-draft-sha256 refused  [STOP: --expect-planned-draft-sha256 must be a 64-character lowercase hex SHA-256]
+PASS  G12 malformed (non-hex) --expect-script-sha256 refused  [STOP: --expect-script-sha256 must be a 64-character lowercase hex SHA-256]
+PASS  G12b uppercase-hex --expect-script-sha256 refused  [STOP: --expect-script-sha256 must be a 64-character lowercase hex SHA-256]
+PASS  G13 unknown argument refused  [STOP: Unknown command-line arguments: ["--force"]]
+PASS  G14 --publish refused as unknown  [STOP: Unknown command-line arguments: ["--publish"]]
+PASS  G15 space-separated flag value is refused as unknown  [STOP: Unknown command-line arguments: ["--expect-live-sha256","aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa]
+PASS  G16 F8: duplicate --approval (identical value) refused  [STOP: Duplicate flag: --approval]
+PASS  G17 F8: duplicate --approval (different value) refused  [STOP: Duplicate flag: --approval]
+PASS  G16 F8: duplicate --expect-draft-sha256 (identical value) refused  [STOP: Duplicate flag: --expect-draft-sha256]
+PASS  G17 F8: duplicate --expect-draft-sha256 (different value) refused  [STOP: Duplicate flag: --expect-draft-sha256]
+PASS  G16 F8: duplicate --expect-privacy-sha256 (identical value) refused  [STOP: Duplicate flag: --expect-privacy-sha256]
+PASS  G17 F8: duplicate --expect-privacy-sha256 (different value) refused  [STOP: Duplicate flag: --expect-privacy-sha256]
+PASS  G16 F8: duplicate --expect-live-sha256 (identical value) refused  [STOP: Duplicate flag: --expect-live-sha256]
+PASS  G17 F8: duplicate --expect-live-sha256 (different value) refused  [STOP: Duplicate flag: --expect-live-sha256]
+PASS  G16 F8: duplicate --expect-draft-updated-at (identical value) refused  [STOP: Duplicate flag: --expect-draft-updated-at]
+PASS  G17 F8: duplicate --expect-draft-updated-at (different value) refused  [STOP: Duplicate flag: --expect-draft-updated-at]
+PASS  G16 F8: duplicate --expect-planned-draft-sha256 (identical value) refused  [STOP: Duplicate flag: --expect-planned-draft-sha256]
+PASS  G17 F8: duplicate --expect-planned-draft-sha256 (different value) refused  [STOP: Duplicate flag: --expect-planned-draft-sha256]
+PASS  G16 F8: duplicate --expect-script-sha256 (identical value) refused  [STOP: Duplicate flag: --expect-script-sha256]
+PASS  G17 F8: duplicate --expect-script-sha256 (different value) refused  [STOP: Duplicate flag: --expect-script-sha256]
+PASS  G18 F8: duplicate --apply-draft refused  [STOP: Duplicate flag: --apply-draft]
+PASS  G19 F8: duplicate --dry-run refused  [STOP: Duplicate flag: --dry-run]
+PASS  G20 F8: duplicate hex flag in dry-run rehearsal also refused  [STOP: Duplicate flag: --expect-live-sha256]
+PASS  G21 F8: a flag-like argv[1] does NOT enable apply mode
+PASS  G22 F8: a flag-like argv[0] is ignored
+PASS  G23 F8: a token-like argv[1] is ignored (dry-run still accepted)
+PASS  G24 empty --approval= in dry-run refused  [STOP: An approval token is not accepted in dry-run mode]
+PASS  G25 empty hex flag refused  [STOP: --expect-live-sha256 must be a 64-character lowercase hex SHA-256]
+PASS  G26 PATCH in dry-run mode refused before any request  [STOP: PATCH requested in dry-run mode]
+PASS  G27 non-allowlisted GET refused  [STOP: GET forms/OTHER?fields[form]=id is not allowlisted]
+PASS  G28 GET with broader fields refused  [STOP: GET forms/UK3NkL?fields[form]=id,definition,extra is not allowlisted]
+PASS  G29 POST refused  [STOP: POST forms/UK3NkL is not allowlisted]
+PASS  G29 PUT refused  [STOP: PUT forms/UK3NkL is not allowlisted]
+PASS  G29 DELETE refused  [STOP: DELETE forms/UK3NkL is not allowlisted]
+PASS  G30 form-actions/publish path refused  [STOP: POST form-actions/publish is not allowlisted]
+PASS  G31 PATCH to another form refused  [STOP: PATCH forms/OTHER is not allowlisted]
+PASS  G32 PATCH with --apply-draft but no approval refused at transport  [STOP: PATCH requested without the exact scoped approval token]
+PASS  G33 zero requests reached the fake network for all refused calls
+PASS  G34 exitCodeFor: 1 for ordinary failures, 2 when a write may have happened
+
+--- H. end-to-end flows against a synthetic in-memory Klaviyo
+PASS  H1 dry-run: 0 PATCH, 2 GETs, server state unchanged
+PASS  H2 dry-run prints all six apply values incl. planned-draft hash and script hash
+PASS  H3 dry-run prints the nine leaves, "no Klaviyo write", and the script name
+PASS  H4 dry-run: one in-memory backup via exclusive create (v6.1 label), nothing on real disk
+PASS  H5 dry-run prints contrast lines read from the Draft (privacy 4.54 / 7.00)
+PASS  H6 dry-run request audit  [2 request(s), all allowlisted]
+PASS  H7 dry-run: key only in Authorization header
+PASS  H8 request timeout configured (30s)
+PASS  H9 apply: exactly 1 PATCH and 5 reads (initial 2, pre-PATCH re-read 2, post-write 1)  [GET,GET:ver,GET,GET:ver,PATCH,GET]
+PASS  H10 apply: PATCH body targets UK3NkL with both versions, Live unchanged
+PASS  H11 apply: stored Draft differs from the original in exactly 9 leaves
+PASS  H12 apply: success banner, nothing published
+PASS  H13 apply: pre-PATCH backup (v6.1 label) written before the PATCH
+PASS  H14 apply: server Live untouched, privacy block untouched
+PASS  H15 apply request audit (2 GET shapes + 1 PATCH only)  [6 request(s), all allowlisted]
+PASS  H16 apply: key not printed
+PASS  H17 only GET and PATCH used, exactly one PATCH
+PASS  H18 drift: Draft sha differs from reviewed (unrelated colour edited)  [STOP: --expect-draft-sha256 mismatch: reviewed ce7b8af3a5d3aff97e8bf889aeccd91a3d6cfcae7bb1fec963585]
+PASS  H18 drift: Draft sha differs from reviewed (unrelated colour edited) -> zero PATCH, message does not claim a write  [2 request(s)]
+PASS  H19 drift: privacy block edited since review  [STOP: --expect-draft-sha256 mismatch: reviewed ce7b8af3a5d3aff97e8bf889aeccd91a3d6cfcae7bb1fec963585]
+PASS  H19 drift: privacy block edited since review -> zero PATCH, message does not claim a write  [2 request(s)]
+PASS  H20 privacy hash flag wrong  [STOP: --expect-privacy-sha256 mismatch: reviewed 000000000000000000000000000000000000000000000000000]
+PASS  H20 privacy hash flag wrong -> zero PATCH, message does not claim a write  [2 request(s)]
+PASS  H21 Draft updated_at flag wrong  [STOP: --expect-draft-updated-at mismatch: reviewed 2026-10-29T00:00:00+00:00, found 2026-10-29T01:08]
+PASS  H21 Draft updated_at flag wrong -> zero PATCH, message does not claim a write  [2 request(s)]
+PASS  H22 Live fingerprint flag wrong  [STOP: --expect-live-sha256 mismatch: reviewed 111111111111111111111111111111111111111111111111111111]
+PASS  H22 Live fingerprint flag wrong -> zero PATCH, message does not claim a write  [2 request(s)]
+PASS  H23 F3: planned post-change Draft hash flag wrong  [STOP: --expect-planned-draft-sha256 mismatch: reviewed 222222222222222222222222222222222222222222222]
+PASS  H23 F3: planned post-change Draft hash flag wrong -> zero PATCH, message does not claim a write  [2 request(s)]
+PASS  H24 concurrent edit between initial read and pre-PATCH re-read  [STOP: Draft/Live changed between the initial read and the pre-PATCH re-read; nothing was written]
+PASS  H24 concurrent edit between initial read and pre-PATCH re-read -> zero PATCH, message does not claim a write  [4 request(s)]
+PASS  H25 concurrent save between reads (only version updated_at moved)  [STOP: Draft/Live changed between the initial read and the pre-PATCH re-read; nothing was written]
+PASS  H25 concurrent save between reads (only version updated_at moved) -> zero PATCH, message does not claim a write  [4 request(s)]
+PASS  H26 Live changed between reads  [STOP: Live version SHA-256 differs from the hard-pinned recorded value; Live has changed]
+PASS  H26 Live changed between reads -> zero PATCH, message does not claim a write  [4 request(s)]
+PASS  H27 triggers changed server-side before apply  [STOP: Draft triggers mismatch: [{"id":"01M5Y8JM56YY72G6JZEX0PHGT5","properties":{},"type":"unidentif]
+PASS  H27 triggers changed server-side before apply -> zero PATCH, message does not claim a write  [2 request(s)]
+PASS  H28 dry-run with an approval token stops before any request  [STOP: An approval token is not accepted in dry-run mode]
+PASS  H29 ...zero requests and no .env read
+PASS  H30 dry-run against synthetic Live with the REAL pin stops  [STOP: Live version SHA-256 differs from the hard-pinned recorded value; Live has changed]
+PASS  H31 ...zero PATCH
+PASS  H32 form overall status not live -> stop  [STOP: Expected overall status live, got draft]
+PASS  H33 form A/B test enabled -> stop  [STOP: A/B-tested forms are outside this script]
+PASS  H34 form name mismatch -> stop  [STOP: Expected form name RDD Welcome 10% Popup v4.2]
+PASS  H35 form-version is not a draft -> stop  [STOP: Form version is not a draft]
+PASS  H36 form-version GET HTTP 403 -> stop (no write path reached)  [STOP: Form-version GET failed with HTTP 403]
+PASS  H37 ...zero PATCH
+
+--- I. F1: UTF-8 decoding across network chunk boundaries
+PASS  I1 v6.1: dry-run correct for every chunk size (1,2,3,5,7,11,13,64,97,1000,4096 bytes): fingerprints and backup byte-exact incl. multi-byte text  [11 sizes]
+PASS  I2 NEGATIVE CONTROL: original v6 is corrupted by chunking at some sizes (harness detects F1)  [chunk sizes 2..120 -> spurious STOP 7, SILENT privacy corruption 26, correct 86]
+PASS  I3 NEGATIVE CONTROL: at least one chunk size makes v6 pass with a WRONG privacy fingerprint (the silent-corruption case)  [e.g. size 5]
+PASS  I4 v6.1: full APPLY flow under 7-byte and 1-byte chunks verifies; stored Draft has 9 changed leaves and privacy intact
+PASS  I5 v6.1: the PATCH payload carries the em dash intact (no U+FFFD) in the Live version
+
+--- J. F2: failures after the PATCH was attempted
+PASS  J1 network error during PATCH (nothing applied): STOP, "PATCH ATTEMPTED", "DO NOT RE-RUN", names the backup, patchAttempted flag, exit code 2  [STOP: PATCH ATTEMPTED - OUTCOME UNCONFIRMED OR FAILED VERIFICATION. Cause: socket hang up ]
+PASS  J1 network error during PATCH (nothing applied): exactly one PATCH (no retry)
+PASS  J1 network error during PATCH (nothing applied): diagnostic read says "stored Draft is UNCHANGED"  [Diagnostic read: stored Draft is UNCHANGED (equals the pre-change fingerprint); Live matches its pinned hash | DO NOT RE-RUN this script. Backup: C:\U]
+PASS  J2 J1: one diagnostic GET only (3 form reads: initial, recheck, diagnostic) and cause is reported
+PASS  J3 timeout during PATCH but the server DID apply it: STOP, "PATCH ATTEMPTED", "DO NOT RE-RUN", names the backup, patchAttempted flag, exit code 2  [STOP: PATCH ATTEMPTED - OUTCOME UNCONFIRMED OR FAILED VERIFICATION. Cause: Request timed o]
+PASS  J3 timeout during PATCH but the server DID apply it: exactly one PATCH (no retry)
+PASS  J3 timeout during PATCH but the server DID apply it: diagnostic read says "stored Draft EQUALS the planned post-change Draft"  [Diagnostic read: stored Draft EQUALS the planned post-change Draft (the write was applied); Live matches its pinned hash | DO NOT RE-RUN this script. ]
+PASS  J4 PATCH HTTP 500 (nothing applied): STOP, "PATCH ATTEMPTED", "DO NOT RE-RUN", names the backup, patchAttempted flag, exit code 2  [STOP: PATCH ATTEMPTED - OUTCOME UNCONFIRMED OR FAILED VERIFICATION. Cause: Draft PATCH ret]
+PASS  J4 PATCH HTTP 500 (nothing applied): exactly one PATCH (no retry)
+PASS  J4 PATCH HTTP 500 (nothing applied): diagnostic read says "stored Draft is UNCHANGED"  [Diagnostic read: stored Draft is UNCHANGED (equals the pre-change fingerprint); Live matches its pinned hash | DO NOT RE-RUN this script. Backup: C:\U]
+PASS  J5 J4: error detail summarised without form content
+PASS  J6 non-200 success-class reply (202) while the server applied it: STOP, "PATCH ATTEMPTED", "DO NOT RE-RUN", names the backup, patchAttempted flag, exit code 2  [STOP: PATCH ATTEMPTED - OUTCOME UNCONFIRMED OR FAILED VERIFICATION. Cause: Draft PATCH ret]
+PASS  J6 non-200 success-class reply (202) while the server applied it: exactly one PATCH (no retry)
+PASS  J6 non-200 success-class reply (202) while the server applied it: diagnostic read says "stored Draft EQUALS the planned post-change Draft"  [Diagnostic read: stored Draft EQUALS the planned post-change Draft (the write was applied); Live matches its pinned hash | DO NOT RE-RUN this script. ]
+PASS  J7 HTTP 204 with nothing applied: STOP, "PATCH ATTEMPTED", "DO NOT RE-RUN", names the backup, patchAttempted flag, exit code 2  [STOP: PATCH ATTEMPTED - OUTCOME UNCONFIRMED OR FAILED VERIFICATION. Cause: Draft PATCH ret]
+PASS  J7 HTTP 204 with nothing applied: exactly one PATCH (no retry)
+PASS  J7 HTTP 204 with nothing applied: diagnostic read says "stored Draft is UNCHANGED"  [Diagnostic read: stored Draft is UNCHANGED (equals the pre-change fingerprint); Live matches its pinned hash | DO NOT RE-RUN this script. Backup: C:\U]
+PASS  J8 error body without an errors[] list is NOT echoed (no form content in the message)  [504 chars]
+PASS  J9 errors[] detail is truncated (<=300 chars)
+PASS  J10 post-write GET fails (503) after a successful PATCH: STOP, "PATCH ATTEMPTED", "DO NOT RE-RUN", names the backup, patchAttempted flag, exit code 2  [STOP: PATCH ATTEMPTED - OUTCOME UNCONFIRMED OR FAILED VERIFICATION. Cause: GET failed with]
+PASS  J10 post-write GET fails (503) after a successful PATCH: exactly one PATCH (no retry)
+PASS  J10 post-write GET fails (503) after a successful PATCH: diagnostic read says "stored Draft EQUALS the planned post-change Draft"  [Diagnostic read: stored Draft EQUALS the planned post-change Draft (the write was applied); Live matches its pinned hash | DO NOT RE-RUN this script. ]
+PASS  J11 J10: cause names the failed read
+PASS  J12 post-write read reports overall status draft: STOP, "PATCH ATTEMPTED", "DO NOT RE-RUN", names the backup, patchAttempted flag, exit code 2  [STOP: PATCH ATTEMPTED - OUTCOME UNCONFIRMED OR FAILED VERIFICATION. Cause: Expected overal]
+PASS  J12 post-write read reports overall status draft: exactly one PATCH (no retry)
+PASS  J12 post-write read reports overall status draft: diagnostic read says "stored Draft EQUALS the planned post-change Draft"  [Diagnostic read: stored Draft EQUALS the planned post-change Draft (the write was applied); Live matches its pinned hash | DO NOT RE-RUN this script. ]
+PASS  J13 server re-normalises the Draft after the write: STOP, "PATCH ATTEMPTED", "DO NOT RE-RUN", names the backup, patchAttempted flag, exit code 2  [STOP: PATCH ATTEMPTED - OUTCOME UNCONFIRMED OR FAILED VERIFICATION. Cause: stored Draft di]
+PASS  J13 server re-normalises the Draft after the write: exactly one PATCH (no retry)
+PASS  J13 server re-normalises the Draft after the write: diagnostic read says "matches NEITHER"  [Diagnostic read: stored Draft matches NEITHER the pre-change nor the planned fingerprint (concurrent change or server normalisation); Live matches its]
+PASS  J14 J13: cause says the stored Draft differs
+PASS  J15 the write changed Live (must be loudly flagged): STOP, "PATCH ATTEMPTED", "DO NOT RE-RUN", names the backup, patchAttempted flag, exit code 2  [STOP: PATCH ATTEMPTED - OUTCOME UNCONFIRMED OR FAILED VERIFICATION. Cause: Live now differ]
+PASS  J15 the write changed Live (must be loudly flagged): exactly one PATCH (no retry)
+PASS  J15 the write changed Live (must be loudly flagged): diagnostic read says "LIVE DOES NOT MATCH ITS PINNED HASH"  [Diagnostic read: stored Draft EQUALS the planned post-change Draft (the write was applied); LIVE DOES NOT MATCH ITS PINNED HASH | DO NOT RE-RUN this s]
+PASS  J16 PATCH 500 and the diagnostic read also fails: STOP, "PATCH ATTEMPTED", "DO NOT RE-RUN", names the backup, patchAttempted flag, exit code 2  [STOP: PATCH ATTEMPTED - OUTCOME UNCONFIRMED OR FAILED VERIFICATION. Cause: Draft PATCH ret]
+PASS  J16 PATCH 500 and the diagnostic read also fails: exactly one PATCH (no retry)
+PASS  J16 PATCH 500 and the diagnostic read also fails: diagnostic read says "diagnostic GET unusable"  [Diagnostic read: diagnostic GET unusable (HTTP 500) | DO NOT RE-RUN this script. Backup: C:\Users\Win11\Desktop\Klaviyo Campaign Email System\Brands\R]
+PASS  J17 diagnostic GET that throws is caught and reported
+PASS  J18 post-write read returns non-JSON garbage (the diagnostic read then works): STOP, "PATCH ATTEMPTED", "DO NOT RE-RUN", names the backup, patchAttempted flag, exit code 2  [STOP: PATCH ATTEMPTED - OUTCOME UNCONFIRMED OR FAILED VERIFICATION. Cause: Wrong form iden]
+PASS  J18 post-write read returns non-JSON garbage (the diagnostic read then works): exactly one PATCH (no retry)
+PASS  J18 post-write read returns non-JSON garbage (the diagnostic read then works): diagnostic read says "stored Draft EQUALS the planned post-change Draft"  [Diagnostic read: stored Draft EQUALS the planned post-change Draft (the write was applied); Live matches its pinned hash | DO NOT RE-RUN this script. ]
+PASS  J20 control: a clean apply still verifies and raises no error
+PASS  J21 a failure before the PATCH does not claim a write and has exit code 1
+PASS  J22 errorSummary: bounded, ignores non-errors bodies
+
+--- K. F3: approval bound to the exact script and the exact payload
+PASS  K1 wrong --expect-script-sha256 stops  [STOP: --expect-script-sha256 mismatch: reviewed cccccccccccccccccccccccccccccccccccccccccccccccccccc]
+PASS  K2 ...before the key is read and before any request
+PASS  K3 a script file modified after review is refused (reviewed hash no longer matches the file)  [STOP: --expect-script-sha256 mismatch: reviewed d07e28795541d82f1129877f346046129e619f7d76aac3981f91]
+PASS  K4 ...zero requests, no .env read, no PATCH
+PASS  K5 dry-run rehearsal with the correct script hash succeeds
+PASS  K6 dry-run rehearsal with a wrong script hash stops  [STOP: --expect-script-sha256 mismatch: reviewed dddddddddddddddddddddddddddddddddddddddddddddddddddd]
+PASS  K7 supplying the PRE-change Draft hash as the planned hash is refused  [STOP: --expect-planned-draft-sha256 mismatch: reviewed ce7b8af3a5d3aff97e8bf889aeccd91a3d6cfcae7bb1f]
+PASS  K8 ...zero PATCH
+PASS  K9 the Draft stored after apply hashes to the reviewed planned hash
+PASS  K10 computeScriptSha256 hashes the file bytes (fake fs returned the real v6.1 bytes)
+
+--- L. F6 end-to-end: the privacy block colours are gated in the real flow
+PASS  L1 dry-run stops when the stored privacy text would fail AA  [STOP: Privacy block text colour #bebebe on white popup is 1.859:1, below 4.5:1]
+PASS  L2 ...no backup written, no PATCH
+PASS  L3 an unverifiable (rgba) privacy colour stops the dry-run (fail closed)  [STOP: Cannot verify colour "rgba(118,118,118,1)": only #rgb, #rrggbb and rgb(r, g, b) are supported]
+PASS  L4 the original hex-style privacy block (pre-editor form) also verifies
+
+TOTAL 272  PASS 272  FAIL 0
+v6   sha256 after tests: ed13bb5e29d1787937f6614df2ebe452fc9703957bb5563410835501302981d7 (unchanged)
+v6.1 sha256 after tests: d07e28795541d82f1129877f346046129e619f7d76aac3981f91cfc034e07d98 (unchanged)
