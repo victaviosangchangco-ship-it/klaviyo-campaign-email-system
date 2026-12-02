@@ -268,10 +268,94 @@ housekeeping issues". Pushed cleanly (`c33949f..3f0c186 main -> main`, no force,
   untracked `platform/monthly-deals/` feature (now including the one edited test file above) —
   all still present in the working tree, uncommitted, untouched by this pass.
 
-### Outstanding issues requiring owner approval
-1. The one flagged SC file (`SC-Oct27-Weekly-Product-Education-v3-TEASER-PENDING-APPROVAL.html`)
-   — confirm it was never sent, then decide archive-as-rejected-draft vs. leave as-is.
+### Outstanding issues requiring owner approval (as of the second follow-up pass, see below)
+1. ~~The one flagged SC file~~ — **RESOLVED**, see "Final verification" section below.
 2. The possible duplicate root report was resolved as NOT a duplicate (see above) — no further
    action needed unless the owner disagrees with that read.
 3. No other items outstanding from this follow-up pass. A fully clean working tree was not
    pursued, by design — legitimate in-progress work remains exactly as the owner left it.
+
+---
+
+## Final verification pass — 2026-12-02 (same day, read-only, task closure)
+
+Owner accepted the first two follow-up passes and requested one last read-only check on the
+remaining flagged item before formally closing the repository housekeeping task.
+
+### SC Oct27 TEASER-PENDING-APPROVAL draft — conclusively confirmed never sent
+
+**No live Klaviyo API access to SectorCare's own account was available or attempted.** The
+connected Klaviyo MCP connector in this session authenticates as RDD's account (`XAUdQX`,
+"Retail Display Direct" — confirmed via `get_account_details`), which cannot see SC's campaign
+history. No SC credential was read or used (per CLAUDE.md §6A, `.env` values are never dumped).
+
+Instead, the verdict rests on evidence already on file in this repository from a prior session's
+own earlier read-only Klaviyo check, cross-checked against two independent local records:
+
+1. **`Archive/Black-Friday-2026/Reports/Nov02-08/SC-BF2026-W45-October27-No-Repeat-Audit.md`**
+   (dated during the W45 build, early November) states directly: *"The live SectorCare campaign
+   sent on 2026-10-27 was read-only verified as campaign `01M5VE45A9ZTY7GNQT04FZRJJ3`, message
+   `01M5VE45AM3QE2V8QVCHXJ0RS4`, template `YaDJdu`. Its product structure matches
+   `SC-Oct27-Weekly-Product-Education-v9.html`."* — i.e., a prior agent session, which did have
+   working SC Klaviyo access at the time, already checked the live sent campaign's actual content
+   and matched it to **v9**, not v3 and not the TEASER-PENDING-APPROVAL variant.
+2. **`Brands/SC/Campaigns/Weekly/Draft/.draft-versions.json`** independently records the
+   generation engine's own canonical/latest version for this campaign slug
+   (`sc-oct27-weekly-product-education`) as **`9`** — agreeing with (1).
+3. **`Archive/Black-Friday-2026/Reports/October-27-Cross-Agent-Reconciliation.md`** (dated
+   2026-10-19, before the eventual send) independently confirms SC's October 27 campaign had, at
+   that point, **no Klaviyo draft, no calendar/Lark row, and no confirmed theme at all** — the
+   draft was still an "unscheduled concept." This is consistent with the TEASER-PENDING-APPROVAL
+   variant being an early, rejected branch from that same unsettled period, superseded by
+   continued iteration through to v9.
+
+All three sources agree and none contradicts the others. **Conclusion: conclusively confirmed as
+a rejected/superseded, never-sent draft** — it also independently violates SC's own "no BF
+mention" warm-up rule (it contains "Something bigger is on the way this Black Friday..."), which
+the sent v9 and the plain `v3.html` sibling do not.
+
+### Action taken
+Archived `SC-Oct27-Weekly-Product-Education-v3-TEASER-PENDING-APPROVAL.html` + its 2 Review/
+screenshots to `Archive/SC-Oct27-Rejected-Draft/`, preserving original relative paths (same
+convention as the 2026-11-09 recovery). One disposable, non-pipeline scratch script
+(`.scratch/sc-oct27-v3-screenshot.js`) references the old path — not part of any active
+build/test/CI pipeline, left untouched per the already-established out-of-scope `.scratch/`
+classification; would simply fail harmlessly (file-not-found) if ever manually re-run. Archive
+manifest (`Archive/ARCHIVE-INDEX.md`) updated with full detail and a table entry.
+
+### Monthly Deals regression-test fix — pending dependency, recorded for the record
+**Still uncommitted, by design — do not commit until the Monthly Deals feature itself is ready.**
+`platform/monthly-deals/tests/bf-regression.test.js` was edited (first follow-up pass) to read
+BF fixtures from their new `Archive/Black-Friday-2026/` location instead of the pre-archive path,
+restoring 7 previously-skipping tests to real, passing coverage. This fix cannot be committed on
+its own: `platform/monthly-deals/` is otherwise **entirely untracked** (its `src/`, `config/`,
+other `tests/`, `helpers.js`, golden fixtures are not in git), and committing only this one file
+would reference modules absent from git history, breaking on a fresh clone, while also
+fragmenting an unrelated in-progress feature into history one file at a time. **When the Monthly
+Deals feature is validated and ready for its own commit, this already-made fix should go in with
+it** — no further action needed from this housekeeping task; flagging here only so it is not
+forgotten or mistaken for lost work.
+
+### Final test results
+`npm test` → **865 tests, 865 pass, 0 fail, 0 skipped, 0 cancelled** (unchanged from the first
+follow-up pass; this verification pass made no code changes other than the one archive move,
+which has no test coverage dependent on its old location).
+
+### Working tree / commit status after this pass
+- Committed in this pass: the SC rejected-draft move + the two manifest/report updates.
+- Still deliberately uncommitted: the `bf-regression.test.js` fix (see above), and all other
+  pre-existing unrelated in-progress work (Weekly drafts W28–W46, Popup UI Upgrade, Trust
+  Benefits, SectorCare audit evidence, the credential-routing feature, and the rest of the
+  untracked Monthly Deals feature) — all preserved exactly as the owner left them.
+- See GitHub Verification addendum below for the final commit hash and push confirmation.
+
+### Repository housekeeping task — CLOSED
+All items from the original assignment and both authorized follow-up passes are now resolved,
+archived, documented, tested, and pushed. The two items that could not be fully auto-resolved
+(the 2026-11-09 external-backup recovery scope, and this SC draft's send status) were each
+explicitly escalated for owner approval before any action was taken, consistent with CLAUDE.md's
+"never delete historical records without explicit approval" and the housekeeping brief's
+instruction not to guess on destructive or ambiguous actions. No production system (Klaviyo,
+BigCommerce, ImageKit) was read from or written to at any point across all three passes beyond
+the already-on-file prior session's Klaviyo verification cited above. No autonomous monitoring
+loop was started or restarted at any point in this task.

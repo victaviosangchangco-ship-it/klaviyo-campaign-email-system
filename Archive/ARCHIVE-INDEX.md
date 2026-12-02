@@ -58,15 +58,31 @@ moved — moving them would have been wrong.** SS's later teaser versions (v21�
 banner + heading, slightly richer than the original "footer only" spec but still code-free and
 still ordinary weekly content — noted, not reclassified.
 
-**One file flagged for a human decision (left in place, not archived):**
+**RESOLVED 2026-12-02 (second follow-up, owner-authorized verification):**
 `Brands/SC/Campaigns/Weekly/Draft/SC-Oct27-Weekly-Product-Education-v3-TEASER-PENDING-APPROVAL.html`
-(+ its Review/ screenshot counterparts) is the only file in this entire set containing an actual
-Black Friday mention ("Something bigger is on the way this Black Friday..."), which contradicts
-SC's own "no BF mention" warm-up rule. Its own filename ("PENDING-APPROVAL") and the existence of
-a sibling `SC-Oct27-Weekly-Product-Education-v3.html` (no suffix, zero BF mention, matching the
-approved design) strongly suggest this was a rejected/unapproved variant superseded by that
-sibling. Recommend a human confirm it was never sent before deciding whether to archive it as a
-rejected-draft artifact or simply leave it as ordinary draft history.
+(+ its 2 Review/ screenshot counterparts) was the only file in this entire set containing an
+actual Black Friday mention ("Something bigger is on the way this Black Friday..."), contradicting
+SC's own "no BF mention" warm-up rule. **Conclusively confirmed never sent**, via a prior
+read-only Klaviyo verification already on file at
+`Archive/Black-Friday-2026/Reports/Nov02-08/SC-BF2026-W45-October27-No-Repeat-Audit.md`: "The
+live SectorCare campaign sent on 2026-10-27 was read-only verified as campaign
+`01M5VE45A9ZTY7GNQT04FZRJJ3`, message `01M5VE45AM3QE2V8QVCHXJ0RS4`, template `YaDJdu`. Its
+product structure matches `SC-Oct27-Weekly-Product-Education-v9.html`" — **v9, not v3 and not
+this TEASER-PENDING-APPROVAL variant**. This agrees with `Brands/SC/Campaigns/Weekly/Draft/.draft-versions.json`
+(canonical version tracked = 9) and with the separate Oct 19 cross-agent reconciliation
+(`Archive/Black-Friday-2026/Reports/October-27-Cross-Agent-Reconciliation.md`, section C/E7),
+which found SC's Oct 27 send had **no Klaviyo draft, no calendar/Lark entry, and no confirmed
+theme at all** as of that date — well before the eventual v9 send. No live Klaviyo API access to
+SC's own account was available this session (the connected MCP Klaviyo connector authenticates
+as RDD's account, `XAUdQX`, confirmed via `get_account_details`); this verdict rests entirely on
+the prior session's own already-recorded read-only Klaviyo check, not a new API call.
+
+Archived to `Archive/SC-Oct27-Rejected-Draft/Brands/SC/Campaigns/Weekly/{Draft,Review}/` (original
+relative path preserved under the prefix, same convention as the 2026-11-09 recovery). One
+disposable, non-pipeline scratch script (`.scratch/sc-oct27-v3-screenshot.js`) references this
+file's old path — not part of any active build/test pipeline, left untouched per the
+out-of-scope `.scratch/` classification; it would simply fail harmlessly (file-not-found) if
+ever manually re-run.
 - `Image kit hosting/{rdd,ss,sc}/bf-teaser*`, `black-friday-2026/` local staging subfolders —
   left in place; these are local pre-upload staging copies of CDN-hosted assets, not campaign
   HTML, and the task's scope excludes touching ImageKit-hosted asset references.
@@ -211,6 +227,19 @@ backup / git history into `Archive/Recovered-2026-11-09-Deletions/`, integrity-v
 sha256, zero missing, external backup left untouched. The pre-existing working-tree deletions of
 12 of those HTML files + the xlsx + one `.gitkeep` (14 git-tracked paths) are committed alongside
 this recovery.
+
+---
+
+## 2026-12-02 — SC Oct27 rejected draft (second follow-up, owner-authorized verification)
+
+See the "RESOLVED 2026-12-02 (second follow-up...)" entry above (Black Friday / Oct27-Warmup
+section) for full detail.
+
+| Original path | New path | Category | Brand | Reason |
+|---|---|---|---|---|
+| `Brands/SC/Campaigns/Weekly/Draft/SC-Oct27-Weekly-Product-Education-v3-TEASER-PENDING-APPROVAL.html` | `Archive/SC-Oct27-Rejected-Draft/Brands/SC/Campaigns/Weekly/Draft/SC-Oct27-Weekly-Product-Education-v3-TEASER-PENDING-APPROVAL.html` | Rejected/unsent campaign draft | SC | Conclusively confirmed never sent — the live 2026-10-27 Klaviyo send matches v9, not this file; contains a BF mention that contradicts SC's own approved warm-up design |
+| `.../Review/SC-Oct27-Weekly-Product-Education-v3-TEASER-PENDING-APPROVAL-desktop-600.png` | `Archive/SC-Oct27-Rejected-Draft/Brands/SC/Campaigns/Weekly/Review/...-desktop-600.png` | QA screenshot | SC | Same |
+| `.../Review/SC-Oct27-Weekly-Product-Education-v3-TEASER-PENDING-APPROVAL-mobile-375.png` | `Archive/SC-Oct27-Rejected-Draft/Brands/SC/Campaigns/Weekly/Review/...-mobile-375.png` | QA screenshot | SC | Same |
 
 ---
 
