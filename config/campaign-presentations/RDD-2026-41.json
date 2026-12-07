@@ -1,0 +1,19 @@
+{
+  "_doc": "Campaign-scoped presentation direction for RDD-2026-41. This does not replace Calendar data, product selection, inventory verification, or the Hero workflow. It supplies the concise post-Hero lead approved for this campaign.",
+  "campaign_id": "RDD-2026-41",
+  "brand": "RDD",
+  "intro": {
+    "headline": "Create a Cleaner, More Flexible Workspace",
+    "supportingSentence": "Adjustable monitor arms help improve screen positioning, desk space and everyday workspace comfort.",
+    "semanticTerms": ["monitor arms"],
+    "hideEyebrow": true,
+    "hideSeparateIntro": true,
+    "hidePrimaryCta": true
+  },
+  "closingCta": {
+    "headline": "Build a More Flexible Workspace",
+    "subtext": "Explore our full range of monitor arms, mounts and desk accessories, in stock and ready to ship.",
+    "label": "Explore the Full Range",
+    "url": "https://www.retaildisplaydirect.com.au/products/"
+  }
+}

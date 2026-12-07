@@ -1,15 +1,10 @@
 // ---------------------------------------------------------------------------
-// import-xlsx.js — convert the exported Lark Base calendar (XLSX) into the
-// generated runtime calendar JSON the Content Calendar Service reads.
+// import-xlsx.js — RETIRED legacy recovery utility.
 //
-//   Calendar Campaign/RDD Campaign Calendar.xlsx   (human source, replaced on export)
-//        │  npm run calendar:import
-//        ▼
-//   config/campaign-calendar.generated.json        ({ campaigns:[…] } shape)
-//
-// This is a DEV-TIME tool. It is the ONLY place the `xlsx` devDependency is
-// required — the runtime engine never loads it. Read-only against the XLSX; it
-// only writes the generated JSON. Idempotent: same input → same campaigns.
+// The authoritative source is live Lark and the generated JSON fallback is now
+// produced by export-lark-json.js. This file remains only to inspect an explicit
+// archived workbook during recovery; it has no default input and is not wired to
+// an npm script or runtime workflow.
 //
 // The pure field map + row filters live in ./xlsx-mapping.js (unit-tested
 // without the xlsx library). This file owns workbook reading, the summary, and
@@ -26,8 +21,8 @@ const { REPO_ROOT } = require('../../../common/config');
 const { ConfigError } = require('../../../common/errors');
 const mapping = require('./xlsx-mapping');
 
-const DEFAULT_INPUT = path.join(REPO_ROOT, 'Calendar Campaign', 'RDD Campaign Calendar.xlsx');
-const DEFAULT_OUTPUT = path.join(REPO_ROOT, 'config', 'campaign-calendar.generated.json');
+const DEFAULT_INPUT = null;
+const DEFAULT_OUTPUT = path.join(REPO_ROOT, '.codex-tmp', 'legacy-calendar-recovery.json');
 const CADENCE_DEFAULTS_PATH = path.join(REPO_ROOT, 'config', 'cadence-defaults.json');
 
 function loadCadenceDefaults() {
@@ -76,6 +71,11 @@ function indexHeaders(headerRow) {
 // opts: { inputPath?, outputPath?, write? (default true), logger? }
 function importCalendar(opts = {}) {
   const inputPath = opts.inputPath || DEFAULT_INPUT;
+  if (!inputPath) {
+    throw new ConfigError(
+      'The Excel calendar workflow is retired. Supply an explicit archived workbook with --in only for recovery inspection; use npm run calendar:export for the Lark-derived runtime JSON.'
+    );
+  }
   const outputPath = opts.outputPath || DEFAULT_OUTPUT;
   const write = opts.write !== false;
 
@@ -132,9 +132,9 @@ function importCalendar(opts = {}) {
   const relSource = path.relative(REPO_ROOT, inputPath).split(path.sep).join('/');
   const doc = {
     _doc:
-      'GENERATED runtime calendar — do not edit by hand. Produced from the exported Lark Base ' +
-      'calendar by `npm run calendar:import`. Same {campaigns:[…]} shape the Content Calendar ' +
-      'Service reads. config/content-calendar.json is a separate, hand-authored file and is untouched.',
+      'LEGACY WORKBOOK RECOVERY SNAPSHOT — not an authoritative or runtime calendar. ' +
+      'Produced only from an explicitly supplied archived workbook. Normal campaign operations ' +
+      'read live Lark; config/campaign-calendar.generated.json is exported directly from Lark.',
     _generatedFrom: relSource,
     _generatedAt: new Date().toISOString(),
     _importer: 'platform/integrations/calendar/import/import-xlsx.js',
@@ -143,6 +143,7 @@ function importCalendar(opts = {}) {
   };
 
   if (write) {
+    fs.mkdirSync(path.dirname(outputPath), { recursive: true });
     fs.writeFileSync(outputPath, `${JSON.stringify(doc, null, 2)}\n`, 'utf8');
   }
 
@@ -171,7 +172,7 @@ function printSummary(result) {
   const rel = (p) => path.relative(REPO_ROOT, p).split(path.sep).join('/');
   /* eslint-disable no-console */
   console.log('\n──────────────────────────────────────────────────────────────');
-  console.log(' ✔ CALENDAR IMPORT — Lark XLSX → generated runtime JSON');
+  console.log(' ✔ LEGACY CALENDAR RECOVERY — archived XLSX → inspection JSON');
   console.log('──────────────────────────────────────────────────────────────');
   console.log(`  Source     : ${rel(inputPath)}`);
   console.log(`  Output     : ${rel(outputPath)}`);

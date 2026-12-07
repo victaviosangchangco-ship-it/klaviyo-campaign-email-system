@@ -40,14 +40,26 @@ function normalizeLoose(s) {
 }
 
 // Does a copy fragment (heading/body/section title) reference the theme?
-function copyMatchesTheme(text, themePkg) {
+function copyMatchesTheme(text, themePkg, copyThemeTerms = []) {
   const t = normalize(text);
   if (!t) return false;
-  const topic = normalize(themePkg.topicCategory);
-  if (topic && t.includes(topic)) return true;
+  const families = Array.isArray(themePkg.categoryFamilies) && themePkg.categoryFamilies.length
+    ? themePkg.categoryFamilies
+    : [themePkg.topicCategory].filter(Boolean);
+  if (families.some((family) => {
+    const f = normalize(family);
+    return f && t.includes(f);
+  })) return true;
   if ((themePkg.searchTerms || []).some((term) => term && t.includes(term))) return true;
-  const topicLoose = normalizeLoose(themePkg.topicCategory);
-  return Boolean(topicLoose) && normalizeLoose(text).includes(topicLoose);
+  // Explicit presentation synonyms apply to display copy only. They never
+  // enter the candidate/product relevance gate, so they cannot widen product
+  // selection beyond the Calendar's approved category families.
+  if ((copyThemeTerms || []).some((term) => normalize(term) && t.includes(normalize(term)))) return true;
+  const looseText = normalizeLoose(text);
+  return families.some((family) => {
+    const f = normalizeLoose(family);
+    return Boolean(f) && looseText.includes(f);
+  });
 }
 
 // pkg: the built content package (heroHeading, heroBody, sectionTitle, products,
@@ -71,7 +83,7 @@ function checkThemeCoherence(pkg, themePkg) {
   }
 
   // Hero copy must state the theme.
-  if (!copyMatchesTheme(pkg.heroHeading, themePkg) && !copyMatchesTheme(pkg.heroBody, themePkg)) {
+  if (!copyMatchesTheme(pkg.heroHeading, themePkg, pkg.copyThemeTerms) && !copyMatchesTheme(pkg.heroBody, themePkg, pkg.copyThemeTerms)) {
     mismatches.push(`Hero heading/body does not reference the campaign theme "${themePkg.topicCategory}".`);
   }
 

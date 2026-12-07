@@ -19,21 +19,11 @@
 const fs = require('fs');
 const path = require('path');
 const { ensureDir, writeText, writeJson } = require('../common/fs-utils');
+const { nextDraftVersion, reserveDraftVersion } = require('./draft-versions');
 
 function sendDir(repoRoot, brandCode) {
   // MVP builds Weekly. (Type is a parameter for later phases.)
   return path.join(repoRoot, 'Brands', brandCode, 'Campaigns', 'Weekly');
-}
-
-function nextDraftVersion(draftDir, campaignId) {
-  ensureDir(draftDir);
-  const re = new RegExp(`^${campaignId}-draft-v(\\d+)\\.html$`);
-  let max = 0;
-  for (const name of fs.readdirSync(draftDir)) {
-    const m = name.match(re);
-    if (m) max = Math.max(max, Number(m[1]));
-  }
-  return max + 1;
 }
 
 function csvField(value) {
@@ -54,7 +44,7 @@ function productsToCsv(products) {
   return [header, ...rows].join('\n');
 }
 
-function exportPackage({ repoRoot, brand, campaignId, html, pkg, qaSummary, reportMd, renderMeta, runId, generatedAt, logger, targetRoot, mode }) {
+function exportPackage({ repoRoot, brand, campaignId, html, pkg, qaSummary, reportMd, renderMeta, runId, generatedAt, logger, targetRoot, mode, expectedDraftVersion }) {
   // targetRoot is either the governed send folder (Brands/<CODE>/Campaigns/Weekly)
   // for a real run, or a sandbox (runtime/exports/<campaignId>) for fixture/dry-run
   // — so synthetic/test data NEVER overwrites approved work in Brands/.
@@ -66,8 +56,9 @@ function exportPackage({ repoRoot, brand, campaignId, html, pkg, qaSummary, repo
   // there by a separate, human-gated step. Automatic generation writes Draft/ only.
 
   // 1) Draft (versioned — full history, never deleted; §4.1)
-  const v = nextDraftVersion(draftDir, campaignId);
-  const draftPath = writeText(path.join(draftDir, `${campaignId}-draft-v${v}.html`), html);
+  const v = reserveDraftVersion(draftDir, campaignId, expectedDraftVersion);
+  const draftPath = path.join(draftDir, `${campaignId}-draft-v${v}.html`);
+  fs.writeFileSync(draftPath, html, { encoding: 'utf8', flag: 'wx' });
 
   // 2) Latest-build convenience copy + supporting artifacts — Draft/, not Output/.
   const htmlPath = writeText(path.join(draftDir, `${campaignId}.html`), html);

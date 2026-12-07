@@ -34,6 +34,18 @@ noted, per `CLAUDE.md §5`).
 > treatment and the colour sheet). Values drawn only from the social design-system draft are tagged
 > [Inferred] for that reason.
 
+## Preferred visual style standard (2026-10-20)
+
+`Brands/SC/Campaigns/Product Launch/Draft/SC-PROVISIONAL-LAUNCH-everyday-support-newly-arrived-draft-v3.html`
+is the **preferred visual style standard for future SC campaigns going forward** — typography (Poppins body
+/ Georgia serif headlines), navy `#465669` + warm cream (`#f5f3ef` / `#e7e3db`) palette, full-width hero
+banner image, rounded two-column product cards with a small coloured label chip, the "We've got you
+covered" 4-icon trust strip, and the "Got questions? We're here to help." footer block. New SC Weekly /
+Product Launch builds should match this reference's layout, spacing and card design within the existing
+component system (`CLAUDE.md §7` Structure Lock still applies — assemble from approved components, don't
+invent new structural HTML). First adopted for a Weekly send in `SC-Oct27-Weekly-Product-Education-v3.html`.
+[Confirmed — explicit production decision 2026-10-20]
+
 ## Brand identity
 
 | Field | Value | Confidence |

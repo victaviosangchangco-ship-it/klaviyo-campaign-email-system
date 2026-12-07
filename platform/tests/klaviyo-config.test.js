@@ -9,7 +9,7 @@ const os = require('os');
 const path = require('path');
 
 const { parseEnvFile, resolveVar, validateRequired } = require('../common/env');
-const { loadKlaviyoConfig, validateForDraft } = require('../integrations/klaviyo/config');
+const { loadKlaviyoConfig, resolveKlaviyoCredential, validateForDraft } = require('../integrations/klaviyo/config');
 const { ConfigError } = require('../common/errors');
 
 // --- T1: env loader --------------------------------------------------------
@@ -102,3 +102,27 @@ for (const brand of ['SS', 'SC']) {
     assert.strictEqual(/pk_/.test(JSON.stringify(cfg)), false, 'no key material may appear on the config object');
   });
 }
+
+test('SS declares isolated campaign, Flows-template, and read-back credential roles without exposing values', () => {
+  const cfg = loadKlaviyoConfig('SS');
+  assert.strictEqual(cfg.credentials.campaign.fileEnvVar, 'SS_KLAVIYO_API_KEY');
+  assert.strictEqual(cfg.credentials.template.fileEnvVar, 'SS_KLAVIYO_API_KEY');
+  assert.strictEqual(cfg.credentials.template.processEnvVar, 'SS_FLOW_TEMPLATE_API_KEY');
+  assert.match(cfg.credentials.template.envPath, /Klaviyo Flows Automation System/);
+  assert.strictEqual(cfg.credentials.verification.fileEnvVar, 'SS_FORMS_API_KEY');
+  assert.strictEqual(/pk_/.test(JSON.stringify(cfg)), false);
+});
+
+test('resolveKlaviyoCredential uses the role-specific process variable without leaking through config', () => {
+  const cfg = {
+    credentials: {
+      template: { envPath: 'missing.env', fileEnvVar: 'SAME_FILE_NAME', processEnvVar: '__TEST_SS_TEMPLATE_ROLE__' },
+    },
+  };
+  process.env.__TEST_SS_TEMPLATE_ROLE__ = 'role-secret';
+  try {
+    assert.strictEqual(resolveKlaviyoCredential(cfg, 'template', { repoRoot: os.tmpdir() }), 'role-secret');
+  } finally {
+    delete process.env.__TEST_SS_TEMPLATE_ROLE__;
+  }
+});

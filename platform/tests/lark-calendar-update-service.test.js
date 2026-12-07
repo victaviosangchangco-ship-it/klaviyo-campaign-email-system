@@ -61,6 +61,24 @@ test('planUpdate encodes a human YYYY-MM-DD date and shows it decoded', async ()
   assert.strictEqual(res.plan.items[0].fields.scheduled_date, encodeCalendarDate('2026-09-02')); // encoded payload
 });
 
+test('planUpdate normalizes product_count to a positive integer payload', async () => {
+  const { updater } = makeUpdater();
+  const res = await updater.planUpdate({ campaignId: 'RDD-2026-36', set: { product_count: '7' } });
+  assert.strictEqual(res.plan.items[0].fields.product_count, 7);
+  assert.strictEqual(res.changes.find((c) => c.field === 'product_count').proposed, 7);
+});
+
+test('planUpdate refuses invalid product_count values before any write', async () => {
+  const { updater, calls } = makeUpdater();
+  for (const value of ['', 'nope', '0', '-2', '3.5']) {
+    await assert.rejects(
+      () => updater.planUpdate({ campaignId: 'RDD-2026-36', set: { product_count: value } }),
+      (e) => e instanceof ConfigError && /positive integer/.test(e.message)
+    );
+  }
+  assert.strictEqual(calls.filter((c) => c.method !== 'GET').length, 0);
+});
+
 // --- validation / STOP conditions ------------------------------------------
 
 test('planUpdate rejects an unknown campaign_id', async () => {

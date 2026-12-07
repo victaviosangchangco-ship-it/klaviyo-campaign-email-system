@@ -27,9 +27,9 @@ test('drops hidden, disabled, unpriced, imageless and urless products (§5.1)', 
   assert.deepStrictEqual(kept.map((p) => p.id), [1, 2, 3, 4]);
 });
 
-test('trims to an even count for a clean 2-col grid (§6.9)', () => {
+test('preserves an approved odd count for the centred final grid card (§6.9)', () => {
   const pool = [ok(1), ok(2), ok(3), ok(4), ok(5)];
-  assert.strictEqual(curate(pool, { count: 16, min: 4 }).length, 4);
+  assert.strictEqual(curate(pool, { count: 16, min: 4 }).length, 5);
 });
 
 test('caps at the requested count', () => {

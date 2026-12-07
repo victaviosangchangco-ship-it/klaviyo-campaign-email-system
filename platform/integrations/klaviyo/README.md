@@ -67,7 +67,7 @@ node platform/integrations/klaviyo/verify-html-upload.js    --brand RDD  # UPLOA
 resolve List → resolve Segment (if present) → validate audience → build payload → `POST /campaigns/`
 (→ Draft) → **no schedule, no send** → return `{ campaignId, url, status, sendStatus: NOT_APPROVED_TO_SEND }`.
 
-- **No `send_strategy`** is set, so the campaign has no scheduling semantics; a created campaign is a Draft.
+- **No `send_strategy` is written by this project.** Klaviyo may materialize a default static strategy on read-back, but the campaign remains unscheduled while `status=Draft`; scheduling requires a separate send job.
 - **Sending** requires `POST /campaign-send-jobs/`, which is **never** wrapped or called (guard-enforced).
 - **Idempotency:** `post()` retries only on 429 (rejected, not processed) — never on 5xx/network — so a
   retry can never create a duplicate campaign.

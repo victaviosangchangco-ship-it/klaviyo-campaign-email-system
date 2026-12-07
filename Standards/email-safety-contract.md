@@ -96,6 +96,32 @@ Run on every build. Remove before Output:
 - `alt=""` on decorative images. Meaningful `alt` on content images.
 - Destination-descriptive link text (avoid "Click Here" / "Learn More").
 
+## Campaign Content Structure
+
+(Corrected 2026-10-11 — a prior version of this section banned any intro section between hero
+and product grid. That was wrong: the defect was repetitive messaging, not the section's
+existence. Intro sections are allowed and expected when they add value.)
+
+- **An introduction section between hero and product grid is allowed and should be retained**
+  when it improves the campaign's message and presentation. Do not remove an existing intro
+  section without explicit instruction — fix repetitive copy instead of deleting the section.
+- **Never repeat the exact hero banner headline in the introduction.** The intro must complement
+  the hero with additional information: practical benefits, use cases, or reasons to explore the
+  range — not a paraphrase of the same message in different words.
+- **Each email section has a distinct purpose.** Hero → intro (if present) → product grid header
+  → product cards → CTA bridge → trust strip → contact → footer. No section restates another.
+- **A secondary CTA may be included** (e.g. an intro-section CTA in addition to the post-grid CTA
+  bridge) when it serves a useful purpose and fits the layout. Do not remove it automatically just
+  because the hero or another section already has a CTA.
+- **Intro copy must be concise, persuasive, and customer-focused.** Avoid filler paragraphs and
+  unsupported inventory/stock claims (e.g. do not assert "every product is in stock and ready to
+  ship" as generic filler).
+- **Product grid ordering.** Lead with the highest-value or most representative product. Group
+  remaining products by type/similarity (e.g. sets together, singles together, accessories last).
+  Wall hooks and small accessories go at the end of the grid.
+- **Maintain a clear visual relationship** between hero, introduction, and product grid (consistent
+  brand accent, spacing, and typography scale).
+
 ## Dark Mode
 
 - `color-scheme: light dark` meta tag + `:root` declaration.

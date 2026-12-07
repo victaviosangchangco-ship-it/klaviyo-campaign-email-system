@@ -130,7 +130,7 @@ test('2b. live-orchestrator regenerate branch runs the pipeline through runResol
     loadApprovedHtml: () => null, // force the regenerate branch (no approved-attach)
   };
 
-  const ctx = { ...baseCtx(), options: { campaign: 'RDD-2026-39' } };
+  const ctx = { ...baseCtx(), options: { campaign: 'RDD-2026-39', audienceConfirmed: true } };
   await liveOrchestrator.runLiveCampaign(ctx, deps);
   assert.ok(capturedOptions, 'the pipeline was invoked via the shared runner');
   assert.strictEqual(capturedOptions.calendarCampaign.campaign_id, 'RDD-2026-39');

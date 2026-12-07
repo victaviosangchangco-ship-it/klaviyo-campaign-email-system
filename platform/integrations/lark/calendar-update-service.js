@@ -37,6 +37,7 @@ const { ConfigError } = require('../../common/errors');
 // Fields stored as a Base date (epoch ms). Human input is YYYY-MM-DD and is
 // encoded on the way in / decoded for display.
 const DATE_FIELDS = new Set(['scheduled_date']);
+const INTEGER_FIELDS = new Set(['product_count']);
 
 const str = (v) =>
   typeof v === 'string' ? v : (Array.isArray(v) && v[0] && v[0].text) || (v && v.text) || null;
@@ -111,7 +112,14 @@ function createCalendarUpdater({
       if (!ALLOWED_FIELDS.has(k)) {
         throw new ConfigError(`Field "${k}" is not writable — not in the Campaign Calendar schema.`, { field: k });
       }
-      fields[k] = DATE_FIELDS.has(k) ? encodeCalendarDate(v) : v;
+      if (DATE_FIELDS.has(k)) fields[k] = encodeCalendarDate(v);
+      else if (INTEGER_FIELDS.has(k)) {
+        const n = typeof v === 'number' ? v : Number(String(v).trim());
+        if (!Number.isInteger(n) || n <= 0) {
+          throw new ConfigError(`Field "${k}" must be a positive integer.`, { field: k, value: v });
+        }
+        fields[k] = n;
+      } else fields[k] = v;
     }
     return fields;
   }
@@ -189,4 +197,4 @@ function valuesEqualLoose(a, b) {
   return String(a) === String(b);
 }
 
-module.exports = { createCalendarUpdater, DATE_FIELDS, displayValue };
+module.exports = { createCalendarUpdater, DATE_FIELDS, INTEGER_FIELDS, displayValue };

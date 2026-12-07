@@ -1,0 +1,36 @@
+{
+  "_doc": "Promotion events are CONFIGURATION, never permanent recurring rules. Dates are Australia/Sydney local time (explicit zone handling in src/tz.js). An event is not usable for customer copy until verified=true is recorded by a human with a source. Thresholds are from Bruce's Playbook rev 15, section 'Spend & save'.",
+  "timezone": "Australia/Sydney",
+  "events": [
+    {
+      "id": "BF-2026",
+      "kind": "spend-and-save",
+      "label": "Black Friday 2026",
+      "startsAt": "2026-11-23T00:00",
+      "endsAt": "2026-12-01T23:59",
+      "endsAtNote": "UNVERIFIED. Playbook and workbook say 'ends 2 Dec'. Dated store snapshot of 25 Nov 2026 shows SS/SC Spend and Save ending 1 Dec 23:59 AEDT and RDD ending 2 Dec 01:00 AEDT. The earliest configured end is used until Bruce confirms the intended expiry.",
+      "observedEnds": { "SS": "2026-12-01T23:59", "SC": "2026-12-01T23:59", "RDD": "2026-12-02T01:00" },
+      "verified": false,
+      "verifiedBy": null,
+      "thresholds": {
+        "RDD": { "spend": 200, "save": 10 },
+        "SS": { "spend": 500, "save": 30 },
+        "SC": { "spend": 500, "save": 30 },
+        "STACK": null
+      },
+      "copy": {
+        "approved": false,
+        "note": "PROPOSED wording, not approved by Bruce or compliance.",
+        "template": "Spend ${spend}, save ${save} sitewide, applied automatically at checkout.",
+        "exclusionNote": "Selected items are excluded."
+      }
+    }
+  ],
+  "lowestPrice": {
+    "appliesTo": "confirmed-months-only",
+    "confirmedForMonths": [],
+    "requiresComplianceApproval": true,
+    "approvedWording": null
+  },
+  "deployment": { "enabled": false }
+}

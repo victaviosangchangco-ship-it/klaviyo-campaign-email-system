@@ -81,6 +81,26 @@ test('coherent theme/sections/products passes semantic QA', () => {
   assert.strictEqual(result.severity, 'pass');
 });
 
+test('an approved presentation synonym can validate concise Hero copy without widening product relevance', () => {
+  const monitorCampaign = {
+    campaign_id: 'RDD-2026-41',
+    brand: 'RDD',
+    topic_category: 'Monitor Mount, Desk Accessories, Sit Stand Desk',
+    campaign_name: 'MOUNT. ADJUST. FOCUS.',
+    key_topic: 'Monitor positioning and workstation flexibility',
+  };
+  const themePkg = buildCampaignThemePackage(monitorCampaign);
+  const pkg = {
+    heroHeading: 'Create a Cleaner, More Flexible Workspace',
+    heroBody: 'Adjustable monitor arms help improve screen positioning, desk space and everyday workspace comfort.',
+    copyThemeTerms: ['monitor arms'],
+    sectionTitle: 'Monitor Mount, Desk Accessories, Sit Stand Desk',
+    products: [prod(1, 'Monitor Mount'), prod(2, 'Desk Accessories'), prod(3, 'Sit Stand Desk')],
+  };
+  assert.strictEqual(checkThemeCoherence(pkg, themePkg).severity, 'pass');
+  assert.strictEqual(productMatchesTheme(prod(4, 'Display Solutions'), themePkg), false);
+});
+
 test('semantic mismatch blocks Draft: wrong hero + off-theme products fail even though structural QA could pass', () => {
   const themePkg = buildCampaignThemePackage(campaign);
   const pkg = {

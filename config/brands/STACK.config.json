@@ -1,0 +1,131 @@
+{
+  "_doc": "STACK brand configuration for the Automation Platform. Non-secret source of brand facts + design tokens. Credentials load at runtime from Brands/Stack/.env (git-ignored). STACK is a Shopify store (not BigCommerce like RDD/SS/SC).",
+  "_sources": "Values grounded in: (a) Klaviyo account ShUAV3 live data; (b) approved template TNTv74 HTML; (c) stackstore.com.au live site. Each field carries a confidence tag.",
+
+  "code": "STACK",
+  "type": "brand-config",
+
+  "identity": {
+    "companyName": { "value": "Stack", "confidence": "Confirmed", "source": "Klaviyo account ShUAV3 organization_name" },
+    "displayName": { "value": "Stack", "confidence": "Confirmed", "source": "Klaviyo account ShUAV3" },
+    "website": { "value": "https://stackstore.com.au/", "confidence": "Confirmed", "source": "Klaviyo account ShUAV3 website_url" },
+    "address": { "value": "3 Wordie Place, Padstow, NSW 2211, Australia", "confidence": "Confirmed", "source": "Klaviyo account ShUAV3 street_address" },
+    "phone": { "value": null, "confidence": "To be confirmed", "note": "Not set in Klaviyo account — confirm with brand owner" },
+    "email": { "value": "support@stackstore.com.au", "confidence": "Confirmed", "source": "Klaviyo account ShUAV3 default_sender_email" },
+    "privacyUrl": { "value": "https://www.stackstore.com.au/pages/privacy-policy", "confidence": "Confirmed", "source": "Template TNTv74 footer link. Verified HTTP 200 (2026-10-27). NOTE: /privacy-policy/ returns 404 — must use /pages/privacy-policy" },
+    "legalEntity": { "value": "Retail Display Direct Pty Ltd, trading as Stack", "confidence": "Confirmed", "source": "stackstore.com.au/pages/privacy-policy (verified 2026-10-27)" },
+    "allProductsUrl": { "value": "https://stackstore.com.au/", "confidence": "Inferred", "source": "Shopify store root" },
+    "tagline": { "value": "Smarter Gear. Stronger Game", "confidence": "Confirmed", "source": "Template TNTv74 header" }
+  },
+
+  "logo": {
+    "url": { "value": "https://d3k81ch9hvuctc.cloudfront.net/company/ShUAV3/images/d7e5478d-b355-42d6-9d0c-101ef7261ad4.png", "confidence": "Confirmed", "source": "Template TNTv74 header (Klaviyo-hosted)" },
+    "darkUrl": { "value": "https://d3k81ch9hvuctc.cloudfront.net/company/ShUAV3/images/d7e5478d-b355-42d6-9d0c-101ef7261ad4.png", "confidence": "Inferred", "source": "Same asset used on dark (#1A1A1A) header background" },
+    "alt": "Stack",
+    "width": "auto",
+    "height": 36,
+    "align": "center"
+  },
+
+  "social": {
+    "_note": "Social links to be confirmed — not present in current templates.",
+    "facebookUrl": { "value": null, "confidence": "To be confirmed" },
+    "instagramUrl": { "value": null, "confidence": "To be confirmed" }
+  },
+
+  "designTokens": {
+    "_note": "Extracted from approved template TNTv74 (STACK | Welcome 10% | Email 1). Six-digit hex only.",
+    "FONT_STACK": "'Open Sans','Segoe UI',Arial,sans-serif",
+    "HEADING_FONT_STACK": "'Ubuntu','Segoe UI',Arial,sans-serif",
+    "HEADING_WEIGHT": "700",
+    "EYEBROW_SIZE": "9px",
+    "H1_SIZE": "28px",
+    "H2_SIZE": "20px",
+    "BODY_SIZE": "13px",
+    "META_SIZE": "11px",
+    "SMALL_SIZE": "9px",
+
+    "BODY_BG": "#F7F6F3",
+    "TEXT_COLOR": "#1A1A1A",
+    "MUTED_TEXT_COLOR": "#48484A",
+    "ACCENT_COLOR": "#2D5C3E",
+    "LINK_COLOR": "#2D5C3E",
+
+    "SECTION_BG": "#F7F6F3",
+    "CARD_BG": "#FFFFFF",
+    "CARD_BORDER_COLOR": "#E5E3DF",
+    "BADGE_BG": "#EAF2EC",
+    "BADGE_TEXT_COLOR": "#2D5C3E",
+
+    "BUTTON_BG": "#2D5C3E",
+    "BUTTON_TEXT_COLOR": "#FFFFFF",
+    "BUTTON_RADIUS": "4px",
+    "CTA_BUTTON_RADIUS": "4px",
+
+    "CARD_RADIUS": "6px",
+    "IMAGE_RADIUS": "0px",
+    "PILL_RADIUS": "4px",
+
+    "HEADER_BG": "#1A1A1A",
+    "HEADER_BORDER_COLOR": "#2D5C3E",
+    "FOOTER_BG": "#1A1A1A",
+    "FOOTER_TEXT_COLOR": "#AAAAAA",
+
+    "DARK_BODY_BG": "#1A1A1A",
+    "DARK_TEXT_COLOR": "#FFFFFF"
+  },
+
+  "trust": {
+    "_note": "Derived from template TNTv74 feature grid. Monochrome text-presentation glyphs only.",
+    "title": "Why Choose Stack",
+    "items": [
+      { "glyph": "&#9671;&#xFE0E;", "label": "Innovation First", "sub": "Cutting-edge tech in every product" },
+      { "glyph": "&#9675;&#xFE0E;", "label": "Built to Perform", "sub": "Engineered for speed and precision" },
+      { "glyph": "&#8776;", "label": "Lightweight & Durable", "sub": "Premium materials, less weight" },
+      { "glyph": "&#9651;&#xFE0E;", "label": "Fast Dispatch", "sub": "Shipped quickly from AU warehouse" }
+    ]
+  },
+
+  "product": {
+    "defaultCount": 10,
+    "_note": "Default product count for STACK campaigns. Adjustable per-campaign."
+  },
+
+  "shopify": {
+    "_note": "STACK uses Shopify (not BigCommerce). Adapter not yet built. Store details to be confirmed.",
+    "storeDomain": "https://stackstore.com.au",
+    "platform": "shopify",
+    "envPath": "Brands/Stack/.env",
+    "_accessNote": "Shopify Admin API access token needed for product resolution and coupon verification."
+  },
+
+  "klaviyo": {
+    "_note": "Non-secret Klaviyo settings for the STACK automation engine. Credentials load from Brands/Stack/.env (git-ignored). Master Automation key (pk_ShUAV3_...6078f3) has full read+write scopes for all automation operations.",
+    "apiKeyEnvVar": "STACK_MASTER_API_KEY",
+    "envPath": "Brands/Stack/.env",
+    "apiBaseUrl": "https://a.klaviyo.com/api",
+    "revision": "2025-01-15",
+    "_revisionNote": "Upgraded from 2024-10-15 to 2025-01-15 for flow creation support (POST /api/flows/). STACK-only — RDD/SS/SC remain on 2024-10-15.",
+    "requiredScopes": ["Campaigns:Full", "Templates:Full", "Lists:Full", "Segments:Full", "Flows:Full", "Coupons:Full", "Accounts:Read"],
+    "account": { "idHint": "ShUAV3", "confidence": "Confirmed", "source": "Live API verification 2026-10-24" },
+    "sender": {
+      "fromEmail": { "value": "support@stackstore.com.au", "confidence": "Confirmed", "source": "Klaviyo account default sender + template TNTv74" },
+      "fromLabel": { "value": "Stack", "confidence": "Confirmed", "source": "Klaviyo account default_sender_name" },
+      "replyToEmail": { "value": "support@stackstore.com.au", "confidence": "Confirmed", "source": "Template TNTv74 reply_to_email" }
+    },
+    "audience": {
+      "type": "list",
+      "name": { "value": "Email List", "confidence": "Confirmed", "source": "List XRDgdY — production email list (Welcome flow trigger)" },
+      "id": { "value": "XRDgdY", "confidence": "Confirmed", "source": "Live API verification 2026-10-24" }
+    },
+    "forms": {
+      "welcome10": { "value": "QWqv5S", "confidence": "Confirmed", "source": "User manually verified in Klaviyo dashboard 2026-10-27 — 'BF2026 | Sign-up & Welcome Offer | Stack', status: Draft" }
+    },
+    "flows": {
+      "welcome": { "id": "T6dVD8", "confidence": "Confirmed", "source": "STACK-WelcomeFlow-Email1-Welcome10pct-draft-v2.html header" }
+    },
+    "coupons": {
+      "welcome10": { "name": "STACK_WELCOME10_2026", "type": "shopify-unique", "confidence": "Confirmed", "source": "STACK v2 template. NOTE: not yet tested with real trigger — flow-attached unique codes replenish automatically" }
+    }
+  }
+}

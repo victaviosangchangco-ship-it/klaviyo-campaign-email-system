@@ -62,7 +62,9 @@ async function main() {
     }
     process.exitCode = 0;
   } catch (err) {
-    console.error(`\nConnectivity FAILED: ${err.message}`);
+    // §6A: report PASS/FAIL with a sanitised message only (never key material).
+    const { sanitizeError } = require('../../common/credential-status');
+    console.error(`\nAuthentication: FAIL — ${sanitizeError(err, { secrets: [apiKey] }).message}`);
     process.exitCode = 1;
   }
 }

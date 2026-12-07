@@ -107,6 +107,8 @@ test('cadenceFromId infers cadence from type-token IDs, null for plain numeric',
   assert.strictEqual(mapping.cadenceFromId('RDD-2026-STORY-our-mission'), 'brand-story');
   assert.strictEqual(mapping.cadenceFromId('RDD-2026-EDU-how-to-guide'), 'educational');
   assert.strictEqual(mapping.cadenceFromId('RDD-2026-AUTO-welcome'), 'automation');
+  assert.strictEqual(mapping.cadenceFromId('RDD-2026-MDEAL-12'), 'monthly-deals');
+  assert.strictEqual(mapping.cadenceFromId('SC-2027-MDEAL-01'), 'monthly-deals');
   // Plain numeric IDs → null (NOT safe to infer)
   assert.strictEqual(mapping.cadenceFromId('RDD-2026-38'), null);
   assert.strictEqual(mapping.cadenceFromId('RDD-2026-01'), null);

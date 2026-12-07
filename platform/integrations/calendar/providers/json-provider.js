@@ -15,8 +15,8 @@ const { ConfigError } = require('../../../common/errors');
 
 // Staleness guard for the MACHINE-GENERATED calendar file (config/campaign-
 // calendar.generated.json). It carries a `_generatedAt` timestamp (written by
-// import-xlsx.js) recording when it was last produced from an exported Lark
-// XLSX. Since campaign-generator.js switched the DEFAULT calendar source to
+// export-lark-json.js) recording when it was last produced from live Lark.
+// Since campaign-generator.js switched the DEFAULT calendar source to
 // live Lark (SYSTEM PATCH: Stale Calendar Guard), this JSON path is now the
 // explicit `--calendar json` fallback — but a fallback that silently drives a
 // campaign off week-old data is exactly the failure mode that caused
@@ -65,7 +65,7 @@ class JsonCalendarProvider extends CalendarProvider {
     if (ageDays >= STALE_BLOCK_DAYS && !this.allowStale) {
       throw new ConfigError(
         `${this.filePath} was generated ${ageDays.toFixed(1)} day(s) ago (${generatedAt}) — ` +
-          `>= ${STALE_BLOCK_DAYS} days is treated as stale and refused. Re-run \`npm run calendar:import\` ` +
+          `>= ${STALE_BLOCK_DAYS} days is treated as stale and refused. Re-run \`npm run calendar:export\` ` +
           `against a fresh Lark export, use \`--calendar lark\` for the live calendar, or pass an explicit ` +
           `allowStale override if you deliberately want this offline snapshot.`,
         { path: this.filePath, generatedAt, ageDays }

@@ -1,0 +1,18 @@
+{
+ "labels": {
+  "CHAGTDV10BLA:feat": "https://ik.imagekit.io/5jjsemhse/rdd/monthly-deals/rdd-md-CHAGTDV10BLA-8pct-feat-v1.png",
+  "TRARAM32038HD3T": "https://ik.imagekit.io/5jjsemhse/ss/monthly-deals/ss-md-TRARAM32038HD3T-14pct-v3.png",
+  "EXPBAR04GRE": "https://ik.imagekit.io/5jjsemhse/ss/monthly-deals/ss-md-EXPBAR04GRE-15pct-v3.png",
+  "EMSLB2": "https://ik.imagekit.io/5jjsemhse/sc/monthly-deals/sc-md-EMSLB2-16pct-v3.png",
+  "EWCCF3BLA": "https://ik.imagekit.io/5jjsemhse/sc/monthly-deals/sc-md-EWCCF3BLA-16pct-v3.png",
+  "EMSLB1CHA": "https://ik.imagekit.io/5jjsemhse/sc/monthly-deals/sc-md-EMSLB1CHA-15pct-v3.png",
+  "EMSLB3": "https://ik.imagekit.io/5jjsemhse/sc/monthly-deals/sc-md-EMSLB3-15pct-v3.png",
+  "EMSLA1HDBLU": "https://ik.imagekit.io/5jjsemhse/sc/monthly-deals/sc-md-EMSLA1HDBLU-15pct-v3.png"
+ },
+ "heroes": {
+  "RDD": "https://ik.imagekit.io/5jjsemhse/rdd/monthly-deals/rdd-monthly-deals-hero-v1.png",
+  "SS": "https://ik.imagekit.io/5jjsemhse/ss/monthly-deals/ss-monthly-deals-hero-v1.png",
+  "SC": "https://ik.imagekit.io/5jjsemhse/sc/monthly-deals/sc-monthly-deals-hero-v1.png"
+ },
+ "note": "URLs exactly as returned by Scripts/imagekit-upload.js (HTTP 200 verified at upload)."
+}

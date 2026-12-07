@@ -12,6 +12,10 @@
     "cacheTtlMs": 45000
   },
 
+  "productLaunchTracker": {
+    "appToken": "RHQBbo2PFagmZFsjWRTltjbqgvb",
+    "tableId": "tblAHpytBmeWFW9i"
+  },
   "calendars": {
     "SS": {
       "label": "Safety Sector Campaign Calendar",

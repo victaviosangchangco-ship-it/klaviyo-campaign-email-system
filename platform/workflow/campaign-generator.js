@@ -45,7 +45,7 @@ async function resolveCalendarCampaign({ calendarService, brandCode, campaignId 
   if (campaignId) {
     const c = await calendarService.getCampaignById(campaignId);
     if (!c) {
-      throw new ApprovalRequired(`No calendar campaign with id "${campaignId}". Run \`npm run calendar:import\` and check config/campaign-calendar.generated.json.`);
+      throw new ApprovalRequired(`No live Lark calendar campaign with id "${campaignId}". Verify the brand Base or pass the correct campaign id.`);
     }
     if (String(c.brand).toUpperCase() !== brand) {
       throw new ApprovalRequired(`Campaign ${c.campaign_id} is brand ${c.brand}, not ${brand}. Pass the matching --brand.`);
@@ -81,7 +81,7 @@ async function resolveCalendarCampaign({ calendarService, brandCode, campaignId 
   }
   const next = await calendarService.getNextCampaign({ brand, now });
   if (!next) {
-    throw new ApprovalRequired(`No upcoming ${brand} campaign on/after ${now.toISOString().slice(0, 10)}. Import the latest calendar or pass --campaign <id>.`);
+    throw new ApprovalRequired(`No upcoming ${brand} campaign on/after ${now.toISOString().slice(0, 10)} in live Lark. Verify the calendar or pass --campaign <id>.`);
   }
   return next;
 }

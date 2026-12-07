@@ -95,6 +95,15 @@ test('verifyWrite treats a rich-text array the same as its plain string', async 
   assert.strictEqual(v.ok, true);
 });
 
+test('verifyWrite accepts an omitted Lark field after clearing it with null', async () => {
+  const after = [{ record_id: 'recRDD36', fields: { campaign_id: 'RDD-2026-36' } }];
+  const writer = writerWith({ records: after, fetchImpl: async () => ok200() });
+  const plan = await writer.planUpdates([{ recordId: 'recRDD36', fields: { audience_2_type: null } }]);
+  const v = await writer.verifyWrite(plan);
+  assert.strictEqual(v.ok, true);
+  assert.strictEqual(v.mismatches.length, 0);
+});
+
 test('applyAndVerify uses PUT for a single update and returns a passing verify', async () => {
   const after = [{ record_id: 'recRDD36', fields: { campaign_id: 'RDD-2026-36', status: 'planned' } }];
   const calls = [];

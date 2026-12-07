@@ -58,6 +58,7 @@ const ALLOWED_FIELDS = new Set([
   'seasonal_trigger',
   'focus_category',
   'priority',
+  'product_count',
   // Hierarchy/grouping: a self-referential link field pointing at a parent row
   // (e.g. the "Past campaigns" group). Value on write is an array of record ids.
   'Parent items',
@@ -112,6 +113,10 @@ const str = (v) =>
 // back as a plain string OR a rich-text array [{text}]. Used by verifyWrite so a
 // "success" HTTP response is never trusted on its own (spec §6).
 function valuesEqual(requested, actual) {
+  // Clearing a Lark text field with JSON null may read back as either null or
+  // an omitted property (undefined). Treat those two API representations as
+  // equivalent so a verified clear is not reported as a false mismatch.
+  if (requested == null && actual == null) return true;
   if (typeof requested === 'number' || typeof actual === 'number') {
     const a = Number(requested);
     const b = Number(actual);
@@ -198,6 +203,8 @@ class LarkCalendarWriter {
         errors.push(`field "${key}" is not in the Campaign Calendar schema — refusing to write it`);
       } else if (!isCreate && IMMUTABLE_ON_UPDATE.has(key)) {
         errors.push(`field "${key}" is immutable on update (it identifies the campaign)`);
+      } else if (key === 'product_count' && (!Number.isInteger(fields[key]) || fields[key] <= 0)) {
+        errors.push('field "product_count" must be a positive integer');
       } else if (LINK_FIELDS.has(key)) {
         const v = fields[key];
         const ok = Array.isArray(v) && v.length > 0 && v.every((x) => typeof x === 'string' && /^rec/.test(x));

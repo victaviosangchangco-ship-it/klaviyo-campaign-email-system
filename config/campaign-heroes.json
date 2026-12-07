@@ -1,4 +1,41 @@
 {
   "_doc": "REQUIRED per-campaign declared-hero registry for calendar-driven Weekly generation (SYSTEM PATCH: Weekly Hero Banner Resolution). A calendar-driven Weekly campaign_id with NO entry here BLOCKS with HERO_ASSET_REQUIRED rather than silently falling back to a text-only hero or reusing another campaign's artwork. An entry declares campaign-specific artwork ALREADY verified/approved for this exact campaign_id — it never causes the engine to generate or guess an image. Each value: { url: absolute HTTPS image URL (required, hosted per CLAUDE.md §12), alt: meaningful alt text (required), height: real exported pixel height (required, per Standards/hero-contract.md), link: optional click-through URL (defaults to the brand website) }. Content-override campaigns (config/campaign-overrides/<id>.json) are unaffected — they declare their own hero_image and are governed by CLAUDE.md's existing content-override authoring flow, not this registry.",
-  "campaigns": {}
+  "campaigns": {
+    "RDD-2026-41": {
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/hero-banners/rdd-2026-41-hero-banner-v3.png",
+      "alt": "ARM UP. MESS DOWN. A cleaner, more comfortable workspace with a monitor arm.",
+      "height": 300,
+      "link": "https://www.retaildisplaydirect.com.au/monitor-mount-Desk-and-Wall/"
+    },
+    "RDD-2026-42": {
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/hero-banners/RDD-2026-42-hero-banner.png",
+      "alt": "More Screens. More Options. Build a More Flexible Workspace with Monitor Mounts and Mobile TV Stands.",
+      "height": 300,
+      "link": "https://www.retaildisplaydirect.com.au/monitor-mount-Desk-and-Wall/"
+    },
+    "RDD-2026-43": {
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/hero-banners/Organise__Engage__Inform_Display_RDD-2026-43_Banner.png",
+      "alt": "Organise. Engage. Inform. A smart display solution to keep your brochures, flyers and leaflets neat, visible and accessible.",
+      "height": 300,
+      "link": "https://www.retaildisplaydirect.com.au/wall-mounted-brochure-holders/"
+    },
+    "SS-2026-38": {
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/hero-banners/Control_the_Queue__Define_the_Space_SS-2026-38.png",
+      "alt": "Control the Queue. Define the Space. Durable retractable belt barriers for retail, events, workplaces and public venues.",
+      "height": 300,
+      "link": "https://www.safetysector.com.au/retractable-barriers/"
+    },
+    "SS-2026-39": {
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/hero-banners/SS-2026-39_Banner.png",
+      "alt": "Smooth Access. Safer Transitions. Built for reliable entry point access, this durable ramp helps reduce trip hazards and creates a smoother, safer way through raised thresholds and uneven surfaces.",
+      "height": 300,
+      "link": "https://www.safetysector.com.au/access-ramp/"
+    },
+    "RDD-2026-44": {
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/hero-banners/RDD-2026-44_Banner.png",
+      "alt": "Upgrade Your Desk. Get 3 Extras Free. Purchase an eligible Sit Stand Desk and receive a CPU Mount, Footrest and Heated Mouse Pad at no extra cost. Free accessory bundle valued at $90.31.",
+      "height": 300,
+      "link": "https://www.retaildisplaydirect.com.au/sit-stand-desk/"
+    }
+  }
 }

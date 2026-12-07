@@ -1,0 +1,10 @@
+{
+  "name": "mdeal-dev",
+  "version": "0.1.0-offline",
+  "private": true,
+  "description": "FRG Monthly Deals (MDEAL) automation module. Offline development workspace: no network code, no deployment code, no credentials.",
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.js\"",
+    "mdeal": "node src/cli.js"
+  }
+}

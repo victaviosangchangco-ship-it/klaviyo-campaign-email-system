@@ -65,6 +65,7 @@ async function createCampaign(options = {}) {
         fixturePath: options.fixturePath || null,
         verifyLinks: options.verifyLinks || platformConfig.qa.verifyLinksDefault,
         dryRun: options.dryRun || false,
+        audienceConfirmed: options.audienceConfirmed === true,
         week: options.week || null,
         campaign: options.campaign || null,
         // DEFAULT is live Lark (SYSTEM PATCH: Stale Calendar Guard). `--calendar json`
@@ -85,7 +86,9 @@ async function createCampaign(options = {}) {
     // theme relevance always engage); `--klaviyo` runs the FINAL MVP orchestrator
     // (same campaign resolution, plus the Klaviyo draft steps). Neither path can
     // reach the pipeline without a resolved campaign.
-    const result = options.klaviyo ? await runLiveCampaign(ctx) : await generateWeeklyCampaign(ctx);
+    const result = options.klaviyo && !options.dryRun
+      ? await runLiveCampaign(ctx)
+      : await generateWeeklyCampaign(ctx);
 
     const logFile = logger.flush();
     printSummary({ result, runId, logFile });

@@ -168,6 +168,50 @@ test('F: exactly requiredCount products are produced when supply allows', () => 
 });
 
 // ---------------------------------------------------------------------------
+// Surplus redistribution — a capped primary family must never strand slots.
+// ---------------------------------------------------------------------------
+function cappedPrimaryPool({ desk = 9, sitStand = 18 } = {}) {
+  return [
+    ...Array.from({ length: 3 }, (_, i) => p(10 + i, `Monitor Mount ${i}`, 'Monitor Mount', 20)),
+    ...Array.from({ length: desk }, (_, i) => p(100 + i, `Desk Accessory ${i}`, 'Desk Accessories', 20)),
+    ...Array.from({ length: sitStand }, (_, i) => p(200 + i, `Sit Stand Desk ${i}`, 'Sit Stand Desk', 20)),
+  ];
+}
+
+test('surplus A/B: capped primary yields every requested slot at targets 18 and 16', () => {
+  const pool = cappedPrimaryPool();
+  const options = { categoryOrder: ['Monitor Mount', 'Desk Accessories', 'Sit Stand Desk'] };
+  assert.strictEqual(selectBalanced(pool, { ...options, count: 18 }).selected.length, 18);
+  assert.strictEqual(selectBalanced(pool, { ...options, count: 16 }).selected.length, 16);
+});
+
+test('surplus C: when two categories cap, remaining slots move to the next approved family', () => {
+  const pool = cappedPrimaryPool({ desk: 2, sitStand: 20 });
+  const { selected, categoryStats } = selectBalanced(pool, {
+    count: 18,
+    categoryOrder: ['Monitor Mount', 'Desk Accessories', 'Sit Stand Desk'],
+  });
+  const byCat = Object.fromEntries(categoryStats.map((stat) => [stat.category, stat.selectedCount]));
+  assert.strictEqual(selected.length, 18);
+  assert.strictEqual(byCat['Monitor Mount'], 3);
+  assert.strictEqual(byCat['Desk Accessories'], 2);
+  assert.strictEqual(byCat['Sit Stand Desk'], 13);
+});
+
+test('surplus D/E/F: short supply selects every unique eligible product while preserving Calendar roles', () => {
+  const pool = cappedPrimaryPool({ desk: 2, sitStand: 3 });
+  const { selected, audit, categoryStats } = selectBalanced(pool, {
+    count: 18,
+    categoryOrder: ['Monitor Mount', 'Desk Accessories', 'Sit Stand Desk'],
+  });
+  assert.strictEqual(selected.length, pool.length);
+  assert.strictEqual(new Set(selected.map((product) => product.id)).size, pool.length, 'no duplicate or lost product');
+  assert.deepStrictEqual(categoryStats.map((stat) => stat.category), ['Monitor Mount', 'Desk Accessories', 'Sit Stand Desk']);
+  assert.ok(audit.filter((entry) => entry.category === 'Monitor Mount').every((entry) => entry.role === 'primary'));
+  assert.ok(audit.filter((entry) => entry.category !== 'Monitor Mount').every((entry) => entry.role === 'supporting'));
+});
+
+// ---------------------------------------------------------------------------
 // G. OOS/unavailable products still never enter.
 // ---------------------------------------------------------------------------
 test('G: an OOS product never enters the balanced selection', () => {

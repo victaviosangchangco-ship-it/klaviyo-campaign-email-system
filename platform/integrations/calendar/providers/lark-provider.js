@@ -15,11 +15,12 @@
 // ONE provider class for every brand — no per-brand subclass, no second calendar
 // abstraction, and the read-only CalendarProvider contract is unchanged.
 //
-// The XLSX importer (import/import-xlsx.js) remains the FALLBACK path and is
-// untouched — `npm run calendar:import` still works exactly as before.
+// The generated JSON fallback is exported directly from this provider by
+// `npm run calendar:export`; the legacy workbook is not in the runtime path.
 //
 // Field semantics are NOT redefined here. This provider reuses the pure mapping
-// module the XLSX importer already uses (import/xlsx-mapping.js): the same
+// module in import/xlsx-mapping.js (the historical filename is retained for
+// compatibility, but the module itself has no Excel or filesystem dependency): the same
 // classifyRow() filters and the same mapRow() field map, including the documented
 // quirks (Lark `topic_category` is the campaign TYPE; the system's
 // `topic_category` carries `product_categories`; `preview_text` and `send_time`
@@ -43,6 +44,7 @@ const mapping = require('../import/xlsx-mapping');
 const { loadLarkConfig, getCalendarForBrand, resolveAppSecret, LEGACY_BRAND_KEY } = require('../../lark/config');
 const { LarkAuth } = require('../../lark/auth');
 const { LarkBitableClient } = require('../../lark/bitable-client');
+const { loadCadenceDefaults, applyCadenceDefaults } = require('../cadence-defaults');
 
 // Columns whose Lark value is a date field (epoch) rather than free text.
 const DATE_FIELDS = new Set(['scheduled_date']);
@@ -124,7 +126,7 @@ function sortCampaigns(campaigns) {
   });
 }
 
-// Map API records → the same raw campaign rows the XLSX importer produces,
+// Map API records → the normalized raw campaign rows the service consumes,
 // applying the same skip rules. Returns { campaigns, skipped, skipReasons }.
 function mapRecords(records = [], { dateTimezoneOffsetMinutes = 0 } = {}) {
   const campaigns = [];
@@ -182,6 +184,7 @@ class LarkCalendarProvider extends CalendarProvider {
     this._config = opts.config || null;
     this._now = opts.nowImpl || (() => Date.now());
     this._cache = new Map(); // brand → { rows, expiresAt }
+    this._cadenceDefaults = opts.cadenceDefaults || null;
     this.lastSummary = null;
   }
 
@@ -318,6 +321,7 @@ class LarkCalendarProvider extends CalendarProvider {
     const { campaigns, skipped, skipReasons } = mapRecords(records, {
       dateTimezoneOffsetMinutes: cal.dateTimezoneOffsetMinutes,
     });
+    applyCadenceDefaults(campaigns, this._cadenceDefaults || (this._cadenceDefaults = loadCadenceDefaults()));
 
     // ── brand contamination guard ────────────────────────────────────────────
     const { kept, foreign } = partitionByBrand(campaigns, cal.brand);
@@ -364,7 +368,7 @@ class LarkCalendarProvider extends CalendarProvider {
   }
 
   // Read the configured calendar(s) and return raw campaign rows in the same
-  // shape the XLSX importer produces. Read-only.
+  // normalized shape the Calendar Service consumes. Read-only.
   async listCampaigns() {
     const config = this._resolveConfig();
     const calendars = this._targetCalendars(config);
@@ -377,6 +381,21 @@ class LarkCalendarProvider extends CalendarProvider {
       const { rows, summary } = await this._readCalendar(client, cal);
       byBrand[cal.brand] = summary;
       all.push(...rows);
+    }
+
+    const seen = new Map();
+    for (const row of all) {
+      const id = row && row.campaign_id;
+      if (!id) continue;
+      if (!seen.has(id)) seen.set(id, []);
+      seen.get(id).push(row.brand || null);
+    }
+    const duplicates = [...seen.entries()].filter(([, brands]) => brands.length > 1);
+    if (duplicates.length) {
+      throw new ConfigError(
+        `Lark calendar read is ambiguous: duplicate campaign_id value(s): ${duplicates.map(([id]) => id).join(', ')}.`,
+        { duplicates: duplicates.map(([campaignId, brands]) => ({ campaignId, brands })) }
+      );
     }
 
     this.lastSummary = {

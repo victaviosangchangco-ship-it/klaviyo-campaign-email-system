@@ -167,6 +167,8 @@ function createBcClient(config = {}) {
 
     return {
       id: product.id,
+      sku: product.sku ?? null,
+      minimumOrderQty: product.order_quantity_minimum ?? null,
       name: product.name || 'Untitled product',
       // calculated_price already reflects active sale/rules when present.
       price: product.calculated_price ?? product.price ?? '0.00',

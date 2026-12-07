@@ -96,6 +96,8 @@ different things):**
 
 Start from `07-Prompt Library/00-START-HERE.md` to select the cadence and playbook.
 
+For a regular Weekly Campaign ID, use the existing Campaign ID workflow. It resolves the versioned brand master described in [Weekly Campaign masters](Templates/Weekly/README.md).
+
 | Task | Load |
 |------|------|
 | **Any campaign** | This file → brand facts → campaign-type Playbook → Brief → Components |
@@ -118,7 +120,7 @@ Start from `07-Prompt Library/00-START-HERE.md` to select the cadence and playbo
 | Brand | Facts | Config | Product source | Klaviyo key var |
 |-------|-------|--------|----------------|-----------------|
 | **RDD** | `03-Brands MD Files/RDD.md` | `config/brands/RDD.config.json` | BigCommerce `ugqmr0qfvf` | `KLAVIYO_API_KEY` |
-| **SS** | `03-Brands MD Files/SS.md` | `config/brands/SS.config.json` | BigCommerce `498h0egvgn` (shared w/ SC) | `SS_KLAVIYO_API_KEY` |
+| **SS** | `03-Brands MD Files/SS.md` | `config/brands/SS.config.json` | BigCommerce `498h0egvgn` (shared w/ SC) | role-routed in SS config (`SS_KLAVIYO_API_KEY` campaign; Flows key template; `SS_FORMS_API_KEY` read-back) |
 | **SC** | `03-Brands MD Files/SC.md` | `config/brands/SC.config.json` | BigCommerce `498h0egvgn` (shared w/ SS) | `SC_KLAVIYO_API_KEY` |
 
 - One brand = one Klaviyo account = one key in `Brands/<CODE>/.env` (git-ignored).
@@ -141,6 +143,7 @@ These apply to EVERY task, EVERY campaign type, EVERY brand. No exceptions.
 8. **Never edit BRD.md** from production work. Raise issues against the modular sources.
 9. **No fabricated products** to reach a count. Report the blocker instead.
 10. **Credentials** live ONLY in git-ignored `.env` files. Never in source, config, tests, logs, or docs.
+    Full handling rules for every brand (RDD, SS, SC, STACK): **§6A**.
 11. **Verify live product-level stock before a send, not just category presence.** A category
     listing can show "Add to Cart" while individual products are out of stock — check
     `inventory_level` per product. This matters most for a broad-audience send (a large list
@@ -150,6 +153,59 @@ These apply to EVERY task, EVERY campaign type, EVERY brand. No exceptions.
 12. **A blocked write/tool call is a hard stop — never retried via a different tool, shell, or
     API to route around the denial.** Switching from Bash to PowerShell (or any other tool)
     after a permission denial is a bypass, not a workaround. Wait for explicit approval.
+13. **BigCommerce coupon creation requires FRG-COUPON-UI-001 preflight** (`Standards/coupon-contract.md`).
+    Verify store, channel, API route, and expected Admin UI location before any write. Never
+    create a V2 coupon on the shared SS/SC store — V2 has no channel isolation.
+
+### 6A. Credential Protection (permanent; ALL FRG brands: RDD, SS, SC, STACK)
+
+Applies to API tokens, client IDs/secrets, passwords, private keys, and authorization headers.
+
+**Never**
+- print, echo, reveal, or reproduce a credential value, **including partial or masked fragments**,
+  in responses, terminal output, Markdown reports, JSON payloads, logs, commits, or screenshots;
+- dump `.env` files or full environment values (no `cat`/`type`/`Get-Content` on `.env`, no `env`,
+  `printenv`, `set`, `echo $VAR`); to inspect config, list **key names only**;
+- place a credential in a command-line argument, header flag (`-H "X-Auth-Token: …"`), or anything
+  visible in a process listing; load credentials **inside the script** from the git-ignored `.env`;
+- copy a credential into examples, docs, tests, fixtures, or tracked files, or send it to any service
+  other than the API it belongs to;
+- let a credential reach the model through tool output: sanitise API responses, exceptions, and
+  diagnostics before displaying them.
+
+**Credentials that appear in chat or an attachment** are treated as exposed: do not use, store, or
+write them anywhere. Stop and ask for a secure **local** configuration (the user edits the git-ignored
+`.env` directly). Do not assume old transcripts can be erased.
+
+**Role-specific keys, no silent fallback.** Use only the key the task names. If it is missing or
+invalid, STOP; never fall back to a previous, shared, or other-brand credential.
+
+**Report only:** configuration `PRESENT / MISSING / INVALID` · authentication `PASS / FAIL` ·
+store identity `VERIFIED / UNVERIFIED`. Use `<REDACTED>` if a placeholder is unavoidable.
+
+**Enforcement (added 2026-11-07, after an incident where `cut -d= -f1` over env files that use
+`KEY: value` printed values).** Never split env-file lines with `cut`/`awk`/`sed`/`grep`/`cat`/`type`/
+`Get-Content`; env files mix `KEY=value`, `KEY: value` and `KEY := value`.
+- Inspect configuration ONLY with `npm run credentials:status` (`platform/common/credential-status.js`):
+  key names + `PRESENT/MISSING/INVALID`, never values, lengths, prefixes or hashes. Auth = `PASS/FAIL/NOT RUN`.
+- Load a secret in code with `resolveSecret()` (returns a `SecretValue` that never serialises); route errors/logs/
+  reports through `sanitizeError` / `redactText` / `safeStringify` / `assertNoSecrets`. The logger already does.
+- `.claude/hooks/block-env-inspection.js` (registered in `.claude/settings.json`) blocks env-file reads, env dumps,
+  secret-named `echo`, and credentials in header arguments. A block is a hard stop (§6 rule 12), not a prompt to retry.
+- Limits: a pattern guard, not a sandbox. `node`/`python` scripts are allowed (loaders read env files), so a script
+  that deliberately prints a value, or an obfuscated command, is not caught; the hook fails open on malformed input.
+  Tests: `npm run test:security` (synthetic values only). Rotation readiness: `Reports/Security/`.
+
+**Rotation.** Do not create, rotate, revoke, or delete API accounts or keys automatically, and do not
+repeatedly request new credentials without evidence of exposure. Flag old accounts for manual
+revocation by the owner after the replacement is verified.
+
+### 6B. Klaviyo API access
+
+Start with this repository’s native integration and its same-brand role configuration. An established
+local API client or script is the next option. Use an authenticated browser or authorized connector
+only for a documented API capability or access gap that the task permits. The two repositories share
+the [API-first workflow and read-only health check](<../Klaviyo Flows Automation System/CLAUDE.md#klaviyo-api-access>).
 
 ## 7. Structure Lock
 
@@ -210,9 +266,22 @@ Holiday lead time: **≥ 14 days** before the event.
 
 - **No repeated messaging** across sections. Each section has a distinct purpose.
 - **Fresh each week** — new theme, hero, headline. Carry forward structure and brand vibe only.
-- **One introduction** — hero establishes the theme; later sections support, not restate.
-- **Review as one experience** — read end-to-end, remove redundancy.
-- **Intro copy:** one short paragraph max. No em dashes. Does not restate the hero.
+- **Introduction sections are allowed and should be retained** when they improve the campaign's
+  message and presentation. Do not remove an existing intro section just because it sits between
+  hero and product grid — the defect to fix is repetitive messaging, not the section's presence.
+  Never delete a section without explicit instruction; prefer revising its copy.
+- **Never repeat the exact hero headline in the introduction** (nor a reworded paraphrase of the
+  same message). The intro must complement the hero with new information: practical benefits, use
+  cases, or reasons to explore the range.
+- **A secondary CTA may be included** when useful and it fits the layout — do not strip it
+  automatically just because the hero (or another section) already has a CTA.
+- **Review as one experience** — read end-to-end, remove redundancy, not whole sections.
+- **Intro copy:** concise, persuasive, customer-focused. One short paragraph max per block. No
+  em dashes. No filler or unsupported inventory/stock claims. Does not restate the hero.
+- **Preferred structure:** Brand Header → Hero Banner → Complementary Introduction (if present) →
+  Product Grid → Supporting Content → Footer. Flexible, not mandatory for every campaign.
+- **Product grid lead product.** Place the highest-value or most representative product first.
+  Group by type/similarity; accessories and small items last.
 - **Product count:** 10 default (Weekly), 14–16 for range coverage, per Brief.
 - **Theme consistency mandatory.** Every product in a send matches the campaign theme.
 - **Preview text:** calendar value if present (verbatim); else generate from campaign context.
@@ -336,7 +405,7 @@ campaign-generation context.
 | `Standards/product-grid-contract.md` | Every product-grid build |
 | `Standards/hero-contract.md` | Every hero assembly |
 | `Standards/klaviyo-contract.md` | Klaviyo draft operations |
-| `Standards/coupon-contract.md` | Promo campaigns only |
+| `Standards/coupon-contract.md` | Promo campaigns only; also FRG-COUPON-UI-001 (BigCommerce coupon creation standard — consult BEFORE any coupon write) |
 | `Standards/gif-contract.md` | GIF campaigns only |
 | `Standards/navigation-contract.md` | When nav is requested |
 
@@ -398,7 +467,7 @@ Added 2026-12-02 after the first full post-Black-Friday repository maintenance p
   an approved or already-sent version. Determine authoritative status from evidence, in priority
   order: (1) the campaign calendar's `sent`/`pending` status, (2) a Klaviyo deployment-report or
   review doc stating the live campaign ID and which draft's content matches it, (3) live Klaviyo
-  API verification where a connector for that brand is available, (4) `.draft-versions.json`'s
+  API verification through the same-brand route in §6B, (4) `.draft-versions.json`'s
   canonical pointer, (5) byte-for-byte match against an approved `Output/` file, (6) explicit
   naming markers (`-FINAL`, `-APPROVED`, `-KLAVIYO-DRAFT-FINAL` vs. `-broken`, `-failed-backup`,
   `.backup`, `-TEASER-PENDING-APPROVAL`, `-PENDING-APPROVAL`).
@@ -423,7 +492,7 @@ Added 2026-12-02 after the first full post-Black-Friday repository maintenance p
   automation flow emails.
 - **Preserve current live-design references** (the form/flow ID actually serving traffic) and
   **preserve every legitimate A/B testing variant** distinctly — check the live Klaviyo form/flow
-  status via the account's own connector where available before concluding a design is abandoned;
+  status through the same-brand route in §6B before concluding a design is abandoned;
   do not infer abandonment from memory or filename alone when a live check is possible.
 - When superseding a popup/automation design, **archive its HTML, screenshots, and review assets
   together** (as one unit, e.g. `Archive/Superseded-Form-Designs/<BRAND>/<design-name>/`) so the

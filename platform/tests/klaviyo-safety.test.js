@@ -31,6 +31,11 @@ test('redact hides a KLAVIYO_API_KEY: value line', () => {
   assert.match(out, /KLAVIYO_API_KEY:\s*\[REDACTED\]/);
 });
 
+test('redact hides a brand-prefixed API key value line', () => {
+  const out = redact('SS_FORMS_API_KEY: pk_line_value_abcdefghijklmnop');
+  assert.match(out, /SS_FORMS_API_KEY:\s*\[REDACTED\]/);
+});
+
 test('redact leaves ordinary text untouched', () => {
   assert.strictEqual(redact('hello world weekly campaign'), 'hello world weekly campaign');
 });

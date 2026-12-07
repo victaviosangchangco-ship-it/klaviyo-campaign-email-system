@@ -13,7 +13,8 @@
   "scripts": {
     "campaign": "node platform/engine/cli.js",
     "create:rdd": "node platform/engine/cli.js create --brand RDD --type weekly",
-    "calendar:import": "node platform/integrations/calendar/import/import-xlsx.js",
+    "calendar:export": "node platform/integrations/calendar/export-lark-json.js",
+    "calendar:import": "node platform/integrations/calendar/export-lark-json.js",
     "calendar:update": "node platform/engine/calendar-cli.js update",
     "sync:campaign": "node platform/integrations/klaviyo/sync-campaign-draft.js",
     "imagekit:upload": "node Scripts/imagekit-upload.js upload",
@@ -21,10 +22,15 @@
     "imagekit:validate": "node Scripts/imagekit-upload.js validate",
     "imagekit:selftest": "node Scripts/imagekit-upload.js selftest",
     "imagekit:watch": "node Scripts/imagekit-upload.js watch",
-    "test": "node --test \"platform/tests/**/*.test.js\""
+    "credentials:status": "node platform/common/credential-status.js",
+    "test:security": "node --test platform/tests/credential-status.test.js platform/tests/credential-guard.test.js platform/tests/klaviyo-safety.test.js platform/tests/klaviyo-client.test.js",
+    "test": "node --test \"platform/tests/**/*.test.js\" \"platform/monthly-deals/tests/**/*.test.js\"",
+    "test:mdeal": "node --test \"platform/monthly-deals/tests/**/*.test.js\"",
+    "mdeal": "node platform/monthly-deals/src/cli.js"
   },
   "devDependencies": {
     "pngjs": "^7.0.0",
+    "sharp": "^0.35.5",
     "xlsx": "^0.18.5"
   },
   "author": "Fast Retail Group",

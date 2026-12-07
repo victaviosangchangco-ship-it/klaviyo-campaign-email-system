@@ -30,13 +30,19 @@ const { IntegrationError, ConfigError } = require('../../common/errors');
 // Lark Bitable field-type codes (per the Bitable field API).
 const FIELD_TYPE = {
   TEXT: 1,
+  NUMBER: 2,
   SINGLE_SELECT: 3,
 };
 
-// The 4 planning fields approved for this rollout. audience_segment and
-// production_status are deliberately NOT here — out of scope for this pass.
-// `status` is not touched by this module at all.
+// Guarded additive fields approved for the Campaign Calendar schema. The
+// campaign-specific numeric target sits alongside the four established
+// planning fields. `status` is not touched by this module at all.
 const NEW_FIELD_DEFINITIONS = [
+  {
+    field_name: 'product_count',
+    type: FIELD_TYPE.NUMBER,
+    property: { formatter: '0' },
+  },
   {
     field_name: 'campaign_type',
     type: FIELD_TYPE.SINGLE_SELECT,

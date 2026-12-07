@@ -21,8 +21,7 @@
 const fs = require('fs');
 const path = require('path');
 const { REPO_ROOT } = require('../../common/config');
-const { loadKlaviyoConfig } = require('./config');
-const { parseEnvFile, resolveVar } = require('../../common/env');
+const { loadKlaviyoConfig, resolveKlaviyoCredential } = require('./config');
 const { KlaviyoClient } = require('./client');
 const { createTemplateService, templateNameFor } = require('./template-service');
 const { readApprovedOutput } = require('./approved-output');
@@ -65,9 +64,18 @@ async function main() {
   console.log('Brand        :', cfg.brand, '· revision', cfg.revision, '· key set:', cfg.hasApiKey ? 'yes' : 'NO');
   if (!cfg.hasApiKey) { console.error(`\nBLOCKED: ${cfg.apiKeyEnvVar} not set. No request made.`); process.exitCode = 2; return; }
 
-  const fileEnv = parseEnvFile(path.join(REPO_ROOT, cfg.envPath));
-  const client = new KlaviyoClient({ apiBaseUrl: cfg.apiBaseUrl, revision: cfg.revision, apiKey: resolveVar(fileEnv, cfg.apiKeyEnvVar) });
-  const templates = createTemplateService({ client, logger: console });
+  const campaignKey = resolveKlaviyoCredential(cfg, 'campaign', { repoRoot: REPO_ROOT });
+  const templateKey = resolveKlaviyoCredential(cfg, 'template', { repoRoot: REPO_ROOT });
+  const verificationKey = resolveKlaviyoCredential(cfg, 'verification', { repoRoot: REPO_ROOT });
+  const makeClient = (apiKey) => new KlaviyoClient({ apiBaseUrl: cfg.apiBaseUrl, revision: cfg.revision, apiKey });
+  const client = makeClient(campaignKey);
+  const templateClient = templateKey === campaignKey ? client : makeClient(templateKey);
+  const verificationClient = verificationKey === campaignKey
+    ? client
+    : verificationKey === templateKey
+      ? templateClient
+      : makeClient(verificationKey);
+  const templates = createTemplateService({ client, templateClient, verificationClient, logger: console });
 
   // 1-3. Locate + validate the QA-approved Output (HTML exists + QA PASS).
   let outputCampaign = argValue('--output-campaign', null);

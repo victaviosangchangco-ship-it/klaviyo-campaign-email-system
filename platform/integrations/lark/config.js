@@ -139,6 +139,7 @@ function loadLarkConfig({ repoRoot = REPO_ROOT, configPath = CONFIG_PATH, overri
     hasAppId: Boolean(appId),
     hasAppSecret: Boolean(appSecret), // presence only — the value is NOT returned
     calendars,
+    productLaunchTracker: raw.productLaunchTracker || null,
     brands: Object.keys(calendars),
     legacy,
   };

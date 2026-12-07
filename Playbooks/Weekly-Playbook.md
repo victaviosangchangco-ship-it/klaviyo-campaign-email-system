@@ -25,6 +25,8 @@ Concise, highly scannable, practical. Weekly is a "normal" campaign, so keep cop
 
 ## Design Direction
 
+For regular Weekly campaigns, resolve the brand master through the existing Campaign ID pipeline. The approved design and dynamic fields are documented in [Weekly Campaign masters](../Templates/Weekly/README.md).
+
 Follow the shared build standards exactly (CLAUDE.md §6): 600px container, single-column, table-based layout with inline CSS, dark-mode aware. Brand values (colour, type, radius, spacing) come from that brand's `Design.md`; never invent them (§5). The signature Weekly layout is a balanced 2-column product grid under the hero. Cards must be cohesive units with consistent image area, typography, spacing and price/CTA placement across every row (§5.1, §6.2). Header logo alignment follows the brand default (SS and SC left-aligned per §6.1; RDD/Stack per their own docs). Respect link/containment safety (§6.6) and the §8.1 gates as build constraints, not restated here.
 
 ## Hero Strategy

@@ -1,0 +1,7 @@
+{
+  "_doc": "Brand scope. STACK is recognised only so it can be excluded explicitly; it is outside the current implementation scope until its requirements are confirmed.",
+  "RDD": { "name": "Retail Display Direct", "home": "https://www.retaildisplaydirect.com.au/", "inScope": true },
+  "SS": { "name": "Safety Sector", "home": "https://www.safetysector.com.au/", "inScope": true },
+  "SC": { "name": "SectorCare", "home": "https://sectorcare.com.au/", "inScope": true },
+  "STACK": { "name": "Stack", "home": null, "inScope": false }
+}

@@ -75,6 +75,20 @@ const ctx = {
   options: {}, runId: 't', generatedAt: 't',
 };
 
+test('regular Weekly audience confirmation precedes all Klaviyo draft writes', async () => {
+  const campaign = { ...CAMPAIGN, cadence: 'weekly' };
+  const deps = baseDeps({
+    calendarService: { getCampaignById: async () => campaign },
+  });
+  const options = { campaign: campaign.campaign_id };
+  deps.draftService.resolveAudience = async () => ({ included: ['L1'], excluded: [] });
+  await assert.rejects(() => runLiveCampaign({ ...ctx, options }, deps), /WEEKLY_AUDIENCE_CONFIRMATION_REQUIRED/);
+  assert.equal(deps._calls.createDraft, 0);
+  assert.equal(deps._calls.attach, 0);
+  const approved = await runLiveCampaign({ ...ctx, options: { ...options, audienceConfirmed: true } }, deps);
+  assert.equal(approved.klaviyo.draftId, 'DRAFT_NEW');
+});
+
 test('happy path: creates a draft, uploads HTML, estimates, summarizes — nothing sent', async () => {
   const deps = baseDeps();
   const r = await runLiveCampaign(ctx, deps);

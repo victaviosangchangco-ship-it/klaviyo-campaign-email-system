@@ -20,6 +20,8 @@ const { createProductSource } = require('../integrations/bigcommerce/adapter');
 const { buildPackage, buildOverridePackage } = require('../ai/copy');
 const { ApprovalRequired } = require('../common/errors');
 const { renderWeekly } = require('../render/renderer');
+const { renderWeeklyMaster, checkWeeklyMasterVisualContract } = require('../render/weekly-master');
+const { reviewProductLaunchTracker } = require('../integrations/lark/product-launch-tracker');
 const validators = require('../qa/validators');
 const qaReport = require('../qa/report');
 const { exportPackage, nextDraftVersion, sendDir } = require('../export/exporter');
@@ -28,9 +30,10 @@ const { resolveThemeRelevantProducts, assertHeroMatchesTheme, requireWeeklyHero,
 const { resolveWeeklyHero } = require('../integrations/hosting/hero-resolver');
 const { resolveSupportBanner } = require('../integrations/hosting/support-banner-resolver');
 const { checkThemeCoherence } = require('../qa/theme-coherence');
-const { checkSsWeeklyVisualContract } = require('../qa/brand-visual');
+const { checkSsWeeklyVisualContract, checkRddWeeklyVisualContract } = require('../qa/brand-visual');
 const { checkCurationBalance } = require('../qa/curation-balance');
 const { checkGridPairing } = require('../qa/grid-pairing');
+const { checkCtaBridge } = require('../qa/cta-bridge');
 const { freshInventoryRecheck } = require('../integrations/bigcommerce/inventory');
 const path = require('path');
 
@@ -51,8 +54,12 @@ const DEFAULT_PRODUCT_COUNT = 16;
 // brand's own higher configured target, so an 18-product campaign could never
 // actually reach 18 even with plenty of valid candidates).
 function resolveRequiredProductCount({ campaign, brand, platformConfig }) {
+  const campaignCount = campaign && campaign.product_count;
+  const validCampaignCount = Number.isInteger(campaignCount) && campaignCount > 0
+    ? campaignCount
+    : null;
   return (
-    (campaign && campaign.product_count) ||
+    validCampaignCount ||
     (brand && brand.product && brand.product.defaultCount) ||
     (platformConfig && platformConfig.product && platformConfig.product.defaultCount) ||
     DEFAULT_PRODUCT_COUNT
@@ -78,6 +85,7 @@ async function runWeeklyPipeline(ctx) {
   // An approved CONTENT OVERRIDE (specific hero + grouped product selection + authored
   // copy) takes precedence over calendar-driven generation. The calendar is untouched.
   const overridePlan = config.loadCampaignOverride(campaignId);
+  const presentation = config.loadCampaignPresentation(campaignId);
   logger.info(`Slot: ${brand.code}/${slot.type} ${slot.isoWeek}${slot.synthesized ? ' (default slot)' : ''} → ${campaignId}${overridePlan ? ' (content override)' : campaign ? ` (calendar: ${campaign.topic_category_slug})` : ''}`);
 
   // ── Stage 2: retrieve products (read-only BigCommerce) ────────────────────
@@ -205,7 +213,7 @@ async function runWeeklyPipeline(ctx) {
     }
     candidatePool = [...candidates];
     logger.step(3, 'Curate products + generate copy (AI Decision Engine)');
-    pkg = buildPackage({ brand, slot, products: candidates, config: platformConfig, campaign, category, targetCount: requiredCount });
+    pkg = buildPackage({ brand, slot, products: candidates, config: platformConfig, campaign, category, targetCount: requiredCount, themePkg, presentation });
 
     // HERO GATE (SYSTEM PATCH: Weekly Hero Banner Resolution) — a calendar-driven
     // campaign resolves its hero via resolveWeeklyHero: an explicit config/
@@ -320,7 +328,9 @@ async function runWeeklyPipeline(ctx) {
 
   // ── Stage 4: render HTML from existing components ─────────────────────────
   logger.step(4, 'Render HTML from components (Rendering Engine)');
-  const rendered = renderWeekly({ repoRoot, brand, pkg });
+  const rendered = renderWeeklyMaster({
+    repoRoot, brand, pkg, campaign, inventoryVerified: options.source === 'live',
+  }) || renderWeekly({ repoRoot, brand, pkg });
   logger.info(`Rendered ${rendered.meta.rows} product row(s); ${(Buffer.byteLength(rendered.html, 'utf8') / 1024).toFixed(1)}KB.`);
 
   // ── Stage 5: QA ───────────────────────────────────────────────────────────
@@ -331,7 +341,25 @@ async function runWeeklyPipeline(ctx) {
   // must never override a semantic mismatch — this finding merges into the
   // SAME QA gate below, so a theme mismatch blocks Draft approval too.
   findings.push(checkThemeCoherence(pkg, themePkg));
-  findings.push(...checkSsWeeklyVisualContract(rendered.html, brand, pkg));
+  if (rendered.meta.master) {
+    findings.push(checkWeeklyMasterVisualContract({ repoRoot, brand, rendered }));
+    if (options.source === 'live' && ['RDD', 'SC'].includes(brand.code)) {
+      try {
+        const launchAudit = await reviewProductLaunchTracker({ repoRoot, products: pkg.products });
+        const activations = launchAudit.matched.filter(record => record.activationOn);
+        const evidence = activations.map(record => record.sku + ' ' + record.activationOn).join(', ');
+        const message = launchAudit.reviewed + ' Lark records reviewed. ' + launchAudit.matched.length +
+          ' selected SKU match(es).' + (evidence ? ' Dated activations: ' + evidence + '.' : '');
+        findings.push(validators.finding('pass', 'weekly-launch-tracker', message, 'Weekly masters'));
+      } catch (error) {
+        findings.push(validators.finding('warn', 'weekly-launch-tracker', 'Live tracker review unavailable: ' + error.name + '.', 'Weekly masters'));
+      }
+    }
+  } else {
+    findings.push(...checkSsWeeklyVisualContract(rendered.html, brand, pkg));
+    findings.push(...checkRddWeeklyVisualContract(rendered.html, brand, pkg));
+    findings.push(...checkCtaBridge(rendered.html, pkg));
+  }
 
   // INVENTORY SAFETY QA: final product purchasability check (blocker).
   findings.push(validators.checkProductInventory(pkg.products, { brandCode: brand.code }));
@@ -349,7 +377,12 @@ async function runWeeklyPipeline(ctx) {
       ...pkg.products.map((p) => p.imageUrl),
       pkg.ctaUrl,
       brand.logo.url.value,
+      brand.identity.website && brand.identity.website.value,
       brand.identity.privacyUrl.value,
+      brand.social && brand.social.facebookUrl && brand.social.facebookUrl.value,
+      brand.social && brand.social.instagramUrl && brand.social.instagramUrl.value,
+      brand.social && brand.social.facebookIconUrl && brand.social.facebookIconUrl.value,
+      brand.social && brand.social.instagramIconUrl && brand.social.instagramIconUrl.value,
     ].filter(Boolean);
     const linkCheck = await validators.checkLinksLive(urls, {
       timeoutMs: platformConfig.qa.linkCheckTimeoutMs,
@@ -381,7 +414,8 @@ async function runWeeklyPipeline(ctx) {
   // Peek the next draft version (read-only) so the QA report can reference it;
   // the exporter recomputes the same value when it actually writes the draft.
   const draftDir = path.join(targetRoot, 'Draft');
-  const provisionalDraftVersion = `v${nextDraftVersion(draftDir, campaignId)}`;
+  const expectedDraftVersion = nextDraftVersion(draftDir, campaignId);
+  const provisionalDraftVersion = `v${expectedDraftVersion}`;
   const reportMd = qaReport.toMarkdown({
     campaignId,
     brandCode: brand.code,
@@ -407,6 +441,7 @@ async function runWeeklyPipeline(ctx) {
     logger,
     targetRoot,
     mode,
+    expectedDraftVersion,
   });
 
   return { campaignId, slot, pkg, rendered: rendered.meta, qa: summary, linkResults, exportResult, mode };

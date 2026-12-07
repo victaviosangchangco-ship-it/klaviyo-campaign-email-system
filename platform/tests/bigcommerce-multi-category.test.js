@@ -15,8 +15,38 @@
 const { test } = require('node:test');
 const assert = require('node:assert');
 
-const { splitCategoryNames, resolveMultiCategoryProducts } = require('../integrations/bigcommerce/adapter');
+const { splitCategoryNames, resolveMultiCategoryProducts, fetchHeadroom } = require('../integrations/bigcommerce/adapter');
 const { IntegrationError } = require('../common/errors');
+
+// --- fetchHeadroom (RDD-2026-41 fix) ----------------------------------------
+//
+// RDD-2026-41 root cause: getCategoryProducts/getThemeCandidateProducts used
+// the campaign's final DISPLAY count (e.g. 7) as the raw BigCommerce API
+// `limit` for each category, applied BEFORE the purchasability gate. Category
+// "Monitor Mount" had 9 live BigCommerce products, but 6 low-id ones were
+// long-discontinued (invisible/OOS); with limit=7 the id-ascending fetch
+// returned only those 6 + 1 real product, and the 2 genuinely current, in-
+// stock, higher-id products (1216, 1217) were never even retrieved — not
+// excluded by curation or inventory, just never fetched. fetchHeadroom()
+// decouples the live-fetch size from the display count so the gate/curation
+// downstream have real headroom to work with.
+test('fetchHeadroom: requests more than the display count so purchasability filtering has headroom', () => {
+  assert.strictEqual(fetchHeadroom(7), 28); // 7*4, RDD-2026-41's actual requiredCount
+  assert.strictEqual(fetchHeadroom(1), 24); // floor of 24 even for a tiny display count
+  assert.strictEqual(fetchHeadroom(10), 40);
+});
+
+test('fetchHeadroom: caps growth for a large display count (bounded API cost)', () => {
+  assert.strictEqual(fetchHeadroom(50), 100);
+  assert.strictEqual(fetchHeadroom(1000), 100);
+});
+
+test('fetchHeadroom: non-finite/zero/negative input falls back to the 24-item floor', () => {
+  assert.strictEqual(fetchHeadroom(0), 24);
+  assert.strictEqual(fetchHeadroom(-5), 24);
+  assert.strictEqual(fetchHeadroom(undefined), 24);
+  assert.strictEqual(fetchHeadroom(NaN), 24);
+});
 
 // --- splitCategoryNames (pure) ----------------------------------------------
 

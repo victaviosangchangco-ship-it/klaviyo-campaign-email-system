@@ -40,7 +40,7 @@ function tempRepoWith(envFiles) {
 // Guard: these tests assume no real brand key is injected via process.env.
 function withCleanProcessEnv(fn) {
   const saved = {};
-  for (const k of ['KLAVIYO_API_KEY', 'SS_KLAVIYO_API_KEY', 'SC_KLAVIYO_API_KEY']) {
+  for (const k of ['KLAVIYO_API_KEY', 'SS_KLAVIYO_API_KEY', 'SS_FORMS_API_KEY', 'SC_KLAVIYO_API_KEY']) {
     saved[k] = process.env[k];
     delete process.env[k];
   }

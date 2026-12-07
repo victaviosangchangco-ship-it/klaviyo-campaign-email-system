@@ -20,6 +20,13 @@ function normalizeTerm(s) {
   return String(s == null ? '' : s).toLowerCase().trim();
 }
 
+function splitCategoryFamilies(value) {
+  return String(value == null ? '' : value)
+    .split(',')
+    .map((s) => s.trim())
+    .filter(Boolean);
+}
+
 // Distinct, non-empty lowercase search terms drawn from the campaign's own
 // theme fields (never invented) — used by the product/hero relevance gates.
 function themeSearchTerms(campaign) {
@@ -38,6 +45,7 @@ function buildCampaignThemePackage(campaign) {
   if (!campaign || !campaign.campaign_id) {
     throw new Error('buildCampaignThemePackage requires a resolved calendar campaign record (with campaign_id).');
   }
+  const categoryFamilies = splitCategoryFamilies(campaign.topic_category);
   return {
     campaignId: campaign.campaign_id,
     brand: campaign.brand || null,
@@ -47,6 +55,9 @@ function buildCampaignThemePackage(campaign) {
     subjectLine: campaign.subject_line || null,
     campaignName: campaign.campaign_name || null,
     topicCategory: campaign.topic_category || null,
+    // Calendar order is authoritative: first = primary, later = supporting.
+    // Each family remains distinct for product relevance and semantic QA.
+    categoryFamilies,
     keyTopic: campaign.key_topic || null,
     tone: campaign.tone || null,
     promotion: campaign.promotion || null,
@@ -54,4 +65,4 @@ function buildCampaignThemePackage(campaign) {
   };
 }
 
-module.exports = { buildCampaignThemePackage, themeSearchTerms };
+module.exports = { buildCampaignThemePackage, themeSearchTerms, splitCategoryFamilies };

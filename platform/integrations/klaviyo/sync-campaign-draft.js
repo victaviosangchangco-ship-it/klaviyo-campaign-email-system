@@ -35,8 +35,7 @@ const path = require('path');
 const fs = require('fs');
 const { REPO_ROOT, loadApprovedHtml } = require('../../common/config');
 const { ConfigError, PlatformError, ApprovalRequired } = require('../../common/errors');
-const { loadKlaviyoConfig } = require('./config');
-const { parseEnvFile, resolveVar } = require('../../common/env');
+const { loadKlaviyoConfig, resolveKlaviyoCredential } = require('./config');
 const { KlaviyoClient } = require('./client');
 const { createTemplateService, templateNameFor } = require('./template-service');
 const { createDraftCampaignService, campaignIdMatchesName, campaignUrl } = require('./draft-campaign-service');
@@ -100,6 +99,8 @@ async function syncCampaignDraft({
   subject = null,
   previewText = null,
   client = null,
+  templateClient = null,
+  verificationClient = null,
   repoRoot = REPO_ROOT,
   logger = null,
   dryRun = false,
@@ -123,10 +124,25 @@ async function syncCampaignDraft({
     if (!cfg.hasApiKey) {
       throw new ConfigError(`Klaviyo API key not set for ${code} (${cfg.apiKeyEnvVar} in ${cfg.envPath}).`, { envVar: cfg.apiKeyEnvVar });
     }
-    const apiKey = resolveVar(parseEnvFile(cfg.envPath ? path.join(repoRoot, cfg.envPath) : null), cfg.apiKeyEnvVar);
-    client = clientFactory
+    if (!cfg.hasTemplateApiKey || !cfg.hasVerificationApiKey) {
+      throw new ConfigError(`Role-routed Klaviyo template or verification credential is not set for ${code}.`, { brand: code });
+    }
+    const campaignKey = resolveKlaviyoCredential(cfg, 'campaign', { repoRoot });
+    const templateKey = resolveKlaviyoCredential(cfg, 'template', { repoRoot });
+    const verificationKey = resolveKlaviyoCredential(cfg, 'verification', { repoRoot });
+    const makeClient = (apiKey) => clientFactory
       ? clientFactory({ apiBaseUrl: cfg.apiBaseUrl, revision: cfg.revision, apiKey, logger })
       : new KlaviyoClient({ apiBaseUrl: cfg.apiBaseUrl, revision: cfg.revision, apiKey, logger, timeoutMs: 30000 });
+    client = makeClient(campaignKey);
+    templateClient = templateKey === campaignKey ? client : makeClient(templateKey);
+    verificationClient = verificationKey === campaignKey
+      ? client
+      : verificationKey === templateKey
+        ? templateClient
+        : makeClient(verificationKey);
+  } else {
+    templateClient = templateClient || client;
+    verificationClient = verificationClient || templateClient;
   }
 
   // Resolve the HTML (unless injected).
@@ -184,7 +200,7 @@ async function syncCampaignDraft({
   }
 
   // 1) Upsert template (create/update, ID stable) + assign to the draft message.
-  const templateService = createTemplateService({ client, logger });
+  const templateService = createTemplateService({ client, templateClient, verificationClient, logger });
   const attach = await templateService.attachHtmlToCampaign({
     campaignId: draftId,
     templateName: templateNameFor(campaignId),
@@ -203,7 +219,10 @@ async function syncCampaignDraft({
   const va = (v && v.data && v.data.attributes) || {};
   const camps2 = await listEmailCampaigns(client);
   const dupCount = camps2.filter((c) => c.attributes && c.attributes.status === 'Draft' && campaignIdMatchesName(c.attributes.name, campaignId)).length;
-  const noSchedule = !('send_strategy' in va && va.send_strategy);
+  // Klaviyo may persist a default send_strategy even when it was omitted from
+  // our write. Officially, a campaign remains unscheduled while status=Draft;
+  // scheduling requires a separate campaign send job, which this module cannot call.
+  const noSchedule = va.status === 'Draft';
   const verified = va.status === 'Draft' && attach.verified === true && dupCount === 1 && noSchedule;
 
   return {
@@ -280,7 +299,7 @@ async function main() {
     console.log(`  subject refresh : ${r.subjectRefreshed == null ? '(unchanged)' : r.subjectRefreshed}`);
     console.log(`  audience        : ${JSON.stringify(r.audienceIncluded)} (unchanged — never modified)`);
     console.log(`  duplicate drafts: ${r.duplicateDraftCount} (expect 1)`);
-    console.log(`  scheduled/sent  : NO (${r.noSchedule ? 'no send_strategy' : 'WARNING: send_strategy present'})`);
+    console.log(`  scheduled/sent  : NO (${r.noSchedule ? 'status Draft; no send job' : 'WARNING: not Draft'})`);
     console.log(`  url             : ${r.url}`);
     console.log(`\n  RESULT: ${r.verified ? 'DRAFT UPDATED + VERIFIED (not scheduled/sent)' : 'CHECK FAILED — review above'}`);
     if (!r.verified) process.exitCode = 1;

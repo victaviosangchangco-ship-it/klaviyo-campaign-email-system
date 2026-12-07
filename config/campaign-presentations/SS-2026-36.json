@@ -1,0 +1,18 @@
+{
+  "_doc": "Campaign-scoped presentation direction for SS-2026-36. This does not replace Calendar data, product selection, inventory verification, or the Hero workflow. It supplies the approved concise-intro lead and closing-CTA-bridge copy for this campaign only.",
+  "campaign_id": "SS-2026-36",
+  "brand": "SS",
+  "intro": {
+    "headline": "Slow Vehicles at Entrances",
+    "supportingSentence": "Help warehouses, driveways and work zones control vehicle speed with durable, highly visible speed humps designed for safer site access.",
+    "hideEyebrow": true,
+    "hideSeparateIntro": true,
+    "hidePrimaryCta": true
+  },
+  "closingCta": {
+    "headline": "Keep every load under control.",
+    "subtext": "Explore the full speed hump, bollard and vehicle safety range.",
+    "label": "SHOP THE FULL RANGE",
+    "url": "https://www.safetysector.com.au/products/"
+  }
+}

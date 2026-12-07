@@ -1,0 +1,5 @@
+{
+  "_doc": "Products whose identity in the list conflicts with the live catalogue. An entry keeps the SKU EXCLUDED until decisions.json records identity: 'same' for it. Moved out of code (plan v1.1, S3).",
+  "WCSPCR2": "List says \"Commode Wheelchair, Self Propelled, Reclining\"; live product is \"Propel Wheelchair - Reclining\". Same item not confirmed.",
+  "TVS60100": "List says 60-100 inch; live product name says 65-100 inch. Same item not confirmed."
+}

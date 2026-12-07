@@ -43,7 +43,16 @@ node platform/engine/cli.js create --brand RDD --source snapshot --dry-run
 
 # Tests (deterministic, offline):
 npm test
+
+# Refresh the explicit offline calendar fallback directly from live Lark:
+npm run calendar:export
 ```
+
+The former active workbook has been retired to
+`Archive/Calendar/RDD Campaign Calendar.legacy-final-2026-10-29.xlsx`. The retained
+`import/import-xlsx.js` module is recovery-only: it requires an explicit archived
+workbook and writes to `.codex-tmp/legacy-calendar-recovery.json` by default, never
+to the governed runtime fallback.
 
 Requires **Node ≥ 18** (uses built-in `fetch`). Zero runtime dependencies.
 
@@ -56,6 +65,7 @@ Requires **Node ≥ 18** (uses built-in `fetch`). Zero runtime dependencies.
 | `--fixture <path>` | Fixture JSON (implies `--source fixture`). Tests/dev only. |
 | `--verify-links` | Run the live HTTP-200 check on every product/CTA/image URL (§8/§8.1). |
 | `--dry-run` / `--commit` | Write to a sandbox (`runtime/exports/`) / into the governed `Brands/` pipeline. |
+| `--calendar lark\|json` | Calendar source. `lark` is the authoritative live default; `json` is an explicit, staleness-guarded fallback exported directly from Lark. |
 | `--debug` | Verbose logging. |
 
 **Write target safety:** `fixture` and `--dry-run` always write to `runtime/exports/<campaignId>/` so
@@ -97,7 +107,7 @@ platform/
 │   └── renderer.js    assembles Templates/Weekly/weekly-skeleton.html + Components/*
 ├── integrations/    Integration Layer (§2.5/§6)
 │   ├── bigcommerce/   wraps the existing read-only client; live/snapshot/fixture modes
-│   └── calendar/      resolves "this week" (ISO week) from config/content-calendar.json
+│   └── calendar/      resolves campaigns from the authoritative RDD/SS Lark Bases; JSON is explicit fallback only
 ├── qa/              QA Layer (§2.6) — executable §6/§8 validators + report
 ├── export/          Export Layer (§2.7) — HTML + CSV/JSON + manifest + QA report
 ├── common/          logging (secret-safe), typed errors, config loader, fs utils (§2.8/§2.9)

@@ -21,7 +21,7 @@
 'use strict';
 
 const { createCampaign } = require('./run');
-const { parseCampaignIdFromText, KNOWN_BRANDS } = require('./natural-generate');
+const { parseCampaignIdFromText, KNOWN_BRANDS, EXPLICIT_RUN } = require('./natural-generate');
 const { fork } = require('child_process');
 const path = require('path');
 
@@ -39,6 +39,7 @@ function parseArgs(argv) {
     else if (a === '--dry-run') opts.dryRun = true;
     else if (a === '--commit') opts.dryRun = false;
     else if (a === '--klaviyo') opts.klaviyo = true;
+    else if (a === '--audience-confirmed') opts.audienceConfirmed = true;
     else if (a === '--week') opts.week = argv[++i];
     else if (a === '--campaign') opts.campaign = argv[++i];
     else if (a === '--calendar') opts.calendarSource = argv[++i];
@@ -58,21 +59,26 @@ function parseArgs(argv) {
 
   // One-command production UX (SYSTEM PATCH: Campaign ID → Hosted Hero →
   // Klaviyo Draft): "Please generate this Weekly Campaign RDD-2026-14" should
-  // need nothing else. An EXACT campaign_id found in free text (never an
-  // explicit --campaign flag, which is left exactly as the caller specified)
-  // determines the brand and auto-enables the full --klaviyo pipeline — the
-  // same one --klaviyo already runs; no second implementation.
+  // need nothing else. An exact Campaign ID identifies the brand. Free-text
+  // production requests use the existing gated Klaviyo path.
   if (!argv.includes('--campaign')) {
     const parsedId = parseCampaignIdFromText(positional.join(' '));
     if (parsedId) {
       opts.campaign = parsedId.campaignId;
       if (!argv.includes('--brand')) opts.brand = parsedId.brand;
-      if (!argv.includes('--klaviyo')) opts.klaviyo = true;
+      if (!opts.dryRun && !argv.includes('--klaviyo')) opts.klaviyo = true;
     }
+  }
+  if ((EXPLICIT_RUN.test(positional.join(' ')) || argv.includes('--campaign')) && !opts.campaign) {
+    opts.inputError = 'Provide an exact Campaign ID, for example Run this campaign: RDD-2026-43.';
+  }
+  if (opts.campaign && !argv.includes('--brand')) {
+    const campaignBrand = String(opts.campaign).split('-')[0].toUpperCase();
+    if (KNOWN_BRANDS.includes(campaignBrand)) opts.brand = campaignBrand;
   }
 
   const wantsHelp = positional.some((p) => p === 'help' || p === '--help' || p === '-h');
-  const wantsCreate = positional.some((p) => /create|generate/i.test(p)) || positional.length === 0;
+  const wantsCreate = /\b(?:create|generate|run (?:this )?campaign)\b/i.test(positional.join(' ')) || positional.length === 0;
 
   return { opts, wantsHelp, wantsCreate };
 }
@@ -94,17 +100,18 @@ Flags:
   --dry-run         write the package to a sandbox (runtime/exports/), NOT Brands/.
   --commit          force writing into the governed Brands/ pipeline.
   --klaviyo         FINAL MVP — also create/reuse a Klaviyo DRAFT + upload HTML (never sends).
+  --audience-confirmed  Use only after the operator has confirmed the resolved Weekly recipients and exclusions.
   --week <id>       target a specific ISO week (e.g. 2026-W33); default = this week / next planned.
   --campaign <id>   target a specific planned campaign by id (e.g. RDD-2026-32).
                     Required when a week has more than one planned campaign.
   --calendar <src>  lark (default) = read the brand's calendar LIVE from the Lark
                     Base API (read-only); json = EXPLICIT fallback to the generated
-                    runtime calendar (XLSX import) — refused if >= 10 days stale
+                    runtime calendar (direct Lark export) — refused if >= 10 days stale
                     unless --allow-stale-calendar is also passed. Applies to every
                     generation path (plain create and --klaviyo).
   --allow-stale-calendar  override the JSON fallback's staleness block (still warns).
   --segment <name>  run-scoped audience override: use this Klaviyo SEGMENT name
-                    instead of the calendar's (does NOT edit the calendar/XLSX).
+                    instead of the calendar's (does NOT edit Lark).
   --list <name>     run-scoped audience override: use this Klaviyo LIST name.
   --no-imagekit-watch  disable the automatic ImageKit asset watcher.
   --debug           verbose logging.
@@ -171,6 +178,11 @@ function stopWatcher(child) {
 
 async function main() {
   const { opts, wantsHelp, wantsCreate } = parseArgs(process.argv.slice(2));
+  if (opts.inputError) {
+    console.error(opts.inputError);
+    process.exitCode = 2;
+    return;
+  }
   if (wantsHelp || !wantsCreate) {
     printHelp();
     process.exit(0);

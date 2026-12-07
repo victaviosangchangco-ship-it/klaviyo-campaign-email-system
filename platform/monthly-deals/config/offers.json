@@ -1,0 +1,6 @@
+{
+  "_doc": "Email-only offer component rules. The component is HIDDEN unless an approved, fully specified record exists AND the workbook's Email code column supports it (Playbook PB-18). Codes are never invented. Black Friday codes are reserved and may not be reused.",
+  "requiredFields": ["code", "copy", "validFrom", "validTo", "approvedBy", "approvedAt", "couponVerified"],
+  "codePattern": "^[A-Z0-9]{4,24}$",
+  "reservedCodes": ["RDDBF26", "SSBF26", "SCBF26", "RDDEARLY26", "SSEARLY26", "SCEARLY26"]
+}

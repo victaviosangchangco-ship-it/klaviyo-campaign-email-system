@@ -16,20 +16,23 @@
 
 const fs = require('fs');
 const path = require('path');
+const { redactText } = require('./credential-status');
 
 const LEVELS = { debug: 10, info: 20, warn: 30, error: 40 };
 
 // Redact obvious secrets from any string before it is printed or persisted.
 function redact(value) {
   if (typeof value !== 'string') return value;
-  return value
+  // Shared §6A pattern set first (headers, Bearer, JWT, URL token params, secret-named
+  // key lines); the legacy replacements below remain as a second pass (superset).
+  return redactText(value)
     .replace(/(ACCESS[_ ]?TOKEN\s*[:=]\s*)\S+/gi, '$1[REDACTED]')
     .replace(/(X-Auth-Token['"\s:=]+)\S+/gi, '$1[REDACTED]')
     // Klaviyo: the private key format and the auth header value (added T3;
     // underscore included in the char class — keys look like pk_<acct>_<secret>).
     .replace(/\bpk_[A-Za-z0-9_]+/g, '[REDACTED]')
     .replace(/(Klaviyo-API-Key\s+)\S+/gi, '$1[REDACTED]')
-    .replace(/(KLAVIYO_API_KEY\s*[:=]\s*)\S+/gi, '$1[REDACTED]')
+    .replace(/([A-Z0-9_]*API_KEY\s*[:=]\s*)\S+/gi, '$1[REDACTED]')
     // long opaque token-like strings (>=24 word chars)
     .replace(/\b[a-z0-9]{24,}\b/gi, (m) => (m.length >= 24 ? '[REDACTED]' : m));
 }

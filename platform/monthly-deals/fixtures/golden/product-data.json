@@ -1,0 +1,656 @@
+{
+ "RDD": {
+  "TVSKL5080A": {
+   "productId": 1313,
+   "name": "TV Floor Stand",
+   "url": "https://www.retaildisplaydirect.com.au/tv-floor-stand/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 8,
+   "local": [
+    {
+     "file": "assets/RDD-TVSKL5080A-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1313/images/9749/1_18__06864.1792126971.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-TVSKL5080A-2.png",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1313/images/10101/TVSKL5080A_2.1_1__01090.1795227145.500.750.png?c=2"
+    }
+   ]
+  },
+  "SSDHPBLA": {
+   "productId": 1393,
+   "name": "ErgoDC Heated Mouse Pad- Black",
+   "url": "https://www.retaildisplaydirect.com.au/ergodc-heated-mouse-pad-black/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 6,
+   "local": [
+    {
+     "file": "assets/RDD-SSDHPBLA-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1393/images/3868/A__78235.1662694226.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-SSDHPBLA-2.png",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1393/images/10107/SSDHPBLA_2.1_1__83208.1795227468.500.750.png?c=2"
+    }
+   ]
+  },
+  "ZZA4A": {
+   "productId": 1011,
+   "name": "A4 Portable Brochure Stand",
+   "url": "https://www.retaildisplaydirect.com.au/portable-brochure-stand-a4/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 6,
+   "local": [
+    {
+     "file": "assets/RDD-ZZA4A-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1011/images/2901/ZZA4_A_clipped_rev_1__75605.1710094876.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-ZZA4A-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1011/images/10111/ZZA4A_2__57189.1795227679.500.750.jpg?c=2"
+    }
+   ]
+  },
+  "CHA601GREY": {
+   "productId": 1354,
+   "name": "ErgoDC Ergonomic Office Chair High Back Full Mesh Grey",
+   "url": "https://www.retaildisplaydirect.com.au/ergonomic-office-chair-high-back-mesh-grey/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 6,
+   "local": [
+    {
+     "file": "assets/RDD-CHA601GREY-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1354/images/2446/A__62999.1668132047.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-CHA601GREY-2.png",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1354/images/10113/CHA601GREY_2__54623.1795227792.500.750.png?c=2"
+    }
+   ]
+  },
+  "CHAGTDV10BLA": {
+   "productId": 1352,
+   "name": "ERGOUP Office Chair GTC-DV-10E",
+   "url": "https://www.retaildisplaydirect.com.au/ergoup-office-chair-gtc-dv-10e/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 12,
+   "local": [
+    {
+     "file": "assets/RDD-CHAGTDV10BLA-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1352/images/2415/B__87864.1785474724.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-CHAGTDV10BLA-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1352/images/10114/CHAGTDV10BLA_2.1_1__22026.1795227830.500.750.jpg?c=2"
+    }
+   ]
+  },
+  "CHA426BLA": {
+   "productId": 1375,
+   "name": "ErgoDC Ergonomic Executive Office Chair High Back Full Mesh Black",
+   "url": "https://www.retaildisplaydirect.com.au/ergodc-ergonomic-executive-office-chair-high-back-full-mesh-black/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 12,
+   "local": [
+    {
+     "file": "assets/RDD-CHA426BLA-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1375/images/3495/A__62664.1668132250.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-CHA426BLA-2.png",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1375/images/10115/CHA426BLA_2.1_2__69635.1795227864.500.750.png?c=2"
+    }
+   ]
+  },
+  "SSDW14W": {
+   "productId": 1228,
+   "name": "Sit Stand Desk White 1400mm",
+   "url": "https://www.retaildisplaydirect.com.au/sit-stand-desk-for-sale/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 8,
+   "local": [
+    {
+     "file": "assets/RDD-SSDW14W-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1228/images/5255/SSDW14W__22198.1718864728.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-SSDW14W-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1228/images/2168/DSC_0006_clipped_rev_1__94620.1675827184.500.750.jpg?c=2"
+    }
+   ]
+  },
+  "SSDW14BLA": {
+   "productId": 1242,
+   "name": "Stand Up Desk Black 1400mm",
+   "url": "https://www.retaildisplaydirect.com.au/stand-up-desk/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 8,
+   "local": [
+    {
+     "file": "assets/RDD-SSDW14BLA-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1242/images/5260/SSDW14B__52509.1741845433.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-SSDW14BLA-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1242/images/2174/DSC_0015_clipped_rev_1__43357.1741845433.500.750.jpg?c=2"
+    }
+   ]
+  },
+  "SSDBLA14W": {
+   "productId": 1245,
+   "name": "Sit Stand Workstation White 1400mm",
+   "url": "https://www.retaildisplaydirect.com.au/sit-stand-workstation/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 8,
+   "local": [
+    {
+     "file": "assets/RDD-SSDBLA14W-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1245/images/5273/SSDB14W__38288.1718865837.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-SSDBLA14W-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1245/images/2135/DSC_0075_clipped_rev_1__76000.1651737035.500.750.jpg?c=2"
+    }
+   ]
+  },
+  "SSDBLA14B": {
+   "productId": 1248,
+   "name": "Ergonomic Desk Black 1400mm",
+   "url": "https://www.retaildisplaydirect.com.au/ergonomic-desk-black/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 8,
+   "local": [
+    {
+     "file": "assets/RDD-SSDBLA14B-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1248/images/5267/SSDB14BLA__09583.1718865601.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-SSDBLA14B-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1248/images/2147/DSC_0071_clipped_rev_1__03545.1669179184.500.750.jpg?c=2"
+    }
+   ]
+  },
+  "SSDW16BLA": {
+   "productId": 1240,
+   "name": "Electric Sit Stand Desk Black 1600mm",
+   "url": "https://www.retaildisplaydirect.com.au/electric-sit-stand-desk/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 8,
+   "local": [
+    {
+     "file": "assets/RDD-SSDW16BLA-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1240/images/5262/SSDW16B__69704.1718865231.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-SSDW16BLA-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1240/images/2175/DSC_0015_clipped_rev_1__19600.1718865236.500.750.jpg?c=2"
+    }
+   ]
+  },
+  "SSDW16W": {
+   "productId": 1243,
+   "name": "Sit and Stand Desk White 1600mm",
+   "url": "https://www.retaildisplaydirect.com.au/sit-and-stand-desk/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 8,
+   "local": [
+    {
+     "file": "assets/RDD-SSDW16W-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1243/images/5257/SSDW16W__27385.1718864904.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-SSDW16W-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1243/images/2170/DSC_0006_clipped_rev_1__73396.1669179146.500.750.jpg?c=2"
+    }
+   ]
+  },
+  "SSDBLA16B": {
+   "productId": 1246,
+   "name": "Ergonomic Office Desk Black 1600mm",
+   "url": "https://www.retaildisplaydirect.com.au/ergonomic-office-desk/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 8,
+   "local": [
+    {
+     "file": "assets/RDD-SSDBLA16B-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1246/images/5270/SSDB16B__07805.1718865661.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-SSDBLA16B-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1246/images/2151/DSC_0071_clipped_rev_1__35071.1664427695.500.750.jpg?c=2"
+    }
+   ]
+  },
+  "SSDBLA16W": {
+   "productId": 1249,
+   "name": "Adjustable Height Table White 1600mm",
+   "url": "https://www.retaildisplaydirect.com.au/adjustable-height-table/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 8,
+   "local": [
+    {
+     "file": "assets/RDD-SSDBLA16W-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1249/images/5276/SSDB16W__25681.1718865921.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-SSDBLA16W-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1249/images/2140/DSC_0075_clipped_rev_1__64418.1664427755.500.750.jpg?c=2"
+    }
+   ]
+  },
+  "SSDW18W": {
+   "productId": 1241,
+   "name": "Adjustable Standing Desk White 1800mm",
+   "url": "https://www.retaildisplaydirect.com.au/Adjustable-Standing-Desk/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 8,
+   "local": [
+    {
+     "file": "assets/RDD-SSDW18W-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1241/images/5258/SSDW18W__54347.1718865024.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-SSDW18W-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1241/images/2172/DSC_0006_clipped_rev_1__22999.1664427769.500.750.jpg?c=2"
+    }
+   ]
+  },
+  "SSDW18BLA": {
+   "productId": 1244,
+   "name": "Electric Standing Desk Black 1800mm",
+   "url": "https://www.retaildisplaydirect.com.au/electric-standing-desk/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 8,
+   "local": [
+    {
+     "file": "assets/RDD-SSDW18BLA-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1244/images/5264/SSDW18B__65042.1718865334.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-SSDW18BLA-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1244/images/2176/DSC_0015_clipped_rev_1__04790.1718865289.500.750.jpg?c=2"
+    }
+   ]
+  },
+  "SSDBLA18W": {
+   "productId": 1247,
+   "name": "Standing Office Desk White 1800mm",
+   "url": "https://www.retaildisplaydirect.com.au/standing-office-desk/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 8,
+   "local": [
+    {
+     "file": "assets/RDD-SSDBLA18W-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1247/images/5277/SSDB18W__84726.1718865984.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-SSDBLA18W-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1247/images/2143/DSC_0075_clipped_rev_1__02203.1675827167.500.750.jpg?c=2"
+    }
+   ]
+  },
+  "SSDBLA18B": {
+   "productId": 1250,
+   "name": "Standing Workstation Black 1800mm",
+   "url": "https://www.retaildisplaydirect.com.au/standing-workstation-black/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 8,
+   "local": [
+    {
+     "file": "assets/RDD-SSDBLA18B-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1250/images/5271/SSDB18B__51107.1718865714.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-SSDBLA18B-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1250/images/2155/DSC_0071_clipped_rev_1__92199.1675827161.500.750.jpg?c=2"
+    }
+   ]
+  },
+  "SSDBAM14W": {
+   "productId": 1503,
+   "name": "Sit Stand Desk Bamboo 1400mm",
+   "url": "https://www.retaildisplaydirect.com.au/sit-stand-desk-bamboo-1400mm/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 7,
+   "local": [
+    {
+     "file": "assets/RDD-SSDBAM14W-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1503/images/5104/SSDBAM14W__88156.1718605030.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-SSDBAM14W-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1503/images/5181/IMG_8204_clipped_rev_1__32919.1718858414.500.750.jpg?c=2"
+    }
+   ]
+  },
+  "SSDBAM14B": {
+   "productId": 1506,
+   "name": "Stand Up Desk Bamboo 1400mm",
+   "url": "https://www.retaildisplaydirect.com.au/stand-up-desk-bamboo-1400mm/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 7,
+   "local": [
+    {
+     "file": "assets/RDD-SSDBAM14B-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1506/images/5107/SSDBAM14B__59159.1718605085.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-SSDBAM14B-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1506/images/5209/b__55628.1718861358.500.750.jpg?c=2"
+    }
+   ]
+  },
+  "SSDBAM16W": {
+   "productId": 1504,
+   "name": "Sit and Stand Desk Bamboo 1600mm",
+   "url": "https://www.retaildisplaydirect.com.au/sit-and-stand-desk-bamboo-1600mm/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 7,
+   "local": [
+    {
+     "file": "assets/RDD-SSDBAM16W-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1504/images/5105/SSDBAM16W__08697.1718605048.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-SSDBAM16W-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1504/images/5196/b__46883.1718861131.500.750.jpg?c=2"
+    }
+   ]
+  },
+  "SSDBAM16B": {
+   "productId": 1507,
+   "name": "Electric Sit Stand Desk Bamboo 1600mm",
+   "url": "https://www.retaildisplaydirect.com.au/electric-sit-stand-desk-bamboo-1600mm/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 7,
+   "local": [
+    {
+     "file": "assets/RDD-SSDBAM16B-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1507/images/5108/SSDBAM16B__58331.1718605104.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-SSDBAM16B-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1507/images/5214/b__12534.1718861468.500.750.jpg?c=2"
+    }
+   ]
+  },
+  "SSDBAM18W": {
+   "productId": 1505,
+   "name": "Adjustable Standing Desk Bamboo 1800mm",
+   "url": "https://www.retaildisplaydirect.com.au/adjustable-standing-desk-bamboo-1800mm/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 7,
+   "local": [
+    {
+     "file": "assets/RDD-SSDBAM18W-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1505/images/5116/SSDBAM18W__11326.1718861258.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-SSDBAM18W-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1505/images/5203/b__32046.1718861259.500.750.jpg?c=2"
+    }
+   ]
+  },
+  "SSDBAM18B": {
+   "productId": 1508,
+   "name": "Electric Standing Desk Bamboo 1800mm",
+   "url": "https://www.retaildisplaydirect.com.au/electric-standing-desk-bamboo-1800mm/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 7,
+   "local": [
+    {
+     "file": "assets/RDD-SSDBAM18B-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1508/images/5109/SSDBAM18B__59744.1718605113.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-SSDBAM18B-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1508/images/5220/b__65078.1718861534.500.750.jpg?c=2"
+    }
+   ]
+  },
+  "SSDFR": {
+   "productId": 1397,
+   "name": "ErgoDC Under Desk Adjustable Footrest",
+   "url": "https://www.retaildisplaydirect.com.au/ergodc-under-desk-adjustable-footrest/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 6,
+   "local": [
+    {
+     "file": "assets/RDD-SSDFR-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1397/images/3878/A__66092.1672119945.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-SSDFR-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1397/images/3879/B__61602.1672119894.500.750.jpg?c=2"
+    }
+   ]
+  },
+  "SSDDBBLA": {
+   "productId": 1398,
+   "name": "ErgoDC Under Desk CPU Mount",
+   "url": "https://www.retaildisplaydirect.com.au/ergodc-under-desk-cpu-mount/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 7,
+   "local": [
+    {
+     "file": "assets/RDD-SSDDBBLA-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1398/images/3884/A__83896.1672120816.500.750.jpg?c=2"
+    },
+    {
+     "file": "assets/RDD-SSDDBBLA-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1398/images/3882/D__32312.1672120580.500.750.jpg?c=2"
+    }
+   ]
+  }
+ },
+ "SS": {
+  "TRARAM32038HD3T": {
+   "productId": 644,
+   "name": "3000KG Aluminium Loading Ramp Heavy Duty 3.2M- Pair",
+   "url": "https://www.safetysector.com.au/3000kg-aluminium-loading-ramp-heavy-duty-3-2m-pair/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 6,
+   "local": [
+    {
+     "file": "assets/SS-TRARAM32038HD3T-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/644/images/1862/A__40370.1795226943.386.513.jpg?c=2"
+    },
+    {
+     "file": "assets/SS-TRARAM32038HD3T-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/644/images/6436/TRARAM32038HD3T_2__18793.1795226945.386.513.jpg?c=2"
+    }
+   ]
+  },
+  "EXPBAR04GRE": {
+   "productId": 559,
+   "name": "Expandable Barrier 7.5 Metre",
+   "url": "https://www.safetysector.com.au/Expandable-barrier-for-sale/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 7,
+   "local": [
+    {
+     "file": "assets/SS-EXPBAR04GRE-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/559/images/1711/AA__82019.1741843412.386.513.jpg?c=2"
+    },
+    {
+     "file": "assets/SS-EXPBAR04GRE-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/559/images/6439/_EXPBAR04GRE_Red_2__21011.1795227204.386.513.jpg?c=2"
+    }
+   ]
+  },
+  "EXPBAR01BY": {
+   "productId": 556,
+   "name": "Expandable Barrier 3 Metre",
+   "url": "https://www.safetysector.com.au/expandable-barrier/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 6,
+   "local": [
+    {
+     "file": "assets/SS-EXPBAR01BY-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/556/images/1106/AA__11451.1741843411.386.513.jpg?c=2"
+    },
+    {
+     "file": "assets/SS-EXPBAR01BY-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/556/images/6445/EXPBAR01BY_2.1_1__81548.1795227647.386.513.jpg?c=2"
+    }
+   ]
+  }
+ },
+ "SC": {
+  "EMSLB2": {
+   "productId": 783,
+   "name": "Infinity Motion Electric Mobility Scooter",
+   "url": "https://sectorcare.com.au/infinity-motion-electric-mobility-scooter/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 17,
+   "local": [
+    {
+     "file": "assets/SC-EMSLB2-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/783/images/3276/4_-_2026-01-16T160213.624__34257.1773508444.386.513.jpg?c=2"
+    },
+    {
+     "file": "assets/SC-EMSLB2-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/783/images/6437/EMSLB2_2__85013.1795227027.386.513.jpg?c=2"
+    }
+   ]
+  },
+  "EWCCF3BLA": {
+   "productId": 893,
+   "name": "Infinity Carbon Ergo Folding Electric Wheelchair 136kg Capacity - Black",
+   "url": "https://sectorcare.com.au/carbon-fibre-folding-electric-wheelchair-136kg/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 17,
+   "local": [
+    {
+     "file": "assets/SC-EWCCF3BLA-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/893/images/4509/1__02395.1789632970.386.513.jpg?c=2"
+    },
+    {
+     "file": "assets/SC-EWCCF3BLA-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/893/images/6438/EWCCF3BLA_2__96083.1795227104.386.513.jpg?c=2"
+    }
+   ]
+  },
+  "EMSLB1CHA": {
+   "productId": 802,
+   "name": "Infinity Ultra Lite Mobility Scooter- Champagne",
+   "url": "https://sectorcare.com.au/infinity-ultra-lite-mobility-scooter-champagne/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 17,
+   "local": [
+    {
+     "file": "assets/SC-EMSLB1CHA-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/802/images/3214/3_-_2026-01-16T154902.608__81809.1789997538.386.513.jpg?c=2"
+    },
+    {
+     "file": "assets/SC-EMSLB1CHA-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/802/images/6440/EMSLB1CHA_2__78500.1795227265.386.513.jpg?c=2"
+    }
+   ]
+  },
+  "EMSLB3": {
+   "productId": 784,
+   "name": "Infinity Flex Electric Mobility Scooter",
+   "url": "https://sectorcare.com.au/infinity-flex-electric-mobility-scooter/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 18,
+   "local": [
+    {
+     "file": "assets/SC-EMSLB3-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/784/images/3300/2_-_2026-01-16T160440.236__52550.1773508494.386.513.jpg?c=2"
+    },
+    {
+     "file": "assets/SC-EMSLB3-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/784/images/6441/EMSLB3_2__49382.1795227317.386.513.jpg?c=2"
+    }
+   ]
+  },
+  "EMSLA1HDBLU": {
+   "productId": 891,
+   "name": "SectorCare Everyday Mobility Scooter - Blue",
+   "url": "https://sectorcare.com.au/sectorcare-pro-mobility-scooter-200kg-4-wheel-blue/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 17,
+   "local": [
+    {
+     "file": "assets/SC-EMSLA1HDBLU-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/891/images/4481/1__85707.1789633695.386.513.jpg?c=2"
+    },
+    {
+     "file": "assets/SC-EMSLA1HDBLU-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/891/images/6442/EMSLA1HDBLU_2.1_1__53660.1795227429.386.513.webp?c=2"
+    }
+   ]
+  },
+  "SBST36001MSIL": {
+   "productId": 878,
+   "name": "SectorCare 360° Swivel Transfer Shower Chair with Armrests",
+   "url": "https://sectorcare.com.au/sectorcare-360-swivel-transfer-shower-chair-with-armrests/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 11,
+   "local": [
+    {
+     "file": "assets/SC-SBST36001MSIL-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/878/images/4274/1_-_2026-06-09T085905.175__32774.1782190000.386.513.jpg?c=2"
+    },
+    {
+     "file": "assets/SC-SBST36001MSIL-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/878/images/6444/SBST36001MSIL_2__04250.1795227594.386.513.jpg?c=2"
+    }
+   ]
+  },
+  "RLT02CHA": {
+   "productId": 861,
+   "name": "SectorCare GlideRoll Premium Rollator Walker - Champagne",
+   "url": "https://sectorcare.com.au/sectorcare-glideroll-premium-rollator-walker-champagne/",
+   "visible": true,
+   "availability": "available",
+   "imageCount": 17,
+   "local": [
+    {
+     "file": "assets/SC-RLT02CHA-1.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/861/images/4103/1_-_2026-05-08T121853.035__69661.1778214476.386.513.jpg?c=2"
+    },
+    {
+     "file": "assets/SC-RLT02CHA-2.jpg",
+     "source": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/861/images/6446/RLT02CHA_2__78253.1795227758.386.513.jpg?c=2"
+    }
+   ]
+  }
+ }
+}

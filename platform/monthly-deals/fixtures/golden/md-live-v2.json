@@ -1,0 +1,1285 @@
+{
+ "generatedAt": "2026-11-25T08:30:49.604Z",
+ "rows": [
+  {
+   "sku": "TRARAM32038HD3T",
+   "site": "SS",
+   "listDeal": 929,
+   "listRRP": 980,
+   "listLabel": 0.14,
+   "maxDisc": 0.1,
+   "emailCode": "",
+   "ssExclude": "Yes",
+   "lowestPrice": "Yes",
+   "variantMatches": [
+    {
+     "productId": 644,
+     "variantId": 609,
+     "price": 929,
+     "salePrice": 0,
+     "retailPrice": 1289,
+     "inv": 26,
+     "purchasingDisabled": false
+    }
+   ],
+   "productIds": [
+    644
+   ],
+   "products": [
+    {
+     "id": 644,
+     "name": "3000KG Aluminium Loading Ramp Heavy Duty 3.2M- Pair",
+     "sku": "TRARAM32038HD3T",
+     "price": 929,
+     "salePrice": 0,
+     "retailPrice": 1289,
+     "calculatedPrice": 929,
+     "isVisible": true,
+     "availability": "available",
+     "inventoryTracking": "product",
+     "inventoryLevel": 26,
+     "variantCount": 1,
+     "variantSkus": [
+      "TRARAM32038HD3T"
+     ],
+     "imageCount": 6,
+     "thumb": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/644/images/1862/A__40370.1795226943.386.513.jpg?c=2",
+     "channels": [
+      1
+     ],
+     "assignedToSite": true,
+     "brandId": 92,
+     "categories": [
+      201,
+      120,
+      123,
+      122,
+      129
+     ],
+     "url": "https://www.safetysector.com.au/3000kg-aluminium-loading-ramp-heavy-duty-3-2m-pair/"
+    }
+   ],
+   "storefront": {
+    "status": 200,
+    "finalUrl": "https://www.safetysector.com.au/3000kg-aluminium-loading-ramp-heavy-duty-3-2m-pair/",
+    "price": "929.00",
+    "avail": null,
+    "ld": false,
+    "hasStrikeMarkup": true
+   }
+  },
+  {
+   "sku": "EMSLB2",
+   "site": "SC",
+   "listDeal": 1299,
+   "listRRP": 1399,
+   "listLabel": 0.16,
+   "maxDisc": 0.1,
+   "emailCode": "",
+   "ssExclude": "No",
+   "lowestPrice": "Yes",
+   "variantMatches": [
+    {
+     "productId": 783,
+     "variantId": 795,
+     "price": 1299,
+     "salePrice": 0,
+     "retailPrice": 1680,
+     "inv": 8,
+     "purchasingDisabled": false
+    }
+   ],
+   "productIds": [
+    783
+   ],
+   "products": [
+    {
+     "id": 783,
+     "name": "Infinity Motion Electric Mobility Scooter",
+     "sku": "EMSLB2",
+     "price": 1299,
+     "salePrice": 0,
+     "retailPrice": 1680,
+     "calculatedPrice": 1299,
+     "isVisible": true,
+     "availability": "available",
+     "inventoryTracking": "product",
+     "inventoryLevel": 8,
+     "variantCount": 1,
+     "variantSkus": [
+      "EMSLB2"
+     ],
+     "imageCount": 17,
+     "thumb": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/783/images/3276/4_-_2026-01-16T160213.624__34257.1773508444.386.513.jpg?c=2",
+     "channels": [
+      1786273,
+      1
+     ],
+     "assignedToSite": true,
+     "brandId": 93,
+     "categories": [
+      159,
+      140,
+      144,
+      147,
+      182
+     ],
+     "url": "https://sectorcare.com.au/infinity-motion-electric-mobility-scooter/"
+    }
+   ],
+   "storefront": {
+    "status": 200,
+    "finalUrl": "https://sectorcare.com.au/infinity-motion-electric-mobility-scooter/",
+    "price": "1299.00",
+    "avail": null,
+    "ld": false,
+    "hasStrikeMarkup": true
+   }
+  },
+  {
+   "sku": "EWCCF3BLA",
+   "site": "SC",
+   "listDeal": 2599,
+   "listRRP": 2799,
+   "listLabel": 0.16,
+   "maxDisc": 0.1,
+   "emailCode": "",
+   "ssExclude": "No",
+   "lowestPrice": "Yes",
+   "variantMatches": [
+    {
+     "productId": 893,
+     "variantId": 905,
+     "price": 2599,
+     "salePrice": 0,
+     "retailPrice": 3950,
+     "inv": 6,
+     "purchasingDisabled": false
+    }
+   ],
+   "productIds": [
+    893
+   ],
+   "products": [
+    {
+     "id": 893,
+     "name": "Infinity Carbon Ergo Folding Electric Wheelchair 136kg Capacity - Black",
+     "sku": "EWCCF3BLA",
+     "price": 2599,
+     "salePrice": 0,
+     "retailPrice": 3950,
+     "calculatedPrice": 2599,
+     "isVisible": true,
+     "availability": "available",
+     "inventoryTracking": "product",
+     "inventoryLevel": 6,
+     "variantCount": 1,
+     "variantSkus": [
+      "EWCCF3BLA"
+     ],
+     "imageCount": 17,
+     "thumb": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/893/images/4509/1__02395.1789632970.386.513.jpg?c=2",
+     "channels": [
+      1786273,
+      1
+     ],
+     "assignedToSite": true,
+     "brandId": 93,
+     "categories": [
+      159,
+      141,
+      142,
+      176,
+      178
+     ],
+     "url": "https://sectorcare.com.au/carbon-fibre-folding-electric-wheelchair-136kg/"
+    }
+   ],
+   "storefront": {
+    "status": 200,
+    "finalUrl": "https://sectorcare.com.au/carbon-fibre-folding-electric-wheelchair-136kg/",
+    "price": "2599.00",
+    "avail": null,
+    "ld": false,
+    "hasStrikeMarkup": true
+   }
+  },
+  {
+   "sku": "TVSKL5080A",
+   "site": "RDD",
+   "listDeal": 179,
+   "listRRP": 189.53,
+   "listLabel": 0.15,
+   "maxDisc": 0.1,
+   "emailCode": "",
+   "ssExclude": "Yes",
+   "lowestPrice": "Yes",
+   "variantMatches": [
+    {
+     "productId": 1313,
+     "variantId": 629,
+     "price": 155.73,
+     "salePrice": 0,
+     "retailPrice": 335,
+     "inv": 71,
+     "purchasingDisabled": false
+    }
+   ],
+   "productIds": [
+    1313
+   ],
+   "products": [
+    {
+     "id": 1313,
+     "name": "TV Floor Stand",
+     "sku": "TVSKL5080A",
+     "price": 155.73,
+     "salePrice": 0,
+     "retailPrice": 335,
+     "calculatedPrice": 155.73,
+     "isVisible": true,
+     "availability": "available",
+     "inventoryTracking": "product",
+     "inventoryLevel": 71,
+     "variantCount": 1,
+     "variantSkus": [
+      "TVSKL5080A"
+     ],
+     "imageCount": 8,
+     "thumb": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1313/images/9749/1_18__06864.1792126971.500.750.jpg?c=2",
+     "channels": [
+      1
+     ],
+     "assignedToSite": true,
+     "brandId": 90,
+     "categories": [
+      561,
+      538
+     ],
+     "url": "https://www.retaildisplaydirect.com.au/tv-floor-stand/"
+    }
+   ],
+   "storefront": {
+    "status": 200,
+    "finalUrl": "https://www.retaildisplaydirect.com.au/tv-floor-stand/",
+    "price": "155.73",
+    "avail": "https://schema.org/InStock",
+    "ld": true,
+    "hasStrikeMarkup": true
+   }
+  },
+  {
+   "sku": "EXPBAR04GRE",
+   "site": "SS",
+   "listDeal": 370,
+   "listRRP": 445,
+   "listLabel": 0.15,
+   "maxDisc": 0.15,
+   "emailCode": "",
+   "ssExclude": "No",
+   "lowestPrice": "Yes",
+   "variantMatches": [
+    {
+     "productId": 559,
+     "variantId": 524,
+     "price": 370,
+     "salePrice": 0,
+     "retailPrice": 1010,
+     "inv": 44,
+     "purchasingDisabled": false
+    }
+   ],
+   "productIds": [
+    559
+   ],
+   "products": [
+    {
+     "id": 559,
+     "name": "Expandable Barrier 7.5 Metre",
+     "sku": "EXPBAR04GRE",
+     "price": 370,
+     "salePrice": 0,
+     "retailPrice": 1010,
+     "calculatedPrice": 370,
+     "isVisible": true,
+     "availability": "available",
+     "inventoryTracking": "product",
+     "inventoryLevel": 44,
+     "variantCount": 1,
+     "variantSkus": [
+      "EXPBAR04GRE"
+     ],
+     "imageCount": 7,
+     "thumb": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/559/images/1711/AA__82019.1741843412.386.513.jpg?c=2",
+     "channels": [
+      1
+     ],
+     "assignedToSite": true,
+     "brandId": 92,
+     "categories": [
+      201,
+      119
+     ],
+     "url": "https://www.safetysector.com.au/Expandable-barrier-for-sale/"
+    }
+   ],
+   "storefront": {
+    "status": 200,
+    "finalUrl": "https://www.safetysector.com.au/Expandable-barrier-for-sale/",
+    "price": "370.00",
+    "avail": null,
+    "ld": false,
+    "hasStrikeMarkup": true
+   }
+  },
+  {
+   "sku": "EMSLB1CHA",
+   "site": "SC",
+   "listDeal": 1275,
+   "listRRP": 1320,
+   "listLabel": 0.15,
+   "maxDisc": 0.15,
+   "emailCode": "",
+   "ssExclude": "No",
+   "lowestPrice": "Yes",
+   "variantMatches": [
+    {
+     "productId": 802,
+     "variantId": 814,
+     "price": 1275,
+     "salePrice": 0,
+     "retailPrice": 1557,
+     "inv": 7,
+     "purchasingDisabled": false
+    }
+   ],
+   "productIds": [
+    802
+   ],
+   "products": [
+    {
+     "id": 802,
+     "name": "Infinity Ultra Lite Mobility Scooter- Champagne",
+     "sku": "EMSLB1CHA",
+     "price": 1275,
+     "salePrice": 0,
+     "retailPrice": 1557,
+     "calculatedPrice": 1275,
+     "isVisible": true,
+     "availability": "available",
+     "inventoryTracking": "product",
+     "inventoryLevel": 7,
+     "variantCount": 1,
+     "variantSkus": [
+      "EMSLB1CHA"
+     ],
+     "imageCount": 17,
+     "thumb": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/802/images/3214/3_-_2026-01-16T154902.608__81809.1789997538.386.513.jpg?c=2",
+     "channels": [
+      1786273,
+      1
+     ],
+     "assignedToSite": true,
+     "brandId": 93,
+     "categories": [
+      159,
+      140,
+      144,
+      147,
+      182
+     ],
+     "url": "https://sectorcare.com.au/infinity-ultra-lite-mobility-scooter-champagne/"
+    }
+   ],
+   "storefront": {
+    "status": 200,
+    "finalUrl": "https://sectorcare.com.au/infinity-ultra-lite-mobility-scooter-champagne/",
+    "price": "1275.00",
+    "avail": null,
+    "ld": false,
+    "hasStrikeMarkup": true
+   }
+  },
+  {
+   "sku": "EMSLB3",
+   "site": "SC",
+   "listDeal": 1680,
+   "listRRP": 1800,
+   "listLabel": 0.15,
+   "maxDisc": 0.15,
+   "emailCode": "",
+   "ssExclude": "No",
+   "lowestPrice": "Yes",
+   "variantMatches": [
+    {
+     "productId": 784,
+     "variantId": 796,
+     "price": 1680,
+     "salePrice": 0,
+     "retailPrice": 2016,
+     "inv": 4,
+     "purchasingDisabled": false
+    }
+   ],
+   "productIds": [
+    784
+   ],
+   "products": [
+    {
+     "id": 784,
+     "name": "Infinity Flex Electric Mobility Scooter",
+     "sku": "EMSLB3",
+     "price": 1680,
+     "salePrice": 0,
+     "retailPrice": 2016,
+     "calculatedPrice": 1680,
+     "isVisible": true,
+     "availability": "available",
+     "inventoryTracking": "product",
+     "inventoryLevel": 4,
+     "variantCount": 1,
+     "variantSkus": [
+      "EMSLB3"
+     ],
+     "imageCount": 18,
+     "thumb": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/784/images/3300/2_-_2026-01-16T160440.236__52550.1773508494.386.513.jpg?c=2",
+     "channels": [
+      1786273,
+      1
+     ],
+     "assignedToSite": true,
+     "brandId": 93,
+     "categories": [
+      159,
+      140,
+      144,
+      147,
+      182
+     ],
+     "url": "https://sectorcare.com.au/infinity-flex-electric-mobility-scooter/"
+    }
+   ],
+   "storefront": {
+    "status": 200,
+    "finalUrl": "https://sectorcare.com.au/infinity-flex-electric-mobility-scooter/",
+    "price": "1680.00",
+    "avail": null,
+    "ld": false,
+    "hasStrikeMarkup": true
+   }
+  },
+  {
+   "sku": "TVS60100",
+   "site": "RDD",
+   "listDeal": 367,
+   "listRRP": 387,
+   "listLabel": 0.15,
+   "maxDisc": 0.15,
+   "emailCode": "",
+   "ssExclude": "No",
+   "lowestPrice": "Yes",
+   "variantMatches": [
+    {
+     "productId": 1314,
+     "variantId": 630,
+     "price": 326.63,
+     "salePrice": 0,
+     "retailPrice": 699.95,
+     "inv": 34,
+     "purchasingDisabled": false
+    }
+   ],
+   "productIds": [
+    1314
+   ],
+   "products": [
+    {
+     "id": 1314,
+     "name": "TV Floor Stand 65-100\"",
+     "sku": "TVS60100",
+     "price": 326.63,
+     "salePrice": 0,
+     "retailPrice": 699.95,
+     "calculatedPrice": 326.63,
+     "isVisible": true,
+     "availability": "available",
+     "inventoryTracking": "product",
+     "inventoryLevel": 34,
+     "variantCount": 1,
+     "variantSkus": [
+      "TVS60100"
+     ],
+     "imageCount": 6,
+     "thumb": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1314/images/9751/1_19__57384.1792127010.500.750.jpg?c=2",
+     "channels": [
+      1
+     ],
+     "assignedToSite": true,
+     "brandId": 90,
+     "categories": [
+      561,
+      538
+     ],
+     "url": "https://www.retaildisplaydirect.com.au/tv-floor-stand-65-100/"
+    }
+   ],
+   "storefront": {
+    "status": 200,
+    "finalUrl": "https://www.retaildisplaydirect.com.au/tv-floor-stand-65-100/",
+    "price": "326.63",
+    "avail": "https://schema.org/InStock",
+    "ld": true,
+    "hasStrikeMarkup": true
+   }
+  },
+  {
+   "sku": "EMSLA1HDBLU",
+   "site": "SC",
+   "listDeal": 2699,
+   "listRRP": 2799.99,
+   "listLabel": 0.15,
+   "maxDisc": 0.15,
+   "emailCode": "",
+   "ssExclude": "No",
+   "lowestPrice": "Yes",
+   "variantMatches": [
+    {
+     "productId": 891,
+     "variantId": 903,
+     "price": 2699,
+     "salePrice": 0,
+     "retailPrice": 4198,
+     "inv": 4,
+     "purchasingDisabled": false
+    }
+   ],
+   "productIds": [
+    891
+   ],
+   "products": [
+    {
+     "id": 891,
+     "name": "SectorCare Everyday Mobility Scooter - Blue",
+     "sku": "EMSLA1HDBLU",
+     "price": 2699,
+     "salePrice": 0,
+     "retailPrice": 4198,
+     "calculatedPrice": 2699,
+     "isVisible": true,
+     "availability": "available",
+     "inventoryTracking": "product",
+     "inventoryLevel": 4,
+     "variantCount": 1,
+     "variantSkus": [
+      "EMSLA1HDBLU"
+     ],
+     "imageCount": 17,
+     "thumb": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/891/images/4481/1__85707.1789633695.386.513.jpg?c=2",
+     "channels": [
+      1786273,
+      1
+     ],
+     "assignedToSite": true,
+     "brandId": 94,
+     "categories": [
+      159,
+      140,
+      150,
+      147,
+      181
+     ],
+     "url": "https://sectorcare.com.au/sectorcare-pro-mobility-scooter-200kg-4-wheel-blue/"
+    }
+   ],
+   "storefront": {
+    "status": 200,
+    "finalUrl": "https://sectorcare.com.au/sectorcare-pro-mobility-scooter-200kg-4-wheel-blue/",
+    "price": "2699.00",
+    "avail": null,
+    "ld": false,
+    "hasStrikeMarkup": true
+   }
+  },
+  {
+   "sku": "SSDHPBLA",
+   "site": "RDD",
+   "listDeal": 34,
+   "listRRP": 42.45,
+   "listLabel": 0.15,
+   "maxDisc": 0.15,
+   "emailCode": "",
+   "ssExclude": "No",
+   "lowestPrice": "Yes",
+   "variantMatches": [
+    {
+     "productId": 1393,
+     "variantId": 737,
+     "price": 28.9,
+     "salePrice": 0,
+     "retailPrice": 99,
+     "inv": 399,
+     "purchasingDisabled": false
+    }
+   ],
+   "productIds": [
+    1393
+   ],
+   "products": [
+    {
+     "id": 1393,
+     "name": "ErgoDC Heated Mouse Pad- Black",
+     "sku": "SSDHPBLA",
+     "price": 28.9,
+     "salePrice": 0,
+     "retailPrice": 99,
+     "calculatedPrice": 28.9,
+     "isVisible": true,
+     "availability": "available",
+     "inventoryTracking": "product",
+     "inventoryLevel": 399,
+     "variantCount": 1,
+     "variantSkus": [
+      "SSDHPBLA"
+     ],
+     "imageCount": 6,
+     "thumb": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1393/images/3868/A__78235.1662694226.500.750.jpg?c=2",
+     "channels": [
+      1
+     ],
+     "assignedToSite": true,
+     "brandId": 69,
+     "categories": [
+      579,
+      561,
+      541,
+      554
+     ],
+     "url": "https://www.retaildisplaydirect.com.au/ergodc-heated-mouse-pad-black/"
+    }
+   ],
+   "storefront": {
+    "status": 200,
+    "finalUrl": "https://www.retaildisplaydirect.com.au/ergodc-heated-mouse-pad-black/",
+    "price": "28.9",
+    "avail": "https://schema.org/InStock",
+    "ld": true,
+    "hasStrikeMarkup": true
+   }
+  },
+  {
+   "sku": "WCSPCR2",
+   "site": "SC",
+   "listDeal": 546,
+   "listRRP": 590,
+   "listLabel": 0.15,
+   "maxDisc": 0.15,
+   "emailCode": "",
+   "ssExclude": "No",
+   "lowestPrice": "Yes",
+   "variantMatches": [
+    {
+     "productId": 776,
+     "variantId": 788,
+     "price": 546,
+     "salePrice": 0,
+     "retailPrice": 784,
+     "inv": 19,
+     "purchasingDisabled": false
+    }
+   ],
+   "productIds": [
+    776
+   ],
+   "products": [
+    {
+     "id": 776,
+     "name": "SectorCare Propel Wheelchair - Reclining",
+     "sku": "WCSPCR2",
+     "price": 546,
+     "salePrice": 0,
+     "retailPrice": 784,
+     "calculatedPrice": 546,
+     "isVisible": true,
+     "availability": "available",
+     "inventoryTracking": "product",
+     "inventoryLevel": 19,
+     "variantCount": 1,
+     "variantSkus": [
+      "WCSPCR2"
+     ],
+     "imageCount": 17,
+     "thumb": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/776/images/3564/1_-_2026-01-16T170458.656__97891.1773202769.386.513.jpg?c=2",
+     "channels": [
+      1786273,
+      1
+     ],
+     "assignedToSite": true,
+     "brandId": 94,
+     "categories": [
+      159,
+      139,
+      157,
+      156,
+      184,
+      186,
+      187
+     ],
+     "url": "https://sectorcare.com.au/sectorcare-propel-wheelchair-reclining/"
+    }
+   ],
+   "storefront": {
+    "status": 200,
+    "finalUrl": "https://sectorcare.com.au/sectorcare-propel-wheelchair-reclining/",
+    "price": "546.00",
+    "avail": null,
+    "ld": false,
+    "hasStrikeMarkup": true
+   }
+  },
+  {
+   "sku": "SBST36001MSIL",
+   "site": "SC",
+   "listDeal": 94.5,
+   "listRRP": 99.28,
+   "listLabel": 0.09,
+   "maxDisc": 0.05,
+   "emailCode": "",
+   "ssExclude": "Yes",
+   "lowestPrice": "Yes",
+   "variantMatches": [
+    {
+     "productId": 878,
+     "variantId": 890,
+     "price": 85.05,
+     "salePrice": 0,
+     "retailPrice": 159,
+     "inv": 79,
+     "purchasingDisabled": false
+    }
+   ],
+   "productIds": [
+    878
+   ],
+   "products": [
+    {
+     "id": 878,
+     "name": "SectorCare 360° Swivel Transfer Shower Chair with Armrests",
+     "sku": "SBST36001MSIL",
+     "price": 85.05,
+     "salePrice": 0,
+     "retailPrice": 159,
+     "calculatedPrice": 85.05,
+     "isVisible": true,
+     "availability": "available",
+     "inventoryTracking": "product",
+     "inventoryLevel": 79,
+     "variantCount": 1,
+     "variantSkus": [
+      "SBST36001MSIL"
+     ],
+     "imageCount": 11,
+     "thumb": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/878/images/4274/1_-_2026-06-09T085905.175__32774.1782190000.386.513.jpg?c=2",
+     "channels": [
+      1786273,
+      1
+     ],
+     "assignedToSite": true,
+     "brandId": 94,
+     "categories": [
+      159,
+      190,
+      174,
+      195,
+      196
+     ],
+     "url": "https://sectorcare.com.au/sectorcare-360-swivel-transfer-shower-chair-with-armrests/"
+    }
+   ],
+   "storefront": {
+    "status": 200,
+    "finalUrl": "https://sectorcare.com.au/sectorcare-360-swivel-transfer-shower-chair-with-armrests/",
+    "price": "85.05",
+    "avail": null,
+    "ld": false,
+    "hasStrikeMarkup": true
+   }
+  },
+  {
+   "sku": "EXPBAR01BY",
+   "site": "SS",
+   "listDeal": 120,
+   "listRRP": 137.8,
+   "listLabel": 0.15,
+   "maxDisc": 0.15,
+   "emailCode": "",
+   "ssExclude": "No",
+   "lowestPrice": "Yes",
+   "variantMatches": [
+    {
+     "productId": 556,
+     "variantId": 521,
+     "price": 108,
+     "salePrice": 0,
+     "retailPrice": 249.95,
+     "inv": 82,
+     "purchasingDisabled": false
+    }
+   ],
+   "productIds": [
+    556
+   ],
+   "products": [
+    {
+     "id": 556,
+     "name": "Expandable Barrier 3 Metre",
+     "sku": "EXPBAR01BY",
+     "price": 108,
+     "salePrice": 0,
+     "retailPrice": 249.95,
+     "calculatedPrice": 108,
+     "isVisible": true,
+     "availability": "available",
+     "inventoryTracking": "product",
+     "inventoryLevel": 82,
+     "variantCount": 1,
+     "variantSkus": [
+      "EXPBAR01BY"
+     ],
+     "imageCount": 6,
+     "thumb": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/556/images/1106/AA__11451.1741843411.386.513.jpg?c=2",
+     "channels": [
+      1
+     ],
+     "assignedToSite": true,
+     "brandId": 92,
+     "categories": [
+      201,
+      119
+     ],
+     "url": "https://www.safetysector.com.au/expandable-barrier/"
+    }
+   ],
+   "storefront": {
+    "status": 200,
+    "finalUrl": "https://www.safetysector.com.au/expandable-barrier/",
+    "price": "108.00",
+    "avail": null,
+    "ld": false,
+    "hasStrikeMarkup": true
+   }
+  },
+  {
+   "sku": "ZZA4A",
+   "site": "RDD",
+   "listDeal": 100,
+   "listRRP": 111.6,
+   "listLabel": 0.15,
+   "maxDisc": 0.15,
+   "emailCode": "",
+   "ssExclude": "No",
+   "lowestPrice": "Yes",
+   "variantMatches": [
+    {
+     "productId": 1011,
+     "variantId": 170,
+     "price": 90,
+     "salePrice": 0,
+     "retailPrice": 172.94,
+     "inv": 90,
+     "purchasingDisabled": false
+    }
+   ],
+   "productIds": [
+    1011
+   ],
+   "products": [
+    {
+     "id": 1011,
+     "name": "A4 Portable Brochure Stand",
+     "sku": "ZZA4A",
+     "price": 90,
+     "salePrice": 0,
+     "retailPrice": 172.94,
+     "calculatedPrice": 90,
+     "isVisible": true,
+     "availability": "available",
+     "inventoryTracking": "product",
+     "inventoryLevel": 90,
+     "variantCount": 1,
+     "variantSkus": [
+      "ZZA4A"
+     ],
+     "imageCount": 6,
+     "thumb": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1011/images/2901/ZZA4_A_clipped_rev_1__75605.1710094876.500.750.jpg?c=2",
+     "channels": [
+      1
+     ],
+     "assignedToSite": true,
+     "brandId": 90,
+     "categories": [
+      561,
+      482
+     ],
+     "url": "https://www.retaildisplaydirect.com.au/portable-brochure-stand-a4/"
+    }
+   ],
+   "storefront": {
+    "status": 200,
+    "finalUrl": "https://www.retaildisplaydirect.com.au/portable-brochure-stand-a4/",
+    "price": "90",
+    "avail": "https://schema.org/InStock",
+    "ld": true,
+    "hasStrikeMarkup": true
+   }
+  },
+  {
+   "sku": "RLT02CHA",
+   "site": "SC",
+   "listDeal": 271,
+   "listRRP": 285,
+   "listLabel": 0.14,
+   "maxDisc": 0.1,
+   "emailCode": "",
+   "ssExclude": "No",
+   "lowestPrice": "Yes",
+   "variantMatches": [
+    {
+     "productId": 861,
+     "variantId": 873,
+     "price": 243.9,
+     "salePrice": 0,
+     "retailPrice": 349,
+     "inv": 47,
+     "purchasingDisabled": false
+    }
+   ],
+   "productIds": [
+    861
+   ],
+   "products": [
+    {
+     "id": 861,
+     "name": "SectorCare GlideRoll Premium Rollator Walker - Champagne",
+     "sku": "RLT02CHA",
+     "price": 243.9,
+     "salePrice": 0,
+     "retailPrice": 349,
+     "calculatedPrice": 243.9,
+     "isVisible": true,
+     "availability": "available",
+     "inventoryTracking": "product",
+     "inventoryLevel": 47,
+     "variantCount": 1,
+     "variantSkus": [
+      "RLT02CHA"
+     ],
+     "imageCount": 17,
+     "thumb": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/861/images/4103/1_-_2026-05-08T121853.035__69661.1778214476.386.513.jpg?c=2",
+     "channels": [
+      1786273,
+      1
+     ],
+     "assignedToSite": true,
+     "brandId": 94,
+     "categories": [
+      159,
+      175,
+      137,
+      138
+     ],
+     "url": "https://sectorcare.com.au/sectorcare-glideroll-premium-rollator-walker-champagne/"
+    }
+   ],
+   "storefront": {
+    "status": 200,
+    "finalUrl": "https://sectorcare.com.au/sectorcare-glideroll-premium-rollator-walker-champagne/",
+    "price": "243.90",
+    "avail": null,
+    "ld": false,
+    "hasStrikeMarkup": true
+   }
+  },
+  {
+   "sku": "CHA601GREY",
+   "site": "RDD",
+   "listDeal": 219,
+   "listRRP": 231,
+   "listLabel": 0.14,
+   "maxDisc": 0.1,
+   "emailCode": "",
+   "ssExclude": "Yes",
+   "lowestPrice": "Yes",
+   "variantMatches": [
+    {
+     "productId": 1354,
+     "variantId": 677,
+     "price": 192.72,
+     "salePrice": 0,
+     "retailPrice": 389.95,
+     "inv": 31,
+     "purchasingDisabled": false
+    }
+   ],
+   "productIds": [
+    1354
+   ],
+   "products": [
+    {
+     "id": 1354,
+     "name": "ErgoDC Ergonomic Office Chair High Back Full Mesh Grey",
+     "sku": "CHA601GREY",
+     "price": 192.72,
+     "salePrice": 0,
+     "retailPrice": 389.95,
+     "calculatedPrice": 192.72,
+     "isVisible": true,
+     "availability": "available",
+     "inventoryTracking": "product",
+     "inventoryLevel": 31,
+     "variantCount": 1,
+     "variantSkus": [
+      "CHA601GREY"
+     ],
+     "imageCount": 6,
+     "thumb": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1354/images/2446/A__62999.1668132047.500.750.jpg?c=2",
+     "channels": [
+      1
+     ],
+     "assignedToSite": true,
+     "brandId": 69,
+     "categories": [
+      561,
+      560
+     ],
+     "url": "https://www.retaildisplaydirect.com.au/ergonomic-office-chair-high-back-mesh-grey/"
+    }
+   ],
+   "storefront": {
+    "status": 200,
+    "finalUrl": "https://www.retaildisplaydirect.com.au/ergonomic-office-chair-high-back-mesh-grey/",
+    "price": "192.72",
+    "avail": "https://schema.org/InStock",
+    "ld": true,
+    "hasStrikeMarkup": true
+   }
+  },
+  {
+   "sku": "CHAGTDV10BLA",
+   "site": "RDD",
+   "listDeal": 719,
+   "listRRP": 749,
+   "listLabel": 0.08,
+   "maxDisc": 0.05,
+   "emailCode": "",
+   "ssExclude": "No",
+   "lowestPrice": "Yes",
+   "variantMatches": [
+    {
+     "productId": 1352,
+     "variantId": 675,
+     "price": 719,
+     "salePrice": 0,
+     "retailPrice": 1299,
+     "inv": 6,
+     "purchasingDisabled": false
+    }
+   ],
+   "productIds": [
+    1352
+   ],
+   "products": [
+    {
+     "id": 1352,
+     "name": "ERGOUP Office Chair GTC-DV-10E",
+     "sku": "CHAGTDV10BLA",
+     "price": 719,
+     "salePrice": 0,
+     "retailPrice": 1299,
+     "calculatedPrice": 719,
+     "isVisible": true,
+     "availability": "available",
+     "inventoryTracking": "product",
+     "inventoryLevel": 6,
+     "variantCount": 1,
+     "variantSkus": [
+      "CHAGTDV10BLA"
+     ],
+     "imageCount": 12,
+     "thumb": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1352/images/2415/B__87864.1785474724.500.750.jpg?c=2",
+     "channels": [
+      1
+     ],
+     "assignedToSite": true,
+     "brandId": 90,
+     "categories": [
+      561,
+      560
+     ],
+     "url": "https://www.retaildisplaydirect.com.au/ergoup-office-chair-gtc-dv-10e/"
+    }
+   ],
+   "storefront": {
+    "status": 200,
+    "finalUrl": "https://www.retaildisplaydirect.com.au/ergoup-office-chair-gtc-dv-10e/",
+    "price": "719",
+    "avail": "https://schema.org/InStock",
+    "ld": true,
+    "hasStrikeMarkup": true
+   }
+  },
+  {
+   "sku": "CHA426BLA",
+   "site": "RDD",
+   "listDeal": 230,
+   "listRRP": 248,
+   "listLabel": 0.16,
+   "maxDisc": 0.1,
+   "emailCode": "",
+   "ssExclude": "Yes",
+   "lowestPrice": "Yes",
+   "variantMatches": [
+    {
+     "productId": 1375,
+     "variantId": 698,
+     "price": 202.4,
+     "salePrice": 0,
+     "retailPrice": 449.95,
+     "inv": 26,
+     "purchasingDisabled": false
+    }
+   ],
+   "productIds": [
+    1375
+   ],
+   "products": [
+    {
+     "id": 1375,
+     "name": "ErgoDC Ergonomic Executive Office Chair High Back Full Mesh Black",
+     "sku": "CHA426BLA",
+     "price": 202.4,
+     "salePrice": 0,
+     "retailPrice": 449.95,
+     "calculatedPrice": 202.4,
+     "isVisible": true,
+     "availability": "available",
+     "inventoryTracking": "product",
+     "inventoryLevel": 26,
+     "variantCount": 1,
+     "variantSkus": [
+      "CHA426BLA"
+     ],
+     "imageCount": 12,
+     "thumb": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1375/images/3495/A__62664.1668132250.500.750.jpg?c=2",
+     "channels": [
+      1
+     ],
+     "assignedToSite": true,
+     "brandId": 69,
+     "categories": [
+      561,
+      560
+     ],
+     "url": "https://www.retaildisplaydirect.com.au/ergodc-ergonomic-executive-office-chair-high-back-full-mesh-black/"
+    }
+   ],
+   "storefront": {
+    "status": 200,
+    "finalUrl": "https://www.retaildisplaydirect.com.au/ergodc-ergonomic-executive-office-chair-high-back-full-mesh-black/",
+    "price": "202.4",
+    "avail": "https://schema.org/InStock",
+    "ld": true,
+    "hasStrikeMarkup": true
+   }
+  },
+  {
+   "sku": "DESK-1400-WB",
+   "site": "RDD",
+   "listDeal": 424.95,
+   "listRRP": "",
+   "listLabel": 0.06,
+   "maxDisc": 0.06,
+   "emailCode": "",
+   "ssExclude": "No",
+   "lowestPrice": "Yes",
+   "variantMatches": [],
+   "foundViaProductSku": false,
+   "productIds": [],
+   "products": []
+  },
+  {
+   "sku": "DESK-1600-WB",
+   "site": "RDD",
+   "listDeal": 444.95,
+   "listRRP": "",
+   "listLabel": 0.06,
+   "maxDisc": 0.06,
+   "emailCode": "",
+   "ssExclude": "No",
+   "lowestPrice": "Yes",
+   "variantMatches": [],
+   "foundViaProductSku": false,
+   "productIds": [],
+   "products": []
+  },
+  {
+   "sku": "DESK-1800-WB",
+   "site": "RDD",
+   "listDeal": 464.95,
+   "listRRP": "",
+   "listLabel": 0.07,
+   "maxDisc": 0.07,
+   "emailCode": "",
+   "ssExclude": "No",
+   "lowestPrice": "Yes",
+   "variantMatches": [],
+   "foundViaProductSku": false,
+   "productIds": [],
+   "products": []
+  },
+  {
+   "sku": "DESK-1400-BAM",
+   "site": "RDD",
+   "listDeal": 520.95,
+   "listRRP": "",
+   "listLabel": 0.09,
+   "maxDisc": 0.09,
+   "emailCode": "",
+   "ssExclude": "No",
+   "lowestPrice": "Yes",
+   "variantMatches": [],
+   "foundViaProductSku": false,
+   "productIds": [],
+   "products": []
+  },
+  {
+   "sku": "DESK-1600-BAM",
+   "site": "RDD",
+   "listDeal": 540.95,
+   "listRRP": "",
+   "listLabel": 0.09,
+   "maxDisc": 0.09,
+   "emailCode": "",
+   "ssExclude": "No",
+   "lowestPrice": "Yes",
+   "variantMatches": [],
+   "foundViaProductSku": false,
+   "productIds": [],
+   "products": []
+  },
+  {
+   "sku": "DESK-1800-BAM",
+   "site": "RDD",
+   "listDeal": 564.95,
+   "listRRP": "",
+   "listLabel": 0.11,
+   "maxDisc": 0.11,
+   "emailCode": "",
+   "ssExclude": "No",
+   "lowestPrice": "Yes",
+   "variantMatches": [],
+   "foundViaProductSku": false,
+   "productIds": [],
+   "products": []
+  }
+ ]
+}

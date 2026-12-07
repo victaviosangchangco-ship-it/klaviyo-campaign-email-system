@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "brand": "SC",
+  "holds": [
+    {
+      "sku": "EMSLA2RED",
+      "status": "RELEASED",
+      "reason": "Bruce's urgent instruction",
+      "expiresAt": null,
+      "releaseAuthority": "Bruce",
+      "release": {
+        "releasedAt": "2026-11-09",
+        "authorizedBy": "Bruce",
+        "authorization": "On 2026-11-09 Bruce confirmed the EMSLA2RED issue is fixed and instructed the team to add the product back into the marketing pipeline; SKU confirmed as EMSLA2RED after Danilo's clarification.",
+        "scope": "SKU EMSLA2RED / BigCommerce product 887 only. Normal catalog, stock, content and campaign qualification still apply; the product is not forced into any campaign.",
+        "priorRecord": "Reports/SC-EMSLA2RED-marketing-hold-PRE-RELEASE-2026-11-09.json"
+      },
+      "product": {
+        "catalogId": "887",
+        "name": "SectorCare Urban Mobility Scooter 4 Wheel 135kg Capacity - Red",
+        "nameVariants": [
+          "SectorCare Urban Mobility Scooter 4 Wheel 135kg Capacity Red",
+          "Urban Mobility Scooter 4 Wheel 135kg Capacity - Red",
+          "Urban Mobility Scooter 4 Wheel Red"
+        ],
+        "canonicalUrl": "https://sectorcare.com.au/urban-mobility-scooter-red-135kg-detachable/",
+        "canonicalPath": "/urban-mobility-scooter-red-135kg-detachable/"
+      }
+    }
+  ]
+}

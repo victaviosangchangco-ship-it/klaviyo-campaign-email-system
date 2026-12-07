@@ -26,7 +26,7 @@ const { createSegmentService } = require('./segment-service');
 const { createDraftCampaignService } = require('./draft-campaign-service');
 const { guardKlaviyoDir } = require('./safety');
 const { createCalendarService } = require('../calendar/calendar-service');
-const { JsonCalendarProvider } = require('../calendar/providers/json-provider');
+const { LarkCalendarProvider } = require('../calendar/providers/lark-provider');
 
 function argValue(flag, fallback) {
   const i = process.argv.indexOf(flag);
@@ -75,7 +75,7 @@ async function main() {
   }
 
   // Wire the four services.
-  const calendarService = createCalendarService({ provider: new JsonCalendarProvider() });
+  const calendarService = createCalendarService({ provider: new LarkCalendarProvider({ brand }) });
   const listService = createListService({ client });
   const segmentService = createSegmentService({ client });
   const draftService = createDraftCampaignService({ client, calendarService, listService, segmentService, logger: console });

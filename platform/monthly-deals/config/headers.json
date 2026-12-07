@@ -1,0 +1,24 @@
+{
+  "_doc": "Header allow-list for the Monthly Deals workbook (Playbook PB-02). Ingest fails closed on any missing required header and on any header that is neither required nor an alias. Aliases map the Playbook's column names onto the workbook's.",
+  "sheet": "Monthly Deals",
+  "required": {
+    "item": "Item",
+    "description": "Description",
+    "brand": "Brand",
+    "site": "Site",
+    "deal": "Deal price inc GST (Current AND Promoted Price)",
+    "rrp": "RRP inc GST",
+    "maxDiscount": "Max Discount can grant",
+    "label": "% off label",
+    "emailCode": "Email code",
+    "ssExclude": "Spend & save exclude",
+    "lowestPrice": "Lowest price label"
+  },
+  "aliases": {
+    "maxDiscount": ["Discount tier"],
+    "deal": ["Promo price"],
+    "rrp": ["Simon price"]
+  },
+  "notePrefixes": ["Prices", "Email code", "Spend", "Desks"],
+  "deskPattern": "^DESK-"
+}

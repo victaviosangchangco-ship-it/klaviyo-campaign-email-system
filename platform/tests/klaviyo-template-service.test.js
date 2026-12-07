@@ -121,11 +121,119 @@ test('attachHtmlToCampaign: upsert → resolve message → assign → readback v
   assert.strictEqual(assign.body.data.relationships.template.data.id, 'T1');
 });
 
+test('attachHtmlToCampaign routes campaign, template, and relationship operations to separate clients', async () => {
+  const campaignClient = mockClient({
+    GET: { '/campaigns/': () => ({ data: [{ type: 'campaign-message', id: 'M1' }] }) },
+    POST: { [ASSIGN_PATH]: () => ({ data: { id: 'M1' } }) },
+  });
+  const templateClient = mockClient({
+    GET: {
+      [TEMPLATES_PATH]: (p) => p.includes('filter=')
+        ? { data: [] }
+        : { data: { id: 'T_CLONE', attributes: { html: '<html>normalized</html>' } } },
+    },
+    POST: { [TEMPLATES_PATH]: () => ({ data: { id: 'T_SOURCE', attributes: { name: 'Automation: SS-X' } } }) },
+  });
+  const verificationClient = mockClient({
+    GET: { '/campaign-messages/': () => ({ data: { type: 'template', id: 'T_CLONE' } }) },
+  });
+  const svc = createTemplateService({ client: campaignClient, templateClient, verificationClient });
+  const result = await svc.attachHtmlToCampaign({ campaignId: 'C1', templateName: 'Automation: SS-X', html: '<html>x</html>' });
+  assert.strictEqual(result.verified, true);
+  assert.ok(campaignClient.calls.some((c) => c.method === 'POST' && c.pathname === ASSIGN_PATH));
+  assert.ok(templateClient.calls.some((c) => c.method === 'POST' && c.pathname === TEMPLATES_PATH));
+  assert.ok(verificationClient.calls.some((c) => c.method === 'GET' && c.pathname.includes('/relationships/template/')));
+});
+
 test('attachHtmlToCampaign validates inputs', async () => {
   const svc = createTemplateService({ client: mockClient() });
   await assert.rejects(() => svc.attachHtmlToCampaign({ templateName: 'n', html: 'x' }), PlatformError);
   await assert.rejects(() => svc.attachHtmlToCampaign({ campaignId: 'C', html: 'x' }), PlatformError);
   await assert.rejects(() => svc.attachHtmlToCampaign({ campaignId: 'C', templateName: 'n', html: '  ' }), PlatformError);
+});
+
+// --- audience drift protection ---------------------------------------------
+
+// Mock whose campaign GET returns an audience that can change after assignment.
+function audienceClient({ before, after }) {
+  let assigned = false;
+  const client = mockClient({
+    GET: {
+      '/campaigns/': (p) => {
+        if (p.includes('campaign-messages')) return { data: [{ type: 'campaign-message', id: 'M1' }] };
+        return { data: { type: 'campaign', id: 'C1', attributes: { audiences: assigned ? after : before } } };
+      },
+      [TEMPLATES_PATH]: (p) => (p.includes('filter=')
+        ? { data: [] }
+        : { data: { id: 'T_CLONE', attributes: { html: '<html>n</html>' } } }),
+      '/campaign-messages/': () => ({ data: { type: 'template', id: 'T_CLONE' } }),
+    },
+    POST: {
+      [TEMPLATES_PATH]: () => ({ data: { id: 'T1', attributes: { name: 'n' } } }),
+      [ASSIGN_PATH]: () => { assigned = true; return { data: { id: 'M1' } }; },
+    },
+  });
+  return client;
+}
+
+const BRAND_AUDIENCES = {
+  RDD: { included: ['RJbEzz'], excluded: [] },
+  SS: { included: ['Tdv6tq', 'Y6Axmi'], excluded: ['SNbT7E'] },
+  SC: { included: ['UNLayC'], excluded: [] },
+};
+
+for (const [brand, aud] of Object.entries(BRAND_AUDIENCES)) {
+  test(`attachHtmlToCampaign (${brand}): unchanged audience passes the drift check`, async () => {
+    const client = audienceClient({ before: aud, after: aud });
+    const r = await createTemplateService({ client }).attachHtmlToCampaign({ campaignId: 'C1', templateName: 'n', html: '<html>x</html>' });
+    assert.strictEqual(r.audienceCheck.checked, true);
+    assert.strictEqual(r.audienceCheck.unchanged, true);
+    assert.deepStrictEqual(r.audienceCheck.after.included, [...aud.included].sort());
+  });
+}
+
+test('attachHtmlToCampaign: SC segment swapped for a full list during the update is detected and fails loudly', async () => {
+  const client = audienceClient({
+    before: { included: ['UNLayC'], excluded: [] },
+    after: { included: ['Vetxku'], excluded: [] },
+  });
+  await assert.rejects(
+    () => createTemplateService({ client }).attachHtmlToCampaign({ campaignId: 'C1', templateName: 'n', html: '<html>x</html>' }),
+    (err) => err.details && err.details.audienceDrift === true
+      && err.details.audienceBefore.included[0] === 'UNLayC'
+      && err.details.audienceAfter.included[0] === 'Vetxku'
+  );
+});
+
+test('attachHtmlToCampaign: a changed exclusion list is also drift', async () => {
+  const client = audienceClient({
+    before: { included: ['A'], excluded: ['X'] },
+    after: { included: ['A'], excluded: [] },
+  });
+  await assert.rejects(() => createTemplateService({ client }).attachHtmlToCampaign({ campaignId: 'C1', templateName: 'n', html: '<html>x</html>' }));
+});
+
+test('attachHtmlToCampaign: audience order differences are not drift', async () => {
+  const client = audienceClient({
+    before: { included: ['B', 'A'], excluded: [] },
+    after: { included: ['A', 'B'], excluded: [] },
+  });
+  const r = await createTemplateService({ client }).attachHtmlToCampaign({ campaignId: 'C1', templateName: 'n', html: '<html>x</html>' });
+  assert.strictEqual(r.audienceCheck.unchanged, true);
+});
+
+test('attachHtmlToCampaign: audience is snapshotted before any write and never written by the service', async () => {
+  const aud = { included: ['UNLayC'], excluded: [] };
+  const client = audienceClient({ before: aud, after: aud });
+  await createTemplateService({ client }).attachHtmlToCampaign({ campaignId: 'C1', templateName: 'n', html: '<html>x</html>' });
+  const firstWrite = client.calls.findIndex((c) => c.method !== 'GET');
+  const firstAudienceRead = client.calls.findIndex((c) => c.method === 'GET' && c.pathname.includes('fields[campaign]=audiences'));
+  assert.ok(firstAudienceRead >= 0 && firstAudienceRead < firstWrite, 'snapshot must precede the first write');
+  assert.strictEqual(
+    client.calls.some((c) => c.method === 'PATCH' && c.pathname.startsWith('/campaigns/')),
+    false,
+    'the template service must never PATCH a campaign (audience)'
+  );
 });
 
 // --- no send surface -------------------------------------------------------

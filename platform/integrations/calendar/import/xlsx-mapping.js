@@ -1,9 +1,9 @@
 // ---------------------------------------------------------------------------
-// xlsx-mapping.js — the XLSX → Calendar Service field map + row filters.
+// xlsx-mapping.js — Lark calendar field map + row filters.
 //
-// PURE module: it has NO dependency on the `xlsx` library or the filesystem, so
-// it is fully unit-testable on plain objects. import-xlsx.js owns the workbook
-// reading and hands each row here as a { columnName: rawValue } object.
+// PURE module: despite its historical filename, it has NO dependency on Excel,
+// the `xlsx` library, or the filesystem. The live Lark provider supplies fields
+// through the same get(columnName) contract used by this module.
 //
 // It turns one raw Lark-export row into the Content Calendar Service's typed
 // shape (the same 12 fields calendar-service.js normalizes), plus a few useful
@@ -72,6 +72,7 @@ const EXPECTED_HEADERS = [
 const OPTIONAL_HEADERS = [
   'audience_2_type', 'audience_2_name', 'audience_2_id', 'cadence',
   'campaign_type', 'seasonal_trigger', 'focus_category', 'priority',
+  'product_count',
 ];
 
 // A real campaign_id is BRAND-YEAR-<segment>(-<segment>...): plain-numeric
@@ -99,6 +100,15 @@ function str(v) {
   if (v == null) return null;
   const s = String(v).trim();
   return s.length ? s : null;
+}
+
+// Optional per-campaign product target. Only a positive integer is meaningful;
+// blanks and malformed values become null so the runtime safely falls through
+// to the brand/platform defaults instead of corrupting the selection target.
+function positiveInteger(v) {
+  if (v == null || String(v).trim() === '') return null;
+  const n = typeof v === 'number' ? v : Number(String(v).trim());
+  return Number.isInteger(n) && n > 0 ? n : null;
 }
 
 // Normalize a value from the scheduled_date column to "YYYY-MM-DD" (or null).
@@ -161,6 +171,7 @@ const CADENCE_TOKENS = {
   STORY: 'brand-story',
   EDU: 'educational',
   AUTO: 'automation',
+  MDEAL: 'monthly-deals',
 };
 
 function cadenceFromId(campaignId) {
@@ -272,6 +283,7 @@ function mapRow(get) {
     seasonal_trigger: str(get('seasonal_trigger')),
     focus_category: str(get('focus_category')),
     priority: str(get('priority')),
+    product_count: positiveInteger(get('product_count')),
     // Hierarchy/grouping link (e.g. "Past campaigns"). Read-only passthrough —
     // display text only (the link's target record ids are not resolvable from
     // this primitive-valued getter); never used for eligibility gating (status
@@ -286,6 +298,7 @@ module.exports = {
   OPTIONAL_HEADERS,
   CAMPAIGN_ID_RE,
   str,
+  positiveInteger,
   toIsoDate,
   slug,
   brandFromId,

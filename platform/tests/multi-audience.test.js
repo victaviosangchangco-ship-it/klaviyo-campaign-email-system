@@ -115,10 +115,10 @@ test('mapRow: key set is stable whether or not secondary is present', () => {
 
 // ── 3. OPTIONAL_HEADERS is not part of the strict required set ──────────────
 
-test('OPTIONAL_HEADERS includes audience_2_*, cadence, and the planning-taxonomy fields, none in EXPECTED_HEADERS', () => {
+test('OPTIONAL_HEADERS includes additive audience, taxonomy, cadence, and product_count fields', () => {
   assert.deepStrictEqual(mapping.OPTIONAL_HEADERS, [
     'audience_2_type', 'audience_2_name', 'audience_2_id', 'cadence',
-    'campaign_type', 'seasonal_trigger', 'focus_category', 'priority',
+    'campaign_type', 'seasonal_trigger', 'focus_category', 'priority', 'product_count',
   ]);
   for (const h of mapping.OPTIONAL_HEADERS) {
     assert.ok(!mapping.EXPECTED_HEADERS.includes(h), `${h} must stay optional (not strict-required)`);

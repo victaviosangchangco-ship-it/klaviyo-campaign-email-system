@@ -1,0 +1,170 @@
+[
+ {
+  "sku": "SSDHPBLA",
+  "name": "ErgoDC Heated Mouse Pad- Black",
+  "url": "https://www.retaildisplaydirect.com.au/ergodc-heated-mouse-pad-black/",
+  "status": 200,
+  "price": "28.9",
+  "avail": "https://schema.org/InStock"
+ },
+ {
+  "sku": "SSDW14W",
+  "name": "Sit Stand Desk White 1400mm",
+  "url": "https://www.retaildisplaydirect.com.au/sit-stand-desk-for-sale/",
+  "status": 200,
+  "price": "399",
+  "avail": "https://schema.org/InStock"
+ },
+ {
+  "sku": "SSDW14BLA",
+  "name": "Stand Up Desk Black 1400mm",
+  "url": "https://www.retaildisplaydirect.com.au/stand-up-desk/",
+  "status": 200,
+  "price": "399",
+  "avail": "https://schema.org/InStock"
+ },
+ {
+  "sku": "SSDBLA14W",
+  "name": "Sit Stand Workstation White 1400mm",
+  "url": "https://www.retaildisplaydirect.com.au/sit-stand-workstation/",
+  "status": 200,
+  "price": "399",
+  "avail": "https://schema.org/InStock"
+ },
+ {
+  "sku": "SSDBLA14B",
+  "name": "Ergonomic Desk Black 1400mm",
+  "url": "https://www.retaildisplaydirect.com.au/ergonomic-desk-black/",
+  "status": 200,
+  "price": "399",
+  "avail": "https://schema.org/InStock"
+ },
+ {
+  "sku": "SSDW16BLA",
+  "name": "Electric Sit Stand Desk Black 1600mm",
+  "url": "https://www.retaildisplaydirect.com.au/electric-sit-stand-desk/",
+  "status": 200,
+  "price": "415",
+  "avail": "https://schema.org/InStock"
+ },
+ {
+  "sku": "SSDW16W",
+  "name": "Sit and Stand Desk White 1600mm",
+  "url": "https://www.retaildisplaydirect.com.au/sit-and-stand-desk/",
+  "status": 200,
+  "price": "415",
+  "avail": "https://schema.org/InStock"
+ },
+ {
+  "sku": "SSDBLA16B",
+  "name": "Ergonomic Office Desk Black 1600mm",
+  "url": "https://www.retaildisplaydirect.com.au/ergonomic-office-desk/",
+  "status": 200,
+  "price": "415",
+  "avail": "https://schema.org/InStock"
+ },
+ {
+  "sku": "SSDBLA16W",
+  "name": "Adjustable Height Table White 1600mm",
+  "url": "https://www.retaildisplaydirect.com.au/adjustable-height-table/",
+  "status": 200,
+  "price": "419",
+  "avail": "https://schema.org/InStock"
+ },
+ {
+  "sku": "SSDW18W",
+  "name": "Adjustable Standing Desk White 1800mm",
+  "url": "https://www.retaildisplaydirect.com.au/Adjustable-Standing-Desk/",
+  "status": 200,
+  "price": "429",
+  "avail": "https://schema.org/InStock"
+ },
+ {
+  "sku": "SSDW18BLA",
+  "name": "Electric Standing Desk Black 1800mm",
+  "url": "https://www.retaildisplaydirect.com.au/electric-standing-desk/",
+  "status": 200,
+  "price": "429",
+  "avail": "https://schema.org/InStock"
+ },
+ {
+  "sku": "SSDBLA18W",
+  "name": "Standing Office Desk White 1800mm",
+  "url": "https://www.retaildisplaydirect.com.au/standing-office-desk/",
+  "status": 200,
+  "price": "425",
+  "avail": "https://schema.org/InStock"
+ },
+ {
+  "sku": "SSDBLA18B",
+  "name": "Standing Workstation Black 1800mm",
+  "url": "https://www.retaildisplaydirect.com.au/standing-workstation-black/",
+  "status": 200,
+  "price": "429",
+  "avail": "https://schema.org/InStock"
+ },
+ {
+  "sku": "SSDBAM14W",
+  "name": "Sit Stand Desk Bamboo 1400mm",
+  "url": "https://www.retaildisplaydirect.com.au/sit-stand-desk-bamboo-1400mm/",
+  "status": 200,
+  "price": "469",
+  "avail": "https://schema.org/InStock"
+ },
+ {
+  "sku": "SSDBAM14B",
+  "name": "Stand Up Desk Bamboo 1400mm",
+  "url": "https://www.retaildisplaydirect.com.au/stand-up-desk-bamboo-1400mm/",
+  "status": 200,
+  "price": "469",
+  "avail": "https://schema.org/InStock"
+ },
+ {
+  "sku": "SSDBAM16W",
+  "name": "Sit and Stand Desk Bamboo 1600mm",
+  "url": "https://www.retaildisplaydirect.com.au/sit-and-stand-desk-bamboo-1600mm/",
+  "status": 200,
+  "price": "489",
+  "avail": "https://schema.org/InStock"
+ },
+ {
+  "sku": "SSDBAM16B",
+  "name": "Electric Sit Stand Desk Bamboo 1600mm",
+  "url": "https://www.retaildisplaydirect.com.au/electric-sit-stand-desk-bamboo-1600mm/",
+  "status": 200,
+  "price": "489",
+  "avail": "https://schema.org/InStock"
+ },
+ {
+  "sku": "SSDBAM18W",
+  "name": "Adjustable Standing Desk Bamboo 1800mm",
+  "url": "https://www.retaildisplaydirect.com.au/adjustable-standing-desk-bamboo-1800mm/",
+  "status": 200,
+  "price": "499",
+  "avail": "https://schema.org/InStock"
+ },
+ {
+  "sku": "SSDBAM18B",
+  "name": "Electric Standing Desk Bamboo 1800mm",
+  "url": "https://www.retaildisplaydirect.com.au/electric-standing-desk-bamboo-1800mm/",
+  "status": 200,
+  "price": "499",
+  "avail": "https://schema.org/InStock"
+ },
+ {
+  "sku": "SSDFR",
+  "name": "ErgoDC Under Desk Adjustable Footrest",
+  "url": "https://www.retaildisplaydirect.com.au/ergodc-under-desk-adjustable-footrest/",
+  "status": 200,
+  "price": "23.77",
+  "avail": "https://schema.org/InStock"
+ },
+ {
+  "sku": "SSDDBBLA",
+  "name": "ErgoDC Under Desk CPU Mount",
+  "url": "https://www.retaildisplaydirect.com.au/ergodc-under-desk-cpu-mount/",
+  "status": 200,
+  "price": "30.46",
+  "avail": "https://schema.org/InStock"
+ }
+]

@@ -1,0 +1,33 @@
+{
+ "_doc": "Read-only public GET evidence, 26 Nov 2026 (checked by the email team). Fixture for tests and for decisions.brands.<BRAND>.dealPageVerified.",
+ "checkedAt": "2026-11-26T01:38:38.194Z",
+ "brands": {
+  "RDD": {
+   "dealPageUrl": "https://www.retaildisplaydirect.com.au/deals/",
+   "dealPageVerified": {
+    "httpStatus": 200,
+    "finalPath": "/deals/",
+    "title": "Deals - Page 1 - Retail Display Direct",
+    "checkedAt": "2026-11-26T01:38:38.194Z"
+   }
+  },
+  "SS": {
+   "dealPageUrl": "https://www.safetysector.com.au/deals/",
+   "dealPageVerified": {
+    "httpStatus": 200,
+    "finalPath": "/deals/",
+    "title": "Deals - Safety Sector",
+    "checkedAt": "2026-11-26T01:38:38.194Z"
+   }
+  },
+  "SC": {
+   "dealPageUrl": "https://sectorcare.com.au/deals/",
+   "dealPageVerified": {
+    "httpStatus": 200,
+    "finalPath": "/deals/",
+    "title": "Deals - SectorCare",
+    "checkedAt": "2026-11-26T01:38:38.194Z"
+   }
+  }
+ }
+}

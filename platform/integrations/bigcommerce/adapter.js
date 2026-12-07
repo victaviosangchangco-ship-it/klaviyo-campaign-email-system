@@ -30,6 +30,26 @@ const { filterPurchasable } = require('./inventory');
 // A later phase relocates it under platform/integrations/bigcommerce/.
 const CLIENT_REL = 'Brands/RDD/integration/bigcommerce-client.js';
 
+// Live per-category/theme product fetches previously used the campaign's final
+// DISPLAY count (e.g. 7) as the raw BigCommerce API `limit` — applied BEFORE the
+// purchasability gate and category curation ever run. BigCommerce returns a
+// category's products in a fixed (id-ascending) order, so a category with
+// several old/OOS/hidden low-id products (discontinued SKUs) could fill that
+// entire fetch window, silently starving the candidate pool of newer,
+// purchasable, higher-id products before curation ever saw them (RDD-2026-41:
+// "Monitor Mount" category had 9 live BigCommerce products, 6 of them long-
+// discontinued low-id SKUs; fetching with limit=7 returned only those + 1,
+// never reaching the 2 genuinely current, in-stock, higher-id products).
+// Fetching with headroom — independent of the final display count — lets the
+// purchasability gate and downstream balanced-curation do the actual trimming;
+// it only enlarges the READ-ONLY candidate pool, never widens which products
+// are eligible (CLAUDE.md §5.1/§5.1.2).
+function fetchHeadroom(count) {
+  const n = Number(count);
+  if (!Number.isFinite(n) || n <= 0) return 24; // no display target given — the prior plain default
+  return Math.min(Math.max(n * 4, 24), 100);
+}
+
 function formatAud(value) {
   const n = Number(value);
   if (!Number.isFinite(n) || n <= 0) return null;
@@ -42,6 +62,8 @@ function enrich(product, categoryLabel) {
   const priceLabel = formatAud(product.salePrice ?? product.price);
   return {
     id: product.id,
+    sku: product.sku,
+    minimumOrderQty: product.minimumOrderQty,
     name: product.name,
     url: product.url,
     imageUrl: product.imageUrl,
@@ -542,7 +564,7 @@ function createProductSource({ repoRoot, brand, logger, cacheDir }) {
       const bcfg = brand.bigcommerce || {};
       const treeId = bcfg.categoryTreeId != null ? bcfg.categoryTreeId : null;
       const allowList = Array.isArray(bcfg.featuredCategoryIds) ? bcfg.featuredCategoryIds : null;
-      result = await resolveMultiCategoryProducts(bc, name, { treeId, allowList, count, brandCode: brand.code, logger });
+      result = await resolveMultiCategoryProducts(bc, name, { treeId, allowList, count: fetchHeadroom(count), brandCode: brand.code, logger });
     } catch (err) {
       if (err instanceof IntegrationError) throw err;
       throw new IntegrationError(
@@ -585,7 +607,7 @@ function createProductSource({ repoRoot, brand, logger, cacheDir }) {
       const bcfg = brand.bigcommerce || {};
       const treeId = bcfg.categoryTreeId != null ? bcfg.categoryTreeId : null;
       const allowList = Array.isArray(bcfg.featuredCategoryIds) ? bcfg.featuredCategoryIds : null;
-      const result = await discoverThemeCandidates(brand._client, { themePkg, count, treeId, allowList, logger });
+      const result = await discoverThemeCandidates(brand._client, { themePkg, count: fetchHeadroom(count), treeId, allowList, logger });
       logger.info(
         `Theme discovery pool for "${name}": ${result.products.length} candidate(s) total ` +
           `(exact ${result.tiers.exact}, children ${result.tiers.children}, name-match ${result.tiers.nameMatch}, search ${result.tiers.search}).`
@@ -646,5 +668,5 @@ function createProductSource({ repoRoot, brand, logger, cacheDir }) {
 
 module.exports = {
   createProductSource, formatAud, enrich, resolveCategoryByName, discoverThemeCandidates,
-  splitCategoryNames, resolveMultiCategoryProducts,
+  splitCategoryNames, resolveMultiCategoryProducts, fetchHeadroom,
 };

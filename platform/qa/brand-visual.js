@@ -87,8 +87,8 @@ function checkSsWeeklyVisualContract(html, brand, pkg) {
     findings.push(finding('pass', 'ss-visual-planning-copy', 'No planning/internal language detected in customer-facing copy.', 'CLAUDE.md §9/§5'));
   }
 
-  // 5. Trust cards — must be a 2x2 table layout (two <tr> rows, each with two
-  //    .trust-card cells), never 4 cells in one row or single-column stacking.
+  // 5. Trust cards — must be a single-row 4-column layout (one <tr> with four
+  //    .trust-card cells at 25% width), matching the approved RDD open layout.
   const trustCardCount = (html.match(/class="trust-card"/gi) || []).length;
   if (trustCardCount !== 4) {
     findings.push(finding(
@@ -98,21 +98,20 @@ function checkSsWeeklyVisualContract(html, brand, pkg) {
       'platform/qa/brand-visual.js'
     ));
   } else {
-    // Verify 2x2 table structure: two <tr> rows each containing two .trust-card cells
     const trustBlockMatch = html.match(/Why Australian businesses trust[\s\S]*?<\/table>\s*<\/td>\s*<\/tr>\s*<\/table>/i);
     if (trustBlockMatch) {
       const trustBlock = trustBlockMatch[0];
       const trRows = trustBlock.match(/<tr>[\s\S]*?<\/tr>/gi) || [];
       const rowsWithCards = trRows.filter(r => /class="trust-card"/i.test(r));
-      if (rowsWithCards.length !== 2) {
+      if (rowsWithCards.length !== 1) {
         findings.push(finding(
           'blocker',
           'ss-visual-trust-cards',
-          `Trust cards are not in a 2×2 table layout — found ${rowsWithCards.length} row(s) with cards instead of 2.`,
+          `Trust cards are not in a single-row 4-column layout — found ${rowsWithCards.length} row(s) with cards instead of 1.`,
           'platform/qa/brand-visual.js'
         ));
       } else {
-        findings.push(finding('pass', 'ss-visual-trust-cards', 'Trust cards render as a 2×2 table.', 'platform/qa/brand-visual.js'));
+        findings.push(finding('pass', 'ss-visual-trust-cards', 'Trust cards render as a 4-column single row.', 'platform/qa/brand-visual.js'));
       }
     } else {
       findings.push(finding('pass', 'ss-visual-trust-cards', 'Trust cards present (structure check inconclusive).', 'platform/qa/brand-visual.js'));
@@ -225,6 +224,7 @@ function checkSsWeeklyVisualContract(html, brand, pkg) {
   let titleDupPdc = 0;
   let placeholderPdc = 0;
   const PLACEHOLDER_RE = /^(lorem ipsum|placeholder|tbd|todo|test description|insert|description here|n\/a)\.?$/i;
+  const descLengths = [];
   while ((pdcMatch = pdcPattern.exec(html)) !== null) {
     totalPdc++;
     const title = pdcMatch[1].replace(/<[^>]+>/g, '').trim();
@@ -234,6 +234,28 @@ function checkSsWeeklyVisualContract(html, brand, pkg) {
     const normTitle = title.toLowerCase().replace(/[-–—]/g, ' ').replace(/\s+/g, ' ').replace(/\.$/, '');
     const normDesc = desc.toLowerCase().replace(/[-–—]/g, ' ').replace(/\s+/g, ' ').replace(/\.$/, '');
     if (normDesc === normTitle) titleDupPdc++;
+    descLengths.push(desc.length);
+  }
+  // Paired-row length balance (SS-2026-36): the two cards in a product-grid row
+  // share one <tr>; a description that runs much longer than its pair overflows
+  // the fixed-height `.pdc` cell to a 3rd line, and Outlook's Word engine does
+  // not honour the percentage-height stretch that keeps the shorter card's
+  // visible bordered box matched to it — so the pair visibly misaligns there
+  // even though the shared-row mechanism is structurally correct. This is a
+  // warn, not a blocker: an occasional imbalance is a copy-quality nit, not a
+  // broken build.
+  const DESC_PAIR_DIFF_WARN = 15;
+  let imbalancedPairs = 0;
+  for (let i = 0; i + 1 < descLengths.length; i += 2) {
+    if (Math.abs(descLengths[i] - descLengths[i + 1]) > DESC_PAIR_DIFF_WARN) imbalancedPairs++;
+  }
+  if (imbalancedPairs > 0) {
+    findings.push(finding(
+      'warn',
+      'ss-visual-product-descriptions-pair-imbalance',
+      `${imbalancedPairs} product-grid row(s) pair a much longer description against a much shorter one — shorten the longer side to roughly 6-12 words so both cards stay 2 lines tall (Outlook does not stretch the shorter card to match).`,
+      'platform/qa/brand-visual.js'
+    ));
   }
   if (totalPdc > 0 && emptyPdc > 0) {
     findings.push(finding(
@@ -284,4 +306,160 @@ function checkSsWeeklyVisualContract(html, brand, pkg) {
   return findings;
 }
 
-module.exports = { checkSsWeeklyVisualContract };
+// RDD Weekly footer: Automation: RDD-2026-40 is the approved visual and
+// structural authority. The generic footer intentionally strips optional
+// contact/social content when facts are not confirmed; RDD now has confirmed
+// facts and a dedicated component, so a generic legal-only fallback is a
+// release blocker rather than an acceptable degradation.
+function checkRddWeeklyVisualContract(html, brand) {
+  if (!brand || brand.code !== 'RDD') return [];
+
+  const findings = [];
+  const expect = (ok, rule, message) => findings.push(finding(
+    ok ? 'pass' : 'blocker', rule, message, 'Automation: RDD-2026-40 / platform/qa/brand-visual.js'
+  ));
+  const orange = ((brand.designTokens && brand.designTokens.FOOTER_CONTACT_COLOR) || '#F58220')
+    .replace('#', '#?');
+
+  // An explicit centre-aligned presentation table keeps the RDD mark centred
+  // in Outlook and clients that do not honour text-align on a linked block img.
+  expect(/class="[^"]*\brdd-weekly-header\b[^"]*"[\s\S]*?<td\s+align="center"[\s\S]*?<table[^>]*\salign="center"/i.test(html),
+    'rdd-visual-header-centred', 'RDD Weekly header uses an explicitly centred, email-safe logo table.');
+
+  // RDD-2026-37 establishes the approved concise lead immediately below the
+  // Hero: a short orange rule, then one heading and one supporting sentence.
+  expect(/class="[^"]*\brdd-weekly-intro\b[^"]*"[\s\S]*?width="40"\s+height="3"[\s\S]*?background:#f47c20/i.test(html),
+    'rdd-visual-intro-accent', 'RDD Weekly intro preserves the approved short orange accent line beneath the Hero.');
+
+  // The RDD-2026-40 trust bar is part of the approved lower-area system, not
+  // a generic optional embellishment. Its absence or drift is a release blocker.
+  expect(/class="rdd-weekly-trust[^\"]*"/i.test(html), 'rdd-visual-trust-component',
+    'RDD Weekly uses the approved dedicated trust-bar component.');
+  expect(/We've got you covered/i.test(html), 'rdd-visual-trust-heading',
+    'RDD Weekly trust bar includes the approved “We\'ve got you covered” heading.');
+  const trustItems = [
+    ['shipping', 'Australia-Wide Shipping', 'Fast dispatch nationwide'],
+    ['quality', 'Quality Displays', 'Built for business'],
+    ['returns', 'Easy Returns', 'Hassle-free process'],
+    ['support', 'Expert Support', '(02) 9708 5288'],
+  ];
+  for (const [key, label, sub] of trustItems) {
+    expect(html.includes(label) && html.includes(sub), `rdd-visual-trust-${key}`,
+      `RDD Weekly trust bar includes “${label}” and “${sub}”.`);
+  }
+  expect((html.match(/class="trust-card"/gi) || []).length === 4 && /rdd-weekly-trust[\s\S]*?width="25%"/i.test(html),
+    'rdd-visual-trust-four-column', 'RDD Weekly trust bar preserves four equal desktop columns.');
+
+  // The marker belongs only to footer.rdd.html. Its absence proves that the
+  // generic legal-only footer was selected or the component regressed.
+  expect(/class="[^"]*\brdd-weekly-footer\b[^"]*"/i.test(html), 'rdd-visual-footer-component',
+    'RDD Weekly footer uses the approved dedicated footer component, not the generic legal-only fallback.');
+  expect(/Got questions\? We(?:&#39;|')re here to help\./i.test(html), 'rdd-visual-footer-contact-heading',
+    'RDD Weekly footer includes the centred approved help/contact heading.');
+  expect(new RegExp(`<a\\s+href="mailto:[^"]+"[^>]*style="[^"]*color:\\s*${orange}`, 'i').test(html),
+    'rdd-visual-footer-email', 'RDD Weekly footer includes an RDD-orange email link.');
+  expect(new RegExp(`<a\\s+href="https://www\\.retaildisplaydirect\\.com\\.au/"[^>]*style="[^"]*color:\\s*${orange}`, 'i').test(html),
+    'rdd-visual-footer-website', 'RDD Weekly footer includes an RDD-orange website link.');
+  expect(/\(02\)\s*9708\s*5288/.test(html), 'rdd-visual-footer-phone',
+    'RDD Weekly footer includes the approved phone number.');
+  expect(/https:\/\/www\.facebook\.com\/retaildisplaydirect/i.test(html) &&
+      /alt="Retail Display Direct on Facebook"/i.test(html), 'rdd-visual-footer-facebook',
+    'RDD Weekly footer includes the approved centred Facebook icon/link.');
+  expect(/https:\/\/www\.instagram\.com\/retaildisplaydirect\//i.test(html) &&
+      /alt="Retail Display Direct on Instagram"/i.test(html), 'rdd-visual-footer-instagram',
+    'RDD Weekly footer includes the approved centred Instagram icon/link.');
+  expect(/Retail Display Direct Pty Ltd[\s\S]*?3 Wordie Place, Padstow, NSW 2211, Australia/i.test(html) &&
+      /\{% unsubscribe_link %\}/i.test(html) && /privacy-policy\//i.test(html),
+    'rdd-visual-footer-legal', 'RDD Weekly footer includes the centred company, address, unsubscribe, and privacy block.');
+  expect(/class="[^"]*\brdd-weekly-footer\b[^"]*"[\s\S]*?<td\s+align="center"/i.test(html),
+    'rdd-visual-footer-centred', 'RDD Weekly footer uses centred table-based content.');
+
+  // Product card description quality — category labels alone are not descriptions.
+  const CATEGORY_ONLY_RE = /^(monitor mount|sit stand desk|desk accessories?|tv stands?|projector screen|cable management)\.?\s*$/i;
+  const PLACEHOLDER_RE = /^(lorem ipsum|placeholder|tbd|todo|test description|insert|description here|n\/a)\.?$/i;
+  const pdcPat = /class="pnc"[\s\S]*?<(?:p|a)[^>]*>([\s\S]*?)<\/(?:p|a)>[\s\S]*?class="pdc"[\s\S]*?<p[^>]*>([\s\S]*?)<\/p>/gi;
+  let pdcM;
+  let rddTotal = 0, rddEmpty = 0, rddCatOnly = 0, rddTitleDup = 0, rddPlaceholder = 0;
+  while ((pdcM = pdcPat.exec(html)) !== null) {
+    rddTotal++;
+    const title = pdcM[1].replace(/<[^>]+>/g, '').trim();
+    const desc = pdcM[2].trim();
+    if (!desc) { rddEmpty++; continue; }
+    if (PLACEHOLDER_RE.test(desc)) { rddPlaceholder++; continue; }
+    if (CATEGORY_ONLY_RE.test(desc)) { rddCatOnly++; continue; }
+    const nt = title.toLowerCase().replace(/[-–—]/g, ' ').replace(/\s+/g, ' ').replace(/\.$/, '');
+    const nd = desc.toLowerCase().replace(/[-–—]/g, ' ').replace(/\s+/g, ' ').replace(/\.$/, '');
+    if (nd === nt) rddTitleDup++;
+  }
+  if (rddTotal > 0 && rddEmpty > 0) {
+    findings.push(finding('blocker', 'rdd-visual-product-desc-empty',
+      `${rddEmpty}/${rddTotal} product card(s) have empty descriptions.`, 'platform/qa/brand-visual.js'));
+  }
+  if (rddTotal > 0 && rddCatOnly > 0) {
+    findings.push(finding('blocker', 'rdd-visual-product-desc-category-only',
+      `${rddCatOnly}/${rddTotal} product card(s) show only a category label instead of a product-specific description.`, 'platform/qa/brand-visual.js'));
+  }
+  if (rddTotal > 0 && rddTitleDup > 0) {
+    findings.push(finding('blocker', 'rdd-visual-product-desc-title-dup',
+      `${rddTitleDup}/${rddTotal} product card description(s) are identical to the product title.`, 'platform/qa/brand-visual.js'));
+  }
+  if (rddTotal > 0 && rddPlaceholder > 0) {
+    findings.push(finding('blocker', 'rdd-visual-product-desc-placeholder',
+      `${rddPlaceholder}/${rddTotal} product card(s) contain placeholder text.`, 'platform/qa/brand-visual.js'));
+  }
+  if (rddTotal > 0 && rddEmpty === 0 && rddCatOnly === 0 && rddTitleDup === 0 && rddPlaceholder === 0) {
+    findings.push(finding('pass', 'rdd-visual-product-desc', `All ${rddTotal} product card descriptions are professional and product-specific.`, 'platform/qa/brand-visual.js'));
+  }
+
+  // Product-card brandmark (RDD-2026-W32 authority, CLAUDE.md Task Router
+  // "Lock RDD brandmark" requirement) — every product card must carry exactly
+  // one small top-right brandmark image, using the brand's CURRENT logo asset
+  // (config/brands/RDD.config.json logo.url), never a stale/duplicated/missing
+  // one. Card count is anchored on `.pimg` (one per card, structure-locked)
+  // rather than a hardcoded campaign product count, so this check applies to
+  // any future RDD Weekly build regardless of product count.
+  const cardCount = (html.match(/class="pimg"/gi) || []).length;
+  const brandmarkImgs = [...html.matchAll(/<img[^>]*class="brandmark"[^>]*>/gi)];
+  const expectedBrandmarkUrl = (brand.brandmark && brand.brandmark.url && brand.brandmark.url.value) || (brand.logo && brand.logo.url && brand.logo.url.value);
+  if (cardCount > 0) {
+    if (brandmarkImgs.length !== cardCount) {
+      findings.push(finding(
+        'blocker',
+        'rdd-visual-brandmark-count',
+        `Expected exactly ${cardCount} product-card brandmark(s) (one per card), found ${brandmarkImgs.length} — missing or duplicated brandmark.`,
+        'platform/qa/brand-visual.js'
+      ));
+    } else {
+      findings.push(finding('pass', 'rdd-visual-brandmark-count', `All ${cardCount} product card(s) carry exactly one brandmark.`, 'platform/qa/brand-visual.js'));
+    }
+    const wrongAsset = expectedBrandmarkUrl
+      ? brandmarkImgs.filter((m) => !m[0].includes(expectedBrandmarkUrl))
+      : [];
+    if (expectedBrandmarkUrl && wrongAsset.length) {
+      findings.push(finding(
+        'blocker',
+        'rdd-visual-brandmark-asset',
+        `${wrongAsset.length} brandmark(s) do not use the current brand logo asset (${expectedBrandmarkUrl}) — wrong/stale image.`,
+        'platform/qa/brand-visual.js'
+      ));
+    } else if (expectedBrandmarkUrl) {
+      findings.push(finding('pass', 'rdd-visual-brandmark-asset', 'All brandmarks use the current brand logo asset.', 'platform/qa/brand-visual.js'));
+    }
+    const wrongPlacement = brandmarkImgs.filter((m) => !/width="15"\s+height="15"/.test(m[0]));
+    const misalignedRows = (html.match(/<tr><td\s+align="right"[^>]*><img[^>]*class="brandmark"/gi) || []).length;
+    if (wrongPlacement.length || misalignedRows !== brandmarkImgs.length) {
+      findings.push(finding(
+        'blocker',
+        'rdd-visual-brandmark-placement',
+        `${wrongPlacement.length} brandmark(s) are not 15x15px and/or not top-right aligned in their own row — must match the RDD-2026-W32 authority (align="right", width="15" height="15", class="brandmark").`,
+        'platform/qa/brand-visual.js'
+      ));
+    } else {
+      findings.push(finding('pass', 'rdd-visual-brandmark-placement', 'All brandmarks are 15x15px, top-right aligned in their own row.', 'platform/qa/brand-visual.js'));
+    }
+  }
+
+  return findings;
+}
+
+module.exports = { checkSsWeeklyVisualContract, checkRddWeeklyVisualContract };

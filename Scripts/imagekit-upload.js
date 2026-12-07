@@ -20,10 +20,12 @@
 
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
 const ImageKit = require('imagekit');
 
 const REPO_ROOT = path.resolve(__dirname, '..');
 const IMAGEKIT_ROOT = path.join(REPO_ROOT, 'Image kit hosting');
+const MANIFEST_PATH = path.join(REPO_ROOT, 'config', 'imagekit-manifest.json');
 const BRANDS = ['RDD', 'SS', 'SC'];
 const IMAGE_EXTS = new Set(['.jpg', '.jpeg', '.png', '.gif', '.webp', '.svg', '.avif']);
 
@@ -61,6 +63,61 @@ function createImageKitClient() {
   }
 
   return new ImageKit({ urlEndpoint, publicKey, privateKey });
+}
+
+// ---------------------------------------------------------------------------
+// Content-hash & manifest — persistent duplicate detection
+// ---------------------------------------------------------------------------
+
+function computeContentHash(filePath) {
+  const data = fs.readFileSync(filePath);
+  return 'sha256:' + crypto.createHash('sha256').update(data).digest('hex');
+}
+
+function loadManifest() {
+  try {
+    if (fs.existsSync(MANIFEST_PATH)) {
+      return JSON.parse(fs.readFileSync(MANIFEST_PATH, 'utf8'));
+    }
+  } catch { /* corrupted — start fresh */ }
+  return { _version: 1, _updatedAt: null, assets: {} };
+}
+
+function saveManifest(manifest) {
+  manifest._updatedAt = new Date().toISOString();
+  fs.writeFileSync(MANIFEST_PATH, JSON.stringify(manifest, null, 2) + '\n', 'utf8');
+}
+
+function findByHash(manifest, hash) {
+  for (const [relPath, entry] of Object.entries(manifest.assets)) {
+    if (entry.contentHash === hash) return { relPath, ...entry };
+  }
+  return null;
+}
+
+// ---------------------------------------------------------------------------
+// HTTP verification — confirms uploaded URL returns 200 with image content
+// ---------------------------------------------------------------------------
+
+async function verifyUploadedUrl(url, retries = 3) {
+  const mod = url.startsWith('https') ? require('https') : require('http');
+  for (let attempt = 1; attempt <= retries; attempt++) {
+    try {
+      const status = await new Promise((resolve, reject) => {
+        const req = mod.get(url, { timeout: 10000 }, (res) => {
+          res.resume();
+          resolve(res.statusCode);
+        });
+        req.on('error', reject);
+        req.on('timeout', () => { req.destroy(); reject(new Error('timeout')); });
+      });
+      if (status === 200) return true;
+      if (attempt < retries) await new Promise((r) => setTimeout(r, 1000 * attempt));
+    } catch {
+      if (attempt < retries) await new Promise((r) => setTimeout(r, 1000 * attempt));
+    }
+  }
+  return false;
 }
 
 // ---------------------------------------------------------------------------
@@ -105,9 +162,30 @@ function collectImages(dir) {
 // Commands
 // ---------------------------------------------------------------------------
 
-async function uploadFile(imagekit, filePath) {
+async function uploadFile(imagekit, filePath, opts = {}) {
   if (!fs.existsSync(filePath)) throw new Error(`File not found: ${filePath}`);
   if (!isImage(path.basename(filePath))) throw new Error(`Not an image file: ${filePath}`);
+
+  const manifest = opts.manifest || loadManifest();
+  const relPath = path.relative(REPO_ROOT, filePath).replace(/\\/g, '/');
+  const contentHash = computeContentHash(filePath);
+
+  // Dedup: check if this exact content already exists in the manifest
+  const existing = findByHash(manifest, contentHash);
+  if (existing && !opts.forceUpload) {
+    const verified = await verifyUploadedUrl(existing.url);
+    if (verified) {
+      return {
+        name: path.basename(existing.url),
+        filePath: existing.remotePath,
+        url: existing.url,
+        fileId: existing.fileId,
+        size: existing.size,
+        deduplicated: true,
+        contentHash,
+      };
+    }
+  }
 
   const { folder, fileName } = resolveImageKitFolder(filePath);
   const fileBuffer = fs.readFileSync(filePath);
@@ -119,12 +197,31 @@ async function uploadFile(imagekit, filePath) {
     useUniqueFileName: false,
   });
 
+  // HTTP verify the uploaded URL
+  const verified = await verifyUploadedUrl(result.url);
+  if (!verified) {
+    throw new Error(`Upload succeeded but URL verification failed: ${result.url}`);
+  }
+
+  // Update manifest
+  manifest.assets[relPath] = {
+    contentHash,
+    url: result.url,
+    fileId: result.fileId,
+    size: result.size,
+    remotePath: result.filePath,
+    uploadedAt: new Date().toISOString(),
+  };
+  if (!opts.skipManifestSave) saveManifest(manifest);
+
   return {
     name: result.name,
     filePath: result.filePath,
     url: result.url,
     fileId: result.fileId,
     size: result.size,
+    deduplicated: false,
+    contentHash,
   };
 }
 
@@ -147,15 +244,21 @@ async function cmdUpload(args) {
   }
 
   const imagekit = createImageKitClient();
+  const manifest = loadManifest();
   console.log(`Uploading: ${path.relative(REPO_ROOT, src)}`);
 
-  const result = await uploadFile(imagekit, src);
-  console.log(`\n  UPLOADED SUCCESSFULLY`);
+  const result = await uploadFile(imagekit, src, { manifest });
+  if (result.deduplicated) {
+    console.log(`\n  DEDUPLICATED — same content already hosted`);
+  } else {
+    console.log(`\n  UPLOADED SUCCESSFULLY (HTTP 200 verified)`);
+  }
   console.log(`  Name:     ${result.name}`);
   console.log(`  Path:     ${result.filePath}`);
   console.log(`  URL:      ${result.url}`);
   console.log(`  Size:     ${result.size} bytes`);
-  console.log(`  File ID:  ${result.fileId}`);
+  console.log(`  Hash:     ${result.contentHash}`);
+  if (!result.deduplicated) console.log(`  File ID:  ${result.fileId}`);
   return result;
 }
 
@@ -164,6 +267,7 @@ async function cmdUploadAll(args) {
   const brands = brandIdx >= 0 ? [args[brandIdx + 1]] : BRANDS;
 
   const imagekit = createImageKitClient();
+  const manifest = loadManifest();
   const results = [];
 
   for (const brand of brands) {
@@ -174,12 +278,13 @@ async function cmdUploadAll(args) {
       continue;
     }
 
-    console.log(`\n${brand}: uploading ${files.length} image(s)...`);
+    console.log(`\n${brand}: processing ${files.length} image(s)...`);
     for (const f of files) {
       try {
-        const result = await uploadFile(imagekit, f);
-        console.log(`  OK  ${result.url}`);
-        results.push({ brand, file: path.relative(REPO_ROOT, f), url: result.url, status: 'ok' });
+        const result = await uploadFile(imagekit, f, { manifest, skipManifestSave: true });
+        const tag = result.deduplicated ? 'DEDUP' : 'UPLOAD';
+        console.log(`  ${tag}  ${result.url}`);
+        results.push({ brand, file: path.relative(REPO_ROOT, f), url: result.url, status: 'ok', deduplicated: result.deduplicated });
       } catch (err) {
         console.error(`  FAIL  ${path.relative(REPO_ROOT, f)}: ${err.message}`);
         results.push({ brand, file: path.relative(REPO_ROOT, f), status: 'error', error: err.message });
@@ -187,7 +292,11 @@ async function cmdUploadAll(args) {
     }
   }
 
-  console.log(`\n--- Summary: ${results.filter((r) => r.status === 'ok').length} uploaded, ${results.filter((r) => r.status === 'error').length} failed ---`);
+  saveManifest(manifest);
+  const uploaded = results.filter((r) => r.status === 'ok' && !r.deduplicated).length;
+  const deduped = results.filter((r) => r.deduplicated).length;
+  const failed = results.filter((r) => r.status === 'error').length;
+  console.log(`\n--- Summary: ${uploaded} uploaded, ${deduped} deduplicated, ${failed} failed ---`);
   return results;
 }
 
@@ -286,8 +395,8 @@ async function cmdSelftest() {
 // ---------------------------------------------------------------------------
 
 async function cmdWatch() {
-  const crypto = require('crypto');
   const imagekit = createImageKitClient();
+  const manifest = loadManifest();
 
   // fingerprint = size:mtimeMs — cheap and sufficient for detecting saves
   const fingerprints = new Map();
@@ -354,10 +463,13 @@ async function cmdWatch() {
     console.log(`[${ts()}] Change detected: ${relDisplay}`);
 
     try {
-      const result = await uploadFile(imagekit, filePath);
+      const result = await uploadFile(imagekit, filePath, { manifest });
       fingerprints.set(filePath, fpStable);
-      console.log(`[${ts()}]   UPLOADED  ${result.url}`);
-      console.log(`[${ts()}]   Size: ${result.size} bytes | FileID: ${result.fileId}`);
+      const tag = result.deduplicated ? 'DEDUP' : 'UPLOADED';
+      console.log(`[${ts()}]   ${tag}  ${result.url}`);
+      if (!result.deduplicated) {
+        console.log(`[${ts()}]   Size: ${result.size} bytes | FileID: ${result.fileId}`);
+      }
     } catch (err) {
       console.error(`[${ts()}]   FAILED  ${relDisplay}: ${err.message}`);
     }
@@ -383,6 +495,32 @@ async function cmdWatch() {
 }
 
 // ---------------------------------------------------------------------------
+// Manifest status command
+// ---------------------------------------------------------------------------
+
+function cmdManifest() {
+  const manifest = loadManifest();
+  const entries = Object.entries(manifest.assets);
+  if (!entries.length) {
+    console.log('Manifest is empty — no assets tracked yet.');
+    return;
+  }
+  console.log(`ImageKit asset manifest — ${entries.length} asset(s), updated ${manifest._updatedAt}\n`);
+  const byBrand = { rdd: [], ss: [], sc: [], other: [] };
+  for (const [relPath, entry] of entries) {
+    const brand = relPath.split('/')[1] || 'other';
+    (byBrand[brand] || byBrand.other).push({ relPath, ...entry });
+  }
+  for (const [brand, assets] of Object.entries(byBrand)) {
+    if (!assets.length) continue;
+    console.log(`  ${brand.toUpperCase()}: ${assets.length} asset(s)`);
+    for (const a of assets) {
+      console.log(`    ${a.url}  (${a.size} bytes)`);
+    }
+  }
+}
+
+// ---------------------------------------------------------------------------
 // CLI router
 // ---------------------------------------------------------------------------
 
@@ -396,6 +534,7 @@ async function main() {
     case 'validate':    return cmdValidate(args);
     case 'selftest':    return cmdSelftest();
     case 'watch':       return cmdWatch();
+    case 'manifest':    return cmdManifest();
     default:
       console.log('Usage:');
       console.log('  node Scripts/imagekit-upload.js upload --brand <BRAND> --src <path>');
@@ -403,6 +542,7 @@ async function main() {
       console.log('  node Scripts/imagekit-upload.js validate [BRAND]');
       console.log('  node Scripts/imagekit-upload.js selftest');
       console.log('  node Scripts/imagekit-upload.js watch          # auto-upload on save');
+      console.log('  node Scripts/imagekit-upload.js manifest       # show tracked assets');
       process.exit(1);
   }
 }

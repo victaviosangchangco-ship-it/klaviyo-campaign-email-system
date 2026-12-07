@@ -154,13 +154,13 @@ test('campaign_id is immutable on update', async () => {
   assert.match(JSON.stringify(plan.errors), /immutable on update/);
 });
 
-test('the allow-list is exactly the 23-field calendar schema (15 core + 3 secondary-audience + 4 planning-taxonomy + 1 hierarchy link)', () => {
+test('the allow-list is exactly the 24-field calendar schema (including campaign product_count)', () => {
   // Was 19 until the Sep–Dec 2026 planning-taxonomy rollout (campaign_type,
   // seasonal_trigger, focus_category, priority) added 4 more Single Select
   // columns to calendar-writer's ALLOWED_FIELDS on 2026-09-18 (see
   // calendar-field-manager.js + xlsx-mapping.js OPTIONAL_HEADERS, which now
   // reads these on import too — SYSTEM PATCH: Campaign-Type Collision Fix).
-  assert.strictEqual(ALLOWED_FIELDS.size, 23);
+  assert.strictEqual(ALLOWED_FIELDS.size, 24);
   for (const f of ['campaign_id', 'scheduled_date', 'promo_code', 'notes', 'status']) {
     assert.ok(ALLOWED_FIELDS.has(f), `${f} must be writable`);
   }
@@ -173,6 +173,7 @@ test('the allow-list is exactly the 23-field calendar schema (15 core + 3 second
   for (const f of ['campaign_type', 'seasonal_trigger', 'focus_category', 'priority']) {
     assert.ok(ALLOWED_FIELDS.has(f), `${f} must be writable`);
   }
+  assert.ok(ALLOWED_FIELDS.has('product_count'), 'product_count must be writable');
   // Hierarchy/grouping link field (additive) — writable as an array of record ids.
   assert.ok(ALLOWED_FIELDS.has('Parent items'), 'Parent items must be writable');
   for (const f of ['record_id', '__proto__', 'audience_3_type']) {

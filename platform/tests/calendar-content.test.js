@@ -12,6 +12,8 @@ const path = require('path');
 
 const { buildPackage } = require('../ai/copy');
 const { createProductSource } = require('../integrations/bigcommerce/adapter');
+const { renderWeekly } = require('../render/renderer');
+const { loadBrandConfig, REPO_ROOT } = require('../common/config');
 
 const BRAND = {
   code: 'RDD',
@@ -88,6 +90,55 @@ test('buildPackage (calendar-driven): CTA falls back to all-products when no cat
     campaign: CAMPAIGN, category: { id: 42, name: 'Anti-Slip Stair Nosing', url: null },
   });
   assert.strictEqual(pkg.ctaUrl, BRAND.identity.allProductsUrl.value);
+});
+
+test('buildPackage (calendar-driven): a narrow presentation override changes only the lead treatment', () => {
+  const category = { id: 42, name: 'Anti-Slip Stair Nosing', url: 'https://www.retaildisplaydirect.com.au/anti-slip-stair-nosing/' };
+  const presentation = {
+    intro: {
+      headline: 'A Short, Customer-Facing Lead',
+      supportingSentence: 'One concise sentence supports the Hero without repeating it.',
+      hideEyebrow: true,
+      hideSeparateIntro: true,
+      hidePrimaryCta: true,
+    },
+  };
+  const pkg = buildPackage({
+    brand: BRAND, slot: { isoWeek: '2026-W33', type: 'weekly' },
+    products: stairNosingProducts(), config: { product: { defaultCount: 16, minCount: 4 } },
+    campaign: CAMPAIGN, category, presentation,
+  });
+
+  assert.strictEqual(pkg.heroHeading, presentation.intro.headline);
+  assert.strictEqual(pkg.heroBody, presentation.intro.supportingSentence);
+  assert.strictEqual(pkg.eyebrow, '');
+  assert.deepStrictEqual(pkg.introParas, []);
+  assert.strictEqual(pkg.ctaLabel, null);
+  assert.strictEqual(pkg.ctaUrl, null);
+  assert.deepStrictEqual(pkg.products.map((p) => p.id), stairNosingProducts().slice(0, pkg.products.length).map((p) => p.id));
+});
+
+test('render: presentation.intro.hideSeparateIntro omits the WHOLE intro.html block, not just an emptied <p> (no Ghost Element / no orphan gap)', () => {
+  const category = { id: 42, name: 'Anti-Slip Stair Nosing', url: 'https://www.retaildisplaydirect.com.au/anti-slip-stair-nosing/' };
+  const presentation = {
+    intro: {
+      headline: 'A Short, Customer-Facing Lead',
+      supportingSentence: 'One concise sentence supports the Hero without repeating it.',
+      hideEyebrow: true,
+      hideSeparateIntro: true,
+      hidePrimaryCta: true,
+    },
+  };
+  const brand = loadBrandConfig('RDD');
+  const pkg = buildPackage({
+    brand, slot: { isoWeek: '2026-W33', type: 'weekly' },
+    products: stairNosingProducts(), config: { product: { defaultCount: 16, minCount: 4 } },
+    campaign: CAMPAIGN, category, presentation,
+  });
+  const { html } = renderWeekly({ repoRoot: REPO_ROOT, brand, pkg });
+
+  // The emptied PARA_1 must never survive as a rendered, padded Ghost Element.
+  assert.strictEqual(/<p[^>]*>\s*<\/p>/.test(html), false, 'no empty <p></p> ghost element should render');
 });
 
 test('getCategoryProducts (fixture mode): keeps only products in the named category', async () => {

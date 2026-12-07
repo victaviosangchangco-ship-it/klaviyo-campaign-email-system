@@ -170,6 +170,7 @@ function providerWith(fakeFetch, opts = {}) {
     appSecret: FAKE_SECRET,
     fetchImpl: fakeFetch,
     cacheTtlMs: 0, // disable caching unless a test opts in
+    cadenceDefaults: {}, // isolate fixtures from repository campaign defaults
     ...opts,
   });
 }
@@ -610,6 +611,26 @@ test('an empty table yields [] (not an error, not fabricated data)', async () =>
   const provider = providerWith(fetchImpl, { brand: 'SS' });
   assert.deepStrictEqual(await provider.listCampaigns(), []);
   assert.strictEqual(provider.lastSummary.written, 0);
+});
+
+test('applies governed cadence defaults to plain numeric campaign ids', async () => {
+  const { fetchImpl } = makeFakeFetch({ byToken: { [RDD_TOKEN]: [{ items: [RDD_28], has_more: false }] } });
+  const [row] = await providerWith(fetchImpl, {
+    brand: 'RDD',
+    cadenceDefaults: { 'RDD-2026-28': 'weekly' },
+  }).listCampaigns();
+  assert.strictEqual(row.cadence, 'weekly');
+});
+
+test('rejects duplicate campaign ids instead of returning an ambiguous mapping', async () => {
+  const duplicate = record({ ...RDD_28.fields, name: 'Duplicate row' });
+  const { fetchImpl } = makeFakeFetch({
+    byToken: { [RDD_TOKEN]: [{ items: [RDD_28, duplicate], has_more: false }] },
+  });
+  await assert.rejects(
+    () => providerWith(fetchImpl, { brand: 'RDD' }).listCampaigns(),
+    (err) => err instanceof ConfigError && /duplicate campaign_id/i.test(err.message)
+  );
 });
 
 // --- authentication ---------------------------------------------------------

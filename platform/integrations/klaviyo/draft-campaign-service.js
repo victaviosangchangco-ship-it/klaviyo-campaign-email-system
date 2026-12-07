@@ -57,8 +57,9 @@ async function resolveSender(klaviyoConfig, client) {
 }
 
 // Pure builder → a JSON:API draft EMAIL campaign payload. `send_strategy` is
-// deliberately OMITTED: a created campaign is a Draft regardless, and omitting
-// it means there is no scheduling semantics at all.
+// deliberately OMITTED from our write. Klaviyo may persist a default static
+// strategy on read-back, but the campaign remains unscheduled while status=Draft;
+// scheduling requires a separate send job, which this integration cannot call.
 // Default tracking: "Include tracking parameters" (UTM) ON for every campaign.
 // Per the Create Campaign API, tracking_options is writable on create; an empty
 // custom_tracking_params list with add_tracking_params:true uses the company UTM
@@ -229,7 +230,7 @@ function createDraftCampaignService({
     const status = (data && data.attributes && data.attributes.status) || 'Draft';
 
     // 7-8. no schedule, no send
-    log('info', '[7-8/10] No send_strategy set and no send-job created — draft only.');
+    log('info', '[7-8/10] No send_strategy written and no send job created — draft only.');
 
     // 9. return id + url
     const url = campaignUrl(id, uiBaseUrl);

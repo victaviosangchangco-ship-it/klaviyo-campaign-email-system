@@ -22,13 +22,24 @@ const KNOWN_BRANDS = ['RDD', 'SS', 'SC', 'STACK'];
 // An exact Weekly campaign_id: <CODE>-<YYYY>-<NN>. The trailing digits are a
 // SEQUENCE NUMBER, never an ISO week — "RDD-2026-14" is campaign #14, not
 // week 14, and is never conflated with a "W14"-labeled artifact (CLAUDE.md).
+const EXPLICIT_RUN = /^\s*run\s+this\s+campaign\s*:/i;
+const EXACT_ID = /^([A-Za-z]{2,5})-([A-Za-z0-9]+(?:-[A-Za-z0-9]+)+)$/;
 const CAMPAIGN_ID_RE = /\b([A-Za-z]{2,5})-(\d{4})-(\d+)\b/;
 
 // Extract the exact campaign_id (and the brand it determines) from free text.
 // Returns null — never a guess — when no such id is present, or its brand
 // prefix isn't one of this platform's known brands.
 function parseCampaignIdFromText(text) {
-  const m = String(text || '').match(CAMPAIGN_ID_RE);
+  const request = String(text || '');
+  if (EXPLICIT_RUN.test(request)) {
+    const exact = request.replace(EXPLICIT_RUN, '').trim().match(EXACT_ID);
+    const brand = exact?.[1].toUpperCase();
+    if (!KNOWN_BRANDS.includes(brand)) return null;
+    const campaignId = brand + '-' + exact[2];
+    const regular = campaignId.match(CAMPAIGN_ID_RE);
+    return { campaignId, brand, year: regular?.[2], seq: regular?.[3] };
+  }
+  const m = request.match(CAMPAIGN_ID_RE);
   if (!m) return null;
   const brand = m[1].toUpperCase();
   if (!KNOWN_BRANDS.includes(brand)) return null;
@@ -95,4 +106,4 @@ function formatShortSummary(result) {
   ].join('\n');
 }
 
-module.exports = { parseCampaignIdFromText, generateFromNaturalCommand, formatShortSummary, CAMPAIGN_ID_RE, KNOWN_BRANDS };
+module.exports = { parseCampaignIdFromText, generateFromNaturalCommand, formatShortSummary, CAMPAIGN_ID_RE, KNOWN_BRANDS, EXPLICIT_RUN };

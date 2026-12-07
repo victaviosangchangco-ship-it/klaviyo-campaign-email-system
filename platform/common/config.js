@@ -75,6 +75,20 @@ function loadCampaignOverride(campaignId) {
   return readJson(file);
 }
 
+// Optional per-campaign PRESENTATION override. Unlike a content override, this
+// does not select products, provide a hero asset, or replace Calendar planning
+// data. It is deliberately limited to the display treatment for a short
+// campaign lead where the Calendar schema has no fields for that authored copy.
+// Product selection, inventory gates, subject, categories, and the normal
+// calendar-driven pipeline remain authoritative.
+function loadCampaignPresentation(campaignId) {
+  const id = String(campaignId == null ? '' : campaignId).trim();
+  if (!id) return null;
+  const file = repoPath('config', 'campaign-presentations', `${id}.json`);
+  if (!fs.existsSync(file)) return null;
+  return readJson(file);
+}
+
 // Optional APPROVED-CREATIVE attachment for a campaign (config/approved-html.json).
 // When present, the live orchestrator attaches this human-approved Output HTML to
 // the Klaviyo draft verbatim instead of regenerating a creative. Returns a
@@ -129,6 +143,7 @@ module.exports = {
   loadBrandConfig,
   loadContentCalendar,
   loadCampaignOverride,
+  loadCampaignPresentation,
   loadApprovedHtml,
   loadCampaignHero,
 };

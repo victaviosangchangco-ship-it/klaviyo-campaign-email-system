@@ -31,8 +31,7 @@ const { loadApprovedHtml } = require('../common/config');
 const { generatePreviewText } = require('../ai/copy');
 const validators = require('../qa/validators');
 const qaReport = require('../qa/report');
-const { loadKlaviyoConfig } = require('../integrations/klaviyo/config');
-const { parseEnvFile, resolveVar } = require('../common/env');
+const { loadKlaviyoConfig, resolveKlaviyoCredential } = require('../integrations/klaviyo/config');
 const { KlaviyoClient } = require('../integrations/klaviyo/client');
 const { createListService } = require('../integrations/klaviyo/list-service');
 const { createSegmentService } = require('../integrations/klaviyo/segment-service');
@@ -42,9 +41,11 @@ const { createRecipientEstimator } = require('../integrations/klaviyo/recipient-
 const { readApprovedOutput } = require('../integrations/klaviyo/approved-output');
 const { isoWeekId } = require('../integrations/calendar/adapter');
 const { guardKlaviyoDir } = require('../integrations/klaviyo/safety');
+const { verifyDraftAccount } = require('../integrations/klaviyo/account-verification');
 const { ApprovalRequired, ConfigError, QaBlocker } = require('../common/errors');
 const { freshInventoryRecheck } = require('../integrations/bigcommerce/inventory');
 const { createProductSource } = require('../integrations/bigcommerce/adapter');
+const { resolveWeeklyMaster } = require('../render/weekly-master');
 
 // Campaign resolution (resolveCalendarCampaign) and the calendar-source
 // selection (buildCalendarService) now live in ONE place — platform/workflow/
@@ -58,15 +59,31 @@ async function runLiveCampaign(ctx, deps = {}) {
   if (!deps.skipGuard) guardKlaviyoDir(repoRoot);
 
   // --- build (or accept injected) Klaviyo services --------------------------
-  let { client, calendarService, listService, segmentService, draftService, templateService, estimator, sender, klaviyoConfig } = deps;
+  let { client, templateClient, verificationClient, calendarService, listService, segmentService, draftService, templateService, estimator, sender, klaviyoConfig } = deps;
 
   if (!klaviyoConfig) klaviyoConfig = loadKlaviyoConfig(brand.code, { repoRoot });
   if (!client) {
     if (!klaviyoConfig.hasApiKey) {
       throw new ApprovalRequired(`${klaviyoConfig.apiKeyEnvVar} is not set in ${klaviyoConfig.envPath}. Cannot reach Klaviyo.`);
     }
-    const fileEnv = parseEnvFile(path.join(repoRoot, klaviyoConfig.envPath));
-    client = new KlaviyoClient({ apiBaseUrl: klaviyoConfig.apiBaseUrl, revision: klaviyoConfig.revision, apiKey: resolveVar(fileEnv, klaviyoConfig.apiKeyEnvVar) });
+    if (!klaviyoConfig.hasTemplateApiKey || !klaviyoConfig.hasVerificationApiKey) {
+      throw new ApprovalRequired(`One or more role-routed Klaviyo credentials are missing for ${brand.code}. Cannot publish and verify the template safely.`);
+    }
+    const campaignKey = resolveKlaviyoCredential(klaviyoConfig, 'campaign', { repoRoot });
+    const templateKey = resolveKlaviyoCredential(klaviyoConfig, 'template', { repoRoot });
+    const verificationKey = resolveKlaviyoCredential(klaviyoConfig, 'verification', { repoRoot });
+    client = new KlaviyoClient({ apiBaseUrl: klaviyoConfig.apiBaseUrl, revision: klaviyoConfig.revision, apiKey: campaignKey });
+    templateClient = templateKey === campaignKey
+      ? client
+      : new KlaviyoClient({ apiBaseUrl: klaviyoConfig.apiBaseUrl, revision: klaviyoConfig.revision, apiKey: templateKey });
+    verificationClient = verificationKey === campaignKey
+      ? client
+      : verificationKey === templateKey
+        ? templateClient
+        : new KlaviyoClient({ apiBaseUrl: klaviyoConfig.apiBaseUrl, revision: klaviyoConfig.revision, apiKey: verificationKey });
+  } else {
+    templateClient = templateClient || client;
+    verificationClient = verificationClient || templateClient;
   }
   // Calendar source. DEFAULT (SYSTEM PATCH: Stale Calendar Guard, 2026-09):
   // live Lark Base API (read-only) — the generated runtime JSON is an EXPLICIT
@@ -79,7 +96,7 @@ async function runLiveCampaign(ctx, deps = {}) {
   listService = listService || createListService({ client, logger });
   segmentService = segmentService || createSegmentService({ client, logger });
   draftService = draftService || createDraftCampaignService({ client, calendarService, listService, segmentService, logger });
-  templateService = templateService || createTemplateService({ client, logger });
+  templateService = templateService || createTemplateService({ client, templateClient, verificationClient, logger });
   estimator = estimator || createRecipientEstimator({ client, logger });
 
   const step = (n, msg) => (logger && logger.step ? logger.step(n, msg) : logger && logger.info && logger.info(`[${n}] ${msg}`));
@@ -258,6 +275,20 @@ async function runLiveCampaign(ctx, deps = {}) {
   step(6, 'Resolve audience (List + Segment)');
   const list = effectiveCampaign.list ? await listService.resolveByName(effectiveCampaign.list) : null;
   const segment = effectiveCampaign.segment ? await segmentService.resolveByName(effectiveCampaign.segment) : null;
+  if (resolveWeeklyMaster({ brand, campaign, pkg: pipelineResult?.pkg })) {
+    if (options.audienceConfirmed !== true) {
+      const resolved = await draftService.resolveAudience(effectiveCampaign);
+      throw new ApprovalRequired(
+        'WEEKLY_AUDIENCE_CONFIRMATION_REQUIRED: review the included audiences, exclusions and Smart Sending before creating or updating the Klaviyo draft.',
+        { campaignId: campaign.campaign_id, audience: resolved },
+      );
+    }
+    if (!deps.skipGuard) {
+      const expectedAccount = klaviyoConfig.account?.idHint;
+      if (!expectedAccount) throw new ConfigError('No verified Klaviyo account ID configured for ' + brand.code + '.');
+      await verifyDraftAccount({ client, templateClient, verificationClient, expectedAccountId: expectedAccount });
+    }
+  }
 
   // --- 8. create OR REUSE the draft (no duplicates) -------------------------
   step(8, 'Create or reuse the Draft campaign');

@@ -54,3 +54,8 @@ desktop.ini
 .cache/
 tmp/
 scratchpad/
+
+# Klaviyo form/flow definition backups written by the Draft-update scripts
+# (full account form definitions; never commit). Nothing under here was tracked
+# when this rule was added (verified with `git ls-files` on 2026-10-29).
+Brands/**/Review/Backups/

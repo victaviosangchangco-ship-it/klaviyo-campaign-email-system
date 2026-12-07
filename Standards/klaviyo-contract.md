@@ -8,7 +8,7 @@ Full history: `Archive/CLAUDE-LEGACY.md` §12–§13.
 ## Core Safety
 
 - **Draft creation is the maximum automation.** Never send, schedule, or activate.
-- **One brand = one Klaviyo account = one key.** RDD = `KLAVIYO_API_KEY`, SS = `SS_KLAVIYO_API_KEY`,
+- **One brand = one Klaviyo account.** RDD = `KLAVIYO_API_KEY`; SS uses the verified same-account role routing declared in `config/brands/SS.config.json` (campaign write, Flows template publish, combined read-back);
   SC = `SC_KLAVIYO_API_KEY`. Keys live ONLY in `Brands/<CODE>/.env` (git-ignored).
 - **Never copy a brand's key into another brand's config.**
 - **Brand isolation is mandatory.** Campaign_id prefix must match the brand. Cross-brand = refused.
@@ -54,6 +54,11 @@ When `config/approved-html.json` has an entry for a campaign:
 - Draft matched by campaign_id boundary token.
 - UPDATE existing only — never create a new Draft.
 - Touches only Template + Draft message HTML/subject/preview. Never audience, send_strategy, or timing.
+- **Audience drift guard (all brands, all agents).** `template-service.attachHtmlToCampaign` snapshots the
+  campaign's included/excluded audience before any write and re-reads it after assignment; any difference
+  throws (`details.audienceDrift`). The result carries `audienceCheck`. Every template update path
+  (engine CLI, `sync:campaign`, live orchestrator, Codex and Claude Code runs) goes through this function —
+  do not bypass it with ad-hoc template PATCH/assign scripts. A drift error means: restore the approved audience, then re-verify.
 
 ## Verify-After-Write
 

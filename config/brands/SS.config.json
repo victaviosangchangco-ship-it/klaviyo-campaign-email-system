@@ -112,7 +112,7 @@
     "_status": "shared-store VALIDATED (live read-only); channel 1 / tree 1; SS-clean category ids set"
   },
   "klaviyo": {
-    "_note": "Non-secret Klaviyo settings for the SS DRAFT MVP. Existing authorized credentials are role-separated on the same verified T7SuPP account: SS_KLAVIYO_API_KEY in this repo has campaigns:write, the Flows Automation System SS_KLAVIYO_API_KEY has templates:write, and SS_FORMS_API_KEY has the combined campaigns:read + templates:read scopes required for assignment verification. No credential value is stored here. The platform creates DRAFTS ONLY (safety.js no-send guard).",
+    "_note": "Non-secret Klaviyo settings for the SS DRAFT MVP. Existing authorized credentials are role-separated on the same verified T7SuPP account: SS_KLAVIYO_API_KEY in this repo has campaigns:write, the Flows Automation System SS_KLAVIYO_API_KEY has templates:write + forms:read + images:read + images:write (images scope empirically confirmed 2026-11-30; this key does NOT have forms:write), and SS_FORMS_API_KEY has campaigns:read + templates:read + forms:read AND forms:write (forms:write empirically confirmed 2026-11-30 by creating Draft B form SdSrye — this repo previously documented campaigns:read+templates:read only; the earlier note was stale, not a live scope limit). No credential value is stored here. The platform creates DRAFTS ONLY (safety.js no-send guard).",
     "apiKeyEnvVar": "SS_KLAVIYO_API_KEY",
     "envPath": "Brands/SS/.env",
     "templateApiKeyEnvVar": "SS_KLAVIYO_API_KEY",
@@ -120,6 +120,9 @@
     "templateEnvPath": "../Klaviyo Flows Automation System/Brands/SS/.env",
     "verificationApiKeyEnvVar": "SS_FORMS_API_KEY",
     "verificationEnvPath": "Brands/SS/.env",
+    "imagesApiKeyEnvVar": "SS_KLAVIYO_API_KEY",
+    "imagesEnvPath": "../Klaviyo Flows Automation System/Brands/SS/.env",
+    "_imagesNote": "For Klaviyo Images API operations (dedup check / upload), use the Flows Automation System repo's own per-brand SS_KLAVIYO_API_KEY above, not this repo's SS_FORMS_API_KEY (which lacks images:*). Use SS_FORMS_API_KEY for form create/read instead (see _note).",
     "apiBaseUrl": "https://a.klaviyo.com/api",
     "revision": "2024-10-15",
     "requiredScopes": ["Campaigns:Full", "Templates:Full", "Lists:Read", "Accounts:Read"],

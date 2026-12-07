@@ -16,7 +16,7 @@
 
 const path = require('path');
 const { loadBrandConfig, REPO_ROOT } = require('../../common/config');
-const { parseEnvFile, resolveVar } = require('../../common/env');
+const { parseEnvFile } = require('../../common/env');
 const { ConfigError } = require('../../common/errors');
 
 // Safe defaults for non-secret, structural values (used only if a brand config
@@ -36,6 +36,41 @@ function val(node) {
   return node;
 }
 
+function makeCredentialSpec(k, role) {
+  const campaignEnvVar = k.apiKeyEnvVar || DEFAULTS.apiKeyEnvVar;
+  const campaignEnvPath = k.envPath || null;
+  if (role === 'campaign') {
+    return { role, envPath: campaignEnvPath, fileEnvVar: campaignEnvVar, processEnvVar: campaignEnvVar };
+  }
+  if (role === 'template') {
+    return {
+      role,
+      envPath: k.templateEnvPath || campaignEnvPath,
+      fileEnvVar: k.templateApiKeyEnvVar || campaignEnvVar,
+      processEnvVar: k.templateApiKeyProcessEnvVar || k.templateApiKeyEnvVar || campaignEnvVar,
+    };
+  }
+  return {
+    role,
+    envPath: k.verificationEnvPath || campaignEnvPath,
+    fileEnvVar: k.verificationApiKeyEnvVar || campaignEnvVar,
+    processEnvVar: k.verificationApiKeyProcessEnvVar || k.verificationApiKeyEnvVar || campaignEnvVar,
+  };
+}
+
+// Role-aware credential resolution. A secondary credential may deliberately use
+// a DIFFERENT process variable from the key name stored in its own .env file.
+// This prevents a campaign-key process override from shadowing the Flows-owned
+// template key when both source files happen to use SS_KLAVIYO_API_KEY.
+function resolveKlaviyoCredential(cfg, role = 'campaign', { repoRoot = REPO_ROOT } = {}) {
+  const spec = cfg && cfg.credentials && cfg.credentials[role];
+  if (!spec) return null;
+  const injected = spec.processEnvVar && process.env[spec.processEnvVar];
+  if (injected) return injected;
+  const fileEnv = parseEnvFile(spec.envPath ? path.join(repoRoot, spec.envPath) : null);
+  return (spec.fileEnvVar && fileEnv[spec.fileEnvVar]) || null;
+}
+
 // Load + validate a brand's Klaviyo config. Never throws for the "external
 // prerequisite not yet supplied" case (sender/list/key) — those are reported
 // via `pending` / `hasApiKey` so the caller decides when they become fatal
@@ -53,9 +88,15 @@ function loadKlaviyoConfig(brandCode, { repoRoot = REPO_ROOT } = {}) {
   }
 
   const apiKeyEnvVar = k.apiKeyEnvVar || DEFAULTS.apiKeyEnvVar;
-  const envPath = k.envPath ? path.join(repoRoot, k.envPath) : null;
-  const fileEnv = parseEnvFile(envPath);
-  const apiKey = resolveVar(fileEnv, apiKeyEnvVar); // value stays local; not returned
+  const credentials = {
+    campaign: makeCredentialSpec(k, 'campaign'),
+    template: makeCredentialSpec(k, 'template'),
+    verification: makeCredentialSpec(k, 'verification'),
+  };
+  const safeCredentialConfig = { credentials };
+  const campaignApiKey = resolveKlaviyoCredential(safeCredentialConfig, 'campaign', { repoRoot });
+  const templateApiKey = resolveKlaviyoCredential(safeCredentialConfig, 'template', { repoRoot });
+  const verificationApiKey = resolveKlaviyoCredential(safeCredentialConfig, 'verification', { repoRoot });
 
   const sender = {
     fromEmail: val(k.sender && k.sender.fromEmail),
@@ -70,7 +111,9 @@ function loadKlaviyoConfig(brandCode, { repoRoot = REPO_ROOT } = {}) {
 
   // What still needs supplying before a draft can be built (used later, T5/T6).
   const pending = [];
-  if (!apiKey) pending.push(`env:${apiKeyEnvVar}`);
+  if (!campaignApiKey) pending.push(`env:${credentials.campaign.processEnvVar}`);
+  if (!templateApiKey) pending.push(`env:${credentials.template.processEnvVar}`);
+  if (!verificationApiKey) pending.push(`env:${credentials.verification.processEnvVar}`);
   if (!sender.fromEmail) pending.push('klaviyo.sender.fromEmail');
   if (!audience.id && !audience.name) pending.push('klaviyo.audience.id|name');
 
@@ -81,11 +124,14 @@ function loadKlaviyoConfig(brandCode, { repoRoot = REPO_ROOT } = {}) {
     requiredScopes: k.requiredScopes || DEFAULTS.requiredScopes,
     apiKeyEnvVar,
     envPath: k.envPath || null,
+    credentials,
     account: { idHint: val(k.account && k.account.idHint) },
     sender,
     audience,
     // presence ONLY — the key value is never exposed on the returned object
-    hasApiKey: Boolean(apiKey),
+    hasApiKey: Boolean(campaignApiKey),
+    hasTemplateApiKey: Boolean(templateApiKey),
+    hasVerificationApiKey: Boolean(verificationApiKey),
     pending,
     // convenience flags for later phases; no side effects
     ready: { forDraft: pending.length === 0 },
@@ -97,4 +143,4 @@ function validateForDraft(cfg) {
   return { ok: cfg.pending.length === 0, missing: [...cfg.pending] };
 }
 
-module.exports = { loadKlaviyoConfig, validateForDraft, DEFAULTS };
+module.exports = { loadKlaviyoConfig, resolveKlaviyoCredential, validateForDraft, DEFAULTS };

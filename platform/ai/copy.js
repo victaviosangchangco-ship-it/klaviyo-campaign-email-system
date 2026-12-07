@@ -132,6 +132,47 @@ function classifyProduct(product) {
 const STRONG_INV_THRESHOLD = 2;
 const PRIMARY_DEPTH_WEIGHT = 3;
 
+const RELEVANCE_STOPWORDS = new Set([
+  'with', 'from', 'this', 'that', 'your', 'their', 'designed', 'product', 'products',
+  'category', 'campaign', 'single', 'dual', 'setup', 'setups', 'range', 'focus',
+]);
+
+function relevanceRoot(word) {
+  return String(word || '')
+    .toLowerCase()
+    .replace(/z/g, 's')
+    .replace(/(isation|ization|ising|izing|able|ible|ing|ers?|ed|s)$/i, '')
+    .slice(0, 10);
+}
+
+function relevanceRoots(values) {
+  const out = new Set();
+  for (const value of values || []) {
+    for (const raw of String(value || '').toLowerCase().match(/[a-z0-9]+/g) || []) {
+      if (raw.length < 5 || RELEVANCE_STOPWORDS.has(raw)) continue;
+      const root = relevanceRoot(raw);
+      if (root.length >= 4) out.add(root);
+    }
+  }
+  return out;
+}
+
+// Ranking signal only: approved category membership remains the relevance
+// gate. Within each family, prefer products whose verified name/description
+// most directly reflects the campaign's stated intent.
+function themeAffinityScore(product, relevanceTerms) {
+  const wanted = relevanceRoots(relevanceTerms);
+  if (!wanted.size) return 0;
+  const nameRoots = relevanceRoots([product && product.name]);
+  const descRoots = relevanceRoots([product && product.rawDescription]);
+  let score = 0;
+  for (const root of wanted) {
+    if (nameRoots.has(root)) score += 100;
+    else if (descRoots.has(root)) score += 10;
+  }
+  return score;
+}
+
 function scoreCategoryDepth(rankedList) {
   let score = 0;
   for (const entry of rankedList) {
@@ -147,10 +188,10 @@ function scoreCategoryDepth(rankedList) {
 // desc) → allocate slots by category quality/depth rather than equal round-robin
 // → fill each category's allocated slots from its best candidates.
 // Returns { selected, audit, categoryStats } — never mutates input.
-function selectBalanced(kept, { count, categoryOrder }) {
+function selectBalanced(kept, { count, categoryOrder, relevanceTerms = [] }) {
   const byCategory = new Map();
   for (const p of kept) {
-    const cat = (p && p.desc) || '';
+    const cat = String((p && p.desc) || '').trim();
     if (!byCategory.has(cat)) byCategory.set(cat, []);
     byCategory.get(cat).push(p);
   }
@@ -162,8 +203,13 @@ function selectBalanced(kept, { count, categoryOrder }) {
 
   const ranked = new Map();
   for (const cat of orderedCats) {
-    const list = byCategory.get(cat).map((product) => ({ product, ...classifyProduct(product) }));
+    const list = byCategory.get(cat).map((product) => ({
+      product,
+      ...classifyProduct(product),
+      affinity: themeAffinityScore(product, relevanceTerms),
+    }));
     list.sort((a, b) => {
+      if (a.affinity !== b.affinity) return b.affinity - a.affinity;
       if (TIER_RANK[a.tier] !== TIER_RANK[b.tier]) return TIER_RANK[a.tier] - TIER_RANK[b.tier];
       return (Number(b.product.inventoryLevel) || 0) - (Number(a.product.inventoryLevel) || 0);
     });
@@ -181,14 +227,20 @@ function selectBalanced(kept, { count, categoryOrder }) {
   // Allocate: minimum 1 slot per category, remainder by depth weight.
   const allocation = new Map();
   let used = 0;
-  for (const cat of orderedCats) {
-    const min = Math.min(1, ranked.get(cat).length);
+  for (let i = 0; i < orderedCats.length; i++) {
+    const cat = orderedCats[i];
+    // Keep a multi-category campaign visibly anchored in its primary family,
+    // while reserving representation for every approved supporting family.
+    const supportMinimum = Math.max(0, orderedCats.length - 1);
+    const primaryFloor = Math.max(1, Math.min(3, count - supportMinimum));
+    const min = Math.min(i === 0 ? primaryFloor : 1, ranked.get(cat).length);
     allocation.set(cat, min);
     used += min;
   }
 
   let remaining = Math.max(0, count - used);
   const totalScore = [...scores.values()].reduce((a, b) => a + b, 0);
+  let surplus = remaining;
 
   if (remaining > 0 && totalScore > 0) {
     const rawAllocs = orderedCats.map((cat) => {
@@ -197,8 +249,8 @@ function selectBalanced(kept, { count, categoryOrder }) {
       return { cat, raw, floor: Math.min(Math.floor(raw), maxExtra), maxExtra };
     });
 
-    let floorSum = rawAllocs.reduce((s, a) => s + a.floor, 0);
-    let surplus = remaining - floorSum;
+    const floorSum = rawAllocs.reduce((s, a) => s + a.floor, 0);
+    surplus = remaining - floorSum;
 
     const byRemainder = rawAllocs
       .filter((a) => a.floor < a.maxExtra)
@@ -213,6 +265,33 @@ function selectBalanced(kept, { count, categoryOrder }) {
     for (const a of rawAllocs) {
       allocation.set(a.cat, allocation.get(a.cat) + a.floor);
     }
+  }
+
+  // A capped category can consume part of the proportional score while being
+  // unable to consume a slot. The first allocation pass above deliberately
+  // preserves its existing weighted/fractional behaviour; this pass handles
+  // ONLY the resulting surplus. Reconsider only categories with unused
+  // candidates, so no allocatable slot is lost and capped families no longer
+  // influence subsequent weighting.
+  const redistributionGrants = new Map(orderedCats.map((cat) => [cat, 0]));
+  while (surplus > 0) {
+    const active = orderedCats.filter((cat) => allocation.get(cat) < ranked.get(cat).length);
+    if (!active.length) break;
+
+    const hasPositiveScore = active.some((cat) => scores.get(cat) > 0);
+    active.sort((a, b) => {
+      const aScore = hasPositiveScore ? scores.get(a) : 1;
+      const bScore = hasPositiveScore ? scores.get(b) : 1;
+      const aPriority = aScore / (redistributionGrants.get(a) + 1);
+      const bPriority = bScore / (redistributionGrants.get(b) + 1);
+      // Stable Calendar category order resolves an exact weighted tie.
+      return bPriority - aPriority || orderedCats.indexOf(a) - orderedCats.indexOf(b);
+    });
+
+    const chosen = active[0];
+    allocation.set(chosen, allocation.get(chosen) + 1);
+    redistributionGrants.set(chosen, redistributionGrants.get(chosen) + 1);
+    surplus -= 1;
   }
 
   // Fill each category's allocated slots from its ranked candidates.
@@ -236,6 +315,7 @@ function selectBalanced(kept, { count, categoryOrder }) {
         tier: entry.tier,
         stock: entry.product.inventoryLevel != null ? Number(entry.product.inventoryLevel) : null,
         reason: entry.reason,
+        affinity: entry.affinity,
         rankWithinCategory: j + 1,
       });
     }
@@ -249,20 +329,32 @@ function selectBalanced(kept, { count, categoryOrder }) {
     depthScore: scores.get(cat),
   }));
 
+  const requested = Number.isFinite(Number(count)) && Number(count) > 0 ? Math.floor(Number(count)) : 0;
+  const expectedCount = Math.min(requested, kept.length);
+  if (selected.length !== expectedCount) {
+    const err = new Error(
+      `CURATION_ALLOCATION_INVARIANT: selected ${selected.length} product(s), expected ${expectedCount} ` +
+      `(requested ${requested}, eligible ${kept.length}). Allocatable category slots must never be lost.`
+    );
+    err.code = 'CURATION_ALLOCATION_INVARIANT';
+    err.details = { requested, eligible: kept.length, selected: selected.length, categoryStats };
+    throw err;
+  }
+
   return { selected, audit, categoryStats };
 }
 
-// Apply the even-grid trim (§6.9) after either selection strategy.
-function selectAndTrim(kept, { count, categoryOrder }) {
+// Preserve the exact approved selection count; the renderer owns the centred
+// odd final row required by the product-grid contract.
+function selectAndOrder(kept, { count, categoryOrder, relevanceTerms = [] }) {
   let selected;
   let audit = [];
   let categoryStats = [];
   if (categoryOrder && categoryOrder.length) {
-    ({ selected, audit, categoryStats } = selectBalanced(kept, { count, categoryOrder }));
+    ({ selected, audit, categoryStats } = selectBalanced(kept, { count, categoryOrder, relevanceTerms }));
   } else {
     selected = kept.slice(0, count);
   }
-  if (selected.length % 2 !== 0) selected = selected.slice(0, selected.length - 1);
   const { ordered, pairingAudit } = orderProductsForGrid(selected);
   return { selected: ordered, audit, categoryStats, pairingAudit };
 }
@@ -270,20 +362,20 @@ function selectAndTrim(kept, { count, categoryOrder }) {
 // Curate: the original, UNCHANGED external contract (returns a plain array;
 // existing callers/tests are byte-for-byte unaffected when categoryOrder is
 // omitted — it degenerates to the exact old `slice(0, count)` behavior).
-function curate(products, { count, min, categoryOrder = null }) {
+function curate(products, { count, min, categoryOrder = null, relevanceTerms = [] }) {
   const kept = verifiedOnly(products);
   assertMinimum(kept, min);
-  return selectAndTrim(kept, { count, categoryOrder }).selected;
+  return selectAndOrder(kept, { count, categoryOrder, relevanceTerms }).selected;
 }
 
 // Same selection as curate(), but also returns the per-product curation audit
 // and per-category stats (used by the calendar-driven path so QA can see WHY
 // each product was, or wasn't, chosen). Reuses the exact same verification
 // gate as curate() — never a second, divergent filter.
-function curateWithAudit(products, { count, min, categoryOrder = null }) {
+function curateWithAudit(products, { count, min, categoryOrder = null, relevanceTerms = [] }) {
   const kept = verifiedOnly(products);
   assertMinimum(kept, min);
-  return selectAndTrim(kept, { count, categoryOrder });
+  return selectAndOrder(kept, { count, categoryOrder, relevanceTerms });
 }
 
 // The top distinct category labels present in the curated set (factual).
@@ -374,7 +466,7 @@ function generatePreviewText({ campaign = {}, category = null, count = 0 } = {})
 // Uses the record's subject/name/key_topic/type verbatim — it NEVER invents these,
 // and only writes the surrounding factual product-facing sentences. Themed to the
 // campaign's category so the email reads as one coherent message (CLAUDE.md §5.2).
-function buildCalendarPackage({ brand, campaign, category, selected }) {
+function buildCalendarPackage({ brand, campaign, category, selected, presentation = null }) {
   const n = selected.length;
   const catLabel = (category && category.name) || campaign.topic_category || 'the range';
   const allProductsUrl = brand.identity.allProductsUrl.value;
@@ -388,7 +480,7 @@ function buildCalendarPackage({ brand, campaign, category, selected }) {
   const heroBodyFallback = `A focused selection of ${catLabel}, in stock now and ready to ship across Australia.`;
   const heroBody = rawKeyTopic && !isPlanningLanguage(rawKeyTopic) ? rawKeyTopic : heroBodyFallback;
 
-  return {
+  const pkg = {
     // subject comes straight from the calendar (do not invent — user rule)
     subject: campaign.subject_line || `${brand.identity.displayName.value}: ${catLabel}`,
     // preview: calendar preview if valid, else generated campaign-specific (§6.24)
@@ -434,6 +526,66 @@ function buildCalendarPackage({ brand, campaign, category, selected }) {
       generatedBy: 'calendar-driven (LLM seam: platform/ai/copy.js buildCalendarPackage)',
     },
   };
+
+  // A presentation override is intentionally narrow: it can replace the
+  // display lead and omit the upper CTA, but it cannot affect the Calendar
+  // subject/categories, the selected products, or any inventory decision.
+  // This keeps campaign-specific art direction out of the generic copy path
+  // while retaining a normal, fresh-inventory-verified pipeline run.
+  const intro = presentation && presentation.intro;
+  if (intro && typeof intro === 'object') {
+    if (typeof intro.headline === 'string' && intro.headline.trim()) pkg.heroHeading = intro.headline.trim();
+    if (typeof intro.supportingSentence === 'string' && intro.supportingSentence.trim()) pkg.heroBody = intro.supportingSentence.trim();
+    if (intro.hideEyebrow === true) pkg.eyebrow = '';
+    if (intro.hideSeparateIntro === true) pkg.introParas = [];
+    if (intro.hidePrimaryCta === true) {
+      pkg.ctaLabel = null;
+      pkg.ctaUrl = null;
+    }
+    // A presentation may declare a tightly scoped, customer-facing synonym
+    // for semantic QA (for example, "monitor arms" for a Monitor Mount
+    // campaign). It is used ONLY to validate the display lead: product
+    // relevance and section-category checks remain governed by Calendar data.
+    if (Array.isArray(intro.semanticTerms)) {
+      pkg.copyThemeTerms = intro.semanticTerms
+        .filter((term) => typeof term === 'string' && term.trim())
+        .map((term) => term.trim());
+    }
+  }
+
+  // Closing CTA bridge (SS+RDD Weekly Design Lock): a reusable conversion
+  // section after the product grid and before the trust strip (Templates/
+  // Weekly/weekly-skeleton.html's CTA-secondary marker; brand-specific panel
+  // via Components/CTA-secondary.<brand>.html). Position + component style
+  // are reusable defaults for every calendar-driven Weekly; the copy/
+  // destination default to grounded, verified facts (the same category the
+  // rest of the send already resolved) and MAY be overridden per campaign via
+  // config/campaign-presentations/<id>.json's closingCta block — this keeps
+  // campaign-specific wording out of shared code (CLAUDE.md: never hardcode a
+  // single campaign into a reusable template).
+  const closingCta = presentation && presentation.closingCta;
+  if (closingCta && closingCta.hide === true) {
+    pkg.closingCtaLabel = null;
+    pkg.closingCtaUrl = null;
+    pkg.closingCtaHeadline = null;
+    pkg.closingCtaSubtext = null;
+  } else {
+    const closingUrl = (closingCta && typeof closingCta.url === 'string' && closingCta.url.trim())
+      ? closingCta.url.trim()
+      : pkg.ctaUrl;
+    pkg.closingCtaLabel = (closingCta && typeof closingCta.label === 'string' && closingCta.label.trim())
+      ? closingCta.label.trim()
+      : 'Explore the Full Range';
+    pkg.closingCtaUrl = closingUrl;
+    pkg.closingCtaHeadline = (closingCta && typeof closingCta.headline === 'string' && closingCta.headline.trim())
+      ? closingCta.headline.trim()
+      : `Explore the Full ${catLabel} Range`;
+    pkg.closingCtaSubtext = (closingCta && typeof closingCta.subtext === 'string' && closingCta.subtext.trim())
+      ? closingCta.subtext.trim()
+      : `Browse our complete range of ${catLabel}, in stock and ready to ship across Australia.`;
+  }
+
+  return pkg;
 }
 
 // Build a package from an approved CONTENT OVERRIDE (a specific hero image, grouped
@@ -488,7 +640,7 @@ function buildOverridePackage({ brand, plan, groups }) {
   };
 }
 
-function buildPackage({ brand, slot, products, config, campaign = null, category = null, targetCount = null }) {
+function buildPackage({ brand, slot, products, config, campaign = null, category = null, targetCount = null, themePkg = null, presentation = null }) {
   // targetCount is the pipeline's SINGLE resolved requiredCount (campaign >
   // brand > platform config priority — see pipeline.js's resolveRequiredProductCount).
   // Callers that don't pass it (generic/test paths) keep the old platform-config
@@ -505,11 +657,12 @@ function buildPackage({ brand, slot, products, config, campaign = null, category
     ? String(category.name).split(',').map((s) => s.trim()).filter(Boolean)
     : null;
 
-  const { selected, audit, categoryStats, pairingAudit } = curateWithAudit(products, { count, min, categoryOrder });
+  const relevanceTerms = themePkg && Array.isArray(themePkg.searchTerms) ? themePkg.searchTerms : [];
+  const { selected, audit, categoryStats, pairingAudit } = curateWithAudit(products, { count, min, categoryOrder, relevanceTerms });
 
   // Calendar-driven path: the campaign record governs the copy + theme.
   if (campaign) {
-    const pkg = buildCalendarPackage({ brand, campaign, category, selected });
+    const pkg = buildCalendarPackage({ brand, campaign, category, selected, presentation });
     pkg._decision.curationAudit = audit;
     pkg._decision.categoryStats = categoryStats;
     pkg._decision.approvedCategories = categoryOrder || [];
@@ -555,6 +708,6 @@ function buildPackage({ brand, slot, products, config, campaign = null, category
 }
 
 module.exports = {
-  buildPackage, buildOverridePackage, curate, curateWithAudit, classifyProduct, selectBalanced,
+  buildPackage, buildOverridePackage, curate, curateWithAudit, classifyProduct, selectBalanced, themeAffinityScore,
   topCategories, humanList, generatePreviewText, isPlanningLanguage,
 };

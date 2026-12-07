@@ -1,0 +1,1100 @@
+{
+ "generatedAt": "2026-11-25T13:23:05.661Z",
+ "source": {
+  "workbook": "FRG_Monthly_Deals_Staff.xlsx (Bruce Guo, saved 13 Nov 2026)",
+  "liveCheck": "2026-11-25T08:30:49.604Z",
+  "notes": [
+   "Prices are fixed for this month. Use them as they are; do not change prices or work out your own discounts.",
+   "Email code: to be confirmed.",
+   "Spend & save exclude / spend & save: Black Friday only, ends 2 Dec.",
+   "Desks (DESK-*): Black Friday desk deal at the fixed price shown. First 100 desks across all sizes/colours, or until 1 Dec 11:59pm, whichever comes first. "
+  ]
+ },
+ "items": [
+  {
+   "sourceRow": 2,
+   "sku": "TRARAM32038HD3T",
+   "brand": "SS",
+   "listName": "Aluminium Trailer Ramp 320x38x10CM- 3000kg/ Pair",
+   "brandLabel": "Safety Sector",
+   "deal": 929,
+   "rrp": 980,
+   "maxDiscount": 10,
+   "label": 14,
+   "emailCode": null,
+   "ssExclude": true,
+   "lowestPriceLabel": true,
+   "kind": "single",
+   "reasons": [],
+   "flags": [
+    "LABEL_VS_RRP: approved label 14% but RRP to deal gap is 5.2% (shown as approved; Bruce sign-off needed)",
+    "EMAIL_CODE_BLANK"
+   ],
+   "dealText": "$929.00",
+   "rrpText": "$980.00",
+   "labelText": "14% OFF",
+   "live": {
+    "productId": 644,
+    "name": "3000KG Aluminium Loading Ramp Heavy Duty 3.2M- Pair",
+    "price": 929,
+    "inventory": 26,
+    "availability": "available",
+    "visible": true,
+    "storefrontStatus": 200,
+    "storefrontPrice": 929,
+    "url": "https://www.safetysector.com.au/3000kg-aluminium-loading-ramp-heavy-duty-3-2m-pair/",
+    "channelOk": true
+   },
+   "url": "https://www.safetysector.com.au/3000kg-aluminium-loading-ramp-heavy-duty-3-2m-pair/",
+   "imageSource": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/644/images/1862/A__40370.1795226943.386.513.jpg?c=2",
+   "name": "3000KG Aluminium Loading Ramp Heavy Duty 3.2M- Pair",
+   "rrpImpliedPct": 5.2,
+   "status": "OK",
+   "commercialBlockers": [
+    "LABEL_UNRESOLVED: approved label disagrees with the list RRP to deal gap; Bruce and compliance sign-off needed",
+    "PRICE_OF_RECORD_UNCHECKED: NetSuite not reachable"
+   ],
+   "tier": "PRICE_MATCHED",
+   "commercial": "NOT_APPROVED"
+  },
+  {
+   "sourceRow": 3,
+   "sku": "EMSLB2",
+   "brand": "SC",
+   "listName": "Infinity Motion Electric Mobility Scooter",
+   "brandLabel": "Infinity",
+   "deal": 1299,
+   "rrp": 1399,
+   "maxDiscount": 10,
+   "label": 16,
+   "emailCode": null,
+   "ssExclude": false,
+   "lowestPriceLabel": true,
+   "kind": "single",
+   "reasons": [],
+   "flags": [
+    "LOW_STOCK: 8 units",
+    "LABEL_VS_RRP: approved label 16% but RRP to deal gap is 7.1% (shown as approved; Bruce sign-off needed)",
+    "EMAIL_CODE_BLANK"
+   ],
+   "dealText": "$1,299.00",
+   "rrpText": "$1,399.00",
+   "labelText": "16% OFF",
+   "live": {
+    "productId": 783,
+    "name": "Infinity Motion Electric Mobility Scooter",
+    "price": 1299,
+    "inventory": 8,
+    "availability": "available",
+    "visible": true,
+    "storefrontStatus": 200,
+    "storefrontPrice": 1299,
+    "url": "https://sectorcare.com.au/infinity-motion-electric-mobility-scooter/",
+    "channelOk": true
+   },
+   "url": "https://sectorcare.com.au/infinity-motion-electric-mobility-scooter/",
+   "imageSource": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/783/images/3276/4_-_2026-01-16T160213.624__34257.1773508444.386.513.jpg?c=2",
+   "name": "Infinity Motion Electric Mobility Scooter",
+   "rrpImpliedPct": 7.1,
+   "status": "OK",
+   "commercialBlockers": [
+    "LABEL_UNRESOLVED: approved label disagrees with the list RRP to deal gap; Bruce and compliance sign-off needed",
+    "PRICE_OF_RECORD_UNCHECKED: NetSuite not reachable"
+   ],
+   "tier": "PRICE_MATCHED",
+   "commercial": "NOT_APPROVED"
+  },
+  {
+   "sourceRow": 4,
+   "sku": "EWCCF3BLA",
+   "brand": "SC",
+   "listName": "Infinity Carbon Ergo Electric Wheelchair- Mesh Back Black",
+   "brandLabel": "Infinity",
+   "deal": 2599,
+   "rrp": 2799,
+   "maxDiscount": 10,
+   "label": 16,
+   "emailCode": null,
+   "ssExclude": false,
+   "lowestPriceLabel": true,
+   "kind": "single",
+   "reasons": [],
+   "flags": [
+    "LOW_STOCK: 6 units",
+    "LABEL_VS_RRP: approved label 16% but RRP to deal gap is 7.1% (shown as approved; Bruce sign-off needed)",
+    "EMAIL_CODE_BLANK"
+   ],
+   "dealText": "$2,599.00",
+   "rrpText": "$2,799.00",
+   "labelText": "16% OFF",
+   "live": {
+    "productId": 893,
+    "name": "Infinity Carbon Ergo Folding Electric Wheelchair 136kg Capacity - Black",
+    "price": 2599,
+    "inventory": 6,
+    "availability": "available",
+    "visible": true,
+    "storefrontStatus": 200,
+    "storefrontPrice": 2599,
+    "url": "https://sectorcare.com.au/carbon-fibre-folding-electric-wheelchair-136kg/",
+    "channelOk": true
+   },
+   "url": "https://sectorcare.com.au/carbon-fibre-folding-electric-wheelchair-136kg/",
+   "imageSource": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/893/images/4509/1__02395.1789632970.386.513.jpg?c=2",
+   "name": "Infinity Carbon Ergo Folding Electric Wheelchair 136kg Capacity - Black",
+   "rrpImpliedPct": 7.1,
+   "status": "OK",
+   "commercialBlockers": [
+    "LABEL_UNRESOLVED: approved label disagrees with the list RRP to deal gap; Bruce and compliance sign-off needed",
+    "PRICE_OF_RECORD_UNCHECKED: NetSuite not reachable"
+   ],
+   "tier": "PRICE_MATCHED",
+   "commercial": "NOT_APPROVED"
+  },
+  {
+   "sourceRow": 5,
+   "sku": "TVSKL5080A",
+   "brand": "RDD",
+   "listName": "TV Floor Stand",
+   "brandLabel": "Retail Display Direct",
+   "deal": 179,
+   "rrp": 189.53,
+   "maxDiscount": 10,
+   "label": 15,
+   "emailCode": null,
+   "ssExclude": true,
+   "lowestPriceLabel": true,
+   "kind": "single",
+   "reasons": [
+    "LIVE_PRICE_DIFFERS: live $155.73 vs list $179.00 (live is LOWER)"
+   ],
+   "flags": [
+    "LABEL_VS_RRP: approved label 15% but RRP to deal gap is 5.6% (shown as approved; Bruce sign-off needed)",
+    "EMAIL_CODE_BLANK"
+   ],
+   "dealText": "$179.00",
+   "rrpText": "$189.53",
+   "labelText": "15% OFF",
+   "live": {
+    "productId": 1313,
+    "name": "TV Floor Stand",
+    "price": 155.73,
+    "inventory": 71,
+    "availability": "available",
+    "visible": true,
+    "storefrontStatus": 200,
+    "storefrontPrice": 155.73,
+    "url": "https://www.retaildisplaydirect.com.au/tv-floor-stand/",
+    "channelOk": true
+   },
+   "url": "https://www.retaildisplaydirect.com.au/tv-floor-stand/",
+   "imageSource": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1313/images/9749/1_18__06864.1792126971.500.750.jpg?c=2",
+   "name": "TV Floor Stand",
+   "rrpImpliedPct": 5.6,
+   "status": "HOLD",
+   "tier": "HOLD",
+   "commercial": "NOT_APPROVED",
+   "commercialBlockers": [
+    "STATUS_HOLD"
+   ]
+  },
+  {
+   "sourceRow": 6,
+   "sku": "EXPBAR04GRE",
+   "brand": "SS",
+   "listName": "Expandable Barrier 7500x1457mm Grey",
+   "brandLabel": "Safety Sector",
+   "deal": 370,
+   "rrp": 445,
+   "maxDiscount": 15,
+   "label": 15,
+   "emailCode": null,
+   "ssExclude": false,
+   "lowestPriceLabel": true,
+   "kind": "single",
+   "reasons": [],
+   "flags": [
+    "LABEL_VS_RRP: approved label 15% but RRP to deal gap is 16.9% (shown as approved; Bruce sign-off needed)",
+    "EMAIL_CODE_BLANK"
+   ],
+   "dealText": "$370.00",
+   "rrpText": "$445.00",
+   "labelText": "15% OFF",
+   "live": {
+    "productId": 559,
+    "name": "Expandable Barrier 7.5 Metre",
+    "price": 370,
+    "inventory": 44,
+    "availability": "available",
+    "visible": true,
+    "storefrontStatus": 200,
+    "storefrontPrice": 370,
+    "url": "https://www.safetysector.com.au/Expandable-barrier-for-sale/",
+    "channelOk": true
+   },
+   "url": "https://www.safetysector.com.au/Expandable-barrier-for-sale/",
+   "imageSource": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/559/images/1711/AA__82019.1741843412.386.513.jpg?c=2",
+   "name": "Expandable Barrier 7.5 Metre",
+   "rrpImpliedPct": 16.9,
+   "status": "OK",
+   "commercialBlockers": [
+    "LABEL_UNRESOLVED: approved label disagrees with the list RRP to deal gap; Bruce and compliance sign-off needed",
+    "PRICE_OF_RECORD_UNCHECKED: NetSuite not reachable"
+   ],
+   "tier": "PRICE_MATCHED",
+   "commercial": "NOT_APPROVED"
+  },
+  {
+   "sourceRow": 7,
+   "sku": "EMSLB1CHA",
+   "brand": "SC",
+   "listName": "Infinity Ultra Lite Mobility Scooter- Champagne",
+   "brandLabel": "Infinity",
+   "deal": 1275,
+   "rrp": 1320,
+   "maxDiscount": 15,
+   "label": 15,
+   "emailCode": null,
+   "ssExclude": false,
+   "lowestPriceLabel": true,
+   "kind": "single",
+   "reasons": [],
+   "flags": [
+    "LOW_STOCK: 7 units",
+    "LABEL_VS_RRP: approved label 15% but RRP to deal gap is 3.4% (shown as approved; Bruce sign-off needed)",
+    "EMAIL_CODE_BLANK"
+   ],
+   "dealText": "$1,275.00",
+   "rrpText": "$1,320.00",
+   "labelText": "15% OFF",
+   "live": {
+    "productId": 802,
+    "name": "Infinity Ultra Lite Mobility Scooter- Champagne",
+    "price": 1275,
+    "inventory": 7,
+    "availability": "available",
+    "visible": true,
+    "storefrontStatus": 200,
+    "storefrontPrice": 1275,
+    "url": "https://sectorcare.com.au/infinity-ultra-lite-mobility-scooter-champagne/",
+    "channelOk": true
+   },
+   "url": "https://sectorcare.com.au/infinity-ultra-lite-mobility-scooter-champagne/",
+   "imageSource": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/802/images/3214/3_-_2026-01-16T154902.608__81809.1789997538.386.513.jpg?c=2",
+   "name": "Infinity Ultra Lite Mobility Scooter- Champagne",
+   "rrpImpliedPct": 3.4,
+   "status": "OK",
+   "commercialBlockers": [
+    "LABEL_UNRESOLVED: approved label disagrees with the list RRP to deal gap; Bruce and compliance sign-off needed",
+    "PRICE_OF_RECORD_UNCHECKED: NetSuite not reachable"
+   ],
+   "tier": "PRICE_MATCHED",
+   "commercial": "NOT_APPROVED"
+  },
+  {
+   "sourceRow": 8,
+   "sku": "EMSLB3",
+   "brand": "SC",
+   "listName": "Infinity Flex Electric Mobility Scooter",
+   "brandLabel": "Infinity",
+   "deal": 1680,
+   "rrp": 1800,
+   "maxDiscount": 15,
+   "label": 15,
+   "emailCode": null,
+   "ssExclude": false,
+   "lowestPriceLabel": true,
+   "kind": "single",
+   "reasons": [],
+   "flags": [
+    "LOW_STOCK: 4 units",
+    "LABEL_VS_RRP: approved label 15% but RRP to deal gap is 6.7% (shown as approved; Bruce sign-off needed)",
+    "EMAIL_CODE_BLANK"
+   ],
+   "dealText": "$1,680.00",
+   "rrpText": "$1,800.00",
+   "labelText": "15% OFF",
+   "live": {
+    "productId": 784,
+    "name": "Infinity Flex Electric Mobility Scooter",
+    "price": 1680,
+    "inventory": 4,
+    "availability": "available",
+    "visible": true,
+    "storefrontStatus": 200,
+    "storefrontPrice": 1680,
+    "url": "https://sectorcare.com.au/infinity-flex-electric-mobility-scooter/",
+    "channelOk": true
+   },
+   "url": "https://sectorcare.com.au/infinity-flex-electric-mobility-scooter/",
+   "imageSource": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/784/images/3300/2_-_2026-01-16T160440.236__52550.1773508494.386.513.jpg?c=2",
+   "name": "Infinity Flex Electric Mobility Scooter",
+   "rrpImpliedPct": 6.7,
+   "status": "OK",
+   "commercialBlockers": [
+    "LABEL_UNRESOLVED: approved label disagrees with the list RRP to deal gap; Bruce and compliance sign-off needed",
+    "PRICE_OF_RECORD_UNCHECKED: NetSuite not reachable"
+   ],
+   "tier": "PRICE_MATCHED",
+   "commercial": "NOT_APPROVED"
+  },
+  {
+   "sourceRow": 9,
+   "sku": "TVS60100",
+   "brand": "RDD",
+   "listName": "TV Floor Stand 60-100\"",
+   "brandLabel": "Retail Display Direct",
+   "deal": 367,
+   "rrp": 387,
+   "maxDiscount": 15,
+   "label": 15,
+   "emailCode": null,
+   "ssExclude": false,
+   "lowestPriceLabel": true,
+   "kind": "single",
+   "reasons": [
+    "LIVE_PRICE_DIFFERS: live $326.63 vs list $367.00 (live is LOWER)",
+    "IDENTITY: List says 60-100 inch; live product name says 65-100 inch. Same item not confirmed."
+   ],
+   "flags": [
+    "LABEL_VS_RRP: approved label 15% but RRP to deal gap is 5.2% (shown as approved; Bruce sign-off needed)",
+    "EMAIL_CODE_BLANK"
+   ],
+   "dealText": "$367.00",
+   "rrpText": "$387.00",
+   "labelText": "15% OFF",
+   "live": {
+    "productId": 1314,
+    "name": "TV Floor Stand 65-100\"",
+    "price": 326.63,
+    "inventory": 34,
+    "availability": "available",
+    "visible": true,
+    "storefrontStatus": 200,
+    "storefrontPrice": 326.63,
+    "url": "https://www.retaildisplaydirect.com.au/tv-floor-stand-65-100/",
+    "channelOk": true
+   },
+   "rrpImpliedPct": 5.2,
+   "status": "EXCLUDE",
+   "tier": "EXCLUDE",
+   "commercial": "NOT_APPROVED",
+   "commercialBlockers": [
+    "STATUS_EXCLUDE"
+   ]
+  },
+  {
+   "sourceRow": 10,
+   "sku": "EMSLA1HDBLU",
+   "brand": "SC",
+   "listName": "SectorCare Everyday Mobility Scooter - Blue",
+   "brandLabel": "SectorCare",
+   "deal": 2699,
+   "rrp": 2799.99,
+   "maxDiscount": 15,
+   "label": 15,
+   "emailCode": null,
+   "ssExclude": false,
+   "lowestPriceLabel": true,
+   "kind": "single",
+   "reasons": [],
+   "flags": [
+    "LOW_STOCK: 4 units",
+    "LABEL_VS_RRP: approved label 15% but RRP to deal gap is 3.6% (shown as approved; Bruce sign-off needed)",
+    "EMAIL_CODE_BLANK"
+   ],
+   "dealText": "$2,699.00",
+   "rrpText": "$2,799.99",
+   "labelText": "15% OFF",
+   "live": {
+    "productId": 891,
+    "name": "SectorCare Everyday Mobility Scooter - Blue",
+    "price": 2699,
+    "inventory": 4,
+    "availability": "available",
+    "visible": true,
+    "storefrontStatus": 200,
+    "storefrontPrice": 2699,
+    "url": "https://sectorcare.com.au/sectorcare-pro-mobility-scooter-200kg-4-wheel-blue/",
+    "channelOk": true
+   },
+   "url": "https://sectorcare.com.au/sectorcare-pro-mobility-scooter-200kg-4-wheel-blue/",
+   "imageSource": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/891/images/4481/1__85707.1789633695.386.513.jpg?c=2",
+   "name": "SectorCare Everyday Mobility Scooter - Blue",
+   "rrpImpliedPct": 3.6,
+   "status": "OK",
+   "commercialBlockers": [
+    "LABEL_UNRESOLVED: approved label disagrees with the list RRP to deal gap; Bruce and compliance sign-off needed",
+    "PRICE_OF_RECORD_UNCHECKED: NetSuite not reachable"
+   ],
+   "tier": "PRICE_MATCHED",
+   "commercial": "NOT_APPROVED"
+  },
+  {
+   "sourceRow": 11,
+   "sku": "SSDHPBLA",
+   "brand": "RDD",
+   "listName": "ErgoDC Heated Mouse Pad- BLACK 800x330mm",
+   "brandLabel": "ErgoDC",
+   "deal": 34,
+   "rrp": 42.45,
+   "maxDiscount": 15,
+   "label": 15,
+   "emailCode": null,
+   "ssExclude": false,
+   "lowestPriceLabel": true,
+   "kind": "single",
+   "reasons": [
+    "LIVE_PRICE_DIFFERS: live $28.90 vs list $34.00 (live is LOWER)"
+   ],
+   "flags": [
+    "LABEL_VS_RRP: approved label 15% but RRP to deal gap is 19.9% (shown as approved; Bruce sign-off needed)",
+    "EMAIL_CODE_BLANK"
+   ],
+   "dealText": "$34.00",
+   "rrpText": "$42.45",
+   "labelText": "15% OFF",
+   "live": {
+    "productId": 1393,
+    "name": "ErgoDC Heated Mouse Pad- Black",
+    "price": 28.9,
+    "inventory": 399,
+    "availability": "available",
+    "visible": true,
+    "storefrontStatus": 200,
+    "storefrontPrice": 28.9,
+    "url": "https://www.retaildisplaydirect.com.au/ergodc-heated-mouse-pad-black/",
+    "channelOk": true
+   },
+   "url": "https://www.retaildisplaydirect.com.au/ergodc-heated-mouse-pad-black/",
+   "imageSource": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1393/images/3868/A__78235.1662694226.500.750.jpg?c=2",
+   "name": "ErgoDC Heated Mouse Pad- Black",
+   "rrpImpliedPct": 19.9,
+   "status": "HOLD",
+   "tier": "HOLD",
+   "commercial": "NOT_APPROVED",
+   "commercialBlockers": [
+    "STATUS_HOLD"
+   ]
+  },
+  {
+   "sourceRow": 12,
+   "sku": "WCSPCR2",
+   "brand": "SC",
+   "listName": "SectorCare Commode Wheelchair- Self Propelled, Reclining",
+   "brandLabel": "SectorCare",
+   "deal": 546,
+   "rrp": 590,
+   "maxDiscount": 15,
+   "label": 15,
+   "emailCode": null,
+   "ssExclude": false,
+   "lowestPriceLabel": true,
+   "kind": "single",
+   "reasons": [
+    "IDENTITY: List says \"Commode Wheelchair, Self Propelled, Reclining\"; live product is \"Propel Wheelchair - Reclining\". Same item not confirmed."
+   ],
+   "flags": [
+    "LABEL_VS_RRP: approved label 15% but RRP to deal gap is 7.5% (shown as approved; Bruce sign-off needed)",
+    "EMAIL_CODE_BLANK"
+   ],
+   "dealText": "$546.00",
+   "rrpText": "$590.00",
+   "labelText": "15% OFF",
+   "live": {
+    "productId": 776,
+    "name": "SectorCare Propel Wheelchair - Reclining",
+    "price": 546,
+    "inventory": 19,
+    "availability": "available",
+    "visible": true,
+    "storefrontStatus": 200,
+    "storefrontPrice": 546,
+    "url": "https://sectorcare.com.au/sectorcare-propel-wheelchair-reclining/",
+    "channelOk": true
+   },
+   "rrpImpliedPct": 7.5,
+   "status": "EXCLUDE",
+   "tier": "EXCLUDE",
+   "commercial": "NOT_APPROVED",
+   "commercialBlockers": [
+    "STATUS_EXCLUDE"
+   ]
+  },
+  {
+   "sourceRow": 13,
+   "sku": "SBST36001MSIL",
+   "brand": "SC",
+   "listName": "SectorCare Shower Chair With Armrest,Swiviels 360 degrees,Height adjustable",
+   "brandLabel": "SectorCare",
+   "deal": 94.5,
+   "rrp": 99.28,
+   "maxDiscount": 5,
+   "label": 9,
+   "emailCode": null,
+   "ssExclude": true,
+   "lowestPriceLabel": true,
+   "kind": "single",
+   "reasons": [
+    "LIVE_PRICE_DIFFERS: live $85.05 vs list $94.50 (live is LOWER)"
+   ],
+   "flags": [
+    "LABEL_VS_RRP: approved label 9% but RRP to deal gap is 4.8% (shown as approved; Bruce sign-off needed)",
+    "EMAIL_CODE_BLANK"
+   ],
+   "dealText": "$94.50",
+   "rrpText": "$99.28",
+   "labelText": "9% OFF",
+   "live": {
+    "productId": 878,
+    "name": "SectorCare 360° Swivel Transfer Shower Chair with Armrests",
+    "price": 85.05,
+    "inventory": 79,
+    "availability": "available",
+    "visible": true,
+    "storefrontStatus": 200,
+    "storefrontPrice": 85.05,
+    "url": "https://sectorcare.com.au/sectorcare-360-swivel-transfer-shower-chair-with-armrests/",
+    "channelOk": true
+   },
+   "url": "https://sectorcare.com.au/sectorcare-360-swivel-transfer-shower-chair-with-armrests/",
+   "imageSource": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/878/images/4274/1_-_2026-06-09T085905.175__32774.1782190000.386.513.jpg?c=2",
+   "name": "SectorCare 360° Swivel Transfer Shower Chair with Armrests",
+   "rrpImpliedPct": 4.8,
+   "status": "HOLD",
+   "tier": "HOLD",
+   "commercial": "NOT_APPROVED",
+   "commercialBlockers": [
+    "STATUS_HOLD"
+   ]
+  },
+  {
+   "sourceRow": 14,
+   "sku": "EXPBAR01BY",
+   "brand": "SS",
+   "listName": "Expandable Barrier  3000x950mm Black and Yellow",
+   "brandLabel": "Safety Sector",
+   "deal": 120,
+   "rrp": 137.8,
+   "maxDiscount": 15,
+   "label": 15,
+   "emailCode": null,
+   "ssExclude": false,
+   "lowestPriceLabel": true,
+   "kind": "single",
+   "reasons": [
+    "LIVE_PRICE_DIFFERS: live $108.00 vs list $120.00 (live is LOWER)"
+   ],
+   "flags": [
+    "LABEL_VS_RRP: approved label 15% but RRP to deal gap is 12.9% (shown as approved; Bruce sign-off needed)",
+    "EMAIL_CODE_BLANK"
+   ],
+   "dealText": "$120.00",
+   "rrpText": "$137.80",
+   "labelText": "15% OFF",
+   "live": {
+    "productId": 556,
+    "name": "Expandable Barrier 3 Metre",
+    "price": 108,
+    "inventory": 82,
+    "availability": "available",
+    "visible": true,
+    "storefrontStatus": 200,
+    "storefrontPrice": 108,
+    "url": "https://www.safetysector.com.au/expandable-barrier/",
+    "channelOk": true
+   },
+   "url": "https://www.safetysector.com.au/expandable-barrier/",
+   "imageSource": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/556/images/1106/AA__11451.1741843411.386.513.jpg?c=2",
+   "name": "Expandable Barrier 3 Metre",
+   "rrpImpliedPct": 12.9,
+   "status": "HOLD",
+   "tier": "HOLD",
+   "commercial": "NOT_APPROVED",
+   "commercialBlockers": [
+    "STATUS_HOLD"
+   ]
+  },
+  {
+   "sourceRow": 15,
+   "sku": "ZZA4A",
+   "brand": "RDD",
+   "listName": "A4 Portable Brochure Stand",
+   "brandLabel": "Retail Display Direct",
+   "deal": 100,
+   "rrp": 111.6,
+   "maxDiscount": 15,
+   "label": 15,
+   "emailCode": null,
+   "ssExclude": false,
+   "lowestPriceLabel": true,
+   "kind": "single",
+   "reasons": [
+    "LIVE_PRICE_DIFFERS: live $90.00 vs list $100.00 (live is LOWER)"
+   ],
+   "flags": [
+    "LABEL_VS_RRP: approved label 15% but RRP to deal gap is 10.4% (shown as approved; Bruce sign-off needed)",
+    "EMAIL_CODE_BLANK"
+   ],
+   "dealText": "$100.00",
+   "rrpText": "$111.60",
+   "labelText": "15% OFF",
+   "live": {
+    "productId": 1011,
+    "name": "A4 Portable Brochure Stand",
+    "price": 90,
+    "inventory": 90,
+    "availability": "available",
+    "visible": true,
+    "storefrontStatus": 200,
+    "storefrontPrice": 90,
+    "url": "https://www.retaildisplaydirect.com.au/portable-brochure-stand-a4/",
+    "channelOk": true
+   },
+   "url": "https://www.retaildisplaydirect.com.au/portable-brochure-stand-a4/",
+   "imageSource": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1011/images/2901/ZZA4_A_clipped_rev_1__75605.1710094876.500.750.jpg?c=2",
+   "name": "A4 Portable Brochure Stand",
+   "rrpImpliedPct": 10.4,
+   "status": "HOLD",
+   "tier": "HOLD",
+   "commercial": "NOT_APPROVED",
+   "commercialBlockers": [
+    "STATUS_HOLD"
+   ]
+  },
+  {
+   "sourceRow": 16,
+   "sku": "RLT02CHA",
+   "brand": "SC",
+   "listName": "SectorCare Light weight aluminum rollator CHAMPAGNE with 10\"front wheels ,8\" PVC rear wheels, Patent Design & one-lick height adjustable",
+   "brandLabel": "SectorCare",
+   "deal": 271,
+   "rrp": 285,
+   "maxDiscount": 10,
+   "label": 14,
+   "emailCode": null,
+   "ssExclude": false,
+   "lowestPriceLabel": true,
+   "kind": "single",
+   "reasons": [
+    "LIVE_PRICE_DIFFERS: live $243.90 vs list $271.00 (live is LOWER)"
+   ],
+   "flags": [
+    "LABEL_VS_RRP: approved label 14% but RRP to deal gap is 4.9% (shown as approved; Bruce sign-off needed)",
+    "EMAIL_CODE_BLANK"
+   ],
+   "dealText": "$271.00",
+   "rrpText": "$285.00",
+   "labelText": "14% OFF",
+   "live": {
+    "productId": 861,
+    "name": "SectorCare GlideRoll Premium Rollator Walker - Champagne",
+    "price": 243.9,
+    "inventory": 47,
+    "availability": "available",
+    "visible": true,
+    "storefrontStatus": 200,
+    "storefrontPrice": 243.9,
+    "url": "https://sectorcare.com.au/sectorcare-glideroll-premium-rollator-walker-champagne/",
+    "channelOk": true
+   },
+   "url": "https://sectorcare.com.au/sectorcare-glideroll-premium-rollator-walker-champagne/",
+   "imageSource": "https://cdn11.bigcommerce.com/s-498h0egvgn/products/861/images/4103/1_-_2026-05-08T121853.035__69661.1778214476.386.513.jpg?c=2",
+   "name": "SectorCare GlideRoll Premium Rollator Walker - Champagne",
+   "rrpImpliedPct": 4.9,
+   "status": "HOLD",
+   "tier": "HOLD",
+   "commercial": "NOT_APPROVED",
+   "commercialBlockers": [
+    "STATUS_HOLD"
+   ]
+  },
+  {
+   "sourceRow": 17,
+   "sku": "CHA601GREY",
+   "brand": "RDD",
+   "listName": "ErgoDC Series 601 Mesh Ergonomic Office Chair- Grey",
+   "brandLabel": "ErgoDC",
+   "deal": 219,
+   "rrp": 231,
+   "maxDiscount": 10,
+   "label": 14,
+   "emailCode": null,
+   "ssExclude": true,
+   "lowestPriceLabel": true,
+   "kind": "single",
+   "reasons": [
+    "LIVE_PRICE_DIFFERS: live $192.72 vs list $219.00 (live is LOWER)"
+   ],
+   "flags": [
+    "LABEL_VS_RRP: approved label 14% but RRP to deal gap is 5.2% (shown as approved; Bruce sign-off needed)",
+    "EMAIL_CODE_BLANK"
+   ],
+   "dealText": "$219.00",
+   "rrpText": "$231.00",
+   "labelText": "14% OFF",
+   "live": {
+    "productId": 1354,
+    "name": "ErgoDC Ergonomic Office Chair High Back Full Mesh Grey",
+    "price": 192.72,
+    "inventory": 31,
+    "availability": "available",
+    "visible": true,
+    "storefrontStatus": 200,
+    "storefrontPrice": 192.72,
+    "url": "https://www.retaildisplaydirect.com.au/ergonomic-office-chair-high-back-mesh-grey/",
+    "channelOk": true
+   },
+   "url": "https://www.retaildisplaydirect.com.au/ergonomic-office-chair-high-back-mesh-grey/",
+   "imageSource": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1354/images/2446/A__62999.1668132047.500.750.jpg?c=2",
+   "name": "ErgoDC Ergonomic Office Chair High Back Full Mesh Grey",
+   "rrpImpliedPct": 5.2,
+   "status": "HOLD",
+   "tier": "HOLD",
+   "commercial": "NOT_APPROVED",
+   "commercialBlockers": [
+    "STATUS_HOLD"
+   ]
+  },
+  {
+   "sourceRow": 18,
+   "sku": "CHAGTDV10BLA",
+   "brand": "RDD",
+   "listName": "Ergoup GT DV10  Dvary Butterfly Ergonomic Office Chair- Black",
+   "brandLabel": "Ergoup",
+   "deal": 719,
+   "rrp": 749,
+   "maxDiscount": 5,
+   "label": 8,
+   "emailCode": null,
+   "ssExclude": false,
+   "lowestPriceLabel": true,
+   "kind": "single",
+   "reasons": [],
+   "flags": [
+    "LOW_STOCK: 6 units",
+    "LABEL_VS_RRP: approved label 8% but RRP to deal gap is 4% (shown as approved; Bruce sign-off needed)",
+    "EMAIL_CODE_BLANK"
+   ],
+   "dealText": "$719.00",
+   "rrpText": "$749.00",
+   "labelText": "8% OFF",
+   "live": {
+    "productId": 1352,
+    "name": "ERGOUP Office Chair GTC-DV-10E",
+    "price": 719,
+    "inventory": 6,
+    "availability": "available",
+    "visible": true,
+    "storefrontStatus": 200,
+    "storefrontPrice": 719,
+    "url": "https://www.retaildisplaydirect.com.au/ergoup-office-chair-gtc-dv-10e/",
+    "channelOk": true
+   },
+   "url": "https://www.retaildisplaydirect.com.au/ergoup-office-chair-gtc-dv-10e/",
+   "imageSource": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1352/images/2415/B__87864.1785474724.500.750.jpg?c=2",
+   "name": "ERGOUP Office Chair GTC-DV-10E",
+   "rrpImpliedPct": 4,
+   "status": "OK",
+   "commercialBlockers": [
+    "LABEL_UNRESOLVED: approved label disagrees with the list RRP to deal gap; Bruce and compliance sign-off needed",
+    "PRICE_OF_RECORD_UNCHECKED: NetSuite not reachable"
+   ],
+   "tier": "PRICE_MATCHED",
+   "commercial": "NOT_APPROVED"
+  },
+  {
+   "sourceRow": 19,
+   "sku": "CHA426BLA",
+   "brand": "RDD",
+   "listName": "ErgoDC Series 426 Mesh Ergonomic Office Chair- Black",
+   "brandLabel": "ErgoDC",
+   "deal": 230,
+   "rrp": 248,
+   "maxDiscount": 10,
+   "label": 16,
+   "emailCode": null,
+   "ssExclude": true,
+   "lowestPriceLabel": true,
+   "kind": "single",
+   "reasons": [
+    "LIVE_PRICE_DIFFERS: live $202.40 vs list $230.00 (live is LOWER)"
+   ],
+   "flags": [
+    "LABEL_VS_RRP: approved label 16% but RRP to deal gap is 7.3% (shown as approved; Bruce sign-off needed)",
+    "EMAIL_CODE_BLANK"
+   ],
+   "dealText": "$230.00",
+   "rrpText": "$248.00",
+   "labelText": "16% OFF",
+   "live": {
+    "productId": 1375,
+    "name": "ErgoDC Ergonomic Executive Office Chair High Back Full Mesh Black",
+    "price": 202.4,
+    "inventory": 26,
+    "availability": "available",
+    "visible": true,
+    "storefrontStatus": 200,
+    "storefrontPrice": 202.4,
+    "url": "https://www.retaildisplaydirect.com.au/ergodc-ergonomic-executive-office-chair-high-back-full-mesh-black/",
+    "channelOk": true
+   },
+   "url": "https://www.retaildisplaydirect.com.au/ergodc-ergonomic-executive-office-chair-high-back-full-mesh-black/",
+   "imageSource": "https://cdn11.bigcommerce.com/s-ugqmr0qfvf/products/1375/images/3495/A__62664.1668132250.500.750.jpg?c=2",
+   "name": "ErgoDC Ergonomic Executive Office Chair High Back Full Mesh Black",
+   "rrpImpliedPct": 7.3,
+   "status": "HOLD",
+   "tier": "HOLD",
+   "commercial": "NOT_APPROVED",
+   "commercialBlockers": [
+    "STATUS_HOLD"
+   ]
+  },
+  {
+   "sourceRow": 20,
+   "sku": "DESK-1400-WB",
+   "brand": "RDD",
+   "listName": "ErgoDC Complete Sit-Stand Desk 1400 – White / Black top (frame + top + free gift)",
+   "brandLabel": "ErgoDC",
+   "deal": 424.95,
+   "rrp": null,
+   "maxDiscount": 6,
+   "label": 6,
+   "emailCode": null,
+   "ssExclude": false,
+   "lowestPriceLabel": true,
+   "kind": "desk",
+   "reasons": [
+    "NO_CATALOG_RECORD: DESK-* is not a BigCommerce SKU; mapping to live desk products not confirmed",
+    "NO_RRP: workbook has no reference price for desks",
+    "DEAL_ABOVE_LIVE: deal $424.95 is above every candidate desk page price ($399.00 to $399.00); mapping or pricing unresolved"
+   ],
+   "flags": [],
+   "dealText": "$424.95",
+   "rrpText": null,
+   "labelText": "6% OFF",
+   "live": null,
+   "status": "HOLD",
+   "deskCandidates": {
+    "skus": [
+     "SSDW14W",
+     "SSDW14BLA",
+     "SSDBLA14W",
+     "SSDBLA14B"
+    ],
+    "livePriceMin": 399,
+    "livePriceMax": 399,
+    "dealMinusHighestLive": 25.95
+   },
+   "tier": "HOLD",
+   "commercial": "NOT_APPROVED",
+   "commercialBlockers": [
+    "STATUS_HOLD"
+   ]
+  },
+  {
+   "sourceRow": 21,
+   "sku": "DESK-1600-WB",
+   "brand": "RDD",
+   "listName": "ErgoDC Complete Sit-Stand Desk 1600 – White / Black top (frame + top + free gift)",
+   "brandLabel": "ErgoDC",
+   "deal": 444.95,
+   "rrp": null,
+   "maxDiscount": 6,
+   "label": 6,
+   "emailCode": null,
+   "ssExclude": false,
+   "lowestPriceLabel": true,
+   "kind": "desk",
+   "reasons": [
+    "NO_CATALOG_RECORD: DESK-* is not a BigCommerce SKU; mapping to live desk products not confirmed",
+    "NO_RRP: workbook has no reference price for desks",
+    "DEAL_ABOVE_LIVE: deal $444.95 is above every candidate desk page price ($415.00 to $419.00); mapping or pricing unresolved"
+   ],
+   "flags": [],
+   "dealText": "$444.95",
+   "rrpText": null,
+   "labelText": "6% OFF",
+   "live": null,
+   "status": "HOLD",
+   "deskCandidates": {
+    "skus": [
+     "SSDW16BLA",
+     "SSDW16W",
+     "SSDBLA16B",
+     "SSDBLA16W"
+    ],
+    "livePriceMin": 415,
+    "livePriceMax": 419,
+    "dealMinusHighestLive": 25.95
+   },
+   "tier": "HOLD",
+   "commercial": "NOT_APPROVED",
+   "commercialBlockers": [
+    "STATUS_HOLD"
+   ]
+  },
+  {
+   "sourceRow": 22,
+   "sku": "DESK-1800-WB",
+   "brand": "RDD",
+   "listName": "ErgoDC Complete Sit-Stand Desk 1800 – White / Black top (frame + top + free gift)",
+   "brandLabel": "ErgoDC",
+   "deal": 464.95,
+   "rrp": null,
+   "maxDiscount": 7,
+   "label": 7,
+   "emailCode": null,
+   "ssExclude": false,
+   "lowestPriceLabel": true,
+   "kind": "desk",
+   "reasons": [
+    "NO_CATALOG_RECORD: DESK-* is not a BigCommerce SKU; mapping to live desk products not confirmed",
+    "NO_RRP: workbook has no reference price for desks",
+    "DEAL_ABOVE_LIVE: deal $464.95 is above every candidate desk page price ($425.00 to $429.00); mapping or pricing unresolved"
+   ],
+   "flags": [],
+   "dealText": "$464.95",
+   "rrpText": null,
+   "labelText": "7% OFF",
+   "live": null,
+   "status": "HOLD",
+   "deskCandidates": {
+    "skus": [
+     "SSDW18W",
+     "SSDW18BLA",
+     "SSDBLA18W",
+     "SSDBLA18B"
+    ],
+    "livePriceMin": 425,
+    "livePriceMax": 429,
+    "dealMinusHighestLive": 35.95
+   },
+   "tier": "HOLD",
+   "commercial": "NOT_APPROVED",
+   "commercialBlockers": [
+    "STATUS_HOLD"
+   ]
+  },
+  {
+   "sourceRow": 23,
+   "sku": "DESK-1400-BAM",
+   "brand": "RDD",
+   "listName": "ErgoDC Complete Sit-Stand Desk 1400 – Bamboo top (frame + top + free gift)",
+   "brandLabel": "ErgoDC",
+   "deal": 520.95,
+   "rrp": null,
+   "maxDiscount": 9,
+   "label": 9,
+   "emailCode": null,
+   "ssExclude": false,
+   "lowestPriceLabel": true,
+   "kind": "desk",
+   "reasons": [
+    "NO_CATALOG_RECORD: DESK-* is not a BigCommerce SKU; mapping to live desk products not confirmed",
+    "NO_RRP: workbook has no reference price for desks",
+    "DEAL_ABOVE_LIVE: deal $520.95 is above every candidate desk page price ($469.00 to $469.00); mapping or pricing unresolved"
+   ],
+   "flags": [],
+   "dealText": "$520.95",
+   "rrpText": null,
+   "labelText": "9% OFF",
+   "live": null,
+   "status": "HOLD",
+   "deskCandidates": {
+    "skus": [
+     "SSDBAM14W",
+     "SSDBAM14B"
+    ],
+    "livePriceMin": 469,
+    "livePriceMax": 469,
+    "dealMinusHighestLive": 51.95
+   },
+   "tier": "HOLD",
+   "commercial": "NOT_APPROVED",
+   "commercialBlockers": [
+    "STATUS_HOLD"
+   ]
+  },
+  {
+   "sourceRow": 24,
+   "sku": "DESK-1600-BAM",
+   "brand": "RDD",
+   "listName": "ErgoDC Complete Sit-Stand Desk 1600 – Bamboo top (frame + top + free gift)",
+   "brandLabel": "ErgoDC",
+   "deal": 540.95,
+   "rrp": null,
+   "maxDiscount": 9,
+   "label": 9,
+   "emailCode": null,
+   "ssExclude": false,
+   "lowestPriceLabel": true,
+   "kind": "desk",
+   "reasons": [
+    "NO_CATALOG_RECORD: DESK-* is not a BigCommerce SKU; mapping to live desk products not confirmed",
+    "NO_RRP: workbook has no reference price for desks",
+    "DEAL_ABOVE_LIVE: deal $540.95 is above every candidate desk page price ($489.00 to $489.00); mapping or pricing unresolved"
+   ],
+   "flags": [],
+   "dealText": "$540.95",
+   "rrpText": null,
+   "labelText": "9% OFF",
+   "live": null,
+   "status": "HOLD",
+   "deskCandidates": {
+    "skus": [
+     "SSDBAM16W",
+     "SSDBAM16B"
+    ],
+    "livePriceMin": 489,
+    "livePriceMax": 489,
+    "dealMinusHighestLive": 51.95
+   },
+   "tier": "HOLD",
+   "commercial": "NOT_APPROVED",
+   "commercialBlockers": [
+    "STATUS_HOLD"
+   ]
+  },
+  {
+   "sourceRow": 25,
+   "sku": "DESK-1800-BAM",
+   "brand": "RDD",
+   "listName": "ErgoDC Complete Sit-Stand Desk 1800 – Bamboo top (frame + top + free gift)",
+   "brandLabel": "ErgoDC",
+   "deal": 564.95,
+   "rrp": null,
+   "maxDiscount": 11,
+   "label": 11,
+   "emailCode": null,
+   "ssExclude": false,
+   "lowestPriceLabel": true,
+   "kind": "desk",
+   "reasons": [
+    "NO_CATALOG_RECORD: DESK-* is not a BigCommerce SKU; mapping to live desk products not confirmed",
+    "NO_RRP: workbook has no reference price for desks",
+    "DEAL_ABOVE_LIVE: deal $564.95 is above every candidate desk page price ($499.00 to $499.00); mapping or pricing unresolved"
+   ],
+   "flags": [],
+   "dealText": "$564.95",
+   "rrpText": null,
+   "labelText": "11% OFF",
+   "live": null,
+   "status": "HOLD",
+   "deskCandidates": {
+    "skus": [
+     "SSDBAM18W",
+     "SSDBAM18B"
+    ],
+    "livePriceMin": 499,
+    "livePriceMax": 499,
+    "dealMinusHighestLive": 65.95
+   },
+   "tier": "HOLD",
+   "commercial": "NOT_APPROVED",
+   "commercialBlockers": [
+    "STATUS_HOLD"
+   ]
+  }
+ ]
+}

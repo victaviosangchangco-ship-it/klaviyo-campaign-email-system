@@ -1,0 +1,30 @@
+<!--
+  Component: CTA-secondary.sc (SC Weekly visual-system override)
+  Purpose: SC's own frameless closing CTA bridge — content sits directly on the
+           section's own tinted background (no card border/radius — RDD-style
+           open lower-area system, Bruce-approved 2026-09), with a headline, one
+           supporting line, and a single strong teal pill CTA button. Optional —
+           only rendered when a campaign declares a closing CTA. Loaded INSTEAD
+           of the generic CTA-secondary.html by renderer.js's brandFile() when
+           brand.code === "SC".
+  Required inputs: [[CTA2_LABEL]], [[CTA2_URL]], [[CTA2_HEADLINE]]
+  Optional inputs: [[CTA2_SUBTEXT]] (omit visually if blank — still a valid empty <p>)
+  Dependencies: shared .tap class (44px tap target) from base-head.
+-->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="cta-bridge dm-bg" bgcolor="[[SECTION_BG]]" style="width:100%; background:[[SECTION_BG]];">
+  <tr>
+    <td class="mp" align="center" style="padding:40px 34px 42px 34px;">
+      <h2 class="hh dm-text" style="margin:0; font-family:[[HEADING_FONT_STACK]]; font-size:24px; font-weight:[[HEADING_WEIGHT]]; line-height:1.25; color:[[TEXT_COLOR]];">[[CTA2_HEADLINE]]</h2>
+      <p class="dm-sub" style="margin:14px auto 24px auto; max-width:420px; font-family:[[FONT_STACK]]; font-size:15px; line-height:1.6; color:[[MUTED_TEXT_COLOR]];">[[CTA2_SUBTEXT]]</p>
+      <!--[if mso]>
+      <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="[[CTA2_URL]]" style="height:48px;v-text-anchor:middle;width:250px;" arcsize="[[BUTTON_ARCSIZE]]" fillcolor="[[ACCENT_COLOR]]" strokecolor="[[ACCENT_COLOR]]">
+        <w:anchorlock/>
+        <center style="color:[[BUTTON_TEXT_COLOR]];font-family:sans-serif;font-size:15px;font-weight:bold;">[[CTA2_LABEL]]</center>
+      </v:roundrect>
+      <![endif]-->
+      <!--[if !mso]><!-- -->
+      <a href="[[CTA2_URL]]" target="_blank" class="tap" style="background:[[ACCENT_COLOR]]; border-radius:[[CTA_BUTTON_RADIUS]]; color:[[BUTTON_TEXT_COLOR]]; display:inline-block; font-family:[[FONT_STACK]]; font-size:15px; font-weight:bold; line-height:48px; text-align:center; text-decoration:none; padding:0 32px; letter-spacing:0.6px;">[[CTA2_LABEL]]</a>
+      <!--<![endif]-->
+    </td>
+  </tr>
+</table>

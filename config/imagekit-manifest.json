@@ -1,0 +1,2022 @@
+{
+  "_version": 1,
+  "_updatedAt": "2026-12-01T10:29:13.546Z",
+  "assets": {
+    "Image kit hosting/sc/hero-banners/SC-Nov10-New-Arrivals-Comfort-Support.png": {
+      "contentHash": "sha256:89f1f8d087295838b7369fede3143f72302c2f2f968ac8ba381019708f0bbe0a",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/hero-banners/SC-Nov10-New-Arrivals-Comfort-Support.png",
+      "fileId": "6aeefec4ead997d09ae3f035",
+      "size": 1867026,
+      "remotePath": "/sc/hero-banners/SC-Nov10-New-Arrivals-Comfort-Support.png",
+      "uploadedAt": "2026-11-07T10:34:45.010Z"
+    },
+    "Image kit hosting/rdd/hero-banners/RDD-BF2026-W46-Queue-Management-Hero.png": {
+      "contentHash": "sha256:42517b781724d4987fe8f8799e0d8a4b8502db2ffb6808105c9ae312a7956b59",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/hero-banners/RDD-BF2026-W46-Queue-Management-Hero.png",
+      "fileId": "6aeefed0ead997d09ae417d8",
+      "size": 1929883,
+      "remotePath": "/rdd/hero-banners/RDD-BF2026-W46-Queue-Management-Hero.png",
+      "uploadedAt": "2026-11-07T10:34:56.968Z"
+    },
+    "Image kit hosting/ss/hero-banners/SS-BF2026-W46-Kerb-Ramp-Hero.png": {
+      "contentHash": "sha256:dcb9d2e01f35863d8d7a90da2c0cd65d22f077eff7c94b679e21eebfbb676a22",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/hero-banners/SS-BF2026-W46-Kerb-Ramp-Hero.png",
+      "fileId": "6aeefed3ead997d09ae42774",
+      "size": 2805649,
+      "remotePath": "/ss/hero-banners/SS-BF2026-W46-Kerb-Ramp-Hero.png",
+      "uploadedAt": "2026-11-07T10:35:00.634Z"
+    },
+    "Image kit hosting/sc/hero-banners/SC-Nov10-New-Arrivals-Comfort-Support-v2.png": {
+      "contentHash": "sha256:9af26af6d98ea86d8ca57cbff8d4d7592e9af0bef2760de23550acea28da1f26",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/hero-banners/SC-Nov10-New-Arrivals-Comfort-Support-v2.png",
+      "fileId": "6aeff61bead997d09a31d03e",
+      "size": 1782084,
+      "remotePath": "/sc/hero-banners/SC-Nov10-New-Arrivals-Comfort-Support-v2.png",
+      "uploadedAt": "2026-11-08T04:10:04.462Z"
+    },
+    "Image kit hosting/sc/hero-banners/SC-Nov10-New-Arrivals-Comfort-Support-v3.png": {
+      "contentHash": "sha256:881ecc5b8443a66a69f83dcd4f91eac5ca1905d0fc5220327fd0642205ee8c10",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/hero-banners/SC-Nov10-New-Arrivals-Comfort-Support-v3.png",
+      "fileId": "6af007b4ead997d09ad309af",
+      "size": 1860561,
+      "remotePath": "/sc/hero-banners/SC-Nov10-New-Arrivals-Comfort-Support-v3.png",
+      "uploadedAt": "2026-11-08T05:25:09.592Z"
+    },
+    "Image kit hosting/ss/hero-banners/winback-e1-banner-textfree-v9.jpg": {
+      "contentHash": "sha256:f4d05b924cccc3d3f5ac29cc13864180fd80f4b21ec9e9c8f6f3627436ce4167",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/hero-banners/winback-e1-banner-textfree-v9.jpg",
+      "fileId": "6af1c301ead997d09a97aa80",
+      "size": 176204,
+      "remotePath": "/ss/hero-banners/winback-e1-banner-textfree-v9.jpg",
+      "uploadedAt": "2026-11-09T12:56:34.672Z"
+    },
+    "Image kit hosting/sc/black-friday-2026/SC-BF2026-W45-Everyday-Comfort-Hero-d5e1be5e43c0.png": {
+      "contentHash": "sha256:d5e1be5e43c023d907807969564eb0dc7c6742c6473f79e1055ed7088547c847",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/black-friday-2026/SC-BF2026-W45-Everyday-Comfort-Hero-d5e1be5e43c0.png",
+      "fileId": "6ae6bd1bead997d09a6f10c8",
+      "size": 536167,
+      "remotePath": "/sc/black-friday-2026/SC-BF2026-W45-Everyday-Comfort-Hero-d5e1be5e43c0.png",
+      "uploadedAt": "2026-11-10T08:04:52.308Z"
+    },
+    "Image kit hosting/sc/black-friday-2026/SC-BF2026-W45-Everyday-Living-Support-f9a7ca88075c.png": {
+      "contentHash": "sha256:f9a7ca88075c17b5d4412a04efe14e5436952123cd1c431dfbdfa03fcf996238",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/black-friday-2026/SC-BF2026-W45-Everyday-Living-Support-f9a7ca88075c.png",
+      "fileId": "6ae6bd1dead997d09a6f19e4",
+      "size": 479141,
+      "remotePath": "/sc/black-friday-2026/SC-BF2026-W45-Everyday-Living-Support-f9a7ca88075c.png",
+      "uploadedAt": "2026-11-10T08:04:54.382Z"
+    },
+    "Image kit hosting/sc/black-friday-2026/SC-BF2026-W45-Rollator-Hero-v1.png": {
+      "contentHash": "sha256:a8d37f8735e45638a774bbdf366951678d335be3518f1c0115481d3a42aa84f1",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/black-friday-2026/SC-BF2026-W45-Rollator-Hero-v1.png",
+      "fileId": "6ae734e6ead997d09a8b0a55",
+      "size": 2354069,
+      "remotePath": "/sc/black-friday-2026/SC-BF2026-W45-Rollator-Hero-v1.png",
+      "uploadedAt": "2026-11-10T08:04:56.623Z"
+    },
+    "Image kit hosting/sc/hero-banners/Comfort Starts With Care_ Shower Chair Banner.png": {
+      "contentHash": "sha256:750549390adc10be58d01e69abd4ad04f8c4eecc594f2d64828ccba41bc65453",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/hero-banners/Comfort_Starts_With_Care__Shower_Chair_Banner.png",
+      "fileId": "6ad9e1e8ead997d09ae0cba6",
+      "size": 2107059,
+      "remotePath": "/sc/hero-banners/Comfort_Starts_With_Care__Shower_Chair_Banner.png",
+      "uploadedAt": "2026-11-10T08:04:59.051Z"
+    },
+    "Image kit hosting/sc/hero-banners/Everyday Support, Newly Arrived.png": {
+      "contentHash": "sha256:6319b2ad2699b25751806654c230ffefc0411ad7f761b0f3b3656c02ba78b7b4",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/hero-banners/Everyday_Support__Newly_Arrived.png",
+      "fileId": "6acceb00ead997d09a1410af",
+      "size": 2264207,
+      "remotePath": "/sc/hero-banners/Everyday_Support__Newly_Arrived.png",
+      "uploadedAt": "2026-11-10T08:05:01.267Z"
+    },
+    "Image kit hosting/sc/hero-banners/More Products, More Independence Version2.png": {
+      "contentHash": "sha256:f2340ac3853300016c46167cedb5f14cb750670440399293807f2a3ff6aaf9a5",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/hero-banners/More_Products__More_Independence_Version2.png",
+      "fileId": "6ad9e1ebead997d09ae0ef04",
+      "size": 2017584,
+      "remotePath": "/sc/hero-banners/More_Products__More_Independence_Version2.png",
+      "uploadedAt": "2026-11-10T08:05:03.462Z"
+    },
+    "Image kit hosting/sc/hero-banners/More Products, More to Explore.png": {
+      "contentHash": "sha256:4be44b3381f6be1af8ede07a8d414c9174d43e2db1578ec8ddc1f4ff8cd997cd",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/hero-banners/More_Products__More_to_Explore.png",
+      "fileId": "6ad4aa39ead997d09aa3067b",
+      "size": 2072981,
+      "remotePath": "/sc/hero-banners/More_Products__More_to_Explore.png",
+      "uploadedAt": "2026-11-10T08:05:05.724Z"
+    },
+    "Image kit hosting/sc/hero-banners/Ride in Comfort, Move with Confidence.png": {
+      "contentHash": "sha256:80c73e9c5b855708efccfbafdf356959807d668bfb0ec8b8169aa0e80fdcace8",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/hero-banners/Ride_in_Comfort__Move_with_Confidence.png",
+      "fileId": "6ad75855ead997d09adca55e",
+      "size": 2217897,
+      "remotePath": "/sc/hero-banners/Ride_in_Comfort__Move_with_Confidence.png",
+      "uploadedAt": "2026-11-10T08:05:08.094Z"
+    },
+    "Image kit hosting/sc/oct27-2026/SC-Oct27-living-hero-bg.png": {
+      "contentHash": "sha256:39f8e7d3ba91b1af79269e7453923f3036dc29fe1109b77941106af9d9544b0a",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/oct27-2026/SC-Oct27-living-hero-bg.png",
+      "fileId": "6ad5f592ead997d09aa69a92",
+      "size": 2489149,
+      "remotePath": "/sc/oct27-2026/SC-Oct27-living-hero-bg.png",
+      "uploadedAt": "2026-11-10T08:05:10.753Z"
+    },
+    "Image kit hosting/sc/SC-Reorder-Cross-Sell-Banners/odla-cross-sell-e1-banner.png": {
+      "contentHash": "sha256:3ef15adeea3e9b0ef7932659f0e3e66ca8567244ecbb01e3fea32141ae725d42",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/SC-Reorder-Cross-Sell-Banners/odla-cross-sell-e1-banner.png",
+      "fileId": "6af2d037ead997d09a8a7ec6",
+      "size": 2178147,
+      "remotePath": "/sc/SC-Reorder-Cross-Sell-Banners/odla-cross-sell-e1-banner.png",
+      "uploadedAt": "2026-11-10T08:05:12.512Z"
+    },
+    "Image kit hosting/sc/SC-Reorder-Cross-Sell-Banners/odla-cross-sell-e2-banner.png": {
+      "contentHash": "sha256:ca33349459524743e2db4b7de3affc2b64b1adc2e9041a831d79a452e61c433c",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/SC-Reorder-Cross-Sell-Banners/odla-cross-sell-e2-banner.png",
+      "fileId": "6af2d039ead997d09a8a87c6",
+      "size": 2050483,
+      "remotePath": "/sc/SC-Reorder-Cross-Sell-Banners/odla-cross-sell-e2-banner.png",
+      "uploadedAt": "2026-11-10T08:05:14.211Z"
+    },
+    "Image kit hosting/sc/SC-Reorder-Cross-Sell-Banners/scooter-cross-sell-e1-banner.png": {
+      "contentHash": "sha256:e0fc0d7442cb4d44e7f8023d7ba3ec5d3a261ba1c0afcba5355f29ab79933b36",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/SC-Reorder-Cross-Sell-Banners/scooter-cross-sell-e1-banner.png",
+      "fileId": "6af2d03aead997d09a8a9201",
+      "size": 2263930,
+      "remotePath": "/sc/SC-Reorder-Cross-Sell-Banners/scooter-cross-sell-e1-banner.png",
+      "uploadedAt": "2026-11-10T08:05:15.931Z"
+    },
+    "Image kit hosting/sc/SC-Reorder-Cross-Sell-Banners/scooter-cross-sell-e2-banner.png": {
+      "contentHash": "sha256:586d905221051932cb99ec893ce63a0a59f8879bd66c1030cd0048af87f57a09",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/SC-Reorder-Cross-Sell-Banners/scooter-cross-sell-e2-banner.png",
+      "fileId": "6af2d03cead997d09a8a9b12",
+      "size": 2047391,
+      "remotePath": "/sc/SC-Reorder-Cross-Sell-Banners/scooter-cross-sell-e2-banner.png",
+      "uploadedAt": "2026-11-10T08:05:17.716Z"
+    },
+    "Image kit hosting/sc/SC-Reorder-Cross-Sell-Banners/walker-cross-sell-e1-banner.png": {
+      "contentHash": "sha256:208ce1c6e53d90d383cc10236ce4acdee837c1210972e18a6d1153c5e69ac797",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/SC-Reorder-Cross-Sell-Banners/walker-cross-sell-e1-banner.png",
+      "fileId": "6af2d03eead997d09a8aa510",
+      "size": 1859179,
+      "remotePath": "/sc/SC-Reorder-Cross-Sell-Banners/walker-cross-sell-e1-banner.png",
+      "uploadedAt": "2026-11-10T08:05:19.399Z"
+    },
+    "Image kit hosting/sc/SC-Reorder-Cross-Sell-Banners/walker-cross-sell-e2-banner.png": {
+      "contentHash": "sha256:508b178576ee9bc7850a5502cd1bf7060c549937d8364a8cb22a7dd2ef49515c",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/SC-Reorder-Cross-Sell-Banners/walker-cross-sell-e2-banner.png",
+      "fileId": "6af2d040ead997d09a8aaf65",
+      "size": 2476114,
+      "remotePath": "/sc/SC-Reorder-Cross-Sell-Banners/walker-cross-sell-e2-banner.png",
+      "uploadedAt": "2026-11-10T08:05:21.170Z"
+    },
+    "Image kit hosting/sc/SC-Reorder-Cross-Sell-Banners/wheelchair-cross-sell-e1-banner.png": {
+      "contentHash": "sha256:8b1318bb6e2409f1502de737ba4ef93e27077f849143a7f14b6a3ef38585d66f",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/SC-Reorder-Cross-Sell-Banners/wheelchair-cross-sell-e1-banner.png",
+      "fileId": "6af2d041ead997d09a8ab621",
+      "size": 1876597,
+      "remotePath": "/sc/SC-Reorder-Cross-Sell-Banners/wheelchair-cross-sell-e1-banner.png",
+      "uploadedAt": "2026-11-10T08:05:22.883Z"
+    },
+    "Image kit hosting/sc/SC-Reorder-Cross-Sell-Banners/wheelchair-cross-sell-e2-banner.png": {
+      "contentHash": "sha256:900fc1c5f890b5e9f569b4c163bb3897b7fcfe16bd019f1d87e15debe02ca3d7",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/SC-Reorder-Cross-Sell-Banners/wheelchair-cross-sell-e2-banner.png",
+      "fileId": "6af2d043ead997d09a8abc5a",
+      "size": 1964099,
+      "remotePath": "/sc/SC-Reorder-Cross-Sell-Banners/wheelchair-cross-sell-e2-banner.png",
+      "uploadedAt": "2026-11-10T08:05:24.621Z"
+    },
+    "Image kit hosting/sc/SC-Reorder-Cross-Sell-Banners/wheelchair-cross-sell-e2-banner-v2.png": {
+      "contentHash": "sha256:d2a9bd60d70d213c0b747a051cb5d5eb555eb135bc4b47ca3b3d792db8107b60",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/SC-Reorder-Cross-Sell-Banners/wheelchair-cross-sell-e2-banner-v2.png",
+      "fileId": "6af2da32ead997d09ad23c79",
+      "size": 1755302,
+      "remotePath": "/sc/SC-Reorder-Cross-Sell-Banners/wheelchair-cross-sell-e2-banner-v2.png",
+      "uploadedAt": "2026-11-10T08:47:47.770Z"
+    },
+    "Image kit hosting/sc/SC-Reorder-Cross-Sell-Banners/walker-cross-sell-e2-banner-v2.png": {
+      "contentHash": "sha256:3c668d57b0939eef7b9d3a963c75fba29926dfdcbdc0d4471489f76d21be7a1c",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/SC-Reorder-Cross-Sell-Banners/walker-cross-sell-e2-banner-v2.png",
+      "fileId": "6af2da3bead997d09ad26cd1",
+      "size": 2236248,
+      "remotePath": "/sc/SC-Reorder-Cross-Sell-Banners/walker-cross-sell-e2-banner-v2.png",
+      "uploadedAt": "2026-11-10T08:47:57.076Z"
+    },
+    "Image kit hosting/rdd/black-friday-2026/RDD-BlackFriday-DeskBundle-2026-11-15-email-1200.jpg": {
+      "contentHash": "sha256:f6babaa3305c9e664d7d9cbf4d296a98b078c4b0ad7465ae307a8184008e47f0",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/RDD-BlackFriday-DeskBundle-2026-11-15-email-1200.jpg",
+      "fileId": "6af936f3ead997d09afb903b",
+      "size": 156493,
+      "remotePath": "/rdd/black-friday-2026/RDD-BlackFriday-DeskBundle-2026-11-15-email-1200.jpg",
+      "uploadedAt": "2026-11-15T04:37:09.792Z"
+    },
+    "Image kit hosting/rdd/black-friday-2026/RDD-BlackFriday-DeskBundle-2026-11-15-approved-original.png": {
+      "contentHash": "sha256:4cb4ddebd8efdca970056ee03a7f9456a7ab1fcf0aebbe367c9922480662a296",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/RDD-BlackFriday-DeskBundle-2026-11-15-approved-original.png",
+      "fileId": "6af936f6ead997d09afb9522",
+      "size": 604163,
+      "remotePath": "/rdd/black-friday-2026/RDD-BlackFriday-DeskBundle-2026-11-15-approved-original.png",
+      "uploadedAt": "2026-11-15T04:37:12.864Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/SS-BlackFriday-LoadingRamps-2026-11-15-email-1200.jpg": {
+      "contentHash": "sha256:7b1978fb79e7888c1e36803bc6581e8b07c5493458890da2d4b4313d844279b6",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/SS-BlackFriday-LoadingRamps-2026-11-15-email-1200.jpg",
+      "fileId": "6af936faead997d09afba406",
+      "size": 150010,
+      "remotePath": "/ss/black-friday-2026/SS-BlackFriday-LoadingRamps-2026-11-15-email-1200.jpg",
+      "uploadedAt": "2026-11-15T04:37:17.563Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/SS-BlackFriday-LoadingRamps-2026-11-15-approved-original.png": {
+      "contentHash": "sha256:6bc5e69d1bc73b52f9813d931b8375c5a6bc593c1c63e16e3fd8206c59d72a44",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/SS-BlackFriday-LoadingRamps-2026-11-15-approved-original.png",
+      "fileId": "6af936feead997d09afbaf38",
+      "size": 772067,
+      "remotePath": "/ss/black-friday-2026/SS-BlackFriday-LoadingRamps-2026-11-15-approved-original.png",
+      "uploadedAt": "2026-11-15T04:37:20.885Z"
+    },
+    "Image kit hosting/sc/hero-banners/SC-NewArrivals-Independence-2026-11-15-email-1200.jpg": {
+      "contentHash": "sha256:351c807036499584e38c5d9d0a0522b79ad045c5ac10a170376045e0bf0a4cf6",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/hero-banners/SC-NewArrivals-Independence-2026-11-15-email-1200.jpg",
+      "fileId": "6af93702ead997d09afbc005",
+      "size": 116099,
+      "remotePath": "/sc/hero-banners/SC-NewArrivals-Independence-2026-11-15-email-1200.jpg",
+      "uploadedAt": "2026-11-15T04:37:25.054Z"
+    },
+    "Image kit hosting/sc/hero-banners/SC-NewArrivals-Independence-2026-11-15-approved-original.png": {
+      "contentHash": "sha256:c0716a2e5186b2b2dafb5a71bd304896724041a0ebbe386c8c32e896ff7af227",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/hero-banners/SC-NewArrivals-Independence-2026-11-15-approved-original.png",
+      "fileId": "6af93705ead997d09afbc4c5",
+      "size": 701198,
+      "remotePath": "/sc/hero-banners/SC-NewArrivals-Independence-2026-11-15-approved-original.png",
+      "uploadedAt": "2026-11-15T04:37:28.019Z"
+    },
+    "Image kit hosting/rdd/black-friday-2026/2026-11-15/RDD-BlackFriday-SitStandDeskBundle-2026-11-15-v2-email-1200.jpg": {
+      "contentHash": "sha256:cce395cae22b659b522f183b8eab23ddc7a9c622515c763a56dcee770b396057",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/2026-11-15/RDD-BlackFriday-SitStandDeskBundle-2026-11-15-v2-email-1200.jpg",
+      "fileId": "6af983d3ead997d09ab9766c",
+      "size": 259067,
+      "remotePath": "/rdd/black-friday-2026/2026-11-15/RDD-BlackFriday-SitStandDeskBundle-2026-11-15-v2-email-1200.jpg",
+      "uploadedAt": "2026-11-15T10:05:08.581Z"
+    },
+    "Image kit hosting/rdd/black-friday-2026/2026-11-21/rdd-bf2026-2026-11-21-bf-preview-other-subscribers-email-1200.jpg": {
+      "contentHash": "sha256:f8d881732eea486d612a9952837ab13f88d71e93ce32b8a9360ba003078f41ea",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/2026-11-21/rdd-bf2026-2026-11-21-bf-preview-other-subscribers-email-1200.jpg",
+      "fileId": "6b000b1aead997d09ac6ed24",
+      "size": 81896,
+      "remotePath": "/rdd/black-friday-2026/2026-11-21/rdd-bf2026-2026-11-21-bf-preview-other-subscribers-email-1200.jpg",
+      "uploadedAt": "2026-11-20T08:55:56.383Z"
+    },
+    "Image kit hosting/rdd/black-friday-2026/2026-11-21/rdd-bf2026-2026-11-21-bf-preview-other-subscribers-source.webp": {
+      "contentHash": "sha256:41617f3104c0b4a6ea3bcbb91c75a5d09e370084c4bcec4a386c6eeab06c1b5e",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/2026-11-21/rdd-bf2026-2026-11-21-bf-preview-other-subscribers-source.webp",
+      "fileId": "6b000b1eead997d09ac7050c",
+      "size": 1034548,
+      "remotePath": "/rdd/black-friday-2026/2026-11-21/rdd-bf2026-2026-11-21-bf-preview-other-subscribers-source.webp",
+      "uploadedAt": "2026-11-20T08:56:00.213Z"
+    },
+    "Image kit hosting/rdd/black-friday-2026/2026-11-21/rdd-bf2026-2026-11-21-early-access-past-customers-email-1200.jpg": {
+      "contentHash": "sha256:74f5086b84c837a34b6b7a8fdb73c77929982eede43696c1128e4583d31f2e02",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/2026-11-21/rdd-bf2026-2026-11-21-early-access-past-customers-email-1200.jpg",
+      "fileId": "6b000b21ead997d09ac71935",
+      "size": 146428,
+      "remotePath": "/rdd/black-friday-2026/2026-11-21/rdd-bf2026-2026-11-21-early-access-past-customers-email-1200.jpg",
+      "uploadedAt": "2026-11-20T08:56:03.425Z"
+    },
+    "Image kit hosting/rdd/black-friday-2026/2026-11-21/rdd-bf2026-2026-11-21-early-access-past-customers-source.webp": {
+      "contentHash": "sha256:10619d541a0c548b2a570fd08a25490d36fea9ac9d5f226e24f2a358cbe998fc",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/2026-11-21/rdd-bf2026-2026-11-21-early-access-past-customers-source.webp",
+      "fileId": "6b000b25ead997d09ac726a8",
+      "size": 1364178,
+      "remotePath": "/rdd/black-friday-2026/2026-11-21/rdd-bf2026-2026-11-21-early-access-past-customers-source.webp",
+      "uploadedAt": "2026-11-20T08:56:07.250Z"
+    },
+    "Image kit hosting/rdd/black-friday-2026/2026-11-24/rdd-bf2026-2026-11-24-main-bf-email-1200.jpg": {
+      "contentHash": "sha256:50a2334e3b08770f1abc9e33870e06c162621fab349b4086052504ff220d66bf",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/2026-11-24/rdd-bf2026-2026-11-24-main-bf-email-1200.jpg",
+      "fileId": "6b000b28ead997d09ac74091",
+      "size": 179868,
+      "remotePath": "/rdd/black-friday-2026/2026-11-24/rdd-bf2026-2026-11-24-main-bf-email-1200.jpg",
+      "uploadedAt": "2026-11-20T08:56:10.622Z"
+    },
+    "Image kit hosting/rdd/black-friday-2026/2026-11-24/rdd-bf2026-2026-11-24-main-bf-source.png": {
+      "contentHash": "sha256:aea3930f2d74782e1f75316b258606de50343b8dde89fd44fee276f6209a5a4a",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/2026-11-24/rdd-bf2026-2026-11-24-main-bf-source.png",
+      "fileId": "6b000b2cead997d09ac75120",
+      "size": 3137221,
+      "remotePath": "/rdd/black-friday-2026/2026-11-24/rdd-bf2026-2026-11-24-main-bf-source.png",
+      "uploadedAt": "2026-11-20T08:56:14.481Z"
+    },
+    "Image kit hosting/rdd/black-friday-2026/2026-11-27/rdd-bf2026-2026-11-27-bf-reminder-email-1200.jpg": {
+      "contentHash": "sha256:946ef8df5ff1a0b5acfb720bcf51b8c87d73f98aa447a9443b3ebc9231e7401c",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/2026-11-27/rdd-bf2026-2026-11-27-bf-reminder-email-1200.jpg",
+      "fileId": "6b000b30ead997d09ac77163",
+      "size": 130692,
+      "remotePath": "/rdd/black-friday-2026/2026-11-27/rdd-bf2026-2026-11-27-bf-reminder-email-1200.jpg",
+      "uploadedAt": "2026-11-20T08:56:17.981Z"
+    },
+    "Image kit hosting/rdd/black-friday-2026/2026-11-27/rdd-bf2026-2026-11-27-bf-reminder-source.webp": {
+      "contentHash": "sha256:a7131a30df8c85f084a0f2b857016639ccdd61d6a91484d2890a75dc3c3dd3d1",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/2026-11-27/rdd-bf2026-2026-11-27-bf-reminder-source.webp",
+      "fileId": "6b000b33ead997d09ac787e8",
+      "size": 1273130,
+      "remotePath": "/rdd/black-friday-2026/2026-11-27/rdd-bf2026-2026-11-27-bf-reminder-source.webp",
+      "uploadedAt": "2026-11-20T08:56:21.779Z"
+    },
+    "Image kit hosting/rdd/black-friday-2026/2026-11-30/rdd-bf2026-2026-11-30-cyber-monday-last-chance-email-1200.jpg": {
+      "contentHash": "sha256:dcab666f1098f7353850155ac8ef5b18d8df8a68507e935e82036346b433c083",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/2026-11-30/rdd-bf2026-2026-11-30-cyber-monday-last-chance-email-1200.jpg",
+      "fileId": "6b000b37ead997d09ac797df",
+      "size": 138539,
+      "remotePath": "/rdd/black-friday-2026/2026-11-30/rdd-bf2026-2026-11-30-cyber-monday-last-chance-email-1200.jpg",
+      "uploadedAt": "2026-11-20T08:56:24.960Z"
+    },
+    "Image kit hosting/rdd/black-friday-2026/2026-11-30/rdd-bf2026-2026-11-30-cyber-monday-last-chance-source.webp": {
+      "contentHash": "sha256:db56576f68c0bcfd08bfb8491e0a9e5e23951405b12bebc95e25953b3d4c4c4c",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/2026-11-30/rdd-bf2026-2026-11-30-cyber-monday-last-chance-source.webp",
+      "fileId": "6b000b3aead997d09ac7a866",
+      "size": 1412112,
+      "remotePath": "/rdd/black-friday-2026/2026-11-30/rdd-bf2026-2026-11-30-cyber-monday-last-chance-source.webp",
+      "uploadedAt": "2026-11-20T08:56:28.613Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/2026-11-21/ss-bf2026-2026-11-21-bf-preview-other-subscribers-email-1200.jpg": {
+      "contentHash": "sha256:aca7bec24769e19d171ba617d029863e63acd277b428f239f9b1d12048d4283a",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/2026-11-21/ss-bf2026-2026-11-21-bf-preview-other-subscribers-email-1200.jpg",
+      "fileId": "6b000b3fead997d09ac7cb87",
+      "size": 138873,
+      "remotePath": "/ss/black-friday-2026/2026-11-21/ss-bf2026-2026-11-21-bf-preview-other-subscribers-email-1200.jpg",
+      "uploadedAt": "2026-11-20T08:56:33.412Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/2026-11-21/ss-bf2026-2026-11-21-bf-preview-other-subscribers-source.webp": {
+      "contentHash": "sha256:830936acbbb1ac40bff798aa26d3dc3506b2a77c0af15a30ecd131e497adecf9",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/2026-11-21/ss-bf2026-2026-11-21-bf-preview-other-subscribers-source.webp",
+      "fileId": "6b000b44ead997d09ac7e10c",
+      "size": 1377360,
+      "remotePath": "/ss/black-friday-2026/2026-11-21/ss-bf2026-2026-11-21-bf-preview-other-subscribers-source.webp",
+      "uploadedAt": "2026-11-20T08:56:38.272Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/2026-11-21/ss-bf2026-2026-11-21-early-access-past-customers-email-1200.jpg": {
+      "contentHash": "sha256:a888f86707dda53eab15f9724f2c40946b9dbf450a68223e1583128973c0e327",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/2026-11-21/ss-bf2026-2026-11-21-early-access-past-customers-email-1200.jpg",
+      "fileId": "6b000b47ead997d09ac7f2a3",
+      "size": 175359,
+      "remotePath": "/ss/black-friday-2026/2026-11-21/ss-bf2026-2026-11-21-early-access-past-customers-email-1200.jpg",
+      "uploadedAt": "2026-11-20T08:56:41.445Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/2026-11-21/ss-bf2026-2026-11-21-early-access-past-customers-source.webp": {
+      "contentHash": "sha256:01dd021bf372d55c5a7768c640201ecc2146f06a83ec9065e7b531ce8568668b",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/2026-11-21/ss-bf2026-2026-11-21-early-access-past-customers-source.webp",
+      "fileId": "6b000b4bead997d09ac802a1",
+      "size": 1612888,
+      "remotePath": "/ss/black-friday-2026/2026-11-21/ss-bf2026-2026-11-21-early-access-past-customers-source.webp",
+      "uploadedAt": "2026-11-20T08:56:45.292Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/2026-11-24/ss-bf2026-2026-11-24-main-bf-email-1200.jpg": {
+      "contentHash": "sha256:419ec6183bca857e7800aa4daf5ff1c61d354585cbe3924450b0bc7abc062daf",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/2026-11-24/ss-bf2026-2026-11-24-main-bf-email-1200.jpg",
+      "fileId": "6b000b4eead997d09ac81cbf",
+      "size": 174894,
+      "remotePath": "/ss/black-friday-2026/2026-11-24/ss-bf2026-2026-11-24-main-bf-email-1200.jpg",
+      "uploadedAt": "2026-11-20T08:56:48.685Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/2026-11-24/ss-bf2026-2026-11-24-main-bf-source.webp": {
+      "contentHash": "sha256:f95075c1a2866354d7193705b0392b89e3b4b19381730d4f3bff27aae5999685",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/2026-11-24/ss-bf2026-2026-11-24-main-bf-source.webp",
+      "fileId": "6b000b52ead997d09ac82c49",
+      "size": 1608442,
+      "remotePath": "/ss/black-friday-2026/2026-11-24/ss-bf2026-2026-11-24-main-bf-source.webp",
+      "uploadedAt": "2026-11-20T08:56:52.413Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/2026-11-27/ss-bf2026-2026-11-27-bf-reminder-email-1200.jpg": {
+      "contentHash": "sha256:48ef8958b03f3b75378532b4311bbd2e89f838a79bbd5d38e967dba98ea16b87",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/2026-11-27/ss-bf2026-2026-11-27-bf-reminder-email-1200.jpg",
+      "fileId": "6b000b55ead997d09ac83e40",
+      "size": 180534,
+      "remotePath": "/ss/black-friday-2026/2026-11-27/ss-bf2026-2026-11-27-bf-reminder-email-1200.jpg",
+      "uploadedAt": "2026-11-20T08:56:55.884Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/2026-11-27/ss-bf2026-2026-11-27-bf-reminder-source.webp": {
+      "contentHash": "sha256:c37e8db1c3de53e580d9aa32380e99764aba1cd6d59ffcf21083772e01637b45",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/2026-11-27/ss-bf2026-2026-11-27-bf-reminder-source.webp",
+      "fileId": "6b000b59ead997d09ac8529b",
+      "size": 1666328,
+      "remotePath": "/ss/black-friday-2026/2026-11-27/ss-bf2026-2026-11-27-bf-reminder-source.webp",
+      "uploadedAt": "2026-11-20T08:56:59.641Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/2026-11-30/ss-bf2026-2026-11-30-last-chance-email-1200.jpg": {
+      "contentHash": "sha256:4cb5e714c3df2cbb7374c24a214bb2a6e1975c07b6c333997e47ad02f562d745",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/2026-11-30/ss-bf2026-2026-11-30-last-chance-email-1200.jpg",
+      "fileId": "6b000b5dead997d09ac8702c",
+      "size": 198376,
+      "remotePath": "/ss/black-friday-2026/2026-11-30/ss-bf2026-2026-11-30-last-chance-email-1200.jpg",
+      "uploadedAt": "2026-11-20T08:57:02.838Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/2026-11-30/ss-bf2026-2026-11-30-last-chance-source.webp": {
+      "contentHash": "sha256:353cc3b07012b9c9258d6ac60eeaf254362f4115d87f8cee82bc207fddbbe579",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/2026-11-30/ss-bf2026-2026-11-30-last-chance-source.webp",
+      "fileId": "6b000b60ead997d09ac88edf",
+      "size": 1764534,
+      "remotePath": "/ss/black-friday-2026/2026-11-30/ss-bf2026-2026-11-30-last-chance-source.webp",
+      "uploadedAt": "2026-11-20T08:57:06.637Z"
+    },
+    "Image kit hosting/sc/black-friday-2026/2026-11-21/sc-bf2026-2026-11-21-early-access-past-customers-email-1200.jpg": {
+      "contentHash": "sha256:2790e207edea15cef1dfa89e35f11dfdac5532bd0e178220f9644183227ac360",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/black-friday-2026/2026-11-21/sc-bf2026-2026-11-21-early-access-past-customers-email-1200.jpg",
+      "fileId": "6b000b66ead997d09ac8ac94",
+      "size": 133229,
+      "remotePath": "/sc/black-friday-2026/2026-11-21/sc-bf2026-2026-11-21-early-access-past-customers-email-1200.jpg",
+      "uploadedAt": "2026-11-20T08:57:11.882Z"
+    },
+    "Image kit hosting/sc/black-friday-2026/2026-11-21/sc-bf2026-2026-11-21-early-access-past-customers-source.webp": {
+      "contentHash": "sha256:c76f89a888d300e152b19854334c9a558682fbe291398461e9ea6ab05401e4a2",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/black-friday-2026/2026-11-21/sc-bf2026-2026-11-21-early-access-past-customers-source.webp",
+      "fileId": "6b000b69ead997d09ac8bd93",
+      "size": 1416302,
+      "remotePath": "/sc/black-friday-2026/2026-11-21/sc-bf2026-2026-11-21-early-access-past-customers-source.webp",
+      "uploadedAt": "2026-11-20T08:57:15.435Z"
+    },
+    "Image kit hosting/sc/black-friday-2026/2026-11-21/sc-bf2026-2026-11-21-bf-preview-other-subscribers-email-1200.jpg": {
+      "contentHash": "sha256:76c76e8fe762042cb3b98fa139641b112cfcc74d19d00aa70699dedc183437eb",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/black-friday-2026/2026-11-21/sc-bf2026-2026-11-21-bf-preview-other-subscribers-email-1200.jpg",
+      "fileId": "6b004c41ead997d09aa77391",
+      "size": 146774,
+      "remotePath": "/sc/black-friday-2026/2026-11-21/sc-bf2026-2026-11-21-bf-preview-other-subscribers-email-1200.jpg",
+      "uploadedAt": "2026-11-20T13:33:54.297Z"
+    },
+    "Image kit hosting/sc/black-friday-2026/2026-11-21/sc-bf2026-2026-11-21-bf-preview-other-subscribers-source.webp": {
+      "contentHash": "sha256:b602f200f08b8bd05895a2a1313ced38bae43f8026c21671988153516a24b3d8",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/black-friday-2026/2026-11-21/sc-bf2026-2026-11-21-bf-preview-other-subscribers-source.webp",
+      "fileId": "6b004c44ead997d09aa78dea",
+      "size": 1516058,
+      "remotePath": "/sc/black-friday-2026/2026-11-21/sc-bf2026-2026-11-21-bf-preview-other-subscribers-source.webp",
+      "uploadedAt": "2026-11-20T13:33:58.109Z"
+    },
+    "Image kit hosting/sc/black-friday-2026/2026-11-21/sc-bf2026-2026-11-21-early-access-thoughtful-care-essentials.webp": {
+      "contentHash": "sha256:2c8c242255f769d1f0d5db8d4adb84a2f7df8e0fe1581ef158a8da8498c0fc35",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/black-friday-2026/2026-11-21/sc-bf2026-2026-11-21-early-access-thoughtful-care-essentials.webp",
+      "fileId": "6b010f6cead997d09ae8fcd2",
+      "size": 1430028,
+      "remotePath": "/sc/black-friday-2026/2026-11-21/sc-bf2026-2026-11-21-early-access-thoughtful-care-essentials.webp",
+      "uploadedAt": "2026-11-21T03:26:38.756Z"
+    },
+    "Image kit hosting/sc/black-friday-2026/2026-11-24/sc-bf2026-2026-11-24-black-friday-comfort-guide.webp": {
+      "contentHash": "sha256:25a19a9238738f28c5580d6ad0aeaa71942b56d062634aebe83b5dd9a0de798f",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/black-friday-2026/2026-11-24/sc-bf2026-2026-11-24-black-friday-comfort-guide.webp",
+      "fileId": "6b03d8caead997d09ae569e2",
+      "size": 1417550,
+      "remotePath": "/sc/black-friday-2026/2026-11-24/sc-bf2026-2026-11-24-black-friday-comfort-guide.webp",
+      "uploadedAt": "2026-11-23T06:10:19.999Z"
+    },
+    "Image kit hosting/sc/black-friday-2026/2026-11-30/sc-bf2026-2026-11-30-gentle-reminder-offers-end-tomorrow.webp": {
+      "contentHash": "sha256:3c3caae56dac4997369a481729cf69b7d37a0be52055a5c9a31919de14c76076",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/black-friday-2026/2026-11-30/sc-bf2026-2026-11-30-gentle-reminder-offers-end-tomorrow.webp",
+      "fileId": "6b03d8ceead997d09ae59dd3",
+      "size": 1497252,
+      "remotePath": "/sc/black-friday-2026/2026-11-30/sc-bf2026-2026-11-30-gentle-reminder-offers-end-tomorrow.webp",
+      "uploadedAt": "2026-11-23T06:10:23.820Z"
+    },
+    "Image kit hosting/rdd/monthly-deals/rdd-monthly-deals-hero-v1.png": {
+      "contentHash": "sha256:2f3528f77defbda55f4ce7e1a1d8c0d336e5c6e42604f848d88e674426608b59",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/monthly-deals/rdd-monthly-deals-hero-v1.png",
+      "fileId": "6b06a124ead997d09a7bddee",
+      "size": 152543,
+      "remotePath": "/rdd/monthly-deals/rdd-monthly-deals-hero-v1.png",
+      "uploadedAt": "2026-11-25T08:49:41.442Z"
+    },
+    "Image kit hosting/rdd/monthly-deals/rdd-md-CHAGTDV10BLA-8pct-feat-v1.png": {
+      "contentHash": "sha256:edbcf4d79af12b9b2b094ff24eb949d5868a7f5791edf2541218473f9357a033",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/monthly-deals/rdd-md-CHAGTDV10BLA-8pct-feat-v1.png",
+      "fileId": "6b06a12fead997d09a7c298a",
+      "size": 108028,
+      "remotePath": "/rdd/monthly-deals/rdd-md-CHAGTDV10BLA-8pct-feat-v1.png",
+      "uploadedAt": "2026-11-25T08:49:53.001Z"
+    },
+    "Image kit hosting/ss/monthly-deals/ss-monthly-deals-hero-v1.png": {
+      "contentHash": "sha256:7f5d8011ccb6c0560f280734e82b31159d4021d322ed0dca28c444e8fee2ee51",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/monthly-deals/ss-monthly-deals-hero-v1.png",
+      "fileId": "6b06a135ead997d09a7c5429",
+      "size": 105303,
+      "remotePath": "/ss/monthly-deals/ss-monthly-deals-hero-v1.png",
+      "uploadedAt": "2026-11-25T08:49:58.896Z"
+    },
+    "Image kit hosting/ss/monthly-deals/ss-md-EXPBAR04GRE-15pct-v1.png": {
+      "contentHash": "sha256:06ecfb5ebf5540232cf55d9a9cfa0d5ed20f4604b272151d25ebe57d0ab4af35",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/monthly-deals/ss-md-EXPBAR04GRE-15pct-v1.png",
+      "fileId": "6b06a13bead997d09a7c7605",
+      "size": 139927,
+      "remotePath": "/ss/monthly-deals/ss-md-EXPBAR04GRE-15pct-v1.png",
+      "uploadedAt": "2026-11-25T08:50:04.888Z"
+    },
+    "Image kit hosting/ss/monthly-deals/ss-md-TRARAM32038HD3T-14pct-v1.png": {
+      "contentHash": "sha256:7756c814beffaf3f2ee9adfa7d850bb683c2bd9bc0e94e4ae3440a58ac296e41",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/monthly-deals/ss-md-TRARAM32038HD3T-14pct-v1.png",
+      "fileId": "6b06a142ead997d09a7c958f",
+      "size": 113368,
+      "remotePath": "/ss/monthly-deals/ss-md-TRARAM32038HD3T-14pct-v1.png",
+      "uploadedAt": "2026-11-25T08:50:11.481Z"
+    },
+    "Image kit hosting/sc/monthly-deals/sc-monthly-deals-hero-v1.png": {
+      "contentHash": "sha256:e338f509c6c778bd582b901324bbbde804d9873abacfbbc18a3622e7e1ba6d13",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/monthly-deals/sc-monthly-deals-hero-v1.png",
+      "fileId": "6b06a151ead997d09a7ceabc",
+      "size": 254458,
+      "remotePath": "/sc/monthly-deals/sc-monthly-deals-hero-v1.png",
+      "uploadedAt": "2026-11-25T08:50:26.586Z"
+    },
+    "Image kit hosting/sc/monthly-deals/sc-md-EMSLA1HDBLU-15pct-v1.png": {
+      "contentHash": "sha256:7d65318e2b07479e511ff8465e7010d66f7c5fd043bd55db7f086b87198cd45f",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/monthly-deals/sc-md-EMSLA1HDBLU-15pct-v1.png",
+      "fileId": "6b06a157ead997d09a7d214c",
+      "size": 181007,
+      "remotePath": "/sc/monthly-deals/sc-md-EMSLA1HDBLU-15pct-v1.png",
+      "uploadedAt": "2026-11-25T08:50:33.025Z"
+    },
+    "Image kit hosting/sc/monthly-deals/sc-md-EMSLB1CHA-15pct-v1.png": {
+      "contentHash": "sha256:f814f78a7013c5b9c245a406edc3e4bebc86568cdd2ead0c65fea4513ec32e1c",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/monthly-deals/sc-md-EMSLB1CHA-15pct-v1.png",
+      "fileId": "6b06a15dead997d09a7d43d7",
+      "size": 169368,
+      "remotePath": "/sc/monthly-deals/sc-md-EMSLB1CHA-15pct-v1.png",
+      "uploadedAt": "2026-11-25T08:50:38.882Z"
+    },
+    "Image kit hosting/sc/monthly-deals/sc-md-EMSLB2-16pct-v1.png": {
+      "contentHash": "sha256:2d8e77850bbe933be009147bbe9f15c1767e48139b4997531d66a63ec670301a",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/monthly-deals/sc-md-EMSLB2-16pct-v1.png",
+      "fileId": "6b06a163ead997d09a7d5ce8",
+      "size": 136541,
+      "remotePath": "/sc/monthly-deals/sc-md-EMSLB2-16pct-v1.png",
+      "uploadedAt": "2026-11-25T08:50:44.607Z"
+    },
+    "Image kit hosting/sc/monthly-deals/sc-md-EMSLB3-15pct-v1.png": {
+      "contentHash": "sha256:dfaa5d9ec9efa5a5ec52ff29cb551047e56cb5273f24f8943fe233da1070c182",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/monthly-deals/sc-md-EMSLB3-15pct-v1.png",
+      "fileId": "6b06a169ead997d09a7d8e8a",
+      "size": 193152,
+      "remotePath": "/sc/monthly-deals/sc-md-EMSLB3-15pct-v1.png",
+      "uploadedAt": "2026-11-25T08:50:50.547Z"
+    },
+    "Image kit hosting/sc/monthly-deals/sc-md-EWCCF3BLA-16pct-v1.png": {
+      "contentHash": "sha256:5e1c150d330451fd8e3f5cdc383aa3b85c41a0e1734563a9c90a0ca1875dc281",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/monthly-deals/sc-md-EWCCF3BLA-16pct-v1.png",
+      "fileId": "6b06a170ead997d09a7db94f",
+      "size": 141749,
+      "remotePath": "/sc/monthly-deals/sc-md-EWCCF3BLA-16pct-v1.png",
+      "uploadedAt": "2026-11-25T08:50:57.841Z"
+    },
+    "Image kit hosting/ss/monthly-deals/ss-md-EXPBAR04GRE-15pct-v2.png": {
+      "contentHash": "sha256:4cc148b0d43e99294742b368e2b79cfe12ca6c053b9203deb7bed727b6eca41d",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/monthly-deals/ss-md-EXPBAR04GRE-15pct-v2.png",
+      "fileId": "6b06a394ead997d09a8b8d0a",
+      "size": 179578,
+      "remotePath": "/ss/monthly-deals/ss-md-EXPBAR04GRE-15pct-v2.png",
+      "uploadedAt": "2026-11-25T09:00:06.129Z"
+    },
+    "Image kit hosting/ss/monthly-deals/ss-md-EXPBAR04GRE-15pct-v3.png": {
+      "contentHash": "sha256:0805357e71ff842dbbb7334161e9dd550b523dd4c04662db10b91fe59a729a3f",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/monthly-deals/ss-md-EXPBAR04GRE-15pct-v3.png",
+      "fileId": "6b06aadfead997d09ac4a7e4",
+      "size": 174629,
+      "remotePath": "/ss/monthly-deals/ss-md-EXPBAR04GRE-15pct-v3.png",
+      "uploadedAt": "2026-11-25T09:31:12.536Z"
+    },
+    "Image kit hosting/ss/monthly-deals/ss-md-TRARAM32038HD3T-14pct-v3.png": {
+      "contentHash": "sha256:467300675c9cf278ae6955bbc970ff80e6f57ccd2e1ee0b1a0eb8e078e1b24ac",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/monthly-deals/ss-md-TRARAM32038HD3T-14pct-v3.png",
+      "fileId": "6b06aae3ead997d09ac4cc71",
+      "size": 110425,
+      "remotePath": "/ss/monthly-deals/ss-md-TRARAM32038HD3T-14pct-v3.png",
+      "uploadedAt": "2026-11-25T09:31:16.674Z"
+    },
+    "Image kit hosting/sc/monthly-deals/sc-md-EMSLA1HDBLU-15pct-v3.png": {
+      "contentHash": "sha256:53451ffe367bd037cfffa5c9cf2f47d695bc9cd4158200ca62c5d7ea1dbf850f",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/monthly-deals/sc-md-EMSLA1HDBLU-15pct-v3.png",
+      "fileId": "6b06aae8ead997d09ac4ef4a",
+      "size": 176814,
+      "remotePath": "/sc/monthly-deals/sc-md-EMSLA1HDBLU-15pct-v3.png",
+      "uploadedAt": "2026-11-25T09:31:21.987Z"
+    },
+    "Image kit hosting/sc/monthly-deals/sc-md-EMSLB1CHA-15pct-v3.png": {
+      "contentHash": "sha256:0a1a6f5273455df6208e7c2ea8f01a423067f1d9b293b02889ff0526ed64aeff",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/monthly-deals/sc-md-EMSLB1CHA-15pct-v3.png",
+      "fileId": "6b06aaecead997d09ac502c0",
+      "size": 165214,
+      "remotePath": "/sc/monthly-deals/sc-md-EMSLB1CHA-15pct-v3.png",
+      "uploadedAt": "2026-11-25T09:31:26.024Z"
+    },
+    "Image kit hosting/sc/monthly-deals/sc-md-EMSLB2-16pct-v3.png": {
+      "contentHash": "sha256:26255132aa1716f14e9ef09c7c9c362fd02d274ef85e33064a1c5811b0a06287",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/monthly-deals/sc-md-EMSLB2-16pct-v3.png",
+      "fileId": "6b06aaf0ead997d09ac5199c",
+      "size": 134438,
+      "remotePath": "/sc/monthly-deals/sc-md-EMSLB2-16pct-v3.png",
+      "uploadedAt": "2026-11-25T09:31:29.902Z"
+    },
+    "Image kit hosting/sc/monthly-deals/sc-md-EMSLB3-15pct-v3.png": {
+      "contentHash": "sha256:66c29dd7cdb6fb365b31a1250ad0895491c5a2c5dac2526d6bb1d4e158abbf37",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/monthly-deals/sc-md-EMSLB3-15pct-v3.png",
+      "fileId": "6b06aaf4ead997d09ac5326b",
+      "size": 188153,
+      "remotePath": "/sc/monthly-deals/sc-md-EMSLB3-15pct-v3.png",
+      "uploadedAt": "2026-11-25T09:31:33.868Z"
+    },
+    "Image kit hosting/sc/monthly-deals/sc-md-EWCCF3BLA-16pct-v3.png": {
+      "contentHash": "sha256:5dbebffaf80648a4a0a1c1b2aa2bfb2f0f32801ab94dab6d75e68cf42db794d2",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/monthly-deals/sc-md-EWCCF3BLA-16pct-v3.png",
+      "fileId": "6b06aaf8ead997d09ac54584",
+      "size": 139049,
+      "remotePath": "/sc/monthly-deals/sc-md-EWCCF3BLA-16pct-v3.png",
+      "uploadedAt": "2026-11-25T09:31:37.792Z"
+    },
+    "Image kit hosting/rdd/black-friday-2026/2026-11-27/rdd-bf2026-2026-11-27-official-bf-dark-whiteboard-email-1200-v2.jpg": {
+      "contentHash": "sha256:eace65192cc1c97dd94680c7a91d51ef528048a0db06391cf9ad6206d0f90f4a",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/2026-11-27/rdd-bf2026-2026-11-27-official-bf-dark-whiteboard-email-1200-v2.jpg",
+      "fileId": "6b07bf81ead997d09a84e68b",
+      "size": 182017,
+      "remotePath": "/rdd/black-friday-2026/2026-11-27/rdd-bf2026-2026-11-27-official-bf-dark-whiteboard-email-1200-v2.jpg",
+      "uploadedAt": "2026-11-26T05:11:31.060Z"
+    },
+    "Image kit hosting/rdd/monthly-deals/2026-11-27/RDD-Monthly-Deals-Hero-2026-11-27.jpg": {
+      "contentHash": "sha256:d3976d4664f45ee239b6b64ecb795f870bde442895e64acc86c03251ce46379b",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/monthly-deals/2026-11-27/RDD-Monthly-Deals-Hero-2026-11-27.jpg",
+      "fileId": "6b092fbfead997d09acced88",
+      "size": 160741,
+      "remotePath": "/rdd/monthly-deals/2026-11-27/RDD-Monthly-Deals-Hero-2026-11-27.jpg",
+      "uploadedAt": "2026-11-27T07:22:41.075Z"
+    },
+    "Image kit hosting/ss/monthly-deals/2026-11-27/SS-Monthly-Deals-Hero-2026-11-27.jpg": {
+      "contentHash": "sha256:3bd975dd7797bbdf23e9735b6048420cdc1fa1e8a528a3bd653519d89e384563",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/monthly-deals/2026-11-27/SS-Monthly-Deals-Hero-2026-11-27.jpg",
+      "fileId": "6b092fc3ead997d09acd0bc6",
+      "size": 184771,
+      "remotePath": "/ss/monthly-deals/2026-11-27/SS-Monthly-Deals-Hero-2026-11-27.jpg",
+      "uploadedAt": "2026-11-27T07:22:44.095Z"
+    },
+    "Image kit hosting/sc/monthly-deals/2026-11-27/SC-Monthly-Deals-Hero-2026-11-27.jpg": {
+      "contentHash": "sha256:3de4ea29b7bf42f465122a6c9641e2a1e45880f58f9cbf9948de27b4d4a1dd40",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/monthly-deals/2026-11-27/SC-Monthly-Deals-Hero-2026-11-27.jpg",
+      "fileId": "6b092fc5ead997d09acd22a4",
+      "size": 130435,
+      "remotePath": "/sc/monthly-deals/2026-11-27/SC-Monthly-Deals-Hero-2026-11-27.jpg",
+      "uploadedAt": "2026-11-27T07:22:46.948Z"
+    },
+    "Image kit hosting/rdd/black-friday-2026/2026-11-30/rdd-bf2026-nov30-high-stock-snapa4-v2.jpg": {
+      "contentHash": "sha256:bd31c998b4b714c85a09f0069c5439e3c628052ea9852b0e29641d21dbe92589",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/2026-11-30/rdd-bf2026-nov30-high-stock-snapa4-v2.jpg",
+      "fileId": "6b0bf272ead997d09ab65585",
+      "size": 111003,
+      "remotePath": "/rdd/black-friday-2026/2026-11-30/rdd-bf2026-nov30-high-stock-snapa4-v2.jpg",
+      "uploadedAt": "2026-11-29T09:37:56.498Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/2026-11-30/ss-bf2026-nov30-high-stock-rkrbyel12m-v2.jpg": {
+      "contentHash": "sha256:7ab625ec637c6592e033dd2735c7a8ab9c0ffaf89730c4ed50b164a13653d117",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/2026-11-30/ss-bf2026-nov30-high-stock-rkrbyel12m-v2.jpg",
+      "fileId": "6b0bf275ead997d09ab65c51",
+      "size": 99935,
+      "remotePath": "/ss/black-friday-2026/2026-11-30/ss-bf2026-nov30-high-stock-rkrbyel12m-v2.jpg",
+      "uploadedAt": "2026-11-29T09:37:59.191Z"
+    },
+    "Image kit hosting/sc/black-friday-2026/2026-11-30/sc-bf2026-nov30-high-stock-scal03ssil-v2.jpg": {
+      "contentHash": "sha256:98d130a82aac1ff166fba8140a4c446dfa5247199707351795218f89fbdd1c9b",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/black-friday-2026/2026-11-30/sc-bf2026-nov30-high-stock-scal03ssil-v2.jpg",
+      "fileId": "6b0bf278ead997d09ab667e1",
+      "size": 111242,
+      "remotePath": "/sc/black-friday-2026/2026-11-30/sc-bf2026-nov30-high-stock-scal03ssil-v2.jpg",
+      "uploadedAt": "2026-11-29T09:38:02.431Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/2026-11-30/ss-bf2026-nov30-new-hero-rwc180-v7-email-1200.jpg": {
+      "contentHash": "sha256:1d49ad0de3216500bf19699ab793e834e616d340a3b9db5f076fcd801a700220",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/2026-11-30/ss-bf2026-nov30-new-hero-rwc180-v7-email-1200.jpg",
+      "fileId": "6b0c17f6ead997d09aa8b76f",
+      "size": 261322,
+      "remotePath": "/ss/black-friday-2026/2026-11-30/ss-bf2026-nov30-new-hero-rwc180-v7-email-1200.jpg",
+      "uploadedAt": "2026-11-29T12:17:59.769Z"
+    },
+    "Image kit hosting/rdd/trust-icons/delivery-truck.png": {
+      "contentHash": "sha256:ab05297b6ec3df6fe422c5f4366e6e7d83e9b874ac9c99816f4151b6963be55e",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/trust-icons/delivery-truck.png",
+      "fileId": "6b0d2119ead997d09ae98011",
+      "size": 1517,
+      "remotePath": "/rdd/trust-icons/delivery-truck.png",
+      "uploadedAt": "2026-11-30T07:09:14.389Z"
+    },
+    "Image kit hosting/rdd/trust-icons/quality-badge.png": {
+      "contentHash": "sha256:64171a5463cde5abdb4929d0399a2a0b1d5725de7b15ef2ea31adfaebe0138bb",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/trust-icons/quality-badge.png",
+      "fileId": "6b0d211bead997d09ae995e3",
+      "size": 3254,
+      "remotePath": "/rdd/trust-icons/quality-badge.png",
+      "uploadedAt": "2026-11-30T07:09:16.823Z"
+    },
+    "Image kit hosting/rdd/trust-icons/package-return.png": {
+      "contentHash": "sha256:75b6b0c823c4d1d60f5f4cb51fb3df1e91a16ca3efcb217c407ac39b7b365564",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/trust-icons/package-return.png",
+      "fileId": "6b0d211eead997d09ae9af80",
+      "size": 1621,
+      "remotePath": "/rdd/trust-icons/package-return.png",
+      "uploadedAt": "2026-11-30T07:09:19.144Z"
+    },
+    "Image kit hosting/rdd/trust-icons/customer-support.png": {
+      "contentHash": "sha256:9a57e79719ba781d752362e32e994102d4e3e5a7684c0a816555bf05f91be2bf",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/trust-icons/customer-support.png",
+      "fileId": "6b0d2120ead997d09ae9cac0",
+      "size": 2609,
+      "remotePath": "/rdd/trust-icons/customer-support.png",
+      "uploadedAt": "2026-11-30T07:09:21.498Z"
+    },
+    "Image kit hosting/ss/trust-icons/delivery-truck.png": {
+      "contentHash": "sha256:71485c3daeb335321736cea1ebb4b7a63d86d48e41a006e8afdf4f6e11ef7e79",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/trust-icons/delivery-truck.png",
+      "fileId": "6b0d2122ead997d09ae9d8f4",
+      "size": 1520,
+      "remotePath": "/ss/trust-icons/delivery-truck.png",
+      "uploadedAt": "2026-11-30T07:09:23.970Z"
+    },
+    "Image kit hosting/ss/trust-icons/warranty-shield.png": {
+      "contentHash": "sha256:e928c0b615e33308bb8c1f7577f9c2cf90d3b324820e3b4151cb41ce867c0970",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/trust-icons/warranty-shield.png",
+      "fileId": "6b0d2125ead997d09ae9f343",
+      "size": 2649,
+      "remotePath": "/ss/trust-icons/warranty-shield.png",
+      "uploadedAt": "2026-11-30T07:09:27.051Z"
+    },
+    "Image kit hosting/ss/trust-icons/package-return.png": {
+      "contentHash": "sha256:5f8e1b24f61381825ede7257da8095783011a4acc0273c50c2a9ca75a9799a97",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/trust-icons/package-return.png",
+      "fileId": "6b0d2128ead997d09aea1170",
+      "size": 1628,
+      "remotePath": "/ss/trust-icons/package-return.png",
+      "uploadedAt": "2026-11-30T07:09:29.495Z"
+    },
+    "Image kit hosting/ss/trust-icons/trusted-customers.png": {
+      "contentHash": "sha256:71c58b7f6aeddaf93a30f46fb5f96ee8fbb4dbc6ad6b48418534026140c78f25",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/trust-icons/trusted-customers.png",
+      "fileId": "6b0d212aead997d09aea31bc",
+      "size": 3013,
+      "remotePath": "/ss/trust-icons/trusted-customers.png",
+      "uploadedAt": "2026-11-30T07:09:31.807Z"
+    },
+    "Image kit hosting/sc/trust-icons/delivery-truck.png": {
+      "contentHash": "sha256:c0afa5c81876e1ff732f9cbc6f681187378910814cee9139f6453f25c99ba620",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/trust-icons/delivery-truck.png",
+      "fileId": "6b0d212cead997d09aea525e",
+      "size": 1514,
+      "remotePath": "/sc/trust-icons/delivery-truck.png",
+      "uploadedAt": "2026-11-30T07:09:34.054Z"
+    },
+    "Image kit hosting/sc/trust-icons/registered-provider.png": {
+      "contentHash": "sha256:68b77e73df20eca6e27792108e915e05022f244a03d66e510c85bca7570d6ebd",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/trust-icons/registered-provider.png",
+      "fileId": "6b0d212fead997d09aea6bbf",
+      "size": 2654,
+      "remotePath": "/sc/trust-icons/registered-provider.png",
+      "uploadedAt": "2026-11-30T07:09:36.312Z"
+    },
+    "Image kit hosting/sc/trust-icons/australian-owned.png": {
+      "contentHash": "sha256:25f03dc16d83c6b79c28d7e006f20cbcfead0aebfab729bc328ebb6bead74e03",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/trust-icons/australian-owned.png",
+      "fileId": "6b0d2131ead997d09aea7dd8",
+      "size": 3468,
+      "remotePath": "/sc/trust-icons/australian-owned.png",
+      "uploadedAt": "2026-11-30T07:09:38.656Z"
+    },
+    "Image kit hosting/sc/trust-icons/customer-support.png": {
+      "contentHash": "sha256:0422b173c24673c9d948f4aa7f701ee88c1681181efb4d4449b99554f89acb75",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/trust-icons/customer-support.png",
+      "fileId": "6b0d2133ead997d09aea9719",
+      "size": 2600,
+      "remotePath": "/sc/trust-icons/customer-support.png",
+      "uploadedAt": "2026-11-30T07:09:41.004Z"
+    },
+    "Image kit hosting/rdd/popup-assets/rdd-popup-variationB-queue-barriers.jpg": {
+      "contentHash": "sha256:10eb7701fe8516056ee50651cada557c58fb027dd4efe03adcb0a66727f7ca0c",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/popup-assets/rdd-popup-variationB-queue-barriers.jpg",
+      "fileId": "6b0d249cead997d09a09d3fc",
+      "size": 59423,
+      "remotePath": "/rdd/popup-assets/rdd-popup-variationB-queue-barriers.jpg",
+      "uploadedAt": "2026-11-30T07:24:13.335Z"
+    },
+    "Image kit hosting/ss/popup-assets/ss-popup-variationB-wheel-chock.jpg": {
+      "contentHash": "sha256:3dbe4c3f66b80a01cdefd9899b42834594fac6b63d34a4c1cb979c20559a0a24",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/popup-assets/ss-popup-variationB-wheel-chock.jpg",
+      "fileId": "6b0d249eead997d09a09dec6",
+      "size": 186171,
+      "remotePath": "/ss/popup-assets/ss-popup-variationB-wheel-chock.jpg",
+      "uploadedAt": "2026-11-30T07:24:15.843Z"
+    },
+    "Image kit hosting/sc/popup-assets/sc-popup-variationB-mobility-scooter.jpg": {
+      "contentHash": "sha256:e253d7a358c8a98a7cdfcc5d8567083d9c0f65e00ac37834242ef9459f68d347",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/popup-assets/sc-popup-variationB-mobility-scooter.jpg",
+      "fileId": "6b0d24a1ead997d09a09fc1f",
+      "size": 216880,
+      "remotePath": "/sc/popup-assets/sc-popup-variationB-mobility-scooter.jpg",
+      "uploadedAt": "2026-11-30T07:24:18.361Z"
+    },
+    "Image kit hosting/rdd/popup-assets/rdd-popup-draft-b-a1-poster-stand-20261201.jpg": {
+      "contentHash": "sha256:63c950587829335e51467a2fae760580cf5d324942a464e0ce30a0ff70209ffa",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/popup-assets/rdd-popup-draft-b-a1-poster-stand-20261201.jpg",
+      "fileId": "6b0e3a8fead997d09a7612b3",
+      "size": 158201,
+      "remotePath": "/rdd/popup-assets/rdd-popup-draft-b-a1-poster-stand-20261201.jpg",
+      "uploadedAt": "2026-12-01T03:10:10.350Z"
+    },
+    "Image kit hosting/ss/popup-assets/ss-popup-draft-b-indoor-safety-mirror-20261201.jpg": {
+      "contentHash": "sha256:e4c75d5296d5eb4416eeb5b853e0dae00a5d7c8f6f313545942296fb2fde06a9",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/popup-assets/ss-popup-draft-b-indoor-safety-mirror-20261201.jpg",
+      "fileId": "6b0e3a9cead997d09a76758c",
+      "size": 181793,
+      "remotePath": "/ss/popup-assets/ss-popup-draft-b-indoor-safety-mirror-20261201.jpg",
+      "uploadedAt": "2026-12-01T03:10:23.528Z"
+    },
+    "Image kit hosting/sc/popup-assets/sc-popup-draft-b-white-rollator-20261201.jpg": {
+      "contentHash": "sha256:dd7bf99d57a1484157ec6eb4a48285cee78edb5a317c1fa73d6930fd8701dfee",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/popup-assets/sc-popup-draft-b-white-rollator-20261201.jpg",
+      "fileId": "6b0e3a9fead997d09a768de7",
+      "size": 204949,
+      "remotePath": "/sc/popup-assets/sc-popup-draft-b-white-rollator-20261201.jpg",
+      "uploadedAt": "2026-12-01T03:10:26.379Z"
+    },
+    "Image kit hosting/rdd/popup-assets/RDD-Klaviyo-Popup-Banner-V2.png": {
+      "contentHash": "sha256:2f0c24970c1bd2e70f2a0c8586687f6c2678ecad57d1cdf97de37f156caea150",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/popup-assets/RDD-Klaviyo-Popup-Banner-V2.png",
+      "fileId": "6b0e4864ead997d09ade2683",
+      "size": 2216378,
+      "remotePath": "/rdd/popup-assets/RDD-Klaviyo-Popup-Banner-V2.png",
+      "uploadedAt": "2026-12-01T04:09:09.687Z"
+    },
+    "Image kit hosting/ss/popup-assets/SS-Klaviyo-Popup-Banner-V2.png": {
+      "contentHash": "sha256:3a134eeaec312dd0e2e5aa26f6bf5f5232bfa3671e2cd8d8eaf9fee5231f24b6",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/popup-assets/SS-Klaviyo-Popup-Banner-V2.png",
+      "fileId": "6b0e486cead997d09ade40fa",
+      "size": 2991816,
+      "remotePath": "/ss/popup-assets/SS-Klaviyo-Popup-Banner-V2.png",
+      "uploadedAt": "2026-12-01T04:09:17.187Z"
+    },
+    "Image kit hosting/sc/popup-assets/SC-Klaviyo-Popup-Banner-V2.png": {
+      "contentHash": "sha256:2e01d8e0cab0ae8771d20da5b49cbebc2eeeaa5e1878fa3e23a15aa83d0c9060",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/popup-assets/SC-Klaviyo-Popup-Banner-V2.png",
+      "fileId": "6b0e4872ead997d09ade57f1",
+      "size": 2654524,
+      "remotePath": "/sc/popup-assets/SC-Klaviyo-Popup-Banner-V2.png",
+      "uploadedAt": "2026-12-01T04:09:23.808Z"
+    },
+    "Image kit hosting/ss/popup-assets/SS-Klaviyo-Popup-Banner-V3.3.jpg": {
+      "contentHash": "sha256:bde64673448c3cc635c6a981e2c4e9e5dcdc6490c23ec3949206a6e8611dcc8e",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/popup-assets/SS-Klaviyo-Popup-Banner-V3.3.jpg",
+      "fileId": "6b0e7829ead997d09af3e136",
+      "size": 309054,
+      "remotePath": "/ss/popup-assets/SS-Klaviyo-Popup-Banner-V3.3.jpg",
+      "uploadedAt": "2026-12-01T07:32:58.299Z"
+    },
+    "Image kit hosting/rdd/benefit-icons/rdd-icon-grid.png": {
+      "contentHash": "sha256:20b60111d33fd5a875a9dabdefb4ac429134f250c8e966c7d1ecb16804b0a0cf",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/benefit-icons/rdd-icon-grid.png",
+      "fileId": "6ad9e20eead997d09ae1bef8",
+      "size": 2415,
+      "remotePath": "/rdd/benefit-icons/rdd-icon-grid.png",
+      "uploadedAt": "2026-12-01T09:10:40.949Z"
+    },
+    "Image kit hosting/rdd/benefit-icons/rdd-icon-headset.png": {
+      "contentHash": "sha256:1f59ce76ed78e8d76ee97c71ed14931616b157a4d7cce61f2b8cf5d14a469c05",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/benefit-icons/rdd-icon-headset.png",
+      "fileId": "6ad9e20fead997d09ae1c5b8",
+      "size": 3412,
+      "remotePath": "/rdd/benefit-icons/rdd-icon-headset.png",
+      "uploadedAt": "2026-12-01T09:10:42.899Z"
+    },
+    "Image kit hosting/rdd/benefit-icons/rdd-icon-shield.png": {
+      "contentHash": "sha256:c778deca9c7437e3fbf798bd905e58e51f9c66db1a676fcf17d7930c8795404d",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/benefit-icons/rdd-icon-shield.png",
+      "fileId": "6ad9e210ead997d09ae1cdf7",
+      "size": 3945,
+      "remotePath": "/rdd/benefit-icons/rdd-icon-shield.png",
+      "uploadedAt": "2026-12-01T09:10:44.817Z"
+    },
+    "Image kit hosting/rdd/benefit-icons/rdd-icon-tag.png": {
+      "contentHash": "sha256:6969ead968e395999514e35283afc2d58ffd8be0f05f5944d35da9d9307d5b81",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/benefit-icons/rdd-icon-tag.png",
+      "fileId": "6ad9e211ead997d09ae1d446",
+      "size": 2472,
+      "remotePath": "/rdd/benefit-icons/rdd-icon-tag.png",
+      "uploadedAt": "2026-12-01T09:10:46.769Z"
+    },
+    "Image kit hosting/rdd/black-friday-2026/2026-11-27/RDD BlackFriday Nov 27.webp": {
+      "contentHash": "sha256:601ebf6c734ff5561be53a503f45773906b81d2bf76db831058b15880865dce4",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/2026-11-27/RDD_BlackFriday_Nov_27.webp",
+      "fileId": "6b0e8f19ead997d09a88b4f2",
+      "size": 1255778,
+      "remotePath": "/rdd/black-friday-2026/2026-11-27/RDD_BlackFriday_Nov_27.webp",
+      "uploadedAt": "2026-12-01T09:10:50.696Z"
+    },
+    "Image kit hosting/rdd/black-friday-2026/RDD-BF2026-W45-AFrame-Hero-38bdc789e3be.png": {
+      "contentHash": "sha256:38bdc789e3be25bab07405124821d3b3e97adfad3e96b3185b1a2ad2e159b7a6",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/RDD-BF2026-W45-AFrame-Hero-38bdc789e3be.png",
+      "fileId": "6ae55140ead997d09af6e622",
+      "size": 990488,
+      "remotePath": "/rdd/black-friday-2026/RDD-BF2026-W45-AFrame-Hero-38bdc789e3be.png",
+      "uploadedAt": "2026-12-01T09:10:54.116Z"
+    },
+    "Image kit hosting/rdd/black-friday-2026/RDD-BF2026-W45-AFrame-Hero-v2.png": {
+      "contentHash": "sha256:d8fab98499361a73a4ee119f3c438b3847acb33faf856807dfe3e4c5255f2c24",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/RDD-BF2026-W45-AFrame-Hero-v2.png",
+      "fileId": "6ae721b9ead997d09a03743c",
+      "size": 2006091,
+      "remotePath": "/rdd/black-friday-2026/RDD-BF2026-W45-AFrame-Hero-v2.png",
+      "uploadedAt": "2026-12-01T09:10:56.802Z"
+    },
+    "Image kit hosting/rdd/black-friday-2026/RDD-BF2026-W45-Display-Ideas-Support-3617c236c3fd.png": {
+      "contentHash": "sha256:3617c236c3fd2be7f8d7f9f0a719291b30a9f0f1c8a72563f1936d8731bb9392",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/RDD-BF2026-W45-Display-Ideas-Support-3617c236c3fd.png",
+      "fileId": "6ae55140ead997d09af6e637",
+      "size": 1008623,
+      "remotePath": "/rdd/black-friday-2026/RDD-BF2026-W45-Display-Ideas-Support-3617c236c3fd.png",
+      "uploadedAt": "2026-12-01T09:10:58.996Z"
+    },
+    "Image kit hosting/rdd/black-friday-2026/RDD-BF2026-W45-Display-Ideas-Support-Approved-AFrame-61a63880057d.png": {
+      "contentHash": "sha256:61a63880057d3dd9614e93bfda16b493a9a072cc075e57e9d0a5c663fd378b00",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/RDD-BF2026-W45-Display-Ideas-Support-Approved-AFrame-61a63880057d.png",
+      "fileId": "6ae5630bead997d09a6564ee",
+      "size": 1049142,
+      "remotePath": "/rdd/black-friday-2026/RDD-BF2026-W45-Display-Ideas-Support-Approved-AFrame-61a63880057d.png",
+      "uploadedAt": "2026-12-01T09:11:01.232Z"
+    },
+    "Image kit hosting/rdd/black-friday-2026/RDD-BF2026-W45-Display-Ideas-Support-CTA-Free-65a784fd5d90.png": {
+      "contentHash": "sha256:65a784fd5d90fa27e8253ab78e49aafdb9ad3cdd9614f92db160ff61cf8528db",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/black-friday-2026/RDD-BF2026-W45-Display-Ideas-Support-CTA-Free-65a784fd5d90.png",
+      "fileId": "6ae55cfbead997d09a3ecc3e",
+      "size": 1003624,
+      "remotePath": "/rdd/black-friday-2026/RDD-BF2026-W45-Display-Ideas-Support-CTA-Free-65a784fd5d90.png",
+      "uploadedAt": "2026-12-01T09:11:03.678Z"
+    },
+    "Image kit hosting/rdd/cropped-benefit-photos/rdd-explore-categories.jpg": {
+      "contentHash": "sha256:7b6e09e0c57ee93ed6dbee12aac70cc838166c1ea1965c1e470a976162b8115e",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/cropped-benefit-photos/rdd-explore-categories.jpg",
+      "fileId": "6ad9e213ead997d09ae1d9fa",
+      "size": 44303,
+      "remotePath": "/rdd/cropped-benefit-photos/rdd-explore-categories.jpg",
+      "uploadedAt": "2026-12-01T09:11:06.115Z"
+    },
+    "Image kit hosting/rdd/cropped-benefit-photos/rdd-need-assistance.jpg": {
+      "contentHash": "sha256:e2f425b46bf9971e2ae9e9ad287127e97745c2b449fff0f894d08ed5705ba431",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/cropped-benefit-photos/rdd-need-assistance.jpg",
+      "fileId": "6ad9e214ead997d09ae1df63",
+      "size": 29279,
+      "remotePath": "/rdd/cropped-benefit-photos/rdd-need-assistance.jpg",
+      "uploadedAt": "2026-12-01T09:11:07.982Z"
+    },
+    "Image kit hosting/rdd/cropped-benefit-photos/rdd-shop-confidence.jpg": {
+      "contentHash": "sha256:c40d11d866cfe72e5aa1993bc18e646e21367835deb70fb800bfc5214dad6835",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/cropped-benefit-photos/rdd-shop-confidence.jpg",
+      "fileId": "6ad9e215ead997d09ae1e9c8",
+      "size": 37252,
+      "remotePath": "/rdd/cropped-benefit-photos/rdd-shop-confidence.jpg",
+      "uploadedAt": "2026-12-01T09:11:09.774Z"
+    },
+    "Image kit hosting/rdd/cropped-benefit-photos/rdd-subscriber-offers.jpg": {
+      "contentHash": "sha256:2735581a4126ea58cb879c9b123ca9151bb68d749c35ff388c10006218fe7120",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/cropped-benefit-photos/rdd-subscriber-offers.jpg",
+      "fileId": "6ad9e216ead997d09ae1f816",
+      "size": 43739,
+      "remotePath": "/rdd/cropped-benefit-photos/rdd-subscriber-offers.jpg",
+      "uploadedAt": "2026-12-01T09:11:11.541Z"
+    },
+    "Image kit hosting/rdd/customer-benefits-cards/RDD-Oct27-Card-ExploreMoreCategories.png": {
+      "contentHash": "sha256:197e69046caf8cd440b19667f8ac1e5641c28f5ef887af8c0f7a6d5e79b0d009",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/customer-benefits-cards/RDD-Oct27-Card-ExploreMoreCategories.png",
+      "fileId": "6ad9a691ead997d09a0db504",
+      "size": 350246,
+      "remotePath": "/rdd/customer-benefits-cards/RDD-Oct27-Card-ExploreMoreCategories.png",
+      "uploadedAt": "2026-12-01T09:11:13.747Z"
+    },
+    "Image kit hosting/rdd/customer-benefits-cards/RDD-Oct27-Card-NeedAssistance.png": {
+      "contentHash": "sha256:ef4ac099833ec909ea297586d40708dd849d547ab5e4915211a93ba3da740cc0",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/customer-benefits-cards/RDD-Oct27-Card-NeedAssistance.png",
+      "fileId": "6ad9a694ead997d09a0dc24a",
+      "size": 314702,
+      "remotePath": "/rdd/customer-benefits-cards/RDD-Oct27-Card-NeedAssistance.png",
+      "uploadedAt": "2026-12-01T09:11:15.866Z"
+    },
+    "Image kit hosting/rdd/customer-benefits-cards/RDD-Oct27-Card-ShopWithConfidence.png": {
+      "contentHash": "sha256:e9ccb0ea1520b1aefdc3f0e5ae8729cc1b273dfbce0148d70a273e36046098ad",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/customer-benefits-cards/RDD-Oct27-Card-ShopWithConfidence.png",
+      "fileId": "6ad9a68aead997d09a0d9059",
+      "size": 332787,
+      "remotePath": "/rdd/customer-benefits-cards/RDD-Oct27-Card-ShopWithConfidence.png",
+      "uploadedAt": "2026-12-01T09:11:17.897Z"
+    },
+    "Image kit hosting/rdd/customer-benefits-cards/RDD-Oct27-Card-SubscriberOffers.png": {
+      "contentHash": "sha256:8da420611a64512de50a3936eb292ea4caf482f3b9a59af16486f486d7fb02c4",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/customer-benefits-cards/RDD-Oct27-Card-SubscriberOffers.png",
+      "fileId": "6ad9a68eead997d09a0d9d04",
+      "size": 1771502,
+      "remotePath": "/rdd/customer-benefits-cards/RDD-Oct27-Card-SubscriberOffers.png",
+      "uploadedAt": "2026-12-01T09:11:20.690Z"
+    },
+    "Image kit hosting/rdd/customer-benefits-cards-v2/RDD-Card-ExploreMoreCategories-v2.png": {
+      "contentHash": "sha256:938543925711eda2a55563c0a903a4af3bee16f8948d90d7abcfacf9b6c91480",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/customer-benefits-cards-v2/RDD-Card-ExploreMoreCategories-v2.png",
+      "fileId": "6ad9b0f2ead997d09a593a4d",
+      "size": 1516723,
+      "remotePath": "/rdd/customer-benefits-cards-v2/RDD-Card-ExploreMoreCategories-v2.png",
+      "uploadedAt": "2026-12-01T09:11:23.171Z"
+    },
+    "Image kit hosting/rdd/customer-benefits-cards-v2/RDD-Card-NeedAssistance-v2.png": {
+      "contentHash": "sha256:7bd18799cfce9087b5495f35017f5df27862c6b20eee3e56f413f8856ad6cb8d",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/customer-benefits-cards-v2/RDD-Card-NeedAssistance-v2.png",
+      "fileId": "6ad9b0f5ead997d09a594723",
+      "size": 1436651,
+      "remotePath": "/rdd/customer-benefits-cards-v2/RDD-Card-NeedAssistance-v2.png",
+      "uploadedAt": "2026-12-01T09:11:25.546Z"
+    },
+    "Image kit hosting/rdd/customer-benefits-cards-v2/RDD-Card-ShopWithConfidence-v2.png": {
+      "contentHash": "sha256:b1792112eb81710320dac1a3efd19c95a6852ec5c8bb017e2a49bb13b2e2387e",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/customer-benefits-cards-v2/RDD-Card-ShopWithConfidence-v2.png",
+      "fileId": "6ad9b0f8ead997d09a59583b",
+      "size": 1463411,
+      "remotePath": "/rdd/customer-benefits-cards-v2/RDD-Card-ShopWithConfidence-v2.png",
+      "uploadedAt": "2026-12-01T09:11:27.960Z"
+    },
+    "Image kit hosting/rdd/customer-benefits-cards-v2/RDD-Card-SubscriberOffers-v2.png": {
+      "contentHash": "sha256:4fae4ee6952950976466495e4eb0495c4669327b19d96cb4c2b2c93388d1a97f",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/customer-benefits-cards-v2/RDD-Card-SubscriberOffers-v2.png",
+      "fileId": "6ad9b0fbead997d09a596514",
+      "size": 1573436,
+      "remotePath": "/rdd/customer-benefits-cards-v2/RDD-Card-SubscriberOffers-v2.png",
+      "uploadedAt": "2026-12-01T09:11:30.387Z"
+    },
+    "Image kit hosting/rdd/customer-benefits-cards-v3/RDD-Card-ExploreMoreCategories-v3.png": {
+      "contentHash": "sha256:ef54322dae91331921a0e96f796e963d0b330587778e38a881c8057b1c8db3f3",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/customer-benefits-cards-v3/RDD-Card-ExploreMoreCategories-v3.png",
+      "fileId": "6ad9e12fead997d09adba92f",
+      "size": 427284,
+      "remotePath": "/rdd/customer-benefits-cards-v3/RDD-Card-ExploreMoreCategories-v3.png",
+      "uploadedAt": "2026-12-01T09:11:32.368Z"
+    },
+    "Image kit hosting/rdd/customer-benefits-cards-v3/RDD-Card-NeedAssistance-v3.png": {
+      "contentHash": "sha256:d1bb8bd41bc960efbc03668bc311fba93a1bb1215da24858d08e5754ad3d2e5b",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/customer-benefits-cards-v3/RDD-Card-NeedAssistance-v3.png",
+      "fileId": "6ad9e130ead997d09adbaee9",
+      "size": 354210,
+      "remotePath": "/rdd/customer-benefits-cards-v3/RDD-Card-NeedAssistance-v3.png",
+      "uploadedAt": "2026-12-01T09:11:34.281Z"
+    },
+    "Image kit hosting/rdd/customer-benefits-cards-v3/RDD-Card-ShopWithConfidence-v3.png": {
+      "contentHash": "sha256:7f053edccc93c09c06db9cd42a5e2d341358d8e4ee70d53502612f4c9b8cb2e7",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/customer-benefits-cards-v3/RDD-Card-ShopWithConfidence-v3.png",
+      "fileId": "6ad9e131ead997d09adbb4c0",
+      "size": 377416,
+      "remotePath": "/rdd/customer-benefits-cards-v3/RDD-Card-ShopWithConfidence-v3.png",
+      "uploadedAt": "2026-12-01T09:11:36.223Z"
+    },
+    "Image kit hosting/rdd/customer-benefits-cards-v3/RDD-Card-SubscriberOffers-v3.png": {
+      "contentHash": "sha256:a777ff198d0a6c8949c4fcd419a950ac5efe24962ebd88405271901e67bc235d",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/customer-benefits-cards-v3/RDD-Card-SubscriberOffers-v3.png",
+      "fileId": "6ad9e132ead997d09adbbb0f",
+      "size": 408246,
+      "remotePath": "/rdd/customer-benefits-cards-v3/RDD-Card-SubscriberOffers-v3.png",
+      "uploadedAt": "2026-12-01T09:11:38.363Z"
+    },
+    "Image kit hosting/rdd/customer-benefits-cards-v4/RDD-Card-ExploreMoreCategories-v4.png": {
+      "contentHash": "sha256:e133ad311caa07f9ffb0275b57b7918bc8346f8d1cd376d349fad459e1b639fe",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/customer-benefits-cards-v4/RDD-Card-ExploreMoreCategories-v4.png",
+      "fileId": "6ad9b524ead997d09a7230cd",
+      "size": 1608233,
+      "remotePath": "/rdd/customer-benefits-cards-v4/RDD-Card-ExploreMoreCategories-v4.png",
+      "uploadedAt": "2026-12-01T09:11:40.957Z"
+    },
+    "Image kit hosting/rdd/customer-benefits-cards-v4/RDD-Card-NeedAssistance-v4.png": {
+      "contentHash": "sha256:3184db2aee1b86194dbd1dc65b6f0c156f579edbb2ad9545783d3717611f9c67",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/customer-benefits-cards-v4/RDD-Card-NeedAssistance-v4.png",
+      "fileId": "6ad9b526ead997d09a72416b",
+      "size": 1621726,
+      "remotePath": "/rdd/customer-benefits-cards-v4/RDD-Card-NeedAssistance-v4.png",
+      "uploadedAt": "2026-12-01T09:11:43.519Z"
+    },
+    "Image kit hosting/rdd/customer-benefits-cards-v4/RDD-Card-ShopWithConfidence-v4.png": {
+      "contentHash": "sha256:3e6025ed36c98c14f9763e2986979bbc7a04803e4a16350302afb422596849c3",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/customer-benefits-cards-v4/RDD-Card-ShopWithConfidence-v4.png",
+      "fileId": "6ad9b529ead997d09a725e4b",
+      "size": 1723865,
+      "remotePath": "/rdd/customer-benefits-cards-v4/RDD-Card-ShopWithConfidence-v4.png",
+      "uploadedAt": "2026-12-01T09:11:45.867Z"
+    },
+    "Image kit hosting/rdd/customer-benefits-cards-v4/RDD-Card-SubscriberOffers-v4.png": {
+      "contentHash": "sha256:b6b65b1a5ba8bbfed5ecd6e746858e8802f88f5108316bb267c7de5ca335ead0",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/customer-benefits-cards-v4/RDD-Card-SubscriberOffers-v4.png",
+      "fileId": "6ad9b52bead997d09a727740",
+      "size": 1960629,
+      "remotePath": "/rdd/customer-benefits-cards-v4/RDD-Card-SubscriberOffers-v4.png",
+      "uploadedAt": "2026-12-01T09:11:48.276Z"
+    },
+    "Image kit hosting/rdd/environmental-images/RDD-2026-42/RDD-2026-42-environment-event-hosts.png": {
+      "contentHash": "sha256:b0d391917d21cd426a140bb3ada18d7b8451d32f909fb5ef06dcaff20d66bc5f",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/environmental-images/RDD-2026-42/RDD-2026-42-environment-event-hosts.png",
+      "fileId": "6ac3887fead997d09a5dde3e",
+      "size": 368650,
+      "remotePath": "/rdd/environmental-images/RDD-2026-42/RDD-2026-42-environment-event-hosts.png",
+      "uploadedAt": "2026-12-01T09:11:52.054Z"
+    },
+    "Image kit hosting/rdd/environmental-images/RDD-2026-42/RDD-2026-42-environment-header.png": {
+      "contentHash": "sha256:bcbbc612fa161dbdd923294424a6fa2267e7f853fe2710a75109e5d0f3c40b84",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/environmental-images/RDD-2026-42/RDD-2026-42-environment-header.png",
+      "fileId": "6ac38882ead997d09a5e0c5d",
+      "size": 148450,
+      "remotePath": "/rdd/environmental-images/RDD-2026-42/RDD-2026-42-environment-header.png",
+      "uploadedAt": "2026-12-01T09:11:53.872Z"
+    },
+    "Image kit hosting/rdd/environmental-images/RDD-2026-42/RDD-2026-42-environment-office-experts.png": {
+      "contentHash": "sha256:fe15621fe45dbc1f182fb03850d8360cbe817e38070d7f5b5e606b1d15a1d9eb",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/environmental-images/RDD-2026-42/RDD-2026-42-environment-office-experts.png",
+      "fileId": "6ac38884ead997d09a5e20c8",
+      "size": 357331,
+      "remotePath": "/rdd/environmental-images/RDD-2026-42/RDD-2026-42-environment-office-experts.png",
+      "uploadedAt": "2026-12-01T09:11:55.787Z"
+    },
+    "Image kit hosting/rdd/environmental-images/RDD-2026-42/RDD-2026-42-environment-retail-pros.png": {
+      "contentHash": "sha256:59c75e2d5ca86e64177230bcb22c866ff53b5514e130c9bd0115c48a4be0376f",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/environmental-images/RDD-2026-42/RDD-2026-42-environment-retail-pros.png",
+      "fileId": "6ac38887ead997d09a5e57e0",
+      "size": 361713,
+      "remotePath": "/rdd/environmental-images/RDD-2026-42/RDD-2026-42-environment-retail-pros.png",
+      "uploadedAt": "2026-12-01T09:11:57.759Z"
+    },
+    "Image kit hosting/rdd/environmental-images/RDD-2026-42/RDD-2026-42-environment-tech-enthusiasts.png": {
+      "contentHash": "sha256:ac436ba2a775e5729fadd04b4124721fe778b3e0fd8d768aabcb31a28090613e",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/environmental-images/RDD-2026-42/RDD-2026-42-environment-tech-enthusiasts.png",
+      "fileId": "6ac3888aead997d09a5e887a",
+      "size": 342137,
+      "remotePath": "/rdd/environmental-images/RDD-2026-42/RDD-2026-42-environment-tech-enthusiasts.png",
+      "uploadedAt": "2026-12-01T09:11:59.710Z"
+    },
+    "Image kit hosting/rdd/environmental-images/RDD-2026-44/RDD-2026-44-environment-corporate-fitouts.png": {
+      "contentHash": "sha256:9c523c7cc46b5c6f3ed866e0f138743544f26ddd6072e612220b8740500c1339",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/environmental-images/RDD-2026-44/RDD-2026-44-environment-corporate-fitouts.png",
+      "fileId": "6ad458c8ead997d09af3399b",
+      "size": 385539,
+      "remotePath": "/rdd/environmental-images/RDD-2026-44/RDD-2026-44-environment-corporate-fitouts.png",
+      "uploadedAt": "2026-12-01T09:12:01.669Z"
+    },
+    "Image kit hosting/rdd/environmental-images/RDD-2026-44/RDD-2026-44-environment-creative-studios.png": {
+      "contentHash": "sha256:5335539af994d5773585e19391145cf42234438de66862ddde3de06b3d9d8f40",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/environmental-images/RDD-2026-44/RDD-2026-44-environment-creative-studios.png",
+      "fileId": "6ad458cdead997d09af34897",
+      "size": 459779,
+      "remotePath": "/rdd/environmental-images/RDD-2026-44/RDD-2026-44-environment-creative-studios.png",
+      "uploadedAt": "2026-12-01T09:12:03.552Z"
+    },
+    "Image kit hosting/rdd/environmental-images/RDD-2026-44/RDD-2026-44-environment-header.png": {
+      "contentHash": "sha256:d1ef7538e13de4ee15288f46fd7226891d52e4c0de154ea9c42a9c6b2839bcab",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/environmental-images/RDD-2026-44/RDD-2026-44-environment-header.png",
+      "fileId": "6ad458b9ead997d09af31254",
+      "size": 104619,
+      "remotePath": "/rdd/environmental-images/RDD-2026-44/RDD-2026-44-environment-header.png",
+      "uploadedAt": "2026-12-01T09:12:05.447Z"
+    },
+    "Image kit hosting/rdd/environmental-images/RDD-2026-44/RDD-2026-44-environment-home-workspaces.png": {
+      "contentHash": "sha256:f5f962c2057128824f59401638b6b50eeb4c6c7b567d183d7d769810c25e3f29",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/environmental-images/RDD-2026-44/RDD-2026-44-environment-home-workspaces.png",
+      "fileId": "6ad458c3ead997d09af3306b",
+      "size": 423851,
+      "remotePath": "/rdd/environmental-images/RDD-2026-44/RDD-2026-44-environment-home-workspaces.png",
+      "uploadedAt": "2026-12-01T09:12:07.333Z"
+    },
+    "Image kit hosting/rdd/environmental-images/RDD-2026-44/RDD-2026-44-environment-offices.png": {
+      "contentHash": "sha256:a00388d7abfce79a82cb9ccc59012e179050d82b2a662383c625ad06d43422f8",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/environmental-images/RDD-2026-44/RDD-2026-44-environment-offices.png",
+      "fileId": "6ad458beead997d09af3256a",
+      "size": 423955,
+      "remotePath": "/rdd/environmental-images/RDD-2026-44/RDD-2026-44-environment-offices.png",
+      "uploadedAt": "2026-12-01T09:12:09.294Z"
+    },
+    "Image kit hosting/rdd/hero-banners/Cork & Pin Boards_ Workplace Essentials.png": {
+      "contentHash": "sha256:c87dcb893b05ae017bf0fcfe5795194236e3eaf15560ffd6ca4e5997443c0bd5",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/hero-banners/Cork___Pin_Boards__Workplace_Essentials.png",
+      "fileId": "6ad758b9ead997d09adea6a9",
+      "size": 1997137,
+      "remotePath": "/rdd/hero-banners/Cork___Pin_Boards__Workplace_Essentials.png",
+      "uploadedAt": "2026-12-01T09:12:11.600Z"
+    },
+    "Image kit hosting/rdd/hero-banners/Organise, Engage, Inform Display RDD-2026-43 Banner.png": {
+      "contentHash": "sha256:2ff635de68d5dfa0beb6816bcd1a5b1f0e97149e596109c01b973da04c7d1320",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/hero-banners/Organise__Engage__Inform_Display_RDD-2026-43_Banner.png",
+      "fileId": "6acb6e92ead997d09a958700",
+      "size": 1873766,
+      "remotePath": "/rdd/hero-banners/Organise__Engage__Inform_Display_RDD-2026-43_Banner.png",
+      "uploadedAt": "2026-12-01T09:12:13.937Z"
+    },
+    "Image kit hosting/rdd/hero-banners/rdd-2026-41-hero-banner version4.png": {
+      "contentHash": "sha256:1b1ffe129a3c9f417215965d2a20186309b0a2c1213170fe0bd1d955062bb0af",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/hero-banners/rdd-2026-41-hero-banner_version4.png",
+      "fileId": "6abb17d5ead997d09a49c5fe",
+      "size": 1609332,
+      "remotePath": "/rdd/hero-banners/rdd-2026-41-hero-banner_version4.png",
+      "uploadedAt": "2026-12-01T09:12:16.135Z"
+    },
+    "Image kit hosting/rdd/hero-banners/RDD-2026-42-hero-banner-600.png": {
+      "contentHash": "sha256:ea4b861ea1939d9958832d86472679f378e36dd3768b53aed4c98f57c402abc8",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/hero-banners/RDD-2026-42-hero-banner-600.png",
+      "fileId": "6ad9e151ead997d09adc8bf9",
+      "size": 447963,
+      "remotePath": "/rdd/hero-banners/RDD-2026-42-hero-banner-600.png",
+      "uploadedAt": "2026-12-01T09:12:18.377Z"
+    },
+    "Image kit hosting/rdd/hero-banners/RDD-2026-44 Banner.png": {
+      "contentHash": "sha256:78fb7b8ae49ea7ef9c9cdabe928886d3cb093546c9f3ee9c216b529a8e623e1b",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/hero-banners/RDD-2026-44_Banner.png",
+      "fileId": "6ad459c6ead997d09af66b93",
+      "size": 2029916,
+      "remotePath": "/rdd/hero-banners/RDD-2026-44_Banner.png",
+      "uploadedAt": "2026-12-01T09:12:20.803Z"
+    },
+    "Image kit hosting/rdd/oct27-2026/RDD-Oct27-cork-pin-boards-bg-v1-EMAIL-1200x600.jpg": {
+      "contentHash": "sha256:7bf52cd409fbe0cee63a102eb628d4e863458f3a107597ac3ed226f267729866",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/oct27-2026/RDD-Oct27-cork-pin-boards-bg-v1-EMAIL-1200x600.jpg",
+      "fileId": "6ad9e158ead997d09adcb175",
+      "size": 135281,
+      "remotePath": "/rdd/oct27-2026/RDD-Oct27-cork-pin-boards-bg-v1-EMAIL-1200x600.jpg",
+      "uploadedAt": "2026-12-01T09:12:23.417Z"
+    },
+    "Image kit hosting/rdd/oct27-2026/RDD-Oct27-cork-pin-boards-bg-v1-MASTER-1500x750.jpg": {
+      "contentHash": "sha256:90f51b760df263f8505e66dca94c5299cbd5d3dafd32da9b99a1312f17f51cbb",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/oct27-2026/RDD-Oct27-cork-pin-boards-bg-v1-MASTER-1500x750.jpg",
+      "fileId": "6ad9e159ead997d09adcb8cd",
+      "size": 196875,
+      "remotePath": "/rdd/oct27-2026/RDD-Oct27-cork-pin-boards-bg-v1-MASTER-1500x750.jpg",
+      "uploadedAt": "2026-12-01T09:12:25.276Z"
+    },
+    "Image kit hosting/rdd/oct27-2026/RDD-Oct27-cork-pin-boards-hero-v4-EMAIL-1200x600.jpg": {
+      "contentHash": "sha256:5f8e2af338d2ce8b53a56273919ed4715ced02958ba36aeece52849394fad780",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/oct27-2026/RDD-Oct27-cork-pin-boards-hero-v4-EMAIL-1200x600.jpg",
+      "fileId": "6ad9e15bead997d09adcbe15",
+      "size": 163820,
+      "remotePath": "/rdd/oct27-2026/RDD-Oct27-cork-pin-boards-hero-v4-EMAIL-1200x600.jpg",
+      "uploadedAt": "2026-12-01T09:12:27.198Z"
+    },
+    "Image kit hosting/rdd/oct27-2026/RDD-Oct27-cork-pin-boards-hero-v4-final-EMAIL-1200x600.jpg": {
+      "contentHash": "sha256:8811006477423e02a4140c49e57288b47557038e9012af9f2a0dd9804ad38702",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/oct27-2026/RDD-Oct27-cork-pin-boards-hero-v4-final-EMAIL-1200x600.jpg",
+      "fileId": "6ad9e15cead997d09adcc37a",
+      "size": 168891,
+      "remotePath": "/rdd/oct27-2026/RDD-Oct27-cork-pin-boards-hero-v4-final-EMAIL-1200x600.jpg",
+      "uploadedAt": "2026-12-01T09:12:28.978Z"
+    },
+    "Image kit hosting/rdd/oct27-2026/RDD-Oct27-cork-pin-boards-hero-v4-final-MASTER-1500x750.jpg": {
+      "contentHash": "sha256:3858f178ccdf23eb6c186ecd42fa42934c6ee85de2174f70ca92ca12dabc3ec2",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/oct27-2026/RDD-Oct27-cork-pin-boards-hero-v4-final-MASTER-1500x750.jpg",
+      "fileId": "6ad9e15dead997d09adccb6c",
+      "size": 267028,
+      "remotePath": "/rdd/oct27-2026/RDD-Oct27-cork-pin-boards-hero-v4-final-MASTER-1500x750.jpg",
+      "uploadedAt": "2026-12-01T09:12:30.893Z"
+    },
+    "Image kit hosting/rdd/oct27-2026/RDD-Oct27-cork-pin-boards-hero-v4-final2-EMAIL-1200x600.jpg": {
+      "contentHash": "sha256:78d7fb00ca9baff0b0f96ab7193b0018f90507b8d5bc224918ce837a0f3d83d4",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/oct27-2026/RDD-Oct27-cork-pin-boards-hero-v4-final2-EMAIL-1200x600.jpg",
+      "fileId": "6ad9e15eead997d09adcd13c",
+      "size": 173852,
+      "remotePath": "/rdd/oct27-2026/RDD-Oct27-cork-pin-boards-hero-v4-final2-EMAIL-1200x600.jpg",
+      "uploadedAt": "2026-12-01T09:12:32.732Z"
+    },
+    "Image kit hosting/rdd/oct27-2026/RDD-Oct27-cork-pin-boards-hero-v4-final2-MASTER-1500x750.jpg": {
+      "contentHash": "sha256:3a780b5429b878480baeb05a99423a3e90737e96cd9c118ccd64c08737513cef",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/oct27-2026/RDD-Oct27-cork-pin-boards-hero-v4-final2-MASTER-1500x750.jpg",
+      "fileId": "6ad9e160ead997d09adcdffc",
+      "size": 274072,
+      "remotePath": "/rdd/oct27-2026/RDD-Oct27-cork-pin-boards-hero-v4-final2-MASTER-1500x750.jpg",
+      "uploadedAt": "2026-12-01T09:12:34.600Z"
+    },
+    "Image kit hosting/rdd/oct27-2026/RDD-Oct27-cork-pin-boards-hero-v4-MASTER-1500x750.jpg": {
+      "contentHash": "sha256:2da74c752006a3d0d3cc1800a363064571cbd0388ed20ce8934bada2c0aaea44",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/oct27-2026/RDD-Oct27-cork-pin-boards-hero-v4-MASTER-1500x750.jpg",
+      "fileId": "6ad9e161ead997d09adcec80",
+      "size": 263220,
+      "remotePath": "/rdd/oct27-2026/RDD-Oct27-cork-pin-boards-hero-v4-MASTER-1500x750.jpg",
+      "uploadedAt": "2026-12-01T09:12:36.467Z"
+    },
+    "Image kit hosting/rdd/oct27-2026/RDD-Oct27-office-hero-bg.png": {
+      "contentHash": "sha256:774106c4c0b12198af975363b79ad77f6f19770e70a2b1de7d121d496ce32732",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/oct27-2026/RDD-Oct27-office-hero-bg.png",
+      "fileId": "6ad5f585ead997d09aa65e3f",
+      "size": 2155899,
+      "remotePath": "/rdd/oct27-2026/RDD-Oct27-office-hero-bg.png",
+      "uploadedAt": "2026-12-01T09:12:38.959Z"
+    },
+    "Image kit hosting/rdd/oct27-2026/RDD-Oct27-office-hero-v3.jpg": {
+      "contentHash": "sha256:0697a57976b66781e59ba81cf0fbe712f92530cb4c2eb8c96b09558120efc7fe",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/oct27-2026/RDD-Oct27-office-hero-v3.jpg",
+      "fileId": "6ad6035eead997d09af4067d",
+      "size": 155161,
+      "remotePath": "/rdd/oct27-2026/RDD-Oct27-office-hero-v3.jpg",
+      "uploadedAt": "2026-12-01T09:12:40.799Z"
+    },
+    "Image kit hosting/rdd/oct27-2026/RDD-Oct27-teaser-bg-v3.jpg": {
+      "contentHash": "sha256:6fd58e5da40de05568903c3ca490a0b29c81e15c4c3ff08b524a846b02cdb740",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/oct27-2026/RDD-Oct27-teaser-bg-v3.jpg",
+      "fileId": "6ad60364ead997d09af41d56",
+      "size": 18329,
+      "remotePath": "/rdd/oct27-2026/RDD-Oct27-teaser-bg-v3.jpg",
+      "uploadedAt": "2026-12-01T09:12:42.596Z"
+    },
+    "Image kit hosting/rdd/popup-assets/RDD-Klaviyo-Popup-Banner-Mobile-V3.4.jpg": {
+      "contentHash": "sha256:d204ce7433b489e898f542cbf78c85e3a717183dfa97e4928dbcf7942355742a",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/popup-assets/RDD-Klaviyo-Popup-Banner-Mobile-V3.4.jpg",
+      "fileId": "6b0e8f8bead997d09a8ae032",
+      "size": 43243,
+      "remotePath": "/rdd/popup-assets/RDD-Klaviyo-Popup-Banner-Mobile-V3.4.jpg",
+      "uploadedAt": "2026-12-01T09:12:43.919Z"
+    },
+    "Image kit hosting/rdd/support-hero-banner/black-friday-coming-soon.png": {
+      "contentHash": "sha256:da7cd4eec03c375389d90080abba7626415767dcb4a29e38e45d19c552d289e8",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/support-hero-banner/black-friday-coming-soon.png",
+      "fileId": "6ad8489eead997d09a7c816d",
+      "size": 2080060,
+      "remotePath": "/rdd/support-hero-banner/black-friday-coming-soon.png",
+      "uploadedAt": "2026-12-01T09:12:46.877Z"
+    },
+    "Image kit hosting/ss/benefit-icons/ss-icon-grid.png": {
+      "contentHash": "sha256:f64f518e3e36c1308918d22a0eecf862e1dbecba6240197265a7767323f6742e",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/benefit-icons/ss-icon-grid.png",
+      "fileId": "6ad9e271ead997d09ae3fa71",
+      "size": 2456,
+      "remotePath": "/ss/benefit-icons/ss-icon-grid.png",
+      "uploadedAt": "2026-12-01T09:12:49.312Z"
+    },
+    "Image kit hosting/ss/benefit-icons/ss-icon-headset.png": {
+      "contentHash": "sha256:0adaeddd4e735732b961ab152a57016a5a6fe90cd986f912f109ce927266701a",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/benefit-icons/ss-icon-headset.png",
+      "fileId": "6ad9e272ead997d09ae3fe6f",
+      "size": 3510,
+      "remotePath": "/ss/benefit-icons/ss-icon-headset.png",
+      "uploadedAt": "2026-12-01T09:12:51.192Z"
+    },
+    "Image kit hosting/ss/benefit-icons/ss-icon-shield.png": {
+      "contentHash": "sha256:0392511f73ee4a2cfa911bfa64545f7874a02f4216227c961482d7c17cc94127",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/benefit-icons/ss-icon-shield.png",
+      "fileId": "6ad9e273ead997d09ae4074f",
+      "size": 4051,
+      "remotePath": "/ss/benefit-icons/ss-icon-shield.png",
+      "uploadedAt": "2026-12-01T09:12:53.042Z"
+    },
+    "Image kit hosting/ss/benefit-icons/ss-icon-tag.png": {
+      "contentHash": "sha256:e184e20ac1c7a975bf59192e64552fded5cdd47ba2271c92c7117c9522058d2d",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/benefit-icons/ss-icon-tag.png",
+      "fileId": "6ad9e274ead997d09ae40e62",
+      "size": 2513,
+      "remotePath": "/ss/benefit-icons/ss-icon-tag.png",
+      "uploadedAt": "2026-12-01T09:12:54.916Z"
+    },
+    "Image kit hosting/ss/bf-teaser/SS-Oct27-Black-Friday-Teaser-v1-EMAIL-1200x360.png": {
+      "contentHash": "sha256:6ac4b8d9c5153b326f3424fb08446fb3bed99a86ef3f464b824c6e2e92fbb7ac",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/bf-teaser/SS-Oct27-Black-Friday-Teaser-v1-EMAIL-1200x360.png",
+      "fileId": "6ad84a6bead997d09a853346",
+      "size": 676208,
+      "remotePath": "/ss/bf-teaser/SS-Oct27-Black-Friday-Teaser-v1-EMAIL-1200x360.png",
+      "uploadedAt": "2026-12-01T09:12:56.830Z"
+    },
+    "Image kit hosting/ss/bf-teaser-v2/SS-Oct27-Gritty-Industrial-BF-Banner-v1.png": {
+      "contentHash": "sha256:8d0eade91f83fcd3a48dbcd169d731b43b19d3e21ddd78c0ecfde9bf1406fdf6",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/bf-teaser-v2/SS-Oct27-Gritty-Industrial-BF-Banner-v1.png",
+      "fileId": "6ad8600aead997d09a1f6ebd",
+      "size": 2688503,
+      "remotePath": "/ss/bf-teaser-v2/SS-Oct27-Gritty-Industrial-BF-Banner-v1.png",
+      "uploadedAt": "2026-12-01T09:12:59.118Z"
+    },
+    "Image kit hosting/ss/bf-teaser-v3/SS-Oct27-Industrial-BF-Teaser-v2.png": {
+      "contentHash": "sha256:15ede6eea61a30197ffe3803ae208a3688780a7895ad032ba1761bce376b24a3",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/bf-teaser-v3/SS-Oct27-Industrial-BF-Teaser-v2.png",
+      "fileId": "6ad86e0cead997d09a802c9f",
+      "size": 2396748,
+      "remotePath": "/ss/bf-teaser-v3/SS-Oct27-Industrial-BF-Teaser-v2.png",
+      "uploadedAt": "2026-12-01T09:13:01.497Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/SS-BF2026-BSMYEL140-dark-card-v4.png": {
+      "contentHash": "sha256:82e445a8ece308e180028eeee8ba863fca16a014291bd0d03b8e18782f4a40bd",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/SS-BF2026-BSMYEL140-dark-card-v4.png",
+      "fileId": "6ad5ba93ead997d09a0019cf",
+      "size": 46044,
+      "remotePath": "/ss/black-friday-2026/SS-BF2026-BSMYEL140-dark-card-v4.png",
+      "uploadedAt": "2026-12-01T09:13:06.061Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/SS-BF2026-bulk-orders-v4-2x.jpg": {
+      "contentHash": "sha256:cac06c818d6af53d7f510da053458091fc443945d65df981477876807fffd87f",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/SS-BF2026-bulk-orders-v4-2x.jpg",
+      "fileId": "6ad5ba96ead997d09a003071",
+      "size": 90071,
+      "remotePath": "/ss/black-friday-2026/SS-BF2026-bulk-orders-v4-2x.jpg",
+      "uploadedAt": "2026-12-01T09:13:07.903Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/SS-BF2026-bulk-orders-v4.jpg": {
+      "contentHash": "sha256:4ed3a979025658e6ca6f2222f9632f8b5e1edd921888965ddf012239eb2fd11a",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/SS-BF2026-bulk-orders-v4.jpg",
+      "fileId": "6ad5ba98ead997d09a0063b8",
+      "size": 31300,
+      "remotePath": "/ss/black-friday-2026/SS-BF2026-bulk-orders-v4.jpg",
+      "uploadedAt": "2026-12-01T09:13:09.736Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/SS-BF2026-CABL03-dark-card-v4.png": {
+      "contentHash": "sha256:ce0b485939ab3fe8e0fb01419610e8dfc40c28d0aac233c09c07139cc9229ee9",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/SS-BF2026-CABL03-dark-card-v4.png",
+      "fileId": "6ad5ba9aead997d09a008b71",
+      "size": 136199,
+      "remotePath": "/ss/black-friday-2026/SS-BF2026-CABL03-dark-card-v4.png",
+      "uploadedAt": "2026-12-01T09:13:11.561Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/SS-BF2026-early-access-hero-v4-2x.jpg": {
+      "contentHash": "sha256:0c8c532bbba4f4988479647d3759f9b339bebcdc6d5476cddd46a4f1da067883",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/SS-BF2026-early-access-hero-v4-2x.jpg",
+      "fileId": "6ad5ba9dead997d09a00d2ce",
+      "size": 143790,
+      "remotePath": "/ss/black-friday-2026/SS-BF2026-early-access-hero-v4-2x.jpg",
+      "uploadedAt": "2026-12-01T09:13:13.443Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/SS-BF2026-early-access-hero-v4.jpg": {
+      "contentHash": "sha256:94495be72223a53f1b760cc2bf5676d012db82b99cbf7a97706a10cc884c8445",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/SS-BF2026-early-access-hero-v4.jpg",
+      "fileId": "6ad5baa0ead997d09a0100f0",
+      "size": 37599,
+      "remotePath": "/ss/black-friday-2026/SS-BF2026-early-access-hero-v4.jpg",
+      "uploadedAt": "2026-12-01T09:13:15.594Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/SS-BF2026-EXPBAR01RW-dark-card-v4.png": {
+      "contentHash": "sha256:9749d93985aa559b2d865e7317f428da590739d21291bdffbd1dd16f031a1f3d",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/SS-BF2026-EXPBAR01RW-dark-card-v4.png",
+      "fileId": "6ad5baa2ead997d09a0131fa",
+      "size": 141824,
+      "remotePath": "/ss/black-friday-2026/SS-BF2026-EXPBAR01RW-dark-card-v4.png",
+      "uploadedAt": "2026-12-01T09:13:17.403Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/SS-BF2026-icon-delivery-v4.png": {
+      "contentHash": "sha256:d56438b7107cd1f454ba90fa6773edd7843c1aff08f33cad3271af7d0690672f",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/SS-BF2026-icon-delivery-v4.png",
+      "fileId": "6ad5baa5ead997d09a014396",
+      "size": 418,
+      "remotePath": "/ss/black-friday-2026/SS-BF2026-icon-delivery-v4.png",
+      "uploadedAt": "2026-12-01T09:13:19.180Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/SS-BF2026-icon-experience-v4.png": {
+      "contentHash": "sha256:10183a55e75c324e7dbf94dc0c90a1fe82f8ea62a8b69d7cf6d5e63f7cd1a997",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/SS-BF2026-icon-experience-v4.png",
+      "fileId": "6ad5baa7ead997d09a01523d",
+      "size": 368,
+      "remotePath": "/ss/black-friday-2026/SS-BF2026-icon-experience-v4.png",
+      "uploadedAt": "2026-12-01T09:13:20.930Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/SS-BF2026-icon-offer-tag-v4.png": {
+      "contentHash": "sha256:78e4bbeb8b81510706d3b21ce892f113a985bd5cb9f4887be1498d5268778d6e",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/SS-BF2026-icon-offer-tag-v4.png",
+      "fileId": "6ad5baa9ead997d09a016a6a",
+      "size": 872,
+      "remotePath": "/ss/black-friday-2026/SS-BF2026-icon-offer-tag-v4.png",
+      "uploadedAt": "2026-12-01T09:13:22.764Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/SS-BF2026-icon-standards-v4.png": {
+      "contentHash": "sha256:20146acfdeb786d04aa5350144d892ce6597540067f4aeb897b9a1ce44a8101d",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/SS-BF2026-icon-standards-v4.png",
+      "fileId": "6ad5baacead997d09a018798",
+      "size": 634,
+      "remotePath": "/ss/black-friday-2026/SS-BF2026-icon-standards-v4.png",
+      "uploadedAt": "2026-12-01T09:13:24.496Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/SS-BF2026-icon-warranty-v4.png": {
+      "contentHash": "sha256:85e5586213b84487e31a33e9a1106260ac3a44387de5dd6fa2cff679caa9f4cc",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/SS-BF2026-icon-warranty-v4.png",
+      "fileId": "6ad5baaeead997d09a019c81",
+      "size": 796,
+      "remotePath": "/ss/black-friday-2026/SS-BF2026-icon-warranty-v4.png",
+      "uploadedAt": "2026-12-01T09:13:26.397Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/SS-BF2026-MIR450AC-dark-card-v4.png": {
+      "contentHash": "sha256:e2deb26c683be7ad918a68d7145d9ebfefe949042ef4f696f26783258851c471",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/SS-BF2026-MIR450AC-dark-card-v4.png",
+      "fileId": "6ad5bab1ead997d09a01aac0",
+      "size": 163038,
+      "remotePath": "/ss/black-friday-2026/SS-BF2026-MIR450AC-dark-card-v4.png",
+      "uploadedAt": "2026-12-01T09:13:28.195Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/SS-BF2026-RUBSPEHP2535-dark-card-v4.png": {
+      "contentHash": "sha256:3295e9af34c6eea9feda572059362bd0b03d145da5ff1e1d7b76ae112506a519",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/SS-BF2026-RUBSPEHP2535-dark-card-v4.png",
+      "fileId": "6ad5bab3ead997d09a01bd8b",
+      "size": 195463,
+      "remotePath": "/ss/black-friday-2026/SS-BF2026-RUBSPEHP2535-dark-card-v4.png",
+      "uploadedAt": "2026-12-01T09:13:30.159Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/SS-BF2026-W45-Convex-Mirror-Hero-d99052972b28.png": {
+      "contentHash": "sha256:d99052972b2898e1447049b0b4ee84957d91ed727df1eb6605122b31ef7e7498",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/SS-BF2026-W45-Convex-Mirror-Hero-d99052972b28.png",
+      "fileId": "6ae55140ead997d09af6e720",
+      "size": 1086359,
+      "remotePath": "/ss/black-friday-2026/SS-BF2026-W45-Convex-Mirror-Hero-d99052972b28.png",
+      "uploadedAt": "2026-12-01T09:13:32.192Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/SS-BF2026-W45-Safer-Workplaces-Support-0856f18a3ce6.png": {
+      "contentHash": "sha256:0856f18a3ce68236c7aa5825b7de6a5884d79563827f2cc989d8e31d6f6a6d7c",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/SS-BF2026-W45-Safer-Workplaces-Support-0856f18a3ce6.png",
+      "fileId": "6ae55141ead997d09af6e85e",
+      "size": 1138251,
+      "remotePath": "/ss/black-friday-2026/SS-BF2026-W45-Safer-Workplaces-Support-0856f18a3ce6.png",
+      "uploadedAt": "2026-12-01T09:13:34.247Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/SS-BF2026-W45-Safer-Workplaces-Support-CTA-Free-4478be29bea5.png": {
+      "contentHash": "sha256:4478be29bea5cc33fcb9b81abda1dcab11303f68518702bf08c9dc7967a9914a",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/SS-BF2026-W45-Safer-Workplaces-Support-CTA-Free-4478be29bea5.png",
+      "fileId": "6ae55d0bead997d09a3f089e",
+      "size": 1120409,
+      "remotePath": "/ss/black-friday-2026/SS-BF2026-W45-Safer-Workplaces-Support-CTA-Free-4478be29bea5.png",
+      "uploadedAt": "2026-12-01T09:13:36.254Z"
+    },
+    "Image kit hosting/ss/black-friday-2026/SS-BF2026-WHEST165010-dark-card-v4.png": {
+      "contentHash": "sha256:d433a8b5897a4a92285bb95c6e5700a1f724b0ae789a856d9d436f5b525870b8",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/black-friday-2026/SS-BF2026-WHEST165010-dark-card-v4.png",
+      "fileId": "6ad5bab5ead997d09a01cd5b",
+      "size": 88955,
+      "remotePath": "/ss/black-friday-2026/SS-BF2026-WHEST165010-dark-card-v4.png",
+      "uploadedAt": "2026-12-01T09:13:38.199Z"
+    },
+    "Image kit hosting/ss/cropped-benefit-photos/ss-need-guidance.jpg": {
+      "contentHash": "sha256:4f0c641dd9aa6fffff134983c0159deb7297294b7459209b7747ccb456e31426",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/cropped-benefit-photos/ss-need-guidance.jpg",
+      "fileId": "6ad9e294ead997d09ae4e864",
+      "size": 33344,
+      "remotePath": "/ss/cropped-benefit-photos/ss-need-guidance.jpg",
+      "uploadedAt": "2026-12-01T09:13:40.419Z"
+    },
+    "Image kit hosting/ss/cropped-benefit-photos/ss-shop-confidence.jpg": {
+      "contentHash": "sha256:adc62e7db915b94b5c8d4ef1ded81c450b25749370379a608e3e9d5b21835ea9",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/cropped-benefit-photos/ss-shop-confidence.jpg",
+      "fileId": "6ad9e295ead997d09ae4eff3",
+      "size": 46774,
+      "remotePath": "/ss/cropped-benefit-photos/ss-shop-confidence.jpg",
+      "uploadedAt": "2026-12-01T09:13:42.168Z"
+    },
+    "Image kit hosting/ss/cropped-benefit-photos/ss-subscriber-offers.jpg": {
+      "contentHash": "sha256:feb557830a7cef1beda665f3c5d19e2ac34d12fb22ab85995c17937a72f8eead",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/cropped-benefit-photos/ss-subscriber-offers.jpg",
+      "fileId": "6ad9e296ead997d09ae4f6d2",
+      "size": 48804,
+      "remotePath": "/ss/cropped-benefit-photos/ss-subscriber-offers.jpg",
+      "uploadedAt": "2026-12-01T09:13:43.869Z"
+    },
+    "Image kit hosting/ss/cropped-benefit-photos/ss-wide-product-range.jpg": {
+      "contentHash": "sha256:7854c798beb798b5b8272c4c021f9c912bcde4725fbce8e6df99f0b8e1fd095b",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/cropped-benefit-photos/ss-wide-product-range.jpg",
+      "fileId": "6ad9e298ead997d09ae4fcc3",
+      "size": 59126,
+      "remotePath": "/ss/cropped-benefit-photos/ss-wide-product-range.jpg",
+      "uploadedAt": "2026-12-01T09:13:45.685Z"
+    },
+    "Image kit hosting/ss/customer-benefits-cards/SS-Oct27-Card-NeedGuidance.png": {
+      "contentHash": "sha256:8f74384869aed60647b785d4ffb8d9d235d49d31174d10981f667d74356e160e",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/customer-benefits-cards/SS-Oct27-Card-NeedGuidance.png",
+      "fileId": "6ad99a02ead997d09ac6a9ba",
+      "size": 1617711,
+      "remotePath": "/ss/customer-benefits-cards/SS-Oct27-Card-NeedGuidance.png",
+      "uploadedAt": "2026-12-01T09:13:47.839Z"
+    },
+    "Image kit hosting/ss/customer-benefits-cards/SS-Oct27-Card-ShopWithConfidence.png": {
+      "contentHash": "sha256:7acf298c04abbb3333c955c650bda391e6d28e1d6460b6cdfbb69357f1b5534c",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/customer-benefits-cards/SS-Oct27-Card-ShopWithConfidence.png",
+      "fileId": "6ad999faead997d09ac688f5",
+      "size": 1676769,
+      "remotePath": "/ss/customer-benefits-cards/SS-Oct27-Card-ShopWithConfidence.png",
+      "uploadedAt": "2026-12-01T09:13:50.000Z"
+    },
+    "Image kit hosting/ss/customer-benefits-cards/SS-Oct27-Card-SubscriberOffers.png": {
+      "contentHash": "sha256:9521e98e782c86cc4576537749b9a442d8f773462052c7512f2f8be53992bf17",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/customer-benefits-cards/SS-Oct27-Card-SubscriberOffers.png",
+      "fileId": "6ad999fcead997d09ac69383",
+      "size": 1635920,
+      "remotePath": "/ss/customer-benefits-cards/SS-Oct27-Card-SubscriberOffers.png",
+      "uploadedAt": "2026-12-01T09:13:52.186Z"
+    },
+    "Image kit hosting/ss/customer-benefits-cards/SS-Oct27-Card-WideProductRange.png": {
+      "contentHash": "sha256:a3bcb22d9c046f41a988fc86034e12af3aec7931b7e58ef16f9f0bb769c1b777",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/customer-benefits-cards/SS-Oct27-Card-WideProductRange.png",
+      "fileId": "6ad999ffead997d09ac69d37",
+      "size": 1840309,
+      "remotePath": "/ss/customer-benefits-cards/SS-Oct27-Card-WideProductRange.png",
+      "uploadedAt": "2026-12-01T09:13:54.379Z"
+    },
+    "Image kit hosting/ss/customer-benefits-cards-v2/SS-Card-NeedGuidance-v2.png": {
+      "contentHash": "sha256:678b36c767f96998d886819810dd3ae0ed4190432eaa946dd684d55d2a604448",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/customer-benefits-cards-v2/SS-Card-NeedGuidance-v2.png",
+      "fileId": "6ad9b0feead997d09a59717e",
+      "size": 1707843,
+      "remotePath": "/ss/customer-benefits-cards-v2/SS-Card-NeedGuidance-v2.png",
+      "uploadedAt": "2026-12-01T09:13:56.535Z"
+    },
+    "Image kit hosting/ss/customer-benefits-cards-v2/SS-Card-ShopWithConfidence-v2.png": {
+      "contentHash": "sha256:65e002a633cd79dd2ce6a0bfb89a5f092a3eb0f1fb7b504053fc76109fd3037a",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/customer-benefits-cards-v2/SS-Card-ShopWithConfidence-v2.png",
+      "fileId": "6ad9b101ead997d09a598794",
+      "size": 1868488,
+      "remotePath": "/ss/customer-benefits-cards-v2/SS-Card-ShopWithConfidence-v2.png",
+      "uploadedAt": "2026-12-01T09:13:58.711Z"
+    },
+    "Image kit hosting/ss/customer-benefits-cards-v2/SS-Card-SubscriberOffers-v2.png": {
+      "contentHash": "sha256:ba8de04129f219be2c9e589b483bd22e76a98f93136e09d10e0c3b5e0d3a3a71",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/customer-benefits-cards-v2/SS-Card-SubscriberOffers-v2.png",
+      "fileId": "6ad9b104ead997d09a5992b0",
+      "size": 1773440,
+      "remotePath": "/ss/customer-benefits-cards-v2/SS-Card-SubscriberOffers-v2.png",
+      "uploadedAt": "2026-12-01T09:14:00.910Z"
+    },
+    "Image kit hosting/ss/customer-benefits-cards-v2/SS-Card-WideProductRange-v2.png": {
+      "contentHash": "sha256:bee7a6f87f749bec0f044c6c105e856a405920e08c14add9e5c62c1f65b0fa9c",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/customer-benefits-cards-v2/SS-Card-WideProductRange-v2.png",
+      "fileId": "6ad9b106ead997d09a599c5f",
+      "size": 1941439,
+      "remotePath": "/ss/customer-benefits-cards-v2/SS-Card-WideProductRange-v2.png",
+      "uploadedAt": "2026-12-01T09:14:03.205Z"
+    },
+    "Image kit hosting/ss/customer-benefits-cards-v3/SS-Card-NeedGuidance-v3.png": {
+      "contentHash": "sha256:0c959c472d954e8a7d986acd93b335f0d68559e018aefa9e71727fbb61e940cf",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/customer-benefits-cards-v3/SS-Card-NeedGuidance-v3.png",
+      "fileId": "6ad9e19eead997d09adec3c7",
+      "size": 472324,
+      "remotePath": "/ss/customer-benefits-cards-v3/SS-Card-NeedGuidance-v3.png",
+      "uploadedAt": "2026-12-01T09:14:05.074Z"
+    },
+    "Image kit hosting/ss/customer-benefits-cards-v3/SS-Card-ShopWithConfidence-v3.png": {
+      "contentHash": "sha256:b13b4f572446bda1a93edbf2348fbdeac9f7e2bb5b414bb46b58a98e9d1d76bb",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/customer-benefits-cards-v3/SS-Card-ShopWithConfidence-v3.png",
+      "fileId": "6ad9e1a0ead997d09adecacb",
+      "size": 492818,
+      "remotePath": "/ss/customer-benefits-cards-v3/SS-Card-ShopWithConfidence-v3.png",
+      "uploadedAt": "2026-12-01T09:14:07.025Z"
+    },
+    "Image kit hosting/ss/customer-benefits-cards-v3/SS-Card-SubscriberOffers-v3.png": {
+      "contentHash": "sha256:d6bb0e8548bdc291bdcdb344ac90b9133e40f50465228eafd23e50dcabada73f",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/customer-benefits-cards-v3/SS-Card-SubscriberOffers-v3.png",
+      "fileId": "6ad9e1a1ead997d09aded147",
+      "size": 456268,
+      "remotePath": "/ss/customer-benefits-cards-v3/SS-Card-SubscriberOffers-v3.png",
+      "uploadedAt": "2026-12-01T09:14:08.959Z"
+    },
+    "Image kit hosting/ss/customer-benefits-cards-v3/SS-Card-WideProductRange-v3.png": {
+      "contentHash": "sha256:deca6434523754b1705900576a907da3883f830af33b4ab1c37f570d10cfd7ab",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/customer-benefits-cards-v3/SS-Card-WideProductRange-v3.png",
+      "fileId": "6ad9e1a2ead997d09adee410",
+      "size": 475055,
+      "remotePath": "/ss/customer-benefits-cards-v3/SS-Card-WideProductRange-v3.png",
+      "uploadedAt": "2026-12-01T09:14:10.766Z"
+    },
+    "Image kit hosting/ss/customer-benefits-cards-v4/SS-Card-NeedGuidance-v4.png": {
+      "contentHash": "sha256:c28ac401ace2baa54cc2b5d1c8d8429018534c5156a9f4b9f8cf8fa85925e3a7",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/customer-benefits-cards-v4/SS-Card-NeedGuidance-v4.png",
+      "fileId": "6ad9b52fead997d09a729173",
+      "size": 1761635,
+      "remotePath": "/ss/customer-benefits-cards-v4/SS-Card-NeedGuidance-v4.png",
+      "uploadedAt": "2026-12-01T09:14:12.928Z"
+    },
+    "Image kit hosting/ss/customer-benefits-cards-v4/SS-Card-ShopWithConfidence-v4.png": {
+      "contentHash": "sha256:ed94143a2dff3ab19663354e55f9a2c662127c13d621a8939a911bf5698aab8b",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/customer-benefits-cards-v4/SS-Card-ShopWithConfidence-v4.png",
+      "fileId": "6ad9b531ead997d09a72a728",
+      "size": 2187460,
+      "remotePath": "/ss/customer-benefits-cards-v4/SS-Card-ShopWithConfidence-v4.png",
+      "uploadedAt": "2026-12-01T09:14:15.586Z"
+    },
+    "Image kit hosting/ss/customer-benefits-cards-v4/SS-Card-SubscriberOffers-v4.png": {
+      "contentHash": "sha256:679a88cee1c7a79c5fd8dfbe7b06339a40e06ac98c608bd4da2a928941c9242a",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/customer-benefits-cards-v4/SS-Card-SubscriberOffers-v4.png",
+      "fileId": "6ad9b534ead997d09a72b592",
+      "size": 1831928,
+      "remotePath": "/ss/customer-benefits-cards-v4/SS-Card-SubscriberOffers-v4.png",
+      "uploadedAt": "2026-12-01T09:14:17.918Z"
+    },
+    "Image kit hosting/ss/customer-benefits-cards-v4/SS-Card-WideProductRange-v4.png": {
+      "contentHash": "sha256:47b23a7a075ca5c691e72be2c4d732cff7b760ddaef05453160ccb768b93e6cf",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/customer-benefits-cards-v4/SS-Card-WideProductRange-v4.png",
+      "fileId": "6ad9b537ead997d09a72cae6",
+      "size": 2235514,
+      "remotePath": "/ss/customer-benefits-cards-v4/SS-Card-WideProductRange-v4.png",
+      "uploadedAt": "2026-12-01T09:14:20.234Z"
+    },
+    "Image kit hosting/ss/environmental-images/SS-2026-37/SS-2026-37-environment-construction-sites.png": {
+      "contentHash": "sha256:d9f21c3944f930127715a13e8712ca306b6bc804c2949bc4d11e5370549d04c6",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/environmental-images/SS-2026-37/SS-2026-37-environment-construction-sites.png",
+      "fileId": "6ac35dafead997d09a348fec",
+      "size": 378513,
+      "remotePath": "/ss/environmental-images/SS-2026-37/SS-2026-37-environment-construction-sites.png",
+      "uploadedAt": "2026-12-01T09:14:23.838Z"
+    },
+    "Image kit hosting/ss/environmental-images/SS-2026-37/SS-2026-37-environment-major-events.png": {
+      "contentHash": "sha256:e8e024f57619ae7b9077aebe72273ed51a0d243a3e423d0010ba6db8bee00124",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/environmental-images/SS-2026-37/SS-2026-37-environment-major-events.png",
+      "fileId": "6ac35db5ead997d09a34a9d7",
+      "size": 343361,
+      "remotePath": "/ss/environmental-images/SS-2026-37/SS-2026-37-environment-major-events.png",
+      "uploadedAt": "2026-12-01T09:14:25.677Z"
+    },
+    "Image kit hosting/ss/environmental-images/SS-2026-37/SS-2026-37-environment-parking-lots.png": {
+      "contentHash": "sha256:48fcbebc112fc62db7104e898087195d5ab0709f220c70d353df75fe49725742",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/environmental-images/SS-2026-37/SS-2026-37-environment-parking-lots.png",
+      "fileId": "6ac35db8ead997d09a34b97a",
+      "size": 353768,
+      "remotePath": "/ss/environmental-images/SS-2026-37/SS-2026-37-environment-parking-lots.png",
+      "uploadedAt": "2026-12-01T09:14:27.483Z"
+    },
+    "Image kit hosting/ss/environmental-images/SS-2026-37/SS-2026-37-environment-roadworks.png": {
+      "contentHash": "sha256:eb18915b1f1dd6bf26262832f860c86747639b51a4f93396bcbb29bcda2355e5",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/environmental-images/SS-2026-37/SS-2026-37-environment-roadworks.png",
+      "fileId": "6ac35dbbead997d09a34cd99",
+      "size": 362955,
+      "remotePath": "/ss/environmental-images/SS-2026-37/SS-2026-37-environment-roadworks.png",
+      "uploadedAt": "2026-12-01T09:14:29.365Z"
+    },
+    "Image kit hosting/ss/environmental-images/SS-2026-37/SS-2026-37-environment-warehouses.png": {
+      "contentHash": "sha256:2cf8e60aa6ed0ef6d385c2f3b917837bc418d5cb381c9fbbe499a897fe89cf6b",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/environmental-images/SS-2026-37/SS-2026-37-environment-warehouses.png",
+      "fileId": "6ac35db2ead997d09a349dc1",
+      "size": 344061,
+      "remotePath": "/ss/environmental-images/SS-2026-37/SS-2026-37-environment-warehouses.png",
+      "uploadedAt": "2026-12-01T09:14:31.213Z"
+    },
+    "Image kit hosting/ss/environmental-images/SS-2026-37/SS-2026-37-environmental-banner-v2.png": {
+      "contentHash": "sha256:a8723dda221ebb563ed5fbc2b7214beea1f4055cf087c2dcdb600dec77cbd049",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/environmental-images/SS-2026-37/SS-2026-37-environmental-banner-v2.png",
+      "fileId": "6ac364d7ead997d09a6922ab",
+      "size": 2333960,
+      "remotePath": "/ss/environmental-images/SS-2026-37/SS-2026-37-environmental-banner-v2.png",
+      "uploadedAt": "2026-12-01T09:14:33.563Z"
+    },
+    "Image kit hosting/ss/environmental-images/SS-2026-37/SS-2026-37-heading-perfect-for-every-space.png": {
+      "contentHash": "sha256:9499e04571f5cc277d135a8f1a0565f49ee8e408cd20efaf9bec7e4934ae0d57",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/environmental-images/SS-2026-37/SS-2026-37-heading-perfect-for-every-space.png",
+      "fileId": "6ac360b8ead997d09a428543",
+      "size": 277894,
+      "remotePath": "/ss/environmental-images/SS-2026-37/SS-2026-37-heading-perfect-for-every-space.png",
+      "uploadedAt": "2026-12-01T09:14:35.388Z"
+    },
+    "Image kit hosting/ss/environmental-images/SS-2026-37/SS-2026-37-v2-construction-sites.png": {
+      "contentHash": "sha256:769a09716105f9f70807e428c49c954466d92b4e18de742afc6042d9b459fea4",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/environmental-images/SS-2026-37/SS-2026-37-v2-construction-sites.png",
+      "fileId": "6ac366e5ead997d09a73a956",
+      "size": 450745,
+      "remotePath": "/ss/environmental-images/SS-2026-37/SS-2026-37-v2-construction-sites.png",
+      "uploadedAt": "2026-12-01T09:14:37.227Z"
+    },
+    "Image kit hosting/ss/environmental-images/SS-2026-37/SS-2026-37-v2-environmental-composite.png": {
+      "contentHash": "sha256:f44265054050216e4a513c834ff0d03e1a9c4c8e6e3709ed79c2d75e0cdaa8a2",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/environmental-images/SS-2026-37/SS-2026-37-v2-environmental-composite.png",
+      "fileId": "6ac3694aead997d09a832f92",
+      "size": 1003345,
+      "remotePath": "/ss/environmental-images/SS-2026-37/SS-2026-37-v2-environmental-composite.png",
+      "uploadedAt": "2026-12-01T09:14:39.235Z"
+    },
+    "Image kit hosting/ss/environmental-images/SS-2026-37/SS-2026-37-v2-heading.png": {
+      "contentHash": "sha256:559bcadd8c69b23a61ff81ee857544c08efd2cc74e45962f52170988fa004d2f",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/environmental-images/SS-2026-37/SS-2026-37-v2-heading.png",
+      "fileId": "6ac366e1ead997d09a738c89",
+      "size": 312023,
+      "remotePath": "/ss/environmental-images/SS-2026-37/SS-2026-37-v2-heading.png",
+      "uploadedAt": "2026-12-01T09:14:41.076Z"
+    },
+    "Image kit hosting/ss/environmental-images/SS-2026-37/SS-2026-37-v2-parking-lots.png": {
+      "contentHash": "sha256:b6b31e8b22df862f9c6668aaa3f9c74bc33b13c5ad3abfdb6306ed9b0ad93599",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/environmental-images/SS-2026-37/SS-2026-37-v2-parking-lots.png",
+      "fileId": "6ac366ecead997d09a73d38e",
+      "size": 418570,
+      "remotePath": "/ss/environmental-images/SS-2026-37/SS-2026-37-v2-parking-lots.png",
+      "uploadedAt": "2026-12-01T09:14:42.947Z"
+    },
+    "Image kit hosting/ss/environmental-images/SS-2026-37/SS-2026-37-v2-roadworks.png": {
+      "contentHash": "sha256:49c1f72b4afd2cdcf42f2fb8cd602e4beaece631e3de352efccdcdeac48f2935",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/environmental-images/SS-2026-37/SS-2026-37-v2-roadworks.png",
+      "fileId": "6ac366efead997d09a73e9e5",
+      "size": 442411,
+      "remotePath": "/ss/environmental-images/SS-2026-37/SS-2026-37-v2-roadworks.png",
+      "uploadedAt": "2026-12-01T09:14:44.808Z"
+    },
+    "Image kit hosting/ss/environmental-images/SS-2026-37/SS-2026-37-v2-warehouses.png": {
+      "contentHash": "sha256:a260461ef261127d0ed87c66ca4e891c356af600f0647927f7afde90b22dad79",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/environmental-images/SS-2026-37/SS-2026-37-v2-warehouses.png",
+      "fileId": "6ac366e8ead997d09a73c303",
+      "size": 418519,
+      "remotePath": "/ss/environmental-images/SS-2026-37/SS-2026-37-v2-warehouses.png",
+      "uploadedAt": "2026-12-01T09:14:46.709Z"
+    },
+    "Image kit hosting/ss/hero-banners/Bollards Built to Protect SS-2026-38..png": {
+      "contentHash": "sha256:79144f765aa1f693ddfb792a811fa0a4e32e26d06c734863916fe77235f3eb97",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/hero-banners/Bollards_Built_to_Protect_SS-2026-38..png",
+      "fileId": "6accb28cead997d09ad55bd3",
+      "size": 1852505,
+      "remotePath": "/ss/hero-banners/Bollards_Built_to_Protect_SS-2026-38..png",
+      "uploadedAt": "2026-12-01T09:14:48.907Z"
+    },
+    "Image kit hosting/ss/hero-banners/Portable Barrier Construction Safety Banner.png": {
+      "contentHash": "sha256:1afc02b1d2362fa22717f616b25f22602025810368be0c0fd03468de66a65ece",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/hero-banners/Portable_Barrier_Construction_Safety_Banner.png",
+      "fileId": "6ad75866ead997d09adcf73b",
+      "size": 2194537,
+      "remotePath": "/ss/hero-banners/Portable_Barrier_Construction_Safety_Banner.png",
+      "uploadedAt": "2026-12-01T09:14:51.263Z"
+    },
+    "Image kit hosting/ss/hero-banners/ss-2026-36-hero-banner.png": {
+      "contentHash": "sha256:eb92278ddd99418cca2c53d73cf5e922f7fde046855cec44da0d6200b17169ff",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/hero-banners/ss-2026-36-hero-banner.png",
+      "fileId": "6ab79b6eead997d09a179c6f",
+      "size": 406447,
+      "remotePath": "/ss/hero-banners/ss-2026-36-hero-banner.png",
+      "uploadedAt": "2026-12-01T09:14:53.203Z"
+    },
+    "Image kit hosting/ss/hero-banners/SS-2026-37-hero-banner v2.png": {
+      "contentHash": "sha256:6cec350a1aeba96857301b3934ce9c0c2941d323bb62862708467ce49e873dfe",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/hero-banners/SS-2026-37-hero-banner_v2.png",
+      "fileId": "6ac35dcaead997d09a35066e",
+      "size": 2187899,
+      "remotePath": "/ss/hero-banners/SS-2026-37-hero-banner_v2.png",
+      "uploadedAt": "2026-12-01T09:14:55.516Z"
+    },
+    "Image kit hosting/ss/hero-banners/SS-2026-39 Banner.png": {
+      "contentHash": "sha256:e92ddab1118121b942b1a9e4718b64dd3ed6ccba3fb9cd8fb6437bab6472b9b6",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/hero-banners/SS-2026-39_Banner.png",
+      "fileId": "6ad42c1aead997d09a1e9d2d",
+      "size": 2429272,
+      "remotePath": "/ss/hero-banners/SS-2026-39_Banner.png",
+      "uploadedAt": "2026-12-01T09:14:57.790Z"
+    },
+    "Image kit hosting/ss/hero-banners/SS-BF2026-industrial-hero-band-v1-2x.jpg": {
+      "contentHash": "sha256:aed91cdcb854f53c18ff3249bd473a91b1aefd78a9cbd51f47605c735ed9a297",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/hero-banners/SS-BF2026-industrial-hero-band-v1-2x.jpg",
+      "fileId": "6ad57fb3ead997d09a72c21f",
+      "size": 52532,
+      "remotePath": "/ss/hero-banners/SS-BF2026-industrial-hero-band-v1-2x.jpg",
+      "uploadedAt": "2026-12-01T09:14:59.587Z"
+    },
+    "Image kit hosting/ss/hero-banners/SS-BF2026-industrial-hero-band-v1.jpg": {
+      "contentHash": "sha256:ffdb2a6f931aaf3bbdf4fcc185ccb771f6285dcffb7b3c6a99eeb059a85cca03",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/hero-banners/SS-BF2026-industrial-hero-band-v1.jpg",
+      "fileId": "6ad57fb5ead997d09a72c4f3",
+      "size": 19952,
+      "remotePath": "/ss/hero-banners/SS-BF2026-industrial-hero-band-v1.jpg",
+      "uploadedAt": "2026-12-01T09:15:01.365Z"
+    },
+    "Image kit hosting/ss/oct27-2026/SS-Oct27-industrial-hero-bg.png": {
+      "contentHash": "sha256:93345277facddbbf16afa775e421544c4a619af98450b8fd5e4d0d5edb3cc50f",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/oct27-2026/SS-Oct27-industrial-hero-bg.png",
+      "fileId": "6ad5f58cead997d09aa679bd",
+      "size": 2073515,
+      "remotePath": "/ss/oct27-2026/SS-Oct27-industrial-hero-bg.png",
+      "uploadedAt": "2026-12-01T09:15:05.205Z"
+    },
+    "Image kit hosting/ss/oct27-2026/SS-Oct27-industrial-hero-v3.jpg": {
+      "contentHash": "sha256:5b101e71b5d07485116c2c8d17b9e2196d6f3ff875585f2d6c14de78d4382295",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/oct27-2026/SS-Oct27-industrial-hero-v3.jpg",
+      "fileId": "6ad6036aead997d09af4484d",
+      "size": 142456,
+      "remotePath": "/ss/oct27-2026/SS-Oct27-industrial-hero-v3.jpg",
+      "uploadedAt": "2026-12-01T09:15:06.975Z"
+    },
+    "Image kit hosting/ss/oct27-2026/SS-Oct27-PLB65H-dark-card.png": {
+      "contentHash": "sha256:ecb2b8a672d1809a024ec4c13f996153919da7d7f4a9915e89fa870c9200f64c",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/oct27-2026/SS-Oct27-PLB65H-dark-card.png",
+      "fileId": "6ad61339ead997d09a464106",
+      "size": 20754,
+      "remotePath": "/ss/oct27-2026/SS-Oct27-PLB65H-dark-card.png",
+      "uploadedAt": "2026-12-01T09:15:08.722Z"
+    },
+    "Image kit hosting/ss/oct27-2026/SS-Oct27-RKRBYEL12M-dark-card.png": {
+      "contentHash": "sha256:abca63d49017d2a54571fd2d1582e2b41cd624d439f67f777dd106f3e94f8473",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/oct27-2026/SS-Oct27-RKRBYEL12M-dark-card.png",
+      "fileId": "6ad61338ead997d09a463a66",
+      "size": 30232,
+      "remotePath": "/ss/oct27-2026/SS-Oct27-RKRBYEL12M-dark-card.png",
+      "uploadedAt": "2026-12-01T09:15:10.615Z"
+    },
+    "Image kit hosting/ss/oct27-2026/SS-Oct27-RTRRUB75-dark-card.png": {
+      "contentHash": "sha256:5d1145ebe8fd0f85b69757749e297b9f0308dd26a35c588cb90225c9112a8928",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/oct27-2026/SS-Oct27-RTRRUB75-dark-card.png",
+      "fileId": "6ad6133bead997d09a464b4a",
+      "size": 15990,
+      "remotePath": "/ss/oct27-2026/SS-Oct27-RTRRUB75-dark-card.png",
+      "uploadedAt": "2026-12-01T09:15:12.479Z"
+    },
+    "Image kit hosting/ss/oct27-2026/SS-Oct27-site-protection-access-control-bg-v1-EMAIL-1200x600.jpg": {
+      "contentHash": "sha256:a32bff388170b2456908b0eaf8140ac30e4d4c91e358706731fd7c40b739de8a",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/oct27-2026/SS-Oct27-site-protection-access-control-bg-v1-EMAIL-1200x600.jpg",
+      "fileId": "6ad9e1d6ead997d09ae0585c",
+      "size": 130782,
+      "remotePath": "/ss/oct27-2026/SS-Oct27-site-protection-access-control-bg-v1-EMAIL-1200x600.jpg",
+      "uploadedAt": "2026-12-01T09:15:14.982Z"
+    },
+    "Image kit hosting/ss/oct27-2026/SS-Oct27-site-protection-access-control-bg-v1-MASTER-1500x750.jpg": {
+      "contentHash": "sha256:2f8a96be7a56fb6657d2a6db5c6ca41a04deae1bf39feaa38dc2a3a1237c9cf5",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/oct27-2026/SS-Oct27-site-protection-access-control-bg-v1-MASTER-1500x750.jpg",
+      "fileId": "6ad9e1d8ead997d09ae06184",
+      "size": 194027,
+      "remotePath": "/ss/oct27-2026/SS-Oct27-site-protection-access-control-bg-v1-MASTER-1500x750.jpg",
+      "uploadedAt": "2026-12-01T09:15:16.760Z"
+    },
+    "Image kit hosting/ss/oct27-2026/SS-Oct27-site-protection-access-control-hero-v4-EMAIL-1200x600.jpg": {
+      "contentHash": "sha256:10d3ee56a28089683c2eb0ff104faa1aeef0dfabfae0ea88f548765668f665bd",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/oct27-2026/SS-Oct27-site-protection-access-control-hero-v4-EMAIL-1200x600.jpg",
+      "fileId": "6ad9e1d9ead997d09ae06d2d",
+      "size": 178956,
+      "remotePath": "/ss/oct27-2026/SS-Oct27-site-protection-access-control-hero-v4-EMAIL-1200x600.jpg",
+      "uploadedAt": "2026-12-01T09:15:18.558Z"
+    },
+    "Image kit hosting/ss/oct27-2026/SS-Oct27-site-protection-access-control-hero-v4-final-EMAIL-1200x600.jpg": {
+      "contentHash": "sha256:03ec55528ebd3bdfd7d94a6fa873b0045d59d582d3e36578855eb32ea1c29d97",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/oct27-2026/SS-Oct27-site-protection-access-control-hero-v4-final-EMAIL-1200x600.jpg",
+      "fileId": "6ad9e1daead997d09ae07577",
+      "size": 179188,
+      "remotePath": "/ss/oct27-2026/SS-Oct27-site-protection-access-control-hero-v4-final-EMAIL-1200x600.jpg",
+      "uploadedAt": "2026-12-01T09:15:20.347Z"
+    },
+    "Image kit hosting/ss/oct27-2026/SS-Oct27-site-protection-access-control-hero-v4-final-MASTER-1500x750.jpg": {
+      "contentHash": "sha256:a8e7d047140efceb350418fd062644650beed2b95eabd8625d961f38318d6368",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/oct27-2026/SS-Oct27-site-protection-access-control-hero-v4-final-MASTER-1500x750.jpg",
+      "fileId": "6ad9e1dbead997d09ae07c72",
+      "size": 286720,
+      "remotePath": "/ss/oct27-2026/SS-Oct27-site-protection-access-control-hero-v4-final-MASTER-1500x750.jpg",
+      "uploadedAt": "2026-12-01T09:15:22.165Z"
+    },
+    "Image kit hosting/ss/oct27-2026/SS-Oct27-site-protection-access-control-hero-v4-final2-EMAIL-1200x600.jpg": {
+      "contentHash": "sha256:e30df9de54435162745e4b892974b66a73a52df61097a0ea498a921516331bc1",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/oct27-2026/SS-Oct27-site-protection-access-control-hero-v4-final2-EMAIL-1200x600.jpg",
+      "fileId": "6ad9e1ddead997d09ae0838e",
+      "size": 178020,
+      "remotePath": "/ss/oct27-2026/SS-Oct27-site-protection-access-control-hero-v4-final2-EMAIL-1200x600.jpg",
+      "uploadedAt": "2026-12-01T09:15:23.918Z"
+    },
+    "Image kit hosting/ss/oct27-2026/SS-Oct27-site-protection-access-control-hero-v4-final2-MASTER-1500x750.jpg": {
+      "contentHash": "sha256:56fbdf6c4c97d21cfd5a6a233b1ca0594e6b4793de97c9f3c69a0815e7e3ee52",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/oct27-2026/SS-Oct27-site-protection-access-control-hero-v4-final2-MASTER-1500x750.jpg",
+      "fileId": "6ad9e1deead997d09ae08acb",
+      "size": 285313,
+      "remotePath": "/ss/oct27-2026/SS-Oct27-site-protection-access-control-hero-v4-final2-MASTER-1500x750.jpg",
+      "uploadedAt": "2026-12-01T09:15:25.907Z"
+    },
+    "Image kit hosting/ss/oct27-2026/SS-Oct27-site-protection-access-control-hero-v4-MASTER-1500x750.jpg": {
+      "contentHash": "sha256:6bbc1201e03fced700ad5fb2432fff34144e59fcc9477b5c818837880c92621f",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/oct27-2026/SS-Oct27-site-protection-access-control-hero-v4-MASTER-1500x750.jpg",
+      "fileId": "6ad9e1dfead997d09ae08f04",
+      "size": 285928,
+      "remotePath": "/ss/oct27-2026/SS-Oct27-site-protection-access-control-hero-v4-MASTER-1500x750.jpg",
+      "uploadedAt": "2026-12-01T09:15:27.784Z"
+    },
+    "Image kit hosting/ss/oct27-2026/SS-Oct27-site-protection-access-control-hero-v4-product-composite-EMAIL-1200x600.jpg": {
+      "contentHash": "sha256:8c774552e6768c6ba9ed4fc9db1cbde513c163b50458ebd162569b2f91aa4d91",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/oct27-2026/SS-Oct27-site-protection-access-control-hero-v4-product-composite-EMAIL-1200x600.jpg",
+      "fileId": "6ad6df00ead997d09ae63691",
+      "size": 175849,
+      "remotePath": "/ss/oct27-2026/SS-Oct27-site-protection-access-control-hero-v4-product-composite-EMAIL-1200x600.jpg",
+      "uploadedAt": "2026-12-01T09:15:29.579Z"
+    },
+    "Image kit hosting/ss/oct27-2026/SS-Oct27-site-protection-access-control-hero-v4-product-composite-MASTER-1500x750.jpg": {
+      "contentHash": "sha256:ff626471a8c2ca15aad5647daed91fa48d6b6ee8a43281d0b8c90edd1efbf819",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/oct27-2026/SS-Oct27-site-protection-access-control-hero-v4-product-composite-MASTER-1500x750.jpg",
+      "fileId": "6ad9e1e2ead997d09ae0a3ae",
+      "size": 280037,
+      "remotePath": "/ss/oct27-2026/SS-Oct27-site-protection-access-control-hero-v4-product-composite-MASTER-1500x750.jpg",
+      "uploadedAt": "2026-12-01T09:15:31.578Z"
+    },
+    "Image kit hosting/ss/oct27-2026/SS-Oct27-teaser-bg-v3.jpg": {
+      "contentHash": "sha256:cc75940edbfc06f32a3ae745c984734f858f6af46bafe071eed725fe4065756b",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/oct27-2026/SS-Oct27-teaser-bg-v3.jpg",
+      "fileId": "6ad60370ead997d09af45f5e",
+      "size": 28416,
+      "remotePath": "/ss/oct27-2026/SS-Oct27-teaser-bg-v3.jpg",
+      "uploadedAt": "2026-12-01T09:15:33.674Z"
+    },
+    "Image kit hosting/ss/popup-assets/SS-Klaviyo-Popup-Banner-Mobile-V3.4.jpg": {
+      "contentHash": "sha256:21e23f328f0c36b82c4589cedfbdb9a936c999d7d5cb3a7fcfb01deec234a7a5",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/popup-assets/SS-Klaviyo-Popup-Banner-Mobile-V3.4.jpg",
+      "fileId": "6b0e8fb9ead997d09a8bb4c4",
+      "size": 83577,
+      "remotePath": "/ss/popup-assets/SS-Klaviyo-Popup-Banner-Mobile-V3.4.jpg",
+      "uploadedAt": "2026-12-01T09:15:35.415Z"
+    },
+    "Image kit hosting/sc/popup-assets/SC-Klaviyo-Popup-Banner-Mobile-V3.4.jpg": {
+      "contentHash": "sha256:fc3462b0347ebd45995e8c2185499a927b27c0c6cdef3279104cc9465c5e362d",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/popup-assets/SC-Klaviyo-Popup-Banner-Mobile-V3.4.jpg",
+      "fileId": "6b0e8fc0ead997d09a8bebd6",
+      "size": 62175,
+      "remotePath": "/sc/popup-assets/SC-Klaviyo-Popup-Banner-Mobile-V3.4.jpg",
+      "uploadedAt": "2026-12-01T09:15:47.536Z"
+    },
+    "Image kit hosting/rdd/popup-assets/RDD-Klaviyo-Popup-Banner-Mobile-V3.5.jpg": {
+      "contentHash": "sha256:c5d385a29b79ce66cd57cb89aa1d213ed847382147cc73c5ed8c06ded42b6795",
+      "url": "https://ik.imagekit.io/5jjsemhse/rdd/popup-assets/RDD-Klaviyo-Popup-Banner-Mobile-V3.5.jpg",
+      "fileId": "6b0ea16eead997d09a0313a4",
+      "size": 57750,
+      "remotePath": "/rdd/popup-assets/RDD-Klaviyo-Popup-Banner-Mobile-V3.5.jpg",
+      "uploadedAt": "2026-12-01T10:29:03.439Z"
+    },
+    "Image kit hosting/ss/popup-assets/SS-Klaviyo-Popup-Banner-Mobile-V3.5.jpg": {
+      "contentHash": "sha256:71303010dc427e2aa6f1b1f22d5156a14b5a25d4f6f13bd6d4d9293ce84b8183",
+      "url": "https://ik.imagekit.io/5jjsemhse/ss/popup-assets/SS-Klaviyo-Popup-Banner-Mobile-V3.5.jpg",
+      "fileId": "6b0ea174ead997d09a03375d",
+      "size": 86518,
+      "remotePath": "/ss/popup-assets/SS-Klaviyo-Popup-Banner-Mobile-V3.5.jpg",
+      "uploadedAt": "2026-12-01T10:29:09.864Z"
+    },
+    "Image kit hosting/sc/popup-assets/SC-Klaviyo-Popup-Banner-Mobile-V3.5.jpg": {
+      "contentHash": "sha256:173f3262af6389dfeadb4dc21857d07d6648db44c6650c0c28c549d753b29edc",
+      "url": "https://ik.imagekit.io/5jjsemhse/sc/popup-assets/SC-Klaviyo-Popup-Banner-Mobile-V3.5.jpg",
+      "fileId": "6b0ea178ead997d09a034dd1",
+      "size": 68774,
+      "remotePath": "/sc/popup-assets/SC-Klaviyo-Popup-Banner-Mobile-V3.5.jpg",
+      "uploadedAt": "2026-12-01T10:29:13.543Z"
+    }
+  }
+}

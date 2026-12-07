@@ -10,8 +10,14 @@ Full engineering history: `Archive/CLAUDE-LEGACY.md` §6.8/§6.9/§6.17.
 
 1. **2-column desktop grid.** Two cards per row. Different column count only when explicitly requested.
 2. **Fixed-height `<td>` regions** are the equal-height mechanism — not `min-height`, not flexbox/grid.
-   Each card reserves: image · title (2 lines) · description (2 lines) · price · CTA/status.
+   Each card reserves: image · title · description (2 lines) · price · CTA/status.
    `<td height="N">` + `style="height:Npx"` — the one sizing primitive Outlook honours.
+   The title cell's height is NOT a hardcoded 40px: `platform/render/renderer.js`
+   (`titleRowHeightFor`) sizes it to the longest REAL title actually present in the
+   render (never truncated/invented), applied UNIFORMLY to every card in the grid —
+   never per-card — so a single unusually long product name can't desync one card's
+   price/button row from its pair (RDD-2026-41). Stays at the 40px 2-line default
+   when no title needs more.
 3. **Image / title / price are separate sibling anchors** to the same product URL.
    Never wrap a `<table>` inside an `<a>`.
 4. **Price badge = shrink-to-fit centred `<table>`**, fill+radius on the `<td>`, price as inline `<a>`
