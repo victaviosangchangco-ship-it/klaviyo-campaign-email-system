@@ -68,6 +68,7 @@ async function createCampaign(options = {}) {
         audienceConfirmed: options.audienceConfirmed === true,
         week: options.week || null,
         campaign: options.campaign || null,
+        brief: options.brief || null,
         // DEFAULT is live Lark (SYSTEM PATCH: Stale Calendar Guard). `--calendar json`
         // opts into the generated-runtime-JSON fallback explicitly.
         calendarSource: options.calendarSource || 'lark',
@@ -86,6 +87,12 @@ async function createCampaign(options = {}) {
     // theme relevance always engage); `--klaviyo` runs the FINAL MVP orchestrator
     // (same campaign resolution, plus the Klaviyo draft steps). Neither path can
     // reach the pipeline without a resolved campaign.
+    if (options.brief && options.klaviyo && !options.dryRun) {
+      throw new ApprovalRequired(
+        'Manual-brief runs build the review draft only. Push an approved draft to an EXISTING Klaviyo Draft with ' +
+        '"npm run sync:campaign -- --brand <CODE> --campaign <id>" (audience-guarded); --klaviyo is not supported with --brief.'
+      );
+    }
     const result = options.klaviyo && !options.dryRun
       ? await runLiveCampaign(ctx)
       : await generateWeeklyCampaign(ctx);

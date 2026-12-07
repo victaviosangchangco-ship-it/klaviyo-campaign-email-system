@@ -14,6 +14,7 @@
 
 'use strict';
 
+const fs = require('fs');
 const path = require('path');
 const { loadBrandConfig, REPO_ROOT } = require('../../common/config');
 const { parseEnvFile } = require('../../common/env');
@@ -143,4 +144,21 @@ function validateForDraft(cfg) {
   return { ok: cfg.pending.length === 0, missing: [...cfg.pending] };
 }
 
-module.exports = { loadKlaviyoConfig, resolveKlaviyoCredential, validateForDraft, DEFAULTS };
+// Names-only description of the Klaviyo credential roles that did not resolve
+// (role, env var name, expected env file, and whether that file exists). Never
+// reads or returns a value. A missing file usually means the sibling
+// "Klaviyo Flows Automation System" checkout (role-routed template/image keys) is absent.
+function describeMissingCredentialRoles(cfg, { repoRoot = REPO_ROOT } = {}) {
+  const present = { campaign: cfg.hasApiKey, template: cfg.hasTemplateApiKey, verification: cfg.hasVerificationApiKey };
+  const lines = [];
+  for (const role of ['campaign', 'template', 'verification']) {
+    if (present[role]) continue;
+    const spec = cfg.credentials && cfg.credentials[role];
+    if (!spec) continue;
+    const fileFound = spec.envPath ? fs.existsSync(path.join(repoRoot, spec.envPath)) : false;
+    lines.push(`${role}: ${spec.fileEnvVar} in ${spec.envPath || '(no env file)'}${spec.envPath && !fileFound ? ' [file not found; is the sibling repo checked out?]' : ''}`);
+  }
+  return lines.join('; ');
+}
+
+module.exports = { loadKlaviyoConfig, resolveKlaviyoCredential, validateForDraft, describeMissingCredentialRoles, DEFAULTS };

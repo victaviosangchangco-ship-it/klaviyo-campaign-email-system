@@ -41,7 +41,7 @@ brand is **config + a git-ignored `.env`**, not new code.
   `IntegrationError` rather than fabricating products (CLAUDE.md §5.1).
 ³ RESOLVED 2026-08-10. The only gaps were DATA, not code: (a) no SS/SC rows in the runtime calendar, and
   (b) no SS/SC weekly `defaults` in config/content-calendar.json (so the pipeline's `resolveSlot` threw).
-  Adding SS/SC rows to the source XLSX (`npm run calendar:import`) + SS/SC `defaults` produced real Klaviyo
+  Adding SS/SC rows to the live Lark calendar (offline snapshot: `npm run calendar:export`) + SS/SC `defaults` produced real Klaviyo
   drafts via the SAME shared orchestrator — SS→segment "60D Active Customers", SC→list "SC - All
   Subscribers", each in its own account, status Draft, nothing sent. SS also needed its (previously null)
   `privacyUrl` populated from the live HTTP-200 page to clear a footer `bad-hrefs` QA blocker; confirm with
@@ -119,7 +119,7 @@ category names, but making resolution `categoryTreeId`-aware is a recommended ha
 
 1. Add BigCommerce (or another approved) read-only creds to `Brands/<CODE>/.env` (`API PATH`,
    `ACCESS TOKEN`) and `featuredCategoryIds` (+ `storeHashHint` for SS) to the brand config.
-2. Add SS/SC rows to the calendar source (Lark XLSX → `npm run calendar:import`), including a
+2. Add SS/SC rows to the calendar source (live Lark; offline snapshot via `npm run calendar:export`), including a
    `list`/`segment` name that exists in that brand's Klaviyo account (see below).
 3. Confirm a verified Klaviyo sender (`from_email`) and audience for the brand.
 4. Run `node platform/engine/cli.js create --brand SS|SC --klaviyo` → review the draft. Nothing sends.
@@ -135,5 +135,5 @@ segments `SC - VIP Eligible` / `SC - Winback Eligible`. When SS/SC calendar rows
 ## Out of scope / still future
 
 - **Lark Base API is NOT connected.** Calendar flow remains: Lark Base → export XLSX →
-  `npm run calendar:import` → `config/campaign-calendar.generated.json`.
+  `npm run calendar:export` (alias: `calendar:import`; both read live Lark, read-only) → `config/campaign-calendar.generated.json` (an explicit `--calendar json` fallback only).
 - No scheduling, no sending, no approve-for-send — permanently (safety.js no-send guard).

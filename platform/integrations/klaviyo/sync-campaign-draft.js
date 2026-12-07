@@ -35,7 +35,7 @@ const path = require('path');
 const fs = require('fs');
 const { REPO_ROOT, loadApprovedHtml } = require('../../common/config');
 const { ConfigError, PlatformError, ApprovalRequired } = require('../../common/errors');
-const { loadKlaviyoConfig, resolveKlaviyoCredential } = require('./config');
+const { loadKlaviyoConfig, resolveKlaviyoCredential, describeMissingCredentialRoles } = require('./config');
 const { KlaviyoClient } = require('./client');
 const { createTemplateService, templateNameFor } = require('./template-service');
 const { createDraftCampaignService, campaignIdMatchesName, campaignUrl } = require('./draft-campaign-service');
@@ -125,7 +125,7 @@ async function syncCampaignDraft({
       throw new ConfigError(`Klaviyo API key not set for ${code} (${cfg.apiKeyEnvVar} in ${cfg.envPath}).`, { envVar: cfg.apiKeyEnvVar });
     }
     if (!cfg.hasTemplateApiKey || !cfg.hasVerificationApiKey) {
-      throw new ConfigError(`Role-routed Klaviyo template or verification credential is not set for ${code}.`, { brand: code });
+      throw new ConfigError(`Role-routed Klaviyo template or verification credential is not set for ${code}. Missing: ${describeMissingCredentialRoles(cfg, { repoRoot })}.`, { brand: code });
     }
     const campaignKey = resolveKlaviyoCredential(cfg, 'campaign', { repoRoot });
     const templateKey = resolveKlaviyoCredential(cfg, 'template', { repoRoot });

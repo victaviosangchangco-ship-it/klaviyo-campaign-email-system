@@ -62,7 +62,7 @@
       }
     ]
   },
-  "product": { "defaultCount": 18, "_note": "SS/RDD Weekly standard: 18 products per campaign. Overridable per-campaign via campaign.product_count." },
+  "product": { "defaultCount": 18, "weeklyDefaultCount": 25, "_note": "weeklyDefaultCount (25) applies ONLY to regular Weekly campaigns (cadence weekly, no promotion/special type); every other campaign type keeps defaultCount (18). Overridable per-campaign via campaign.product_count." },
   "bigcommerce": {
     "_note": "Non-secret store-structural mapping. Mirrors Brands/RDD/integration/rdd.config.js. Credentials load from Brands/RDD/.env at runtime. Read-only (GET) only.",
     "envPath": "Brands/RDD/.env",
@@ -80,6 +80,7 @@
     "templateApiKeyEnvVar": "KLAVIYO_API_KEY",
     "templateApiKeyProcessEnvVar": "RDD_FLOW_TEMPLATE_API_KEY",
     "templateEnvPath": "../Klaviyo Flows Automation System/Brands/RDD/.env",
+    "_verificationNote": "RDD read-back currently uses the campaign key; RDD_FORMS_API_KEY scopes (templates/campaigns read) are unconfirmed, so it is not used here. SS and SC use their separate forms keys. Switch only after a read-only scope check, together with credential-routing.test.js.",
     "verificationApiKeyEnvVar": "KLAVIYO_API_KEY",
     "verificationEnvPath": "Brands/RDD/.env",
     "imagesApiKeyEnvVar": "KLAVIYO_API_KEY",

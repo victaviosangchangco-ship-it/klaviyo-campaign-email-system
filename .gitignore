@@ -59,3 +59,20 @@ scratchpad/
 # (full account form definitions; never commit). Nothing under here was tracked
 # when this rule was added (verified with `git ls-files` on 2026-10-29).
 Brands/**/Review/Backups/
+
+# Local scratch, agent working folders and machine-specific settings (root-anchored so
+# no campaign, report or fixture folder with a similar name is ever ignored).
+/temp/
+/.scratch/
+/.codex/
+/.codex-tmp/
+/.claude/settings.local.json
+
+# Browser profiles (cookies / session tokens) that automation may leave behind. Never commit.
+**/edge-profile/
+**/edge-reference-profile/
+
+# Generated calendar backups and Office lock files
+/config/*.backup-*.json
+/config/*.generated.backup-*.json
+~$*

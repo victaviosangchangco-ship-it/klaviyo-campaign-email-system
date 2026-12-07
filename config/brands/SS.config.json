@@ -96,7 +96,7 @@
       }
     ]
   },
-  "product": { "defaultCount": 18, "_note": "SS/RDD Weekly standard: 18 products per campaign. Overridable per-campaign via campaign.product_count." },
+  "product": { "defaultCount": 18, "weeklyDefaultCount": 25, "_note": "weeklyDefaultCount (25) applies ONLY to regular Weekly campaigns (cadence weekly, no promotion/special type); every other campaign type keeps defaultCount (18). Overridable per-campaign via campaign.product_count." },
   "bigcommerce": {
     "_note": "SHARED BigCommerce store with SC (VERIFIED from project files: SS product images across the approved W29/W30 sends all resolve to store 498h0egvgn — the SAME store SC uses — served through two storefronts: safetysector.com.au for SS, sectorcare.com.au for SC). Credentials are NOT duplicated per brand: SS and SC both read the SAME git-ignored shared file (envPath below). Brand separation on the shared catalog is by brand-specific category ids (featuredCategoryIds / calendar topic_category) plus THIS brand's storeDomain for product URLs — NEVER the generic store-wide candidate/recent pool, which would mix SS and SC products. Klaviyo stays fully isolated per brand (see the klaviyo block — a shared product source does NOT mean a shared Klaviyo account). Product retrieval is blocked until the shared store's read-only token is added to the shared file, and until SS's category ids are identified from the live catalog.",
     "envPath": "Brands/_shared/.env",

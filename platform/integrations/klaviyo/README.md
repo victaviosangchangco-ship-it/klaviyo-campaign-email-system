@@ -79,3 +79,7 @@ resolve List → resolve Segment (if present) → validate audience → build pa
   not nested under `definition`. Confirmed against the live API. Reconfirm on any revision bump.
 - **Secrets:** the key is redacted from all logs (`logger.js`), never written to config or the package,
   and never returned by `config.js` (presence flag only).
+
+## External credential dependency
+
+Role-routed template and image keys for each brand load from the sibling repository `../Klaviyo Flows Automation System/Brands/<CODE>/.env` (see `templateEnvPath` / `imagesEnvPath` in the brand configs). A checkout without that sibling can still run all tests and dry-runs but cannot publish or verify templates. Missing-credential errors now name the role, the variable and whether the file is absent (names only, never values). Keys stay git-ignored and are never copied into this repository.

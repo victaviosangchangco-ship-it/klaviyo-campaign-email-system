@@ -16,6 +16,14 @@ const TOKEN = /\[\[([A-Z_]+)\]\]/g;
 const FRAGMENT = /\n?<!-- WEEKLY:(card|pair|odd|stock)\r?\n([\s\S]*?)\r?\n-->/g;
 const LABEL_COLOURS = { RDD: ['#F47C20', '#222222'], SC: ['#465669', '#FFFFFF'] };
 
+// A "regular Weekly" campaign: weekly cadence, no special/promotional type or promotion fields.
+function isRegularWeekly(campaign) {
+  if (!campaign || campaign.cadence !== 'weekly') return false;
+  const type = [campaign.campaign_type, campaign.topic_category_slug]
+    .filter(Boolean).join(' ').replaceAll('_', ' ').replaceAll('-', ' ');
+  return !SPECIAL_TYPES.test(type) && !campaign.promo_code && !campaign.promo_text;
+}
+
 function resolveWeeklyMaster({ brand, campaign, pkg }) {
   const file = Object.hasOwn(MASTER_FILES, brand.code) ? MASTER_FILES[brand.code] : null;
   const type = [campaign?.campaign_type, campaign?.topic_category_slug]
@@ -159,4 +167,4 @@ function checkWeeklyMasterVisualContract({ repoRoot, brand, rendered }) {
   return finding('pass', 'weekly-master-visual', 'Approved brand master structure and closing CTA are intact.', 'Weekly masters');
 }
 
-module.exports = { MASTER_FILES, resolveWeeklyMaster, renderWeeklyMaster, checkWeeklyMasterVisualContract };
+module.exports = { MASTER_FILES, isRegularWeekly, resolveWeeklyMaster, renderWeeklyMaster, checkWeeklyMasterVisualContract };

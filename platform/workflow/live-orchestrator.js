@@ -31,7 +31,7 @@ const { loadApprovedHtml } = require('../common/config');
 const { generatePreviewText } = require('../ai/copy');
 const validators = require('../qa/validators');
 const qaReport = require('../qa/report');
-const { loadKlaviyoConfig, resolveKlaviyoCredential } = require('../integrations/klaviyo/config');
+const { loadKlaviyoConfig, resolveKlaviyoCredential, describeMissingCredentialRoles } = require('../integrations/klaviyo/config');
 const { KlaviyoClient } = require('../integrations/klaviyo/client');
 const { createListService } = require('../integrations/klaviyo/list-service');
 const { createSegmentService } = require('../integrations/klaviyo/segment-service');
@@ -67,7 +67,7 @@ async function runLiveCampaign(ctx, deps = {}) {
       throw new ApprovalRequired(`${klaviyoConfig.apiKeyEnvVar} is not set in ${klaviyoConfig.envPath}. Cannot reach Klaviyo.`);
     }
     if (!klaviyoConfig.hasTemplateApiKey || !klaviyoConfig.hasVerificationApiKey) {
-      throw new ApprovalRequired(`One or more role-routed Klaviyo credentials are missing for ${brand.code}. Cannot publish and verify the template safely.`);
+      throw new ApprovalRequired(`One or more role-routed Klaviyo credentials are missing for ${brand.code}. Cannot publish and verify the template safely. Missing: ${describeMissingCredentialRoles(klaviyoConfig, { repoRoot })}.`);
     }
     const campaignKey = resolveKlaviyoCredential(klaviyoConfig, 'campaign', { repoRoot });
     const templateKey = resolveKlaviyoCredential(klaviyoConfig, 'template', { repoRoot });

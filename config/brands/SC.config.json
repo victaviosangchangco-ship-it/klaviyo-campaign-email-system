@@ -21,6 +21,7 @@
     "instagramUrl": { "value": "https://www.instagram.com/sectorcare.au", "confidence": "Confirmed", "source": "03-Brands MD Files/SC.md (sectorcare.com.au)" },
     "instagramIconUrl": { "value": "https://d3k81ch9hvuctc.cloudfront.net/company/T7SuPP/images/3d16ee5f-c347-4841-ba03-2228f4d70bb4.png", "confidence": "Confirmed", "source": "shared icon asset — Automation: RDD-2026-40 / SS approved footer" }
   },
+  "product": { "weeklyDefaultCount": 25, "_note": "weeklyDefaultCount (25) applies ONLY to regular Weekly campaigns (cadence weekly, no promotion/special type). Other campaign types fall back to the platform default. Overridable per-campaign via campaign.product_count or a manual brief." },
   "logo": {
     "url": { "value": "https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/f7015926-fe41-4710-8b2f-d8ec95626866.png", "confidence": "Confirmed", "source": "SC-2026-W30.html header (image CDN; note: hosted under the previously-connected account, still resolves — re-host under the SC account when convenient)" },
     "darkUrl": { "value": "https://d3k81ch9hvuctc.cloudfront.net/company/XAUdQX/images/f7015926-fe41-4710-8b2f-d8ec95626866.png", "confidence": "Inferred", "source": "same asset in both modes" },

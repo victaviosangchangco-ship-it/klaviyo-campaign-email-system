@@ -42,6 +42,7 @@ function parseArgs(argv) {
     else if (a === '--audience-confirmed') opts.audienceConfirmed = true;
     else if (a === '--week') opts.week = argv[++i];
     else if (a === '--campaign') opts.campaign = argv[++i];
+    else if (a === '--brief') opts.brief = argv[++i];
     else if (a === '--calendar') opts.calendarSource = argv[++i];
     else if (a === '--allow-stale-calendar') opts.allowStaleCalendar = true;
     else if (a === '--segment') opts.segment = argv[++i];
@@ -77,6 +78,10 @@ function parseArgs(argv) {
     if (KNOWN_BRANDS.includes(campaignBrand)) opts.brand = campaignBrand;
   }
 
+  if (opts.brief && !argv.includes('--brand')) {
+    opts.inputError = '--brief requires an explicit --brand, for example: create --brand SC --brief <path> --dry-run.';
+  }
+
   const wantsHelp = positional.some((p) => p === 'help' || p === '--help' || p === '-h');
   const wantsCreate = /\b(?:create|generate|run (?:this )?campaign)\b/i.test(positional.join(' ')) || positional.length === 0;
 
@@ -103,6 +108,9 @@ Flags:
   --audience-confirmed  Use only after the operator has confirmed the resolved Weekly recipients and exclusions.
   --week <id>       target a specific ISO week (e.g. 2026-W33); default = this week / next planned.
   --campaign <id>   target a specific planned campaign by id (e.g. RDD-2026-32).
+  --brief <path>    manually planned Weekly campaign (JSON brief) for a brand WITHOUT a Lark
+                    calendar (SectorCare). Not valid for RDD/SS. Builds the review draft only;
+                    push to an existing Draft with "npm run sync:campaign" (audience-guarded).
                     Required when a week has more than one planned campaign.
   --calendar <src>  lark (default) = read the brand's calendar LIVE from the Lark
                     Base API (read-only); json = EXPLICIT fallback to the generated

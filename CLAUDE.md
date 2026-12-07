@@ -96,7 +96,7 @@ different things):**
 
 Start from `07-Prompt Library/00-START-HERE.md` to select the cadence and playbook.
 
-For a regular Weekly Campaign ID, use the existing Campaign ID workflow. It resolves the versioned brand master described in [Weekly Campaign masters](Templates/Weekly/README.md).
+For a regular Weekly Campaign ID, use the existing Campaign ID workflow. It resolves the versioned brand master described in [Weekly Campaign masters](Templates/Weekly/README.md). Regular Weekly campaigns target 25 products. SectorCare (no Lark calendar) uses `create --brand SC --brief <path> --dry-run`; exact commands are in that README.
 
 | Task | Load |
 |------|------|

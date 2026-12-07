@@ -20,7 +20,7 @@ const { createProductSource } = require('../integrations/bigcommerce/adapter');
 const { buildPackage, buildOverridePackage } = require('../ai/copy');
 const { ApprovalRequired } = require('../common/errors');
 const { renderWeekly } = require('../render/renderer');
-const { renderWeeklyMaster, checkWeeklyMasterVisualContract } = require('../render/weekly-master');
+const { renderWeeklyMaster, checkWeeklyMasterVisualContract, isRegularWeekly } = require('../render/weekly-master');
 const { reviewProductLaunchTracker } = require('../integrations/lark/product-launch-tracker');
 const validators = require('../qa/validators');
 const qaReport = require('../qa/report');
@@ -42,7 +42,8 @@ const path = require('path');
 const DEFAULT_PRODUCT_COUNT = 16;
 
 // SINGLE authoritative resolution for how many products a campaign needs.
-// Priority: campaign.product_count > brand.product.defaultCount >
+// Priority: campaign.product_count > brand.product.weeklyDefaultCount (regular Weekly
+// only) > brand.product.defaultCount >
 // platformConfig.product.defaultCount > DEFAULT_PRODUCT_COUNT (last resort).
 //
 // Resolved ONCE per run and threaded through every downstream use — candidate-
@@ -58,8 +59,13 @@ function resolveRequiredProductCount({ campaign, brand, platformConfig }) {
   const validCampaignCount = Number.isInteger(campaignCount) && campaignCount > 0
     ? campaignCount
     : null;
+  const weeklyDefault = brand && brand.product && brand.product.weeklyDefaultCount;
+  const validWeeklyDefault = isRegularWeekly(campaign) && Number.isInteger(weeklyDefault) && weeklyDefault > 0
+    ? weeklyDefault
+    : null;
   return (
     validCampaignCount ||
+    validWeeklyDefault ||
     (brand && brand.product && brand.product.defaultCount) ||
     (platformConfig && platformConfig.product && platformConfig.product.defaultCount) ||
     DEFAULT_PRODUCT_COUNT
@@ -354,6 +360,8 @@ async function runWeeklyPipeline(ctx) {
       } catch (error) {
         findings.push(validators.finding('warn', 'weekly-launch-tracker', 'Live tracker review unavailable: ' + error.name + '.', 'Weekly masters'));
       }
+    } else if (options.source === 'live' && brand.code === 'SS') {
+      findings.push(validators.finding('warn', 'weekly-launch-tracker', 'No Safety Sector launch tracker exists; New Arrival labels require explicit verified launch evidence.', 'Weekly masters'));
     }
   } else {
     findings.push(...checkSsWeeklyVisualContract(rendered.html, brand, pkg));

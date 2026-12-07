@@ -29,6 +29,7 @@ const { JsonCalendarProvider } = require('../integrations/calendar/providers/jso
 const { LarkCalendarProvider } = require('../integrations/calendar/providers/lark-provider');
 const { isoWeekId } = require('../integrations/calendar/adapter');
 const { ApprovalRequired } = require('../common/errors');
+const { loadManualBrief } = require('../integrations/calendar/manual-brief');
 
 // Deterministically pick ONE calendar campaign. Precedence:
 //   1. explicit campaignId (--campaign) — exact id, brand-checked
@@ -128,6 +129,14 @@ async function runResolvedWeeklyPipeline({ ctx, campaign, runPipeline }) {
 // through resolveCalendarCampaign; this function is the one non-Klaviyo caller.
 async function generateWeeklyCampaign(ctx, deps = {}) {
   const { repoRoot, brand, platformConfig, options } = ctx;
+  if (options.brief) {
+    // Manually planned campaign for a brand without a configured Lark calendar.
+    // Bypasses Lark only here; every downstream gate (products, master, QA) is unchanged.
+    const campaign = loadManualBrief({ file: options.brief, brandCode: brand.code, repoRoot });
+    ctx.logger && ctx.logger.info && ctx.logger.info(`Manual brief: ${campaign.campaign_id} (${campaign.brief_path}) — calendar bypassed for ${brand.code}.`);
+    const pipelineResult = await runResolvedWeeklyPipeline({ ctx, campaign, runPipeline: deps.runPipeline });
+    return { ...pipelineResult, campaign };
+  }
   const calendarService = deps.calendarService || buildCalendarService({ repoRoot, brand, platformConfig, options, logger: ctx.logger });
   const now = options.date instanceof Date ? options.date : new Date();
   const campaign = await resolveCalendarCampaign({

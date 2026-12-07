@@ -1,0 +1,10 @@
+{
+  "_comment": "Example manual Weekly brief for a brand WITHOUT a Lark calendar (SectorCare). Copy, edit, and pass with --brief. Fields starting with _ are ignored. No promotion fields: regular Weekly only.",
+  "send_date": "2026-12-14",
+  "subject_line": "Walking support for everyday confidence",
+  "preview_text": "Explore walking aids and rollators for home and outdoors.",
+  "key_topic": "Walking aids that support safe, confident mobility.",
+  "product_categories": "Walking Aids, Rollators, Walker Frame, Bath Aids, Transfer Aids, Toilet Aids, Mobility Aids",
+  "tone": "warm, reassuring, practical",
+  "notes": "Optional free text. campaign_id is optional (default SC-<year>-<ISO week>); product_count is optional (default 25)."
+}
