@@ -50,6 +50,16 @@ test('"Image kit hosting/sc/" folder exists with expected structure', () => {
   assert.ok(fs.existsSync(path.join(scDir, 'Featured Categories')), 'sc/Featured Categories/ must exist');
 });
 
+// Git does not track empty directories and hero images are intentionally not
+// committed, so the source folders must carry a tracked .gitkeep marker or a
+// fresh clone (Claude Code / Codex) fails the structure test above.
+test('required "Image kit hosting/sc/" source folders carry a tracked .gitkeep marker (clean-clone safe)', () => {
+  const scDir = path.resolve(__dirname, '../../Image kit hosting/sc');
+  for (const sub of ['hero-banners', 'Featured Categories']) {
+    assert.ok(fs.existsSync(path.join(scDir, sub, '.gitkeep')), `sc/${sub}/.gitkeep must exist so the folder survives a fresh clone`);
+  }
+});
+
 // ---------------------------------------------------------------------------
 // 4. ImageKit credentials are referenced in .env.example (no real secrets)
 // ---------------------------------------------------------------------------

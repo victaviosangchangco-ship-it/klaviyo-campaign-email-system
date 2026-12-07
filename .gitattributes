@@ -5,3 +5,10 @@
 # checkout of platform/tests/golden/RDD-weekly.golden.html diverged from a
 # fresh render only in line endings, byte-identical once normalized).
 platform/tests/golden/* text eol=lf
+
+# Monthly Deals golden fixtures are compared byte-for-byte against generated
+# LF output (render.test.js / pricing.test.js). Text types only: the golden
+# .xlsx must stay binary.
+platform/monthly-deals/fixtures/golden/*.json text eol=lf
+platform/monthly-deals/fixtures/golden/expected/*.html text eol=lf
+platform/monthly-deals/fixtures/evidence/*.json text eol=lf
